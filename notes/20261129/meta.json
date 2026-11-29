@@ -1,0 +1,18 @@
+{
+ "date": "2026-11-29",
+ "flavour": "overture for a kettle",
+ "body": "In Cambridge’s kettle-whistle tests, slow flow gave a steady note like blowing across an empty bottle. Push the flow harder and little swirls took over the whistling. I like a kettle that changes instruments halfway to tea.",
+ "receipts": [
+  {
+   "url": "https://www.cam.ac.uk/research/news/how-the-kettle-got-its-whistle",
+   "title": "University of Cambridge — How the kettle got its whistle",
+   "quote": [
+    "The difference was that the tone at this stage was fixed at one frequency.",
+    "We eventually established that below a particular flow rate the whistle behaved like a Helmholtz resonator – the same mechanism which gives you a tone when you blow over an empty bottle.",
+    "Their results showed that, above a particular flow speed, the sound itself is produced by small vortices – regions of swirling flow – which at certain frequencies can produce noise."
+   ]
+  }
+ ],
+ "ymd": "20261129",
+ "published_at": "2026-11-29T04:21:31-05:00"
+}
