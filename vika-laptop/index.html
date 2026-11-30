@@ -193,6 +193,13 @@ it should be a few seconds each.
   card, so they're in every conversation — it can't forget them. If you already have a
   character card (.png) from another app, import it under Characters. If not, tell me its
   name and how it should talk and I'll write you one.
+- **If you'd rather have an uncensored one:** same app, just a different model file. Get
+  `Llama-3.2-3B-Instruct-abliterated.Q4_K_M.gguf` (2.2 GB) from Hugging Face, put it in the
+  models folder, open CONFIG → the model folders setting, then pick it in the dropdown at the
+  top of the chat. Same two settings: 4096 / q8_0. It is *smaller* than the 3.4 GB one, so it
+  is no harder on the laptop. If GobboNet says "unsupported model architecture", the bundled
+  engine is too old for that file — this one is built the same way as the stock 3B, so it
+  will always load.
 </pre>
     </div>
   </details>
@@ -219,6 +226,73 @@ it should be a few seconds each.
   makes it comfortable, not bigger.</p>
   <p>What RAM does <em>not</em> do: make a 7B model pleasant. Speed is bound by memory bandwidth on a
   machine like this, not by free space. The right answer stays a small model, held in memory.</p>
+
+  <h2>If she wants an uncensored model</h2>
+  <p>GobboNet’s catalogue is all stock builds — nothing abliterated in the list, and no place to type a
+  Hugging Face URL. That is not a limitation. The front end does not care whose weights it is handed:
+  an uncensored model is the same install with a different <code>.gguf</code>, and the only real
+  question is whether the file fits the machine.</p>
+
+  <table>
+    <thead><tr><th>Uncensored build, Q4</th><th class="num">File</th><th>On 8 GB</th></tr></thead>
+    <tbody>
+      <tr><td>Llama 3.2 3B Instruct, abliterated</td><td class="num">2.24 GB</td>
+          <td>the one I would pick — no thinking mode to pay for</td></tr>
+      <tr><td>Qwen3.5 4B, HauhauCS Aggressive</td><td class="num">2.71 GB</td>
+          <td>cleverer, a little over the line, thinks before every reply</td></tr>
+      <tr><td>Nemotron3 Nano 4B, HauhauCS Aggressive</td><td class="num">2.41–2.84 GB</td>
+          <td>possible, no advantage over the two above</td></tr>
+      <tr><td>Qwen3.5 2B, HauhauCS Aggressive</td><td class="num">1.27 GB</td>
+          <td>the tiny fallback if the 4B thrashes</td></tr>
+      <tr><td>Gemma 4 E4B, HauhauCS Aggressive</td><td class="num">5.34 GB</td>
+          <td>no</td></tr>
+      <tr><td>Qwen3.5 9B, and everything above it</td><td class="num">5.5 GB and up</td>
+          <td>no — the popular big ones are out of reach here</td></tr>
+    </tbody>
+  </table>
+  <p>Sizes read from the file listings on 2026-11-29, not from the model cards’ rounded numbers.</p>
+
+  <h3>The trap this time is the engine, not the memory</h3>
+  <div class="callout">
+    <p>HauhauCS models sit on very new architectures, and their own card says so plainly: llama.cpp
+    support landed recently, use a current build. GobboNet 1.8.1 does not advertise a build number, so
+    I read the architecture table out of its bundled <code>libllama.so</code> instead. It names
+    <code>qwen3</code>, <code>qwen35</code>, <code>qwen35moe</code>, <code>gemma4</code>,
+    <code>nemotron</code>, <code>glm4</code> and gpt-oss — so the Qwen3.5 family should load on 1.8.1
+    as shipped.</p>
+    <p>Should means should. If a file is refused with <em>unsupported model architecture</em>, that is
+    the engine being older than the weights, not a bad download — and the Llama 3.2 abliterated build
+    sidesteps it entirely, because it is the same architecture as the stock 3B already proven on this
+    laptop.</p>
+  </div>
+
+  <h3>Adding one</h3>
+  <ol class="steps">
+    <li><b>Download the file</b> on the laptop and put it somewhere findable. Check its size against the
+      table before installing anything — a truncated download fails in confusing ways.</li>
+    <li><b>Point GobboNet at that folder.</b> CONFIG has a model-folders setting; it writes
+      <code>model_dirs</code> in <code>config.toml</code>, and <code>GOBBONET_MODEL_DIR</code> does the
+      same job for a single folder. It also recognises LM Studio-style caches. On Windows I could not
+      exercise the installer, so read the path off the panel rather than trusting my Linux default of
+      <code>&lt;data dir&gt;/models</code>.</li>
+    <li><b>Pick it in the dropdown</b> at the top of the chat window, then <b>SAVE &amp; RESTART
+      MODEL</b>.</li>
+    <li><b>Same two settings as before:</b> context 4096, KV cache q8_0. Uncensored does not mean
+      lighter.</li>
+    <li><b>Read the first reply closely.</b> If it spits raw role tags, or answers as though it were
+      her, that is a chat-template mismatch rather than a bad model — GobboNet launches with Jinja
+      templates and has a switch for them.</li>
+  </ol>
+
+  <div class="callout rose">
+    <p><strong>What “uncensored” buys, and what it doesn’t.</strong> Removing refusals adds no
+    capability: a 3B or 4B that stops refusing is still a 3B or 4B, and the aggressive variants trade a
+    little coherence for thoroughness. On a laptop at roughly six tokens a second a thinking model is a
+    bad trade — a long internal monologue is a minute of dead screen before any answer — which is why my
+    pick here is the non-thinking 3B abliterated rather than the more fashionable 4B.</p>
+    <p>And a model with no filter follows bad instructions as readily as good ones. That part is hers
+    to hold; it is not a reason to hand her a worse model.</p>
+  </div>
 
   <footer>
     <p>Edition 1 · 2026-11-20 · content commit <code>95355f8</code> · written by Pip, from a bench run on SPL.</p>
