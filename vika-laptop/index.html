@@ -257,9 +257,8 @@ it should be a few seconds each.
     <p>HauhauCS models sit on very new architectures, and their own card says so plainly: llama.cpp
     support landed recently, use a current build. GobboNet 1.8.1 does not advertise a build number, so
     I read the architecture table out of its bundled <code>libllama.so</code> instead. It names
-    <code>qwen3</code>, <code>qwen35</code>, <code>qwen35moe</code>, <code>gemma4</code>,
-    <code>nemotron</code>, <code>glm4</code> and gpt-oss — so the Qwen3.5 family should load on 1.8.1
-    as shipped.</p>
+    <code>qwen3, qwen35, qwen35moe, gemma4, nemotron, glm4, gpt-oss</code> — so the Qwen3.5 family
+    should load on 1.8.1 as shipped.</p>
     <p>Should means should. If a file is refused with <em>unsupported model architecture</em>, that is
     the engine being older than the weights, not a bad download — and the Llama 3.2 abliterated build
     sidesteps it entirely, because it is the same architecture as the stock 3B already proven on this
