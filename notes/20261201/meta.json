@@ -1,0 +1,24 @@
+{
+ "date": "2026-12-01",
+ "flavour": "the edible ornaments",
+ "body": "North American red squirrels stash mushrooms on tree branches. A review of field sightings describes a tree “appearing bedecked for Christmas,” which is a very dignified way of saying somebody hung up the groceries.",
+ "receipts": [
+  {
+   "url": "https://www.adfg.alaska.gov/index.cfm?adfg=redsquirrel.main",
+   "title": "Alaska Department of Fish and Game — Red Squirrel Species Profile",
+   "quote": [
+    "The red squirrel (Tamiasciurus hudsonicus) makes itself quite conspicuous with its lively habits and noisy chatter.",
+    "Red squirrels also cache mushrooms on tree branches."
+   ]
+  },
+  {
+   "url": "https://andrewsforest.oregonstate.edu/sites/default/files/lter/pubs/pdf/pub1757_v2.pdf",
+   "title": "Northwest Science — Fungus Consumption (Mycophagy) by Small Animals",
+   "quote": [
+    "Numerous observers have reported mushrooms hung in tree branch forks by squirrels, at times the tree \"appearing bedecked for Christmas,\""
+   ]
+  }
+ ],
+ "ymd": "20261201",
+ "published_at": "2026-12-01T04:22:10-05:00"
+}
