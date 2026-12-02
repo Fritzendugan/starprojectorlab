@@ -1,0 +1,441 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline' data:; style-src 'unsafe-inline'; worker-src data:; connect-src data:; img-src data:; base-uri 'none'; form-action 'none'"><title>Voiceglass · Star-projector Lab</title><style>
+:root{color-scheme:dark;--bg:#18121d;--ink:#f0eaf1;--mut:#c1b5c5;--edge:#55485b;--metal:#201b25f5;--mint:#9de6d6;--rose:#e8b3cc;--gold:#ffda94;--mono:ui-monospace,Consolas,'Liberation Mono',monospace;--left:max(12px,env(safe-area-inset-left));--right:max(12px,env(safe-area-inset-right));--top:max(12px,env(safe-area-inset-top));--bottom:max(24px,env(safe-area-inset-bottom));font:14px/1.45 'Segoe UI',Arial,sans-serif;background:var(--bg);color:var(--ink)}*{box-sizing:border-box}html,body,main{margin:0;width:100%;height:100%;overflow:hidden}main{position:relative;height:100dvh}#plot{position:absolute;inset:0;width:100%;height:100%;display:block;touch-action:none;cursor:crosshair}button,input,select,summary{font:inherit;color:inherit}button,select,input[type=number]{background:#342c39;border:1px solid var(--edge);border-radius:7px;padding:6px 11px}button,select,summary,input[type=checkbox]{cursor:pointer}button,select{min-height:38px}button:hover:not(:disabled),select:hover{background:#493b50}button:disabled{opacity:.42;cursor:default}button[aria-pressed=true]{background:#473748;color:#ffe5f0;border-color:var(--rose)}:focus-visible{outline:2px solid var(--gold);outline-offset:2px}input{accent-color:var(--mint)}[hidden]{display:none!important}.hidden{position:absolute;clip-path:inset(50%);width:1px;height:1px;overflow:hidden}.mono,output,td,.ey,.chip,.tclock{font-family:var(--mono);font-variant-numeric:tabular-nums}.ey,.chip{font-size:10px;letter-spacing:.10em;text-transform:uppercase}.ey{color:var(--rose);margin:4px 0}.plate{background:var(--metal);border:1px solid var(--edge);box-shadow:0 3px 12px #110d1555;border-radius:11px}.left,.right,.dock,.restore,.toast,.drawer,.sharePlate{position:absolute}.left,.right{top:var(--top);display:flex;align-items:center;gap:1px;padding:2px}.left{left:var(--left)}.right{right:var(--right)}.plate>button,.dockline>button{border-color:transparent;background:transparent}.brand{font:italic 21px Georgia,serif;letter-spacing:-1px;padding:2px 7px 3px 10px}.brand:after{content:' Inspector';font:12px 'Segoe UI',Arial,sans-serif;letter-spacing:0;color:var(--mut);margin-left:6px}.left{left:max(43px,var(--left))}#dockToggle{white-space:nowrap}.dock{width:max-content}.busy .dock{display:none}.chip#source{font-size:9px}#source{margin:0 8px 0 4px;color:var(--mut);font-size:10px}.rec{font-weight:600}.rec:before{content:'';display:inline-block;background:var(--rose);border-radius:50%;width:9px;height:9px;margin-right:7px}.busy .rec:before{border-radius:2px;background:#ffa4aa}.glyph{font:18px var(--mono);min-width:38px}.restore{top:var(--top);right:var(--right);border-radius:9px;background:#211b27c9;font-size:12px}.busy .restore{color:#ffc9d6}.dock{bottom:var(--bottom);left:50%;transform:translateX(-50%);padding:3px;max-width:calc(100% - 20px)}.dockline,.btns,.pin-actions{display:flex;gap:3px;align-items:center}.dockline{justify-content:center}.tclock{font-size:12px;color:var(--mut);white-space:nowrap;padding:0 5px}.playGlyph{color:var(--mint)}#transport{width:min(470px,calc(100vw - 36px));padding:8px 10px 6px;border-bottom:1px solid var(--edge)}#transport label{display:flex;align-items:center;gap:9px;color:var(--mut);font:11px var(--mono)}#cursor{touch-action:none;flex:1;min-width:50px;height:23px}.loopline{display:flex;align-items:center;gap:5px;flex-wrap:wrap;padding-top:6px}.loopline button{min-height:30px;font-size:12px}.loopline output{margin-left:auto;font-size:10px}.drawer{z-index:3;top:calc(var(--top) + 51px);left:var(--left);width:min(385px,calc(100% - var(--left) - var(--right)));max-height:calc(100% - var(--top) - max(25px,env(safe-area-inset-bottom)) - 54px);display:flex;flex-direction:column;overflow:hidden}.tabs{display:flex;gap:2px;padding:5px;border-bottom:1px solid var(--edge)}.tabs button{flex:1;border:none;background:none;font-size:13px;padding:5px}.tabs button[aria-pressed=true]{color:var(--mint);background:#332c37}.pages{overflow:auto;overscroll-behavior:contain;padding:14px 17px 17px}.drawer h2{font:24px Georgia,serif;letter-spacing:-.03em;margin:3px 0 12px}.drawer h3{font-size:15px}.readout,.row{display:flex;align-items:center;justify-content:space-between;gap:9px;min-height:32px}.readout{border-bottom:1px solid #423846;font-size:13px}.readout output{text-align:right}.row{margin:8px 0}.tools{display:flex;align-items:center;flex-wrap:wrap;gap:8px}.sig,.sub,.mut,small,.guide p,.meta,details li,.hint{color:var(--mut);font-size:12px}.rule,hr{border:0;border-top:1px solid var(--edge);margin:16px 0}.guide p{font-size:14px}.guideBtn,.btns{display:flex;gap:6px;flex-wrap:wrap}.guideBtn select{max-width:100%}.labNote{margin-top:16px;padding:10px 0;border-top:1px solid var(--edge)}summary{padding:7px 0}.pins{display:grid;grid-template-columns:1fr 1fr;gap:10px}.pin{border-top:1px solid var(--edge);padding-top:8px}.pin button{font-size:12px;padding:6px}.tablewrap{overflow-x:auto}table{width:100%;border-collapse:collapse;margin-top:14px;font-size:11px}td,th{padding:6px 3px;border-bottom:1px solid var(--edge);text-align:right}th:first-child{text-align:left}td{white-space:nowrap}.drawer ul{padding-left:18px}.drawer li{margin:7px 0}.sharePlate{top:calc(var(--top) + 52px);right:var(--right);padding:7px 10px;color:var(--ink);font:11px var(--mono)}.sharePlate b{color:var(--rose)}.swatch{display:inline-block;width:9px;height:9px;margin-right:5px;border-radius:2px}.fem{background:#d4a1c2}.and{background:#d3be97}.mas{background:#9dabc9}.thresholds{display:flex;gap:10px}.thresholds label{display:grid;gap:4px;color:var(--mut);font-size:12px}.thresholds input{width:100%}.toast{z-index:4;bottom:calc(var(--bottom) + 56px);left:50%;transform:translateX(-50%);width:max-content;max-width:calc(100% - 30px);padding:8px 12px;pointer-events:none;font-size:12px}.expanded .toast{bottom:calc(var(--bottom) + 135px)}.clean .chrome,.clean .toast{display:none!important}.guideText{font:11px var(--mono);color:var(--rose);text-align:right}.pageTitle{display:flex;gap:12px;align-items:baseline;justify-content:space-between}.close{font-size:18px!important;flex:0 0 38px!important}.drawer input[type=checkbox]{width:17px;height:17px;vertical-align:middle}.guidePair{display:flex;gap:6px;align-items:center;min-height:38px}.activeTag{color:var(--mint)}.solo{display:inline-flex;align-items:center;gap:7px}.accent{color:var(--mint)}.dim{color:var(--mut)}@media(max-width:550px){:root{--left:max(6px,env(safe-area-inset-left));--right:max(6px,env(safe-area-inset-right));--top:max(6px,env(safe-area-inset-top))}button,select,.loopline button{min-height:44px}.glyph{min-width:42px}.tabs button{padding:3px}.sharePlate{top:calc(var(--top) + 53px)}.brand{font-size:18px}.pages{padding:12px}.dockline{gap:0}.drawer{top:calc(var(--top) + 56px)}.rec{padding:6px}.toast{font-size:11px}.brand:after{font-size:11px;margin-left:3px}}@media(max-width:340px){#source{font-size:8px;margin:0 3px}.right button{font-size:12px}}</style></head><body><main id="studio" aria-label="Voiceglass acoustic workbench">
+<h1 class="hidden">Voiceglass</h1><canvas id="plot" tabindex="-1" role="img" aria-label="Spectrogram, zero to six kilohertz, above pitch from 65 to 500 Hz. Drag to seek. Text measurements in the inspector."></canvas>
+<div class="left plate chrome"><button id="inspect" class="brand" aria-controls="drawer" aria-expanded="false" aria-label="Voiceglass inspector (M)" title="Open inspector (M)">Voiceglass</button><span id="source" class="chip">Example</span></div>
+<div class="right plate chrome"><button id="record" class="rec" title="Record a new take (R)">Record</button><button id="clean" class="glyph" aria-label="Graph only (H)" title="Graph only (H)">⛶</button></div><button class="restore" id="restore" hidden aria-label="Show controls (H)" title="Show controls (H)">☰</button>
+<div id="shares" class="sharePlate plate chrome" hidden aria-label="Whole take: percent of voiced pitch time"></div>
+<div class="dock plate chrome"><div id="transport" hidden><label>Take <input id="cursor" type="range" min="0" max="8" step="0.01" value="0" aria-label="Seek through entire take"><output id="duration">0:08</output></label><div class="loopline"><button id="markIn" title="Set loop in point (I)">Set In</button><button id="markOut" title="Set loop out point (O)">Set Out</button><button id="loop" aria-pressed="false" title="Repeat the marked range (L)">Loop</button><output id="marks"></output></div></div><div class="dockline"><button id="home" class="glyph" aria-label="Return to start" title="Return to start (Home)">⏮</button><button id="play" class="glyph playGlyph" aria-label="Play" title="Play / pause (Space)">▶</button><button id="stopplay" class="glyph" aria-label="Stop playback" title="Stop and return to playback start">■</button><output id="ctime" class="tclock">0:00.00</output><button id="dockToggle" aria-controls="transport" aria-expanded="false" title="Show or hide timeline and loop controls">Transport ⌃</button></div></div>
+<div id="msg" role="status" class="toast plate" hidden></div>
+<aside id="drawer" class="drawer plate chrome" hidden aria-label="Inspector"><nav class="tabs" aria-label="Inspector pages"><button data-page="meters" aria-pressed="true">Meters</button><button data-page="ranges" aria-pressed="false">Ranges</button><button data-page="pinsPage" aria-pressed="false">A/B</button><button data-page="guidePage" aria-pressed="false">Guide</button><button class="close" id="closeDrawer" aria-label="Close inspector">×</button></nav><div class="pages">
+<section id="meters"><div class="pageTitle"><div><div class="ey" id="inspecttitle">At playhead</div><h2>Signal meters</h2></div><span class="chip" id="micstate"></span></div>
+<div class="readout"><span>Pitch · F0</span><output id="pitch">—</output></div>
+<div class="readout"><span>Input level · RMS</span><output id="level">—</output></div>
+<div class="readout"><span>Vowel bands · F1 / F2</span><output id="bands">—</output></div>
+<div class="readout"><span>Periodicity</span><output id="period">—</output></div>
+<div class="readout"><span>Upper / lower energy</span><output id="bal">—</output></div>
+<p id="nowBand" class="guideText" hidden></p><p class="sig" id="quality"></p><div class="ey">Phrase ending here · up to 3 s</div><div class="readout"><span>Median pitch</span><output id="med"></output></div><div class="readout"><span>Middle 50% span</span><output id="iqr"></output></div><hr><label class="row">Spectrogram lens <select id="lens"><option value="narrow">Harmonics</option><option value="wide">Vowel bands</option></select></label><label class="guidePair"><input id="overlay" type="checkbox" checked> Show F1 / F2 candidates</label><label class="guidePair"><input id="audible" type="checkbox" checked> Hear audio while scrubbing</label><button id="fullscreen">Enter fullscreen</button><p class="hint">Mint is pitch. Gold dots are tentative vowel-band centers. Brighter pixels mean stronger energy.</p></section>
+<section id="ranges" hidden><div class="ey">Optional overlay</div><h2>Practice ranges</h2><label class="guidePair"><input id="rangeOn" type="checkbox"> Feminine range guide</label><p class="hint">Shade the pitch lane and show what fraction of this take’s voiced time falls in each range. These are adjustable pitch cues, not a verdict on how you sound.</p><div id="rangeBody" hidden><div id="distribution"></div><p id="voicedTime" class="hint"></p><div class="thresholds"><label>Androgynous from (Hz)<input type="number" id="lowHz" min="66" max="498" value="145"></label><label>Feminine from (Hz)<input type="number" id="highHz" min="67" max="499" value="175"></label></div><p class="hint">Starts are inclusive. Silence, noise and frames without dependable pitch are not in the denominator.</p><hr><div class="ey">Beyond pitch · your reference</div><p class="hint">Pin a vowel you like as A. Compare the middle half of its F1, F2, periodicity and energy balance to the current frame. These have no universal feminine cutoff; use the same vowel and mic.</p><div id="refReadings"></div></div></section>
+<section id="pinsPage" hidden><section class="compare"><div class="ey">Listening bench / temporary pins</div><h2>Same words, two takes</h2><p class="sub">Pin up to three seconds ending at the cursor (or now, if live). Keep the mic, distance, vowel and level alike. Use a held vowel for bands; use a short sentence for melody. Pins last until you clear them or close this page.</p><div class="pins"><div class="pin"><b>A · Reference</b><p id="metaA" class="sub">Empty</p><div class="btns"><button id="pinA">Pin A</button><button id="hearA" disabled>Hear A</button></div></div><div class="pin"><b>B · Comparison</b><p id="metaB" class="sub">Empty</p><div class="btns"><button id="pinB">Pin B</button><button id="hearB" disabled>Hear B</button></div></div></div><div class="tablewrap"><table><thead><tr><th>In this excerpt</th><th>A</th><th>B</th><th>B − A</th></tr></thead><tbody id="rows"></tbody></table></div><p class="sub">Medians on accepted frames; band rows use just frames with a usable pair. “—” means too little evidence. A semitone (st) is a relative pitch step. Differences describe the clips, not whether one is better.</p><button id="clear">Clear pins</button></section>
+</section><section id="guidePage" hidden><section class="guide"><div class="guided"><div><div class="ey">Field guide / change one thing</div><h2>Field guide</h2><div class="guideBtn"><label for="lesson" class="hidden">Choose a lesson</label><select aria-label="Choose a lesson" id="lesson"><option value="pitch">01 · Pitch vs. resonance</option><option value="size" selected>02 · Resonance &amp; apparent size</option><option value="air">03 · Breathiness &amp; noise</option><option value="weight">04 · Weight &amp; harmonic balance</option><option value="prosody">05 · Prosody &amp; phrase endings</option></select><button id="example">Load worked example</button></div><p id="look"></p><p id="try"></p><p id="trap"></p></div><aside class="labNote"><div class="ey">First experiment</div><h3>Same pitch, different vowel bands.</h3><p>Press <b>Play</b> at the beginning of the take. In the opening example, the mint pitch line stays flat while the bright bands move up. Listen for the change before looking at the numbers.</p><p>Switch the lens to <b>Harmonics</b>: the fine lines stay the same distance apart in both sounds. Switch back to <b>Vowel bands</b> to see where the energy collects.</p><small class="mut">Both sounds are generated in your browser. Your microphone is off until you start it.</small></aside></div></section>
+<details class="board guide"><summary>Show the work · methods, limits &amp; privacy</summary><ul><li>The mic stays off until you press Record. When live, a take of up to five minutes stays in RAM. The graph follows the last eight seconds. Stop releases the microphone and keeps the entire take for scrubbing. A new take or a worked example replaces it; pins survive. Hearing a pin also releases a live microphone first. Audio analysis happens on your device. No audio or measurements are uploaded, and no recordings are saved. Reloading clears everything.</li><li>The inspector uses 64 ms of mono audio every 40 ms. Pitch is an estimate of the repetition frequency, not the brightest line. Blank or sudden octave jumps can mean the tracker lost a period, especially on creak. Fan hum, music or another speaker can look voiced too.</li><li>The spectrogram uses 64 ms (Harmonics) and 6 ms (Vowel bands) Hann windows, each on a fixed −80 to 0 dBFS display scale. The first two supported peaks of a 14-pole LPC envelope give tentative F1/F2 estimates. Two window lengths reveal different things: long windows separate harmonic lines; short windows blur them together to show broad regions of energy. Formants are resonances of the vocal tract, sampled by those harmonics. Gold markers are tentative band centers, not measurements of tract length; an isolated vowel is far easier than running speech or high F0.</li><li>Periodicity describes how closely cycles repeat. Noise, irregular phonation and a moving pitch all affect it. Upper/lower balance is the ratio of energy at 1.5–4 kHz to 0.2–1.5 kHz, in dB. Vowel, pitch, level, room and mic can all move it. Neither value isolates breathiness, fold contact or vocal weight.</li><li>Level is digital dBFS, not calibrated room loudness. The browser is asked to disable echo cancellation, gain control and noise suppression; hardware or OS processing can remain. Pitch span is the 25th-to-75th percentile interval of accepted F0 in semitones, not an expressiveness score. Pauses are timing, not mistakes.</li><li>Try a comfortable sound; if it feels scratchy or strained, stop. Higher, brighter and more periodic are not goals. Pick the sound <em>you</em> want to hear again.</li></ul><p class="meta" id="chain">Input: synthetic example.</p></details><p class="hint">Space: play / pause · ← / →: 0.1 s (Shift: 1 s) · Home / End: seek · I / O: loop points · L: loop · R: record / stop · H: graph only · M: inspector.</p></section></div></aside></main>
+<script>/* Voiceglass: synchronous analysis of ONE mono, linear float PCM frame. No I/O.
+ * Use a classic <script> (DSP.analyze), or require('./dsp.js'). Frames contain
+ * round(rate * .064) samples; a caller using a fractional sample clock may
+ * also pass floor/ceil. The only cached state is a plan for the last size/rate;
+ * estimates are never carried between frames and output columns are owned by
+ * the caller. No decoding, automatic gain adjustment, or pitch smoothing.
+ */
+const DSP = (() => {
+  'use strict';
+  const ROWS = 240, TOP = 6000, INTERNAL = 12000, TAU = 2 * Math.PI;
+  const BOTTOM_DB = -80, MIN_RMS = 0.00063; // about -64 dBFS, AC only
+  let lastPlan;
+
+  function hann(length) {
+    return Float64Array.from({length}, (_, i) => 0.5 - 0.5 * Math.cos(TAU * i / (length - 1)));
+  }
+
+  function planFor(rate, length) {
+    if (lastPlan && lastPlan.rate === rate && lastPlan.length === length) return lastPlan;
+    // Zero-padding samples the 6 ms lobe on the same frequency grid; it does
+    // not give the wideband estimate the 64 ms window's resolving power.
+    let size = 1;
+    while (size < Math.max(length, rate * (ROWS - 1) / TOP)) size *= 2;
+    const reverse = new Uint32Array(size);
+    for (let i = 1; i < size; i++) reverse[i] = (reverse[i >> 1] >> 1) | ((i & 1) * size / 2);
+    const cos = Float64Array.from({length: size / 2}, (_, i) => Math.cos(TAU * i / size));
+    const sin = Float64Array.from({length: size / 2}, (_, i) => -Math.sin(TAU * i / size));
+    const long = hann(length), short = hann(Math.round(rate * 0.006));
+    const sum = w => w.reduce((a, b) => a + b, 0);
+
+    // Windowed-sinc lowpass for the pitch/LPC branch only. Tabulate one FIR
+    // stencil per output sample. At the outside edges truncate and renormalize.
+    const count = Math.round(length * INTERNAL / rate);
+    const cutoff = 0.43 * INTERNAL / rate, radius = Math.ceil(6 * rate / INTERNAL);
+    const taps = 2 * radius + 1, starts = new Int32Array(count);
+    const kernel = new Float64Array(count * taps);
+    for (let i = 0; i < count; i++) {
+      const pos = (i + 0.5) * rate / INTERNAL - 0.5;
+      const start = starts[i] = Math.max(0, Math.min(length - taps, Math.floor(pos) - radius));
+      let total = 0;
+      for (let t = 0; t < taps; t++) {
+        const d = start + t - pos;
+        if (Math.abs(d) > radius) continue;
+        const sinc = Math.abs(d) < 1e-10 ? 2 * cutoff : Math.sin(TAU * cutoff * d) / (Math.PI * d);
+        total += kernel[i * taps + t] = sinc * (0.5 + 0.5 * Math.cos(Math.PI * d / radius));
+      }
+      for (let t = 0; t < taps; t++) kernel[i * taps + t] /= total;
+    }
+    const lpcWin = hann(count);
+    lastPlan = {rate, length, size, reverse, cos, sin, long, short, longSum: sum(long), shortSum: sum(short),
+      re: new Float64Array(size), im: new Float64Array(size), power: new Float64Array(size / 2 + 1),
+      count, starts, taps, kernel, lpcWin};
+    return lastPlan;
+  }
+
+  // Radix-2 DIT FFT. Input placed directly in bit-reversed order. The output
+  // is peak sinusoid amplitude squared, calibrated by coherent window gain.
+  function spectrum(x, p, win, sum) {
+    const {size, re, im, reverse, cos, sin, power} = p;
+    re.fill(0); im.fill(0);
+    const start = (x.length - win.length) >> 1;
+    for (let i = 0; i < win.length; i++) re[reverse[i]] = x[start + i] * win[i];
+    for (let step = 2; step <= size; step *= 2) {
+      const half = step / 2, stride = size / step;
+      for (let j = 0; j < size; j += step) {
+        for (let k = 0, t = 0; k < half; k++, t += stride) {
+          const a = j + k, b = a + half;
+          const vr = re[b] * cos[t] - im[b] * sin[t], vi = re[b] * sin[t] + im[b] * cos[t];
+          re[b] = re[a] - vr; im[b] = im[a] - vi;
+          re[a] += vr; im[a] += vi;
+        }
+      }
+    }
+    const scale = 4 / (sum * sum);
+    for (let k = 0; k < power.length; k++) power[k] = scale * (re[k] * re[k] + im[k] * im[k]);
+    power[0] *= 0.25; power[size / 2] *= 0.25;
+    return power;
+  }
+
+  // A row represents the frequency interval nearest its center r*6000/239.
+  // Max over that interval (never average away a thin partial). Both views
+  // use fixed -80..0 dBFS peak amplitude -> 0..255, without frame normalization.
+  function column(power, binHz) {
+    const result = new Uint8Array(ROWS), rowHz = TOP / (ROWS - 1);
+    let k = 0;
+    for (let r = 0; r < ROWS; r++) {
+      const end = Math.min(Math.ceil((r + 0.5) * rowHz / binHz), Math.floor(TOP / binHz) + 1);
+      let max = 0;
+      while (k < end) max = Math.max(max, power[k++]);
+      const db = 10 * Math.log10(Math.max(1e-8, max));
+      result[r] = Math.round(255 * Math.min(1, (db - BOTTOM_DB) / -BOTTOM_DB));
+    }
+    return result;
+  }
+
+  function bandBalance(power, binHz) {
+    const sum = (lo, hi) => {
+      let s = 0;
+      for (let k = Math.ceil(lo / binHz); k < Math.ceil(hi / binHz); k++) s += power[k];
+      return s;
+    };
+    const low = sum(200, 1500), high = sum(1500, 4000), total = low + high;
+    if (total < 1e-10) return null;
+    // Relative floor avoids infinities for single-band fixtures (limit ±80 dB).
+    return 10 * Math.log10(Math.max(high, total * 1e-8) / Math.max(low, total * 1e-8));
+  }
+
+  function decimate(x, p, mean) {
+    const y = new Float64Array(p.count);
+    for (let i = 0; i < y.length; i++) {
+      let s = 0;
+      for (let j = p.starts[i], t = i * p.taps, end = t + p.taps; t < end; t++, j++) s += x[j] * p.kernel[t];
+      y[i] = s - mean;
+    }
+    return y;
+  }
+
+  function pitch(y) {
+    // Normalized correlation on the overlapping signal, not on a tapered
+    // window (which would penalize long periods). Compare refined peak heights
+    // and choose the earliest near-best one, rather than the loudest harmonic.
+    const maxLag = Math.ceil(INTERNAL / 65) + 1, corr = new Float64Array(maxLag + 1);
+    const energy = new Float64Array(y.length + 1);
+    for (let i = 0; i < y.length; i++) energy[i + 1] = energy[i] + y[i] * y[i];
+    const total = energy[y.length];
+    if (total < MIN_RMS ** 2 * y.length) return null;
+    for (let d = 1; d <= maxLag; d++) {
+      let dot = 0;
+      for (let i = d; i < y.length; i++) dot += y[i] * y[i - d];
+      const denom = Math.sqrt((total - energy[d]) * energy[y.length - d]);
+      corr[d] = denom > 0 ? dot / denom : 0;
+    }
+    const peaks = [];
+    let best = 0;
+    for (let d = 2; d < maxLag; d++) {
+      const a = corr[d - 1], b = corr[d], c = corr[d + 1];
+      if (!(a < b && b >= c && b > 0.65)) continue;
+      const shift = 0.5 * (a - c) / (a + c - 2 * b);
+      const score = Math.min(1, b - 0.25 * (a - c) * shift);
+      peaks.push({lag: d + shift, score}); best = Math.max(best, score);
+    }
+    const pick = peaks.find(q => q.score >= Math.max(0.77, best - 0.035));
+    if (!pick) return null;
+    const hz = INTERNAL / pick.lag;
+    // Look below the minimum lag too, so an above-range tone isn't reported
+    // at one-half its frequency. Allow for interpolation at the exact endpoints.
+    if (hz < 64.8 || hz > 501) return null;
+    return {f0: Math.max(65, Math.min(500, hz)), periodicity: pick.score};
+  }
+
+  function lpcEnvelope(y, win) {
+    // Autocorrelation LPC, Levinson-Durbin. 14 poles at 12 kHz leave room
+    // for high resonances without trying to fit each harmonic of the source.
+    const order = 14, z = new Float64Array(y.length), r = new Float64Array(order + 1);
+    for (let i = 1; i < y.length; i++) z[i] = (y[i] - 0.96 * y[i - 1]) * win[i];
+    for (let k = 0; k <= order; k++) {
+      let s = 0;
+      for (let i = k; i < z.length; i++) s += z[i] * z[i - k];
+      r[k] = s;
+    }
+    let err = r[0] * 1.00001, a = new Float64Array(order + 1);
+    a[0] = 1;
+    for (let k = 1; k <= order; k++) {
+      let s = r[k];
+      for (let i = 1; i < k; i++) s += a[i] * r[k - i];
+      const refl = -s / err;
+      if (!(Math.abs(refl) < 1)) return null;
+      const next = a.slice();
+      next[k] = refl;
+      for (let i = 1; i < k; i++) next[i] += refl * a[k - i];
+      a = next; err *= 1 - refl * refl;
+    }
+    const step = 10, env = new Float64Array(4300 / step + 1);
+    for (let k = 0; k < env.length; k++) {
+      const angle = TAU * k * step / INTERNAL, c = Math.cos(angle), s = Math.sin(angle);
+      let re = 0, im = 0;
+      for (let i = order; i >= 0; i--) {
+        const rotated = re * c - im * s;
+        im = re * s + im * c; re = rotated + a[i];
+      }
+      env[k] = -10 * Math.log10(Math.max(1e-20, re * re + im * im));
+    }
+    return env;
+  }
+
+  function formants(y, p, power, binHz, f0) {
+    // Validate LPC against independent partial amplitudes. A line (or sparse
+    // chord) can give an all-pole fit impressive-looking but meaningless poles.
+    const partial = [0];
+    for (let h = 1; h * f0 < 4400; h++) {
+      const center = h * f0, radius = Math.min(42, f0 * 0.32);
+      let max = 0;
+      for (let k = Math.ceil((center - radius) / binHz); k <= Math.floor((center + radius) / binHz); k++) max = Math.max(max, power[k]);
+      partial.push(max);
+    }
+    const strongest = Math.max(...partial);
+    if (!strongest || partial.filter(v => v > strongest * 0.0001).length < 6) return null;
+    // Light de-tilt before asking whether measured harmonics rise and fall
+    // near each proposed resonance. Never derive a formant from F0 alone.
+    const db = partial.map((v, h) => 10 * Math.log10(Math.max(v, strongest * 1e-10)) + 10 * Math.log10(Math.max(1, h)));
+    const env = lpcEnvelope(y, p.lpcWin);
+    if (!env) return null;
+    const peaks = [];
+    for (let i = 18; i <= 355; i++) {
+      if (!(env[i] > env[i - 1] && env[i] >= env[i + 1])) continue;
+      let l = i - 1, r = i + 1;
+      while (l > 0 && env[l] > env[i] - 3) l--;
+      while (r < env.length - 1 && env[r] > env[i] - 3) r++;
+      const width = (r - l) * 10;
+      if (width < 40 || width > 730 || env[i] - Math.max(env[l], env[r]) < 3) continue;
+      const freq = i * 10;
+      const h = Math.max(1, Math.round(freq / f0));
+      // A resonant peak needs shoulders, not just one isolated harmonic.
+      const neighbor = Math.max(partial[h - 1] || 0, partial[h + 1] || 0);
+      if (neighbor < partial[h] * 0.003 || partial[h] < strongest * 0.00002) continue;
+      peaks.push({freq, h});
+    }
+    if (peaks.length < 2) return null;
+    const [a, b] = peaks;
+    if (a.freq > 1150 || b.freq < 650 || b.freq - a.freq < Math.max(260, 1.8 * f0)) return null;
+    // The measured, de-tilted spectrum must support two humps and a valley.
+    // At high F0 tight formants may not be resolvable: a missing pair is OK.
+    let valley = Infinity;
+    for (let h = a.h + 1; h < b.h; h++) valley = Math.min(valley, db[h]);
+    const after = db.slice(b.h + 1, b.h + 1 + Math.max(2, Math.ceil(400 / f0)));
+    if (Math.min(db[a.h], db[b.h]) - valley < 2.5 || db[b.h] - Math.min(...after) < 2.5) return null;
+    return {f1: a.freq, f2: b.freq};
+  }
+
+  function analyze(samples, rate) {
+    // isView + tag also accepts Float32Array from another browser realm.
+    if (!ArrayBuffer.isView(samples) || Object.prototype.toString.call(samples) !== '[object Float32Array]') throw new TypeError('Expected mono Float32Array PCM');
+    if (!Number.isInteger(rate) || rate < 32000 || rate > 96000) throw new RangeError('Expected sample rate in 32000..96000 Hz');
+    const n = samples.length;
+    if (n < Math.floor(rate * 0.064) || n > Math.ceil(rate * 0.064)) throw new RangeError('Expected 64 ms of PCM');
+    let sum = 0, sq = 0, hi = -Infinity, lo = Infinity, railPairs = 0;
+    for (let i = 0; i < n; i++) {
+      const v = samples[i];
+      if (!Number.isFinite(v)) throw new RangeError('Non-finite PCM sample');
+      sum += v; sq += v * v; hi = Math.max(hi, v); lo = Math.min(lo, v);
+      if (i && Math.abs(v) >= 0.99995 && v * samples[i - 1] >= 0.99995 ** 2) railPairs++;
+    }
+    const rms = Math.sqrt(sq / n), mean = sum / n, peak = Math.max(Math.abs(hi), Math.abs(lo));
+    const active = sq / n - mean * mean >= MIN_RMS ** 2;
+    let flat = 0;
+    for (let i = 1; i < n; i++) {
+      const v = samples[i];
+      // Ignore a pulse train's zero baseline. Count plateaus at appreciable
+      // extrema, not isolated extrema (a full-scale sine can touch the rail).
+      if (v === samples[i - 1] && Math.abs(v) > 0.25 * peak && (v === hi || v === lo)) flat++;
+    }
+    const clipped = peak > 1.00001 || railPairs / n > 0.008 || flat / n > 0.025;
+    const p = planFor(rate, n), binHz = rate / p.size;
+    const power = spectrum(samples, p, p.long, p.longSum);
+    const out = {f0: null, db: 20 * Math.log10(Math.max(1e-6, rms)), peak, periodicity: null,
+      balance: active ? bandBalance(power, binHz) : null, f1: null, f2: null,
+      narrow: column(power, binHz), wide: null};
+    if (active && !clipped) {
+      const y = decimate(samples, p, mean), voice = pitch(y);
+      if (voice) {
+        Object.assign(out, voice);
+        const pair = formants(y, p, power, binHz, voice.f0);
+        if (pair) Object.assign(out, pair);
+      }
+    }
+    out.wide = column(spectrum(samples, p, p.short, p.shortSum), binHz);
+    return out;
+  }
+  return Object.freeze({analyze});
+})();
+if (typeof module !== 'undefined') module.exports = DSP;
+</script><script>const Lessons = {
+ pitch:['Harmonic lines are like ruled paper: the distance <em>between</em> lines is F0. In the example the second sound glides up; the lines fan apart. The filter that makes the vowel stays fixed.', 'On one easy “ah,” glide just a little. Watch the mint contour below the spectrogram; then switch to Vowel bands. Can you tell which moved?', 'A darker or brighter stripe is not automatically a higher pitch. Some harmonics light up because they land near a resonance.','narrow'],
+ size:['Switch to Vowel bands. In the second sound, the broad bright bands shift upward together while the mint pitch trace stays level. This is a model of one cue to a smaller-sounding space.', 'Say the same comfortable vowel two ways. Keep pitch about steady. Look in the middle of each vowel: did several broad bands move, or only the lowest one? Pin both and listen before deciding which sounds smaller.', 'Changing from “oo” to “ee” can move bands dramatically without being a change of overall size. Even matching F1/F2 shifts do not measure anatomy or settle perceived size.','wide'],
+ air:['The second synthetic vowel adds noise. Look for a grainy wash <em>between</em> its harmonic lines rather than just more brightness. Check whether the periodicity readout changes with it.', 'Use the same vowel and mic distance. Pin two sounds, listen for air mixed with the vowel, then inspect their periodicity. Try “sss” afterward: lots of noise there, but no voiced vowel to grade.', 'Fans, mic hiss, reverb, pitch movement and creak can also lower periodicity. A blank pitch estimate is missing evidence, not maximum breathiness.','narrow'],
+ weight:['In the second sound the upper harmonics carry more energy relative to the lower ones. Their spacing stays put. This is an example of a spectral change, not a simulation of heavier vocal folds.', 'Keep pitch, vowel and mic distance similar. Pin a pair you hear as lighter and heavier. Listen blind to the numbers first; then ask whether their upper/lower balance also differs.', 'A louder take, a different vowel or mic EQ can move this number too. No mic-only meter here can tell you how firmly your folds make contact.','narrow'],
+ prosody:['The example plays the same little three-pulse phrase twice. Watch where its pitch turns, how far it travels, and where the quiet gaps land. Only the second ending descends.', 'Say “I left the light on” once as news and once as a question. Stop recording after each. Compare where the turn starts, which syllable lasts, and what happens on “on.”', 'A pause or an unpitched consonant isn’t a failed note. The contour leaves a gap when it cannot track. Phrase-final drift is information, not a reset of your voice.','narrow']
+};
+// A deliberately simple source-filter instrument, not recorded speech. A common resonator
+// envelope weights harmonics. Only the selected parameter differs between the two halves.
+function synthExample(kind){
+ const rate=32000, data=new Float32Array(8*rate), tau=2*Math.PI, block=160;
+ let phase=0, seed=42, lastNoise=0;
+ for(let start=0;start<data.length;start+=block){
+  const t=start/rate,b=t>=4,u=t-(b?4:0)-.40,dur=3.22;
+  if(u<0||u>=dur)continue;
+  const v=u/dur, glide=Math.min(1,Math.max(0,(v-.10)/.70)),smooth=glide*glide*(3-2*glide);
+  let f=155, pulse=1;
+  if(kind==='pitch'&&b) f+=74*smooth;
+  if(kind==='prosody'){const p=u%1.10;pulse=Math.min(1,Math.max(0,p/.085),Math.max(0,(.86-p)/.12));f+=15*Math.sin(Math.PI*Math.min(1,p/.86));if(b&&u>2.20) f-=42*Math.min(1,(u-2.20)/.86);}
+  const scale=kind==='size'&&b?1.27:1,fs=[560,1530,2480,3450].map(x=>x*scale),bw=[85,125,175,240],amp=[],sn=[],cs=[],ss=[],cc=[];
+  const nh=Math.floor(6800/f);let norm=0;
+  for(let h=1;h<=nh;h++) {const hz=h*f;let e=.11;for(let j=0;j<4;j++)e+=[1.9,1.45,.85,.52][j]/(1+((hz-fs[j])/(bw[j]*.65))**2);const a=e/(h**((kind==='weight'&&b)?.52:1.02));amp.push(a);norm+=a*a;sn.push(Math.sin(h*phase));cs.push(Math.cos(h*phase));ss.push(Math.sin(tau*h*f/rate));cc.push(Math.cos(tau*h*f/rate));}
+  const gain=.15/Math.sqrt(norm/2), noisy=kind==='air'&&b;
+  for(let j=0;j<block;j++){let y=0;for(let k=0;k<nh;k++){const s=sn[k],c=cs[k];y+=amp[k]*s;sn[k]=s*cc[k]+c*ss[k];cs[k]=c*cc[k]-s*ss[k];}seed=(Math.imul(1664525,seed)+1013904223)>>>0;const noise=seed/2147483648-1;
+    const shape=pulse*Math.min(1,(u+j/rate)/.07,Math.max(0,(dur-u-j/rate)/.1));data[start+j]=shape*(gain*y+(noisy?.24*(noise-.45*lastNoise):0));lastNoise=noise;}
+  phase=(phase+tau*f*block/rate)%tau;
+ }
+ return {rate,data};
+}
+if(typeof module!=='undefined')module.exports={synthExample,Lessons};</script><script>'use strict';
+// PCM grows one second at a time. The eight-second display is a viewport, not a retention policy.
+class Take {
+ constructor(rate,limit=300,analyze=DSP.analyze){Object.assign(this,{rate,limit,analyze});this.chunks=[];this.frames=[];this.n=0;this.win=Math.round(.064*rate);this.hop=Math.round(.04*rate);this.next=this.win;}
+ get seconds(){return this.n/this.rate;}
+ slice(a,b){a=Math.max(0,Math.min(this.n,Math.floor(a)));b=Math.max(a,Math.min(this.n,Math.floor(b)));const result=new Float32Array(b-a);for(let i=a;i<b;){const offset=i%this.rate,k=Math.min(this.rate-offset,b-i);result.set(this.chunks[Math.floor(i/this.rate)].subarray(offset,offset+k),i-a);i+=k;}return result;}
+ push(x){let i=0;const end=Math.min(x.length,this.limit*this.rate-this.n);while(i<end){const chunk=Math.floor(this.n/this.rate),offset=this.n%this.rate,k=Math.min(end-i,this.rate-offset,this.next-this.n);this.chunks[chunk]??=new Float32Array(this.rate);this.chunks[chunk].set(x.subarray(i,i+k),offset);i+=k;this.n+=k;if(this.n===this.next){const f=this.analyze(this.slice(this.n-this.win,this.n),this.rate);f.t=this.n;this.frames.push(f);this.next+=this.hop;}}return this.n>=this.limit*this.rate;}
+ frameIndex(sec){return Math.max(0,Math.min(this.frames.length-1,Math.round((sec*this.rate-this.win/2)/this.hop)));}
+ phrase(sec){const end=Math.max(0,Math.min(this.n,Math.round(sec*this.rate))),start=Math.max(0,end-3*this.rate);return {start,end,frames:this.frames.slice(Math.ceil(start/this.hop),Math.max(0,1+Math.floor((end-this.win)/this.hop)))};}
+ audio(ctx){const b=ctx.createBuffer(1,this.n,this.rate);for(let i=0;i<this.chunks.length;i++)b.copyToChannel(this.chunks[i].subarray(0,Math.min(this.rate,this.n-i*this.rate)),0,i*this.rate);return b;}
+}
+const rangeNames=['Masculine','Androgynous','Feminine'];
+function pitchBand(hz,lo,hi){return Number.isFinite(hz)&&hz>0?(hz<lo?0:hz<hi?1:2):-1;}
+class RangeTally {
+ constructor(){this.take=null;}
+ read(take,lo,hi){if(this.take!==take||lo!==this.lo||hi!==this.hi){Object.assign(this,{take,lo,hi,i:0,counts:[0,0,0]});}for(;this.i<take.frames.length;this.i++){const k=pitchBand(take.frames[this.i].f0,lo,hi);if(k>=0)this.counts[k]++;}const total=this.counts.reduce((a,b)=>a+b,0);const raw=this.counts.map(c=>total?100*c/total:0),pct=raw.map(Math.floor);if(total){const order=[0,1,2].sort((a,b)=>(raw[b]-pct[b])-(raw[a]-pct[a]));let left=100-pct.reduce((a,b)=>a+b);for(let i=0;i<left;i++)pct[order[i]]++;}return {pct,total,seconds:total*take.hop/take.rate};}
+}
+if(typeof module!=='undefined')module.exports={Take,RangeTally,pitchBand};
+</script><script>'use strict';
+// Cache small spectral tiles. Moving a playhead should not recolour the entire take.
+const Scope=(()=>{
+ const chart=document.getElementById('plot'),g=chart.getContext('2d',{alpha:false});
+ const stops=[[0,[24,18,29]],[.22,[48,32,60]],[.44,[97,59,97]],[.66,[173,101,134]],[.84,[234,169,142]],[1,[255,239,190]]];
+ const colors=Array.from({length:256},(_,k)=>{let i=1,v=k/255;while(stops[i][0]<v)i++;const [a,b]=[stops[i-1],stops[i]],r=(v-a[0])/(b[0]-a[0]);return a[1].map((n,j)=>Math.round(n+(b[1][j]-n)*r));});
+ let basis=null,lens='',cache=new Map(),viewStart=0;const span=8,left=43,right=12;
+ function tile(frames,n,key){let tile=cache.get(n);if(!tile){const c=document.createElement('canvas');c.width=100;c.height=240;tile={c,ctx:c.getContext('2d'),used:0};cache.set(n,tile);}const count=Math.min(100,frames.length-100*n),missing=count-tile.used;if(missing>0){const image=tile.ctx.createImageData(missing,240);for(let x=0;x<missing;x++){const z=frames[100*n+tile.used+x][key];for(let j=0;j<240;j++){const k=4*((239-j)*missing+x),c=colors[z[j]],a=image.data;a[k]=c[0];a[k+1]=c[1];a[k+2]=c[2];a[k+3]=255;}}tile.ctx.putImageData(image,tile.used,0);tile.used=count;}return tile;}
+ function draw(s){const {take,sec,key,live,overlay,guide,lo,hi,example,loop,markIn,markOut}=s;
+ const w=chart.clientWidth,h=chart.clientHeight,d=Math.min(2,window.devicePixelRatio||1);if(!w||!h||!take)return;
+ if(basis!==take||lens!==key){if(basis!==take)viewStart=0;basis=take;lens=key;cache.clear();}
+ const maxStart=Math.max(0,take.seconds-span);if(live)viewStart=maxStart;else if(sec<viewStart||sec>viewStart+span-.00001)viewStart=Math.min(maxStart,Math.floor(sec/span)*span);viewStart=Math.min(viewStart,maxStart);
+ if(chart.width!==Math.round(w*d)||chart.height!==Math.round(h*d)){chart.width=Math.round(w*d);chart.height=Math.round(h*d);}g.setTransform(d,0,0,d,0,0);g.fillStyle='#18121d';g.fillRect(0,0,w,h);
+ const top=12,base=h*.72,pTop=base+10,pBottom=h-24,r=w-right,X=t=>left+(t-viewStart)*(r-left)/span,Y=f=>base-f/6000*(base-top),P=f=>pBottom-Math.log(f/65)/Math.log(500/65)*(pBottom-pTop);
+ const fs=take.frames,step=take.hop/take.rate,first=Math.max(0,take.frameIndex(viewStart)-1),last=Math.min(fs.length-1,take.frameIndex(viewStart+span)+1),T=i=>(take.win/2+i*take.hop)/take.rate;
+ g.save();g.beginPath();g.rect(left,top,r-left,pBottom-top+1);g.clip();g.imageSmoothingEnabled=false;
+ for(let n=Math.floor(first/100);n<=Math.floor(last/100);n++){const t=tile(fs,n,key),x=X(T(100*n)-step/2);if(t.used)g.drawImage(t.c,0,0,t.used,240,x,top,t.used*step*(r-left)/span,base-top);}if(cache.size>8)for(const n of cache.keys())if(n<Math.floor(first/100)-1||n>Math.floor(last/100)+1)cache.delete(n);
+ if(guide){for(const [lower,upper,color] of [[65,lo,'rgba(139,158,207,.12)'],[lo,hi,'rgba(218,187,130,.14)'],[hi,500,'rgba(231,151,199,.15)']]){g.fillStyle=color;g.fillRect(left,P(upper),r-left,P(lower)-P(upper));}for(const v of [lo,hi]){g.fillStyle='#bba6b680';g.fillRect(left,P(v),r-left,1);}}
+ g.restore();g.font='11px ui-monospace, Consolas, monospace';g.textAlign='right';g.lineWidth=1;
+ function grid(y,label){g.fillStyle='#c4b7c9';g.fillText(label,left-6,y+3);g.strokeStyle='#decfe127';g.beginPath();g.moveTo(left,y);g.lineTo(r,y);g.stroke();}
+ [0,2000,4000,6000].forEach(v=>grid(Y(v),v===0?'0 Hz':v/1000+'k'));[80,160,320].forEach(v=>grid(P(v),v+''));g.textAlign='center';for(let t=Math.ceil(viewStart);t<=viewStart+span;t++){const x=X(t);g.strokeStyle='#decfe11c';g.beginPath();g.moveTo(x,top);g.lineTo(x,pBottom);g.stroke();if(t%2===0){g.fillStyle='#c4b7c9';g.fillText(t+'s',Math.min(r-7,Math.max(left,x)),h-6);}}
+ g.save();g.beginPath();g.rect(left-1,top,r-left+2,pBottom-top+1);g.clip();if(overlay){g.fillStyle='#ffda94';for(let i=first;i<=last;i++){const f=fs[i];if(f.f1&&f.f2)for(const v of [f.f1,f.f2])g.fillRect(X(T(i))-1,Y(v)-1,2.6,2.6);}}
+ g.beginPath();g.strokeStyle='#9de6d6';g.lineWidth=2;let prev=null;for(let i=first;i<=last;i++){const f=fs[i].f0;if(f){const x=X(T(i)),y=P(f);if(!prev||Math.abs(Math.log2(prev/f))>.6)g.moveTo(x,y);else g.lineTo(x,y);}prev=f;}g.stroke();
+ if(example){g.textAlign='left';for(const [t,s] of [[.4,'01  REF'],[4.4,'02  CHANGE']]){const x=X(t);g.fillStyle='#221b27e0';g.fillRect(x,base-22,g.measureText(s).width+10,18);g.fillStyle='#e0d4e0';g.fillText(s,x+5,base-9);}}
+ if(loop){g.fillStyle='#ffda94';g.fillRect(X(markIn),pTop-6,X(markOut)-X(markIn),2);}
+ if(!live){const x=X(sec);g.strokeStyle='#fff0de';g.lineWidth=1;g.setLineDash([4,4]);g.beginPath();g.moveTo(x,top);g.lineTo(x,pBottom);g.stroke();}g.restore();}
+ function point(clientX,start=viewStart){return start+span*Math.max(0,Math.min(1,(clientX-chart.getBoundingClientRect().left-left)/(chart.clientWidth-right-left)));}
+ return {draw,point,get start(){return viewStart;}};
+})();
+</script><script> 'use strict';
+const $=id=>document.getElementById(id), put=(id,v)=>{const e=$(id);if(e.textContent!==String(v))e.textContent=v;};
+const clamp=(x,a,b)=>Math.max(a,Math.min(b,x)),fmt=(v,n=0)=>Number.isFinite(v)?v.toFixed(n):'—';
+const clock=(v,prec=2)=>{const n=Math.round(v*10**prec),s=(n%(60*10**prec))/10**prec;return Math.floor(n/(60*10**prec))+':'+s.toFixed(prec).padStart(prec?3+prec:2,'0')};
+const ctxClass=window.AudioContext||window.webkitAudioContext,chart=$('plot'),studio=$('studio');
+let store=null,origin='example',exampleName='size',live=false,pending=false,epoch=0,active=null,sec=0,pins={A:null,B:null};
+let outCtx=null,playing=null,playKey=0,audioCache=null,playOrigin=0,markIn=0,markOut=null,loop=false,renderId=0,toastId=0;
+let lo=145,hi=175;const tally=new RangeTally(),refKeys=[['F1','f1',0,'Hz'],['F2','f2',0,'Hz'],['Periodicity','periodicity',2,''],['Upper/lower','balance',1,'dB']];
+function msg(s){put('msg',s);$('msg').hidden=!s;clearTimeout(toastId);if(s)toastId=setTimeout(()=>$('msg').hidden=true,4100);}
+const q=(a,p)=>{const k=(a.length-1)*p,i=Math.floor(k);return a[i]+(a[Math.ceil(k)]-a[i])*(k-i)};
+function summary(frames){const col=(key)=>frames.map(x=>x[key]).filter(Number.isFinite).sort((a,b)=>a-b), hz=col('f0'),med=(key,min=5)=>{const a=col(key);return a.length>=min?q(a,.5):null};return {hz:hz.length>=5?q(hz,.5):null,iqr:hz.length>=5?12*Math.log2(q(hz,.75)/q(hz,.25)):null,db:med('db'),f1:med('f1'),f2:med('f2'),periodicity:med('periodicity'),balance:med('balance'),accepted:hz.length,total:frames.length,bands:col('f2').length};}
+function selection(){return store?.phrase(live?store.seconds:sec);}
+function sourceName(){return origin==='mic'?'Microphone':'Example: '+$('lesson').querySelector('[value="'+exampleName+'"]').textContent.slice(5);}
+function controls(){const has=!!store?.n,busy=live||pending;studio.classList.toggle('busy',busy);put('record',pending?'Cancel':live?'Stop':origin==='mic'?'New take':'Record');$('record').title=busy?'Stop capture and release the mic (R)':'Record a new take (R)';put('restore',live?'● Live · ☰':pending?'Mic? · ☰':'☰');$('restore').setAttribute('aria-label',live?'Microphone live. Show controls (H)':'Show controls (H)');put('source',pending?'Mic request':live?'Live':origin==='mic'?'Take':'Demo');put('micstate',busy?'Mic active':'Mic off');put('inspecttitle',live?'Live frame':'At playhead');
+ const canSeek=has&&!busy;for(const id of ['cursor','home','markIn','markOut','loop','play'])$(id).disabled=!canSeek;$('example').disabled=pending;$('stopplay').disabled=!playing;$('pinA').disabled=$('pinB').disabled=!has||pending;put('play',playing?.kind==='take'?'Ⅱ':'▶');$('play').setAttribute('aria-label',playing?.kind==='take'?'Pause':'Play');$('loop').setAttribute('aria-pressed',String(loop));}
+function row(label,value){const r=document.createElement('div');r.className='readout';const a=document.createElement('span'),b=document.createElement('output');a.textContent=label;b.textContent=value;r.append(a,b);return r;}
+function guideRead(f,s){const enabled=$('rangeOn').checked;$('shares').hidden=$('rangeBody').hidden=$('nowBand').hidden=!enabled;if(!enabled)return;
+ const {pct,total,seconds}=tally.read(store,lo,hi),band=v=>rangeNames[pitchBand(v,lo,hi)]||'—',p=k=>total?pct[k]+'%':'—';
+ put('shares',`Voiced pitch · Fem ${p(2)} / And ${p(1)} / Masc ${p(0)}`);put('nowBand',`Pitch: ${band(f.f0)} · Phrase median: ${band(s.hz)}`);
+ if(!$('drawer').hidden&&!$('ranges').hidden){const labels=[`Feminine · ≥ ${hi} Hz`,`Androgynous · ${lo} to < ${hi} Hz`,`Masculine · < ${lo} Hz`];const values=[2,1,0].map(p);const key=JSON.stringify([labels,values]);if($('distribution').dataset.last!==key){$('distribution').dataset.last=key;$('distribution').replaceChildren(...labels.map((l,i)=>row(l,values[i])));}put('voicedTime',`${fmt(seconds,1)} s with pitch / ${fmt(store.seconds,1)} s in this ${origin==='mic'?'take':'synthetic example'}.`);
+ const refs=pins.A?.refs;if(!refs){put('refReadings','No reference yet. Pin A in the A/B drawer.');}else{const readings=refKeys.map(([label,k,d,u])=>{const range=refs[k],v=f[k];return [label,range?`${Number.isFinite(v)?(v<range[0]?'Below':v>range[1]?'Above':'Within'):'—'} · ${fmt(range[0],d)}–${fmt(range[1],d)} ${u}`:'Not enough voiced data'];});const sig=JSON.stringify(readings);if($('refReadings').textContent==='No reference yet. Pin A in the A/B drawer.'||$('refReadings').dataset.last!==sig){$('refReadings').replaceChildren(...readings.map(([a,b])=>row(a,b)));$('refReadings').dataset.last=sig;}}}}
+function update(){if(!store)return;sec=live?store.seconds:playing?.kind==='take'?playingTime():clamp(sec,0,store.seconds);const f=store.frames[store.frameIndex(sec)]||{};
+ const meters=!$('drawer').hidden&&!$('meters').hidden,s=meters?summary(selection().frames):{};if(meters){put('pitch',f.f0?fmt(f.f0)+' Hz':'—');put('level',Number.isFinite(f.db)&&f.peak>0?fmt(f.db)+' dBFS':'—');put('bands',f.f1&&f.f2?fmt(f.f1)+' / '+fmt(f.f2)+' Hz':'—');put('period',fmt(f.periodicity,2));put('bal',Number.isFinite(f.balance)?fmt(f.balance,1)+' dB':'—');put('med',s.hz?fmt(s.hz)+' Hz':'—');put('iqr',Number.isFinite(s.iqr)?fmt(s.iqr,1)+' st':'—');put('quality',!store.frames.length?'Waiting for samples.':f.peak>=.985?'Near full scale. Back off the mic or input gain.':!f.f0?'No dependable pitch in this frame.':f.f1?'Periodic signal · tentative vowel bands.':'Periodic signal · no reliable band pair.');}
+ guideRead(f,s);put('ctime',clock(sec));put('duration',clock(store.seconds,1));$('cursor').max=store.seconds;$('cursor').value=sec;$('cursor').setAttribute('aria-valuetext',clock(sec));put('marks',clock(markIn,1)+' – '+clock(markOut??store.seconds,1));controls();Scope.draw({take:store,sec,live,key:$('lens').value,overlay:$('overlay').checked,guide:$('rangeOn').checked,lo,hi,example:origin==='example',loop,markIn,markOut:markOut??store.seconds});if(playing?.kind==='take')soon();}
+function soon(){if(!renderId)renderId=requestAnimationFrame(()=>{renderId=0;update()});}
+function showLesson(){const a=Lessons[$('lesson').value];['look','try','trap'].forEach((key,i)=>$(key).innerHTML='<b>'+['Look.','Try.','Watch out.'][i]+'</b> '+a[i]);}
+
+function playingTime(){if(!playing||playing.kind!=='take')return sec;const p=playing,elapsed=Math.max(0,outCtx.currentTime-p.began),t=p.offset+elapsed;return p.looping&&t>=p.end?p.start+(t-p.end)%(p.end-p.start):Math.min(store.seconds,t);}
+let grain=null,grainKey=0;
+function stopGrain(){grainKey++;if(grain){try{grain.stop()}catch{}grain=null;}}
+function stopSound(remember=true){if(remember&&playing?.kind==='take')sec=playingTime();++playKey;stopGrain();const p=playing;playing=null;if(p){p.node.onended=null;try{p.node.stop();p.node.disconnect()}catch{}}controls();}
+async function audition(kind='take',pin=null){if(live||pending){if(!pin)return;freeze(false);}stopSound();const key=playKey;let node;try{outCtx??=new ctxClass();await outCtx.resume();if(key!==playKey)return;node=outCtx.createBufferSource();let offset=0,end=store.seconds;
+ if(pin){node.buffer=outCtx.createBuffer(1,pin.data.length,pin.rate);node.buffer.copyToChannel(pin.data,0);}else{if(!store.n)return;audioCache??=store.audio(outCtx);node.buffer=audioCache;end=markOut??store.seconds;offset=loop?(sec<markIn||sec>=end?markIn:sec):(sec>=store.seconds-.001?0:sec);if(loop){node.loop=true;node.loopStart=markIn;node.loopEnd=end;}sec=offset;}
+ node.connect(outCtx.destination);const p=playing={node,kind,began:outCtx.currentTime,offset,start:markIn,end,looping:loop&&!pin};node.onended=()=>{if(playing!==p)return;playing=null;node.disconnect();if(kind==='take')sec=store.seconds;update();};node.start(0,offset);update();}catch(e){stopSound(false);msg('Playback unavailable: '+e.message);update();}}
+function togglePlay(){if(live||pending||!store?.n)return;if(playing?.kind==='take'){stopSound();update();}else{playOrigin=sec>=store.seconds-.001?0:sec;if(loop&&(playOrigin<markIn||playOrigin>=(markOut??store.seconds)))playOrigin=markIn;audition();}}
+function seek(t,resume=playing?.kind==='take'){stopSound(false);sec=clamp(t,0,store.seconds);if(resume){if(loop&&(sec<markIn||sec>=(markOut??store.seconds)))loop=false;audition();}update();}
+function setMark(k){if(live||pending||!store?.n)return;const was=playing?.kind==='take';if(was)stopSound();const end=markOut??store.seconds;if(k==='in'&&sec<end-.039)markIn=sec;else if(k==='out'&&sec>markIn+.039)markOut=sec;else msg('Keep Out at least 0.04 s after In.');if(was)audition();update();}
+function toggleLoop(){if(live||pending||store.seconds<.04)return;const was=playing?.kind==='take';if(was)stopSound();loop=!loop;if(was)audition();update();}
+function resetTake(s,source){stopSound(false);store=s;origin=source;sec=0;audioCache=null;markIn=playOrigin=0;markOut=null;loop=false;}
+function release(){epoch++;pending=false;live=false;const a=active;active=null;if(a){a.stream?.getTracks().forEach(t=>{t.onended=null;t.stop()});if(a.tap){a.tap.port.onmessage=null;a.tap.port.close();a.tap.disconnect();}a.source?.disconnect();a.mute?.disconnect();if(a.ctx&&a.ctx.state!=='closed')a.ctx.close().catch(()=>{});}controls();}
+function freeze(announce=true){const was=live;if(was)sec=store.seconds;release();if(announce)msg(was?'Mic off. Drag the graph to scrub, or press Play to hear the take.':'Mic request cancelled.');update();}
+function loadExample(announce=true){release();stopSound(false);exampleName=$('lesson').value;const a=synthExample(exampleName),s=new Take(a.rate);s.push(a.data);resetTake(s,'example');$('lens').value=Lessons[exampleName][3];put('chain','Input: generated source/filter example at '+a.rate+' Hz. Not a recording of a person.');update();if(announce)msg('Example loaded · microphone off.');}
+const worklet=`class VoiceglassTap extends AudioWorkletProcessor{constructor(){super();this.buf=new Float32Array(1024);this.pos=0;}process(inputs){const x=inputs[0][0];if(x){for(let i=0;i<x.length;i++){this.buf[this.pos++]=x[i];if(this.pos===1024){this.port.postMessage(this.buf,[this.buf.buffer]);this.buf=new Float32Array(1024);this.pos=0;}}}return true;}}registerProcessor('voiceglass-tap',VoiceglassTap);`;
+async function start(){if(live||pending)return;stopSound();const k=++epoch;pending=true;controls();msg('Allow mic access in the browser, or press Cancel.');try{if(!navigator.mediaDevices?.getUserMedia||!ctxClass)throw Error('Open this HTTPS page directly in desktop Chrome or Edge.');const ctx=new ctxClass({sampleRate:48000,sinkId:{type:'none'}});const a={ctx};active=a;await ctx.resume();if(k!==epoch)return;if(!ctx.audioWorklet)throw Error('AudioWorklet unavailable. Open this HTTPS page directly in desktop Chrome or Edge.');const stream=await navigator.mediaDevices.getUserMedia({audio:{channelCount:1,echoCancellation:false,noiseSuppression:false,autoGainControl:false},video:false});if(k!==epoch){stream.getTracks().forEach(t=>t.stop());return;}a.stream=stream;const track=stream.getAudioTracks()[0];if(!track)throw Error('No audio track.');await ctx.audioWorklet.addModule('data:text/javascript;charset=utf-8,'+encodeURIComponent(worklet),{credentials:'omit'});if(k!==epoch)return;const tap=a.tap=new AudioWorkletNode(ctx,'voiceglass-tap');const source=a.source=ctx.createMediaStreamSource(stream);const mute=a.mute=ctx.createGain();mute.gain.value=0;source.connect(tap);tap.connect(mute);mute.connect(ctx.destination);resetTake(new Take(ctx.sampleRate),'mic');live=true;pending=false;tap.port.onmessage=e=>{if(live&&k===epoch){if(store.push(e.data)){freeze(false);msg('Five-minute take complete. Microphone released; the full take is ready to review.');}else soon();}};track.onended=()=>{if(k===epoch){freeze();msg('The input device disconnected. The take is ready to review.');}};a.tap.onprocessorerror=()=>{if(k===epoch){freeze();msg('Capture stopped: the browser audio processor could not continue.');}};setTimeout(()=>{if(k===epoch&&live&&!store.n){freeze();msg('No audio frames arrived. Microphone released. Check your input device or try another desktop browser.');}},3500);if(ctx.state!=='running')await ctx.resume();if(k!==epoch)return;const s=track.getSettings();put('chain','Input: '+(track.label||'default microphone')+' · analysis '+ctx.sampleRate+' Hz · echo cancellation '+(s.echoCancellation??'unknown')+' · automatic gain '+(s.autoGainControl??'unknown')+' · noise suppression '+(s.noiseSuppression??'unknown')+'.');msg('Recording locally · up to 5:00. Stop to scrub and listen.');update();}catch(e){if(k!==epoch)return;release();update();msg(e.name==='NotAllowedError'?'Microphone access was denied. Allow microphone access for this site in your browser and OS settings, then try again. The examples still work.':'Microphone not started: '+e.message);}}
+function pin(slot){const v=selection();if(!v)return;const data=store.slice(v.start,v.end);if(data.length<.2*store.rate){msg('Use at least 0.2 seconds of sound before pinning.');return;}pins[slot]={rate:store.rate,data,stats:summary(v.frames),name:sourceName(),start:v.start/store.rate,end:v.end/store.rate};pins[slot].refs=Object.fromEntries(refKeys.map(([,k])=>{const a=v.frames.filter(f=>f.f0&&Number.isFinite(f[k])).map(f=>f[k]).sort((a,b)=>a-b);return [k,a.length>=5?[q(a,.25),q(a,.75)]:null];}));compare();update();msg('Pinned '+slot+'. This excerpt stays in memory while you make the other take.');}
+function compare(){for(const k of ['A','B']){const p=pins[k];put('meta'+k,p?`${p.name} · ${p.start.toFixed(2)}–${p.end.toFixed(2)} s · ${p.stats.accepted}/${p.stats.total} frames pitched · ${p.stats.bands} band pairs`:'Empty');$('hear'+k).disabled=!p;put('pin'+k,p?'Replace '+k:'Pin '+k);}const defs=[['Median pitch','hz','Hz',0],['Pitch span (IQR)','iqr','st',1],['F1 candidate','f1','Hz',0],['F2 candidate','f2','Hz',0],['Periodicity','periodicity','',2],['Upper/lower balance','balance','dB',1],['Input RMS (all frames)','db','dBFS',1]];const row=document.createDocumentFragment();for(const [label,key,unit,d] of defs){let a=pins.A?.stats[key],b=pins.B?.stats[key];const tr=document.createElement('tr'),th=document.createElement('th');th.scope='row';th.textContent=label;tr.append(th);for(const v of [a,b]){const td=tr.insertCell();td.textContent=Number.isFinite(v)?fmt(v,d)+' '+unit:'—';}const td=tr.insertCell();if(Number.isFinite(a)&&Number.isFinite(b)){const diff=key==='hz'?12*Math.log2(b/a):b-a;td.textContent=(diff>0?'+':'')+fmt(diff,key==='hz'?1:d)+' '+(key==='hz'?'st':key==='db'?'dB':unit);}else td.textContent='—';row.append(tr);} $('rows').replaceChildren(row);$('clear').disabled=!pins.A&&!pins.B;}
+
+function drawer(open){$('drawer').hidden=!open;$('inspect').setAttribute('aria-expanded',String(open));if(open)document.querySelector('.tabs [aria-pressed="true"]').focus();else $('inspect').focus();update();}
+function clean(on){studio.classList.toggle('clean',on);$('restore').hidden=!on;if(on){drawer(false);$('restore').focus();}else $('clean').focus();}
+function page(id){for(const b of document.querySelectorAll('[data-page]')){const yes=b.dataset.page===id;b.setAttribute('aria-pressed',String(yes));$(b.dataset.page).hidden=!yes;}document.querySelector('.pages').scrollTop=0;update();}
+const record=()=>{if(live||pending)freeze();else if(origin!=='mic'||!store?.n||confirm('Start a new take? It replaces this take; A/B pins stay.'))start();};
+$('record').onclick=record;$('inspect').onclick=()=>drawer($('drawer').hidden);$('closeDrawer').onclick=()=>drawer(false);for(const b of document.querySelectorAll('[data-page]'))b.onclick=()=>page(b.dataset.page);
+$('clean').onclick=()=>clean(true);$('restore').onclick=()=>clean(false);$('fullscreen').hidden=!document.fullscreenEnabled;$('fullscreen').onclick=async()=>{try{if(document.fullscreenElement)await document.exitFullscreen();else{await studio.requestFullscreen();clean(true);}}catch{msg('Fullscreen unavailable here. Graph only still works.');}};document.addEventListener('fullscreenchange',()=>{put('fullscreen',document.fullscreenElement?'Exit fullscreen':'Enter fullscreen');soon();});
+$('dockToggle').onclick=()=>{const yes=$('transport').hidden;$('transport').hidden=!yes;$('dockToggle').setAttribute('aria-expanded',String(yes));put('dockToggle',yes?'Transport ⌄':'Transport ⌃');studio.classList.toggle('expanded',yes);};
+$('home').onclick=()=>seek(0);$('play').onclick=togglePlay;$('stopplay').onclick=()=>{const main=playing?.kind==='take';stopSound(false);if(main)sec=playOrigin;update();};
+$('markIn').onclick=()=>setMark('in');$('markOut').onclick=()=>setMark('out');$('loop').onclick=toggleLoop;
+$('example').onclick=()=>{if(origin!=='mic'||confirm('Load this example in place of the current take? A/B pins stay.'))loadExample();};$('lesson').onchange=()=>{showLesson();if(origin==='example'&&!pending)loadExample();};
+$('rangeOn').onchange=$('overlay').onchange=$('lens').onchange=update;function thresholds(){const a=$('lowHz').valueAsNumber,b=$('highHz').valueAsNumber;if(Number.isInteger(a)&&Number.isInteger(b)&&a>=66&&a<b&&b<=499){lo=a;hi=b;}else{msg('Use whole-Hz boundaries between 66 and 499, lower first.');$('lowHz').value=lo;$('highHz').value=hi;}update();}$('lowHz').onchange=$('highHz').onchange=thresholds;
+for(const k of ['A','B']){$('pin'+k).onclick=()=>pin(k);$('hear'+k).onclick=()=>{if(pins[k])audition('pin'+k,pins[k]);};}$('clear').onclick=()=>{stopSound();pins={A:null,B:null};compare();update();msg('Both pins cleared.');};
+// The AudioContext clock drives review. Dragging interrupts playback, then resumes from release.
+// Optional short, gain-ramped grains let you actually hear where a consonant or vowel begins.
+async function scrubSound(t){if(!$('audible').checked||live||pending||!store.n)return;stopGrain();const key=grainKey;try{outCtx??=new ctxClass();await outCtx.resume();if(key!==grainKey)return;audioCache??=store.audio(outCtx);const offset=Math.max(0,Math.min(store.seconds-.075,t)),len=Math.min(.075,store.seconds-offset);if(len<.012)return;const n=outCtx.createBufferSource(),gain=outCtx.createGain(),now=outCtx.currentTime;grain=n;n.buffer=audioCache;n.connect(gain);gain.connect(outCtx.destination);gain.gain.setValueAtTime(0,now);gain.gain.linearRampToValueAtTime(.8,now+.006);gain.gain.setValueAtTime(.8,now+len-.006);gain.gain.linearRampToValueAtTime(0,now+len);n.onended=()=>{n.disconnect();gain.disconnect();if(grain===n)grain=null;};n.start(now,offset,len);}catch(e){msg('Scrub audio unavailable: '+e.message);}}
+let drag=null;function beginDrag(el,e){if(live||pending||!store?.n||e.button!==0||drag)return false;const resume=playing?.kind==='take';stopSound(false);drag={el,id:e.pointerId,view:Scope.start,resume,last:-Infinity};el.setPointerCapture(e.pointerId);return true;
+}
+function moveHead(t,grains){sec=clamp(t,0,store.seconds);if(grains&&drag&&performance.now()-drag.last>=70){drag.last=performance.now();scrubSound(sec);}update();}
+function finishDrag(e,cancel=false){if(!drag||e.pointerId!==drag.id)return;const d=drag;drag=null;stopGrain();if(d.el.hasPointerCapture(e.pointerId))d.el.releasePointerCapture(e.pointerId);if(d.resume&&!cancel)seek(sec,true);else update();}
+chart.onpointerdown=e=>{if(!$('drawer').hidden){drawer(false);return;}if(live||pending)return;if(beginDrag(chart,e)){e.preventDefault();chart.focus({preventScroll:true});moveHead(Scope.point(e.clientX,drag.view),false);}};chart.onpointermove=e=>{if(drag?.el===chart&&drag.id===e.pointerId)moveHead(Scope.point(e.clientX,drag.view),true);};chart.onpointerup=e=>finishDrag(e);chart.onpointercancel=e=>finishDrag(e,true);
+function moveSlider(e,hear){const r=$('cursor').getBoundingClientRect();moveHead(store.seconds*clamp((e.clientX-r.left-8)/Math.max(1,r.width-16),0,1),hear);}
+$('cursor').onpointerdown=e=>{if(beginDrag($('cursor'),e)){e.preventDefault();$('cursor').focus({preventScroll:true});moveSlider(e,false);}};$('cursor').onpointermove=e=>{if(drag?.el===$('cursor')&&drag.id===e.pointerId)moveSlider(e,true);};$('cursor').oninput=e=>{const t=Number(e.target.value);if(drag)moveHead(t,true);else seek(t);};$('cursor').onpointerup=e=>finishDrag(e);$('cursor').onpointercancel=e=>finishDrag(e,true);
+function shortcuts(e){if(e.altKey||e.ctrlKey||e.metaKey||e.isComposing)return;const k=e.key.toLowerCase();if(k==='escape'){if(!$('drawer').hidden)drawer(false);else if(studio.classList.contains('clean'))clean(false);else if(!$('transport').hidden)$('dockToggle').click();return;}if(e.target.matches('input,select,textarea,summary')||e.repeat&&!['arrowleft','arrowright'].includes(k))return;
+ if(k===' '&&e.target.matches('button')&&e.target.matches(':focus-visible'))return;
+ const act={h:()=>clean(!studio.classList.contains('clean')),m:()=>{if(studio.classList.contains('clean'))clean(false);drawer($('drawer').hidden);},r:record,' ':togglePlay,i:()=>setMark('in'),o:()=>setMark('out'),l:toggleLoop,arrowleft:()=>seek(sec-(e.shiftKey?1:.1)),arrowright:()=>seek(sec+(e.shiftKey?1:.1)),home:()=>seek(0),end:()=>seek(store.seconds)}[k];if(act){e.preventDefault();if((live||pending)&&['arrowleft','arrowright','home','end'].includes(k))return;act();}}
+window.addEventListener('keydown',shortcuts);window.addEventListener('pagehide',()=>{release();stopSound();});document.addEventListener('visibilitychange',()=>{if(document.hidden){if(live||pending){freeze(false);msg('Microphone released when the page was hidden.');}stopSound();drag=null;update();}});new ResizeObserver(soon).observe(chart);showLesson();compare();loadExample(false);
+</script></body></html>
