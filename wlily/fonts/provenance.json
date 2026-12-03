@@ -1,0 +1,9 @@
+{
+  "font": "Noto Sans JP",
+  "purpose": "Exact subset of recovered Japanese titles and descriptions, served locally.",
+  "css_source": "https://fonts.googleapis.com/css2?family=Noto+Sans+JP%3Awght%40400&text=%0A+.%2F0235678%3AACDJMRUVabcdefghijklmnopqrstuvy%E3%80%82%E3%81%84%E3%81%8F%E3%81%94%E3%81%95%E3%81%A0%E3%81%A3%E3%81%A6%E3%81%AB%E3%83%84%E3%83%87%E3%83%89%E3%83%8A%E3%83%A2%E3%83%AB%E3%83%BC%E4%BD%BF%E5%86%85%E5%88%A9%E5%AE%B9%E7%89%A9%E7%94%A8%E7%94%B1%E7%B4%84%E8%87%AA%E8%A6%8F%EF%BC%9A&display=swap",
+  "font_source": "https://fonts.gstatic.com/l/font?kit=-F6jfjtqLzI2JPCgQBnw7HFyzSD-AsregP8VFBEj757AQbU1mO64UYxVcJF6GGZRHygEsCl1kaAObNsD2DoDY7MDOf6tITvZ3I7Gzse--aAQn8SnDPIs3tproljcshtzoZZopmzY4pwV_-0nm_xJAkR2UaNbxbhmh9_rXh0n_QlGD1di4rMG_ctAU7XAwLVkGNy5Ors48vNQ0S1VfiYgQlG1zyF6-71q6_nCkxS1g9vuZyf2aQlBORqE&skey=72472b0eb8793570&v=v57",
+  "sha256": "4fe352d178ea48778760d114a47716405207ae169d571a7907afd569eacc98c7",
+  "bytes": 12528,
+  "license_source": "https://raw.githubusercontent.com/google/fonts/main/ofl/notosansjp/OFL.txt"
+}

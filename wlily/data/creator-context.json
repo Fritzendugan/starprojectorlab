@@ -1,0 +1,1906 @@
+{
+  "schema_version": "1.0",
+  "generated_at_utc": "2026-12-03T11:17:34.097138+00:00",
+  "creator": {
+    "oga_credit_exact": "wlily / teru64",
+    "oga_submitter": "hecko",
+    "source_id": "oga",
+    "pixiv_user_id": "11277533",
+    "pixiv_url": "https://www.pixiv.net/users/11277533",
+    "identity_link_evidence": "Archived BOOTH shop and item HTML link this Pixiv user ID.",
+    "identity_link_source_id": "shop-20221116",
+    "pixiv_current_title_exact": "teru65 - pixiv",
+    "pixiv_current_source_id": "pixiv-current",
+    "caution": "Display-name evidence only; do not infer real-world identity or a name-change date."
+  },
+  "important_findings": [
+    {
+      "finding": "The 2024-03-26 shop snapshot is not an empty private-shop response. It contains eleven public catalog data-item records (ten target characters plus Zundamon). The private-shop banner has inline display:none; a plain-text extractor misleadingly includes it.",
+      "source_id": "shop-20240326"
+    },
+    {
+      "finding": "The same hidden-template issue occurs in earlier BOOTH shop/item HTML. The presence of the private banner text alone does not establish that a shop or item was private.",
+      "source_ids": [
+        "shop-20221116",
+        "djneko-20230210"
+      ]
+    },
+    {
+      "finding": "The live shop request returned HTTP 403; that is retrieval failure, not proof of deletion or current shop privacy.",
+      "source_id": "shop-current"
+    }
+  ],
+  "license_scope": {
+    "oga_collection_label": "CC0",
+    "source_id": "oga",
+    "original_cc0_description_count": 7,
+    "not_explicit_in_recovered_early_descriptions": [
+      "dona.zip",
+      "i.zip",
+      "k.zip"
+    ],
+    "caution": "Archive-level licensing comes from OGA; original page corroboration varies. This research does not inspect VRM license metadata or prove binary identity."
+  },
+  "method_notes": [
+    "Raw .body files preserve returned HTTP response-body bytes, including gzip when supplied; .meta.json records response metadata and SHA-256. These are not full WARC records.",
+    "raw/*.txt is a generic unrendered HTML text extraction and may include hidden templates. Prefer structured JSON descriptions and catalog data.",
+    "CDX middle-wildcard booth.pm/*/items/ID queries were empty and are not reliable absence evidence; exact /ja/items/ID and /en/items/ID queries recovered the pages.",
+    "All original descriptions came from actual JSON-LD, not reconstructed translations.",
+    "Only curated JSON/report is prepared for public use; raw HTML and full HTTP headers can contain routine platform/anonymous session tokens and should not be blindly republished."
+  ],
+  "gaps": [
+    "No original release dates recovered.",
+    "0000ik.zip versus 08hdt.zip remains unexplained.",
+    "No explicit CC0 text in the retrieved early dona, i and k descriptions; later license text not recovered for those three.",
+    "No binary archive equality or model-content verification in this delegated research task."
+  ],
+  "archives": [
+    {
+      "archive_filename": "0000ik.zip",
+      "booth_item_id": "4591712",
+      "booth_title_exact": "d5867",
+      "booth_shop_item_url": "https://wlily.booth.pm/items/4591712",
+      "booth_canonical_url": "https://booth.pm/ja/items/4591712",
+      "mapping_evidence": {
+        "method": "OGA explicitly states thumbnails match alphabetic archive order; its image filename UUID matches the BOOTH catalog thumbnail UUID",
+        "source_ids": [
+          "oga",
+          "shop-20240326"
+        ],
+        "matched_thumbnail_uuid": "0838c7cc-3b41-4681-91ec-135cb7581584",
+        "booth_thumbnail_url": "https://booth.pximg.net/c/300x300_a2_g5/04c09f1e-e45a-4554-a412-29b753a8e08f/i/4591712/0838c7cc-3b41-4681-91ec-135cb7581584_base_resized.jpg",
+        "scope": "character/product association; not proof of byte-identical downloaded archives"
+      },
+      "description_snapshots": [
+        {
+          "source_id": "item-4591712-20230306",
+          "source_url": "https://web.archive.org/web/20230306235659id_/https://wlily.booth.pm/items/4591712",
+          "capture_datetime": "Mon, 06 Mar 2023 23:56:59 GMT",
+          "extraction": "JSON-LD Product.description, checked literally against extracted page text",
+          "original_language": "ja (with English file-format terms)",
+          "original_text": "内容物:\n\nVRM\nblender file\npng\n\n利用規約：\n\nCC0\nhttps://creativecommons.jp/sciencecommons/aboutcc0/\nご自由に使ってください。",
+          "translation": {
+            "language": "en",
+            "translator": "assistant",
+            "text": "Contents:\n\nVRM\nBlender file\nPNG\n\nTerms of use:\n\nCC0\nhttps://creativecommons.jp/sciencecommons/aboutcc0/\nPlease use freely.",
+            "status": "translation, not original creator text"
+          },
+          "offers_exact_json_ld": {
+            "priceCurrency": "JPY",
+            "@type": "Offer",
+            "price": "0"
+          },
+          "explicit_cc0_in_this_description": true
+        },
+        {
+          "source_id": "item-4591712-20230318",
+          "source_url": "https://web.archive.org/web/20230318204702id_/https://booth.pm/ja/items/4591712",
+          "capture_datetime": "Sat, 18 Mar 2023 20:47:02 GMT",
+          "extraction": "JSON-LD Product.description, checked literally against extracted page text",
+          "original_language": "ja (with English file-format terms)",
+          "original_text": "内容物:\n\nVRM\nblender file\npng\n\n利用規約：\n\nCC0\nhttps://creativecommons.jp/sciencecommons/aboutcc0/\nご自由に使ってください。",
+          "translation": {
+            "language": "en",
+            "translator": "assistant",
+            "text": "Contents:\n\nVRM\nBlender file\nPNG\n\nTerms of use:\n\nCC0\nhttps://creativecommons.jp/sciencecommons/aboutcc0/\nPlease use freely.",
+            "status": "translation, not original creator text"
+          },
+          "offers_exact_json_ld": {
+            "priceCurrency": "JPY",
+            "@type": "Offer",
+            "price": "0"
+          },
+          "explicit_cc0_in_this_description": true
+        }
+      ],
+      "download_filename_observations": [
+        {
+          "source_id": "item-4591712-20230306",
+          "filename_exact": "08hdt.zip",
+          "displayed_size_exact": "949 KB",
+          "quote_exact": "08hdt\n\n.zip\n\n (949 KB)"
+        },
+        {
+          "source_id": "item-4591712-20230318",
+          "filename_exact": "08hdt.zip",
+          "displayed_size_exact": "949 KB",
+          "quote_exact": "08hdt\n\n.zip\n\n (949 KB)"
+        }
+      ],
+      "publication_date_note": "No original release/publication date recovered; snapshot dates are not release dates.",
+      "caveats": [
+        "The OGA preview UUID matches BOOTH d5867, but both recovered March 2023 item pages name 08hdt.zip (949 KB), not 0000ik.zip. Character/catalog linkage is supported; binary equality and the reason for the filename change are NOT established."
+      ],
+      "images": [
+        {
+          "url": "https://booth.pximg.net/c/300x300_a2_g5/04c09f1e-e45a-4554-a412-29b753a8e08f/i/4591712/0838c7cc-3b41-4681-91ec-135cb7581584_base_resized.jpg",
+          "url_source_id": "shop-20240326",
+          "source_id": "image-4591712-1",
+          "sha256": "f4620d20d7e3f72230037d4ad9fa950666ceaf466f2c69df0861ebf185f9da11",
+          "bytes": 37790,
+          "content_type": "image/jpeg",
+          "file": "booth/0000ik-1.jpg",
+          "dimensions": [
+            300,
+            300
+          ]
+        },
+        {
+          "url": "https://booth.pximg.net/c/300x300_a2_g5/04c09f1e-e45a-4554-a412-29b753a8e08f/i/4591712/1a431f95-1bea-4fe9-929f-c1120342cdd3_base_resized.jpg",
+          "url_source_id": "shop-20240326",
+          "source_id": "image-4591712-2",
+          "sha256": "867acde195a26e2f4609f507c291bb312d7e30cf8d5f4b1e571a1ca084620911",
+          "bytes": 44170,
+          "content_type": "image/jpeg",
+          "file": "booth/0000ik-2.jpg",
+          "dimensions": [
+            300,
+            300
+          ]
+        },
+        {
+          "url": "https://booth.pximg.net/c/300x300_a2_g5/04c09f1e-e45a-4554-a412-29b753a8e08f/i/4591712/bcd71316-b32d-4b9b-b4e3-feb90388fc48_base_resized.jpg",
+          "url_source_id": "shop-20240326",
+          "source_id": "image-4591712-3",
+          "sha256": "1b2aa4f68bfc0097da2f0f3240bd51ea644fc37921ceaaf5e8a6e1d4828eb39d",
+          "bytes": 43976,
+          "content_type": "image/jpeg",
+          "file": "booth/0000ik-3.jpg",
+          "dimensions": [
+            300,
+            300
+          ]
+        },
+        {
+          "url": "https://booth.pximg.net/c/300x300_a2_g5/04c09f1e-e45a-4554-a412-29b753a8e08f/i/4591712/81b02240-c988-461e-94a1-18a3e90f9d49_base_resized.jpg",
+          "url_source_id": "shop-20240326",
+          "source_id": "image-4591712-4",
+          "sha256": "82449dae03d0d6811522dd35d427a611b994dbdf3c998b45b49ca11204ca2c57",
+          "bytes": 44662,
+          "content_type": "image/jpeg",
+          "file": "booth/0000ik-4.jpg",
+          "dimensions": [
+            300,
+            300
+          ]
+        },
+        {
+          "url": "https://booth.pximg.net/c/300x300_a2_g5/04c09f1e-e45a-4554-a412-29b753a8e08f/i/4591712/3f85c3d9-6cd1-440b-8b09-03101856e8d1_base_resized.jpg",
+          "url_source_id": "shop-20240326",
+          "source_id": "image-4591712-5",
+          "sha256": "893bb8f4ad44ae1eb4e2131ae811b1ea1a9d45a7c6234419e6087bef1e543ea8",
+          "bytes": 44654,
+          "content_type": "image/jpeg",
+          "file": "booth/0000ik-5.jpg",
+          "dimensions": [
+            300,
+            300
+          ]
+        }
+      ]
+    },
+    {
+      "archive_filename": "akuma.zip",
+      "booth_item_id": "5150623",
+      "booth_title_exact": "akumA",
+      "booth_shop_item_url": "https://wlily.booth.pm/items/5150623",
+      "booth_canonical_url": "https://booth.pm/ja/items/5150623",
+      "mapping_evidence": {
+        "method": "OGA explicitly states thumbnails match alphabetic archive order; its image filename UUID matches the BOOTH catalog thumbnail UUID",
+        "source_ids": [
+          "oga",
+          "shop-20240326"
+        ],
+        "matched_thumbnail_uuid": "750c4dc4-7967-447b-922a-72b5e17adb12",
+        "booth_thumbnail_url": "https://booth.pximg.net/c/300x300_a2_g5/04c09f1e-e45a-4554-a412-29b753a8e08f/i/5150623/750c4dc4-7967-447b-922a-72b5e17adb12_base_resized.jpg",
+        "scope": "character/product association; not proof of byte-identical downloaded archives"
+      },
+      "description_snapshots": [
+        {
+          "source_id": "item-5150623-20241224",
+          "source_url": "https://web.archive.org/web/20241224220635id_/https://booth.pm/en/items/5150623",
+          "capture_datetime": "Tue, 24 Dec 2024 22:06:35 GMT",
+          "extraction": "JSON-LD Product.description, checked literally against extracted page text",
+          "original_language": "ja (with English file-format terms)",
+          "original_text": "内容物:\n\nVRM\nblender file\npng\nUnitypackage\n\n利用規約：\n\nCC0\nhttps://creativecommons.jp/sciencecommons/aboutcc0/\nご自由に使ってください。",
+          "translation": {
+            "language": "en",
+            "translator": "assistant",
+            "text": "Contents:\n\nVRM\nBlender file\nPNG\nUnity package\n\nTerms of use:\n\nCC0\nhttps://creativecommons.jp/sciencecommons/aboutcc0/\nPlease use freely.",
+            "status": "translation, not original creator text"
+          },
+          "offers_exact_json_ld": {
+            "priceCurrency": "JPY",
+            "@type": "Offer",
+            "price": "0"
+          },
+          "explicit_cc0_in_this_description": true
+        }
+      ],
+      "download_filename_observations": [
+        {
+          "source_id": "item-5150623-20241224",
+          "filename_exact": "AKUMA.zip",
+          "displayed_size_exact": "1.44 MB",
+          "quote_exact": "AKUMA\n\n.zip\n\n (1.44 MB)"
+        }
+      ],
+      "publication_date_note": "No original release/publication date recovered; snapshot dates are not release dates.",
+      "caveats": [
+        "Preserve BOOTH filename casing separately from the lowercase OGA reupload filename; do not silently normalize it."
+      ],
+      "images": [
+        {
+          "url": "https://booth.pximg.net/c/300x300_a2_g5/04c09f1e-e45a-4554-a412-29b753a8e08f/i/5150623/750c4dc4-7967-447b-922a-72b5e17adb12_base_resized.jpg",
+          "url_source_id": "shop-20240326",
+          "source_id": "image-5150623-1",
+          "sha256": "a685898309ce4b35e5efe4d6c818cf0c3689c45c28e50bd3fda82efbce8d006f",
+          "bytes": 36850,
+          "content_type": "image/jpeg",
+          "file": "booth/akuma-1.jpg",
+          "dimensions": [
+            300,
+            300
+          ]
+        },
+        {
+          "url": "https://booth.pximg.net/c/300x300_a2_g5/04c09f1e-e45a-4554-a412-29b753a8e08f/i/5150623/a32d43f1-6e8e-49a0-a943-a0add69d1e7f_base_resized.jpg",
+          "url_source_id": "shop-20240326",
+          "source_id": "image-5150623-2",
+          "sha256": "3db85eda2dfdf583aac09aa58847767704a381e97ed72169f7ad2a5b396623df",
+          "bytes": 22304,
+          "content_type": "image/jpeg",
+          "file": "booth/akuma-2.jpg",
+          "dimensions": [
+            300,
+            300
+          ]
+        },
+        {
+          "url": "https://booth.pximg.net/c/300x300_a2_g5/04c09f1e-e45a-4554-a412-29b753a8e08f/i/5150623/4d7c0b60-c8c6-4c5e-a7f3-0997448cc0d8_base_resized.jpg",
+          "url_source_id": "shop-20240326",
+          "source_id": "image-5150623-3",
+          "sha256": "25e02c9a5586094a59f61970bb33e9712659737b035495999d1eb865bb878378",
+          "bytes": 41805,
+          "content_type": "image/jpeg",
+          "file": "booth/akuma-3.jpg",
+          "dimensions": [
+            300,
+            300
+          ]
+        },
+        {
+          "url": "https://booth.pximg.net/c/300x300_a2_g5/04c09f1e-e45a-4554-a412-29b753a8e08f/i/5150623/cfe87e73-8485-4281-8fef-55c99b667d7f_base_resized.jpg",
+          "url_source_id": "shop-20240326",
+          "source_id": "image-5150623-4",
+          "sha256": "4d7ba6632043f3b3dade1daf4c72a4f3d826bdfb63e77ed7745df62a3ab66cb2",
+          "bytes": 39554,
+          "content_type": "image/jpeg",
+          "file": "booth/akuma-4.jpg",
+          "dimensions": [
+            300,
+            300
+          ]
+        },
+        {
+          "url": "https://booth.pximg.net/c/300x300_a2_g5/04c09f1e-e45a-4554-a412-29b753a8e08f/i/5150623/b64d307a-a4d1-4e39-b3f6-5bfe6032a23a_base_resized.jpg",
+          "url_source_id": "shop-20240326",
+          "source_id": "image-5150623-5",
+          "sha256": "65bcc195e9a889662737964af8bdba6310512c244099bcb7a05e8a4828d619ca",
+          "bytes": 63319,
+          "content_type": "image/jpeg",
+          "file": "booth/akuma-5.jpg",
+          "dimensions": [
+            300,
+            300
+          ]
+        },
+        {
+          "url": "https://booth.pximg.net/c/300x300_a2_g5/04c09f1e-e45a-4554-a412-29b753a8e08f/i/5150623/1f19695a-3ecd-4c14-acd1-ebe9d2c4453f_base_resized.jpg",
+          "url_source_id": "shop-20240326",
+          "source_id": "image-5150623-6",
+          "sha256": "ee216f022f142142c2f2d1a5debf83bc9afef7e73d6cb36ed2c6794cdd5e0699",
+          "bytes": 23832,
+          "content_type": "image/jpeg",
+          "file": "booth/akuma-6.jpg",
+          "dimensions": [
+            300,
+            300
+          ]
+        }
+      ]
+    },
+    {
+      "archive_filename": "djkst.zip",
+      "booth_item_id": "4518618",
+      "booth_title_exact": "DJneko",
+      "booth_shop_item_url": "https://wlily.booth.pm/items/4518618",
+      "booth_canonical_url": "https://booth.pm/ja/items/4518618",
+      "mapping_evidence": {
+        "method": "OGA explicitly states thumbnails match alphabetic archive order; its image filename UUID matches the BOOTH catalog thumbnail UUID",
+        "source_ids": [
+          "oga",
+          "shop-20240326"
+        ],
+        "matched_thumbnail_uuid": "698b4ab3-08ce-4ed9-a77a-ac2dd8b05f26",
+        "booth_thumbnail_url": "https://booth.pximg.net/c/300x300_a2_g5/04c09f1e-e45a-4554-a412-29b753a8e08f/i/4518618/698b4ab3-08ce-4ed9-a77a-ac2dd8b05f26_base_resized.jpg",
+        "scope": "character/product association; not proof of byte-identical downloaded archives"
+      },
+      "description_snapshots": [
+        {
+          "source_id": "djneko-20230210",
+          "source_url": "https://web.archive.org/web/20230210044409id_/https://wlily.booth.pm/items/4518618",
+          "capture_datetime": "Fri, 10 Feb 2023 04:44:09 GMT",
+          "extraction": "JSON-LD Product.description, checked literally against extracted page text",
+          "original_language": "ja (with English file-format terms)",
+          "original_text": "内容物:\n\nVRM\nblender file\npng\n\n利用規約：\n\nCC0\nhttps://creativecommons.jp/sciencecommons/aboutcc0/\nご自由に使ってください。",
+          "translation": {
+            "language": "en",
+            "translator": "assistant",
+            "text": "Contents:\n\nVRM\nBlender file\nPNG\n\nTerms of use:\n\nCC0\nhttps://creativecommons.jp/sciencecommons/aboutcc0/\nPlease use freely.",
+            "status": "translation, not original creator text"
+          },
+          "offers_exact_json_ld": {
+            "priceCurrency": "JPY",
+            "@type": "Offer",
+            "price": "0"
+          },
+          "explicit_cc0_in_this_description": true
+        }
+      ],
+      "download_filename_observations": [
+        {
+          "source_id": "djneko-20230210",
+          "filename_exact": "djkst.zip",
+          "displayed_size_exact": "2.24 MB",
+          "quote_exact": "djkst\n\n.zip\n\n (2.24 MB)"
+        }
+      ],
+      "publication_date_note": "No original release/publication date recovered; snapshot dates are not release dates.",
+      "caveats": [],
+      "images": [
+        {
+          "url": "https://booth.pximg.net/c/300x300_a2_g5/04c09f1e-e45a-4554-a412-29b753a8e08f/i/4518618/698b4ab3-08ce-4ed9-a77a-ac2dd8b05f26_base_resized.jpg",
+          "url_source_id": "shop-20240326",
+          "source_id": "image-4518618-1",
+          "sha256": "a804b3ba4b960e459cb79df26289cb7d10808535df345f2d8ec31fcee1c739b2",
+          "bytes": 25447,
+          "content_type": "image/jpeg",
+          "file": "booth/djkst-1.jpg",
+          "dimensions": [
+            300,
+            300
+          ]
+        },
+        {
+          "url": "https://booth.pximg.net/c/300x300_a2_g5/04c09f1e-e45a-4554-a412-29b753a8e08f/i/4518618/a2d634db-fe93-41f3-9295-80dc6d8b15b3_base_resized.jpg",
+          "url_source_id": "shop-20240326",
+          "source_id": "image-4518618-2",
+          "sha256": "1bc05f9bbfac199eadde067b996e19b1bcde6b3bfeaf306d9b93c8700238873a",
+          "bytes": 38673,
+          "content_type": "image/jpeg",
+          "file": "booth/djkst-2.jpg",
+          "dimensions": [
+            300,
+            300
+          ]
+        },
+        {
+          "url": "https://booth.pximg.net/c/300x300_a2_g5/04c09f1e-e45a-4554-a412-29b753a8e08f/i/4518618/a8c950b9-2375-4e31-b5e6-da9f39a86e24_base_resized.jpg",
+          "url_source_id": "shop-20240326",
+          "source_id": "image-4518618-3",
+          "sha256": "0e295e8494dfe4f2913e8d75a8ac27787de8774465389e0a902cb5e1e9437f5c",
+          "bytes": 39994,
+          "content_type": "image/jpeg",
+          "file": "booth/djkst-3.jpg",
+          "dimensions": [
+            300,
+            300
+          ]
+        },
+        {
+          "url": "https://booth.pximg.net/c/300x300_a2_g5/04c09f1e-e45a-4554-a412-29b753a8e08f/i/4518618/b3f2a851-56a8-4f89-935c-e4e5bc3cb2a1_base_resized.jpg",
+          "url_source_id": "shop-20240326",
+          "source_id": "image-4518618-4",
+          "sha256": "5874bcaf1c40d449307dea0b1abb887a74eead9fb00ff2d1bf934ca8c86f685d",
+          "bytes": 38147,
+          "content_type": "image/jpeg",
+          "file": "booth/djkst-4.jpg",
+          "dimensions": [
+            300,
+            300
+          ]
+        },
+        {
+          "url": "https://booth.pximg.net/c/300x300_a2_g5/04c09f1e-e45a-4554-a412-29b753a8e08f/i/4518618/8ede314f-2717-4f2c-a8e7-d4a5498abdb3_base_resized.jpg",
+          "url_source_id": "shop-20240326",
+          "source_id": "image-4518618-5",
+          "sha256": "552e2a82442436ff4a1e4d5b9077d0ec8d617d2098f69380eab543317bff16f6",
+          "bytes": 34498,
+          "content_type": "image/jpeg",
+          "file": "booth/djkst-5.jpg",
+          "dimensions": [
+            300,
+            300
+          ]
+        },
+        {
+          "url": "https://booth.pximg.net/c/300x300_a2_g5/04c09f1e-e45a-4554-a412-29b753a8e08f/i/4518618/2cd1a227-419f-4706-be10-d3baa8082ca2_base_resized.jpg",
+          "url_source_id": "shop-20240326",
+          "source_id": "image-4518618-6",
+          "sha256": "fa5e0b750ca6715b28f20da6a8ea325d00b82b678577d3e314f10f4ca3073bc5",
+          "bytes": 39911,
+          "content_type": "image/jpeg",
+          "file": "booth/djkst-6.jpg",
+          "dimensions": [
+            300,
+            300
+          ]
+        }
+      ]
+    },
+    {
+      "archive_filename": "dona.zip",
+      "booth_item_id": "3687295",
+      "booth_title_exact": "ドーナツ3dモデル",
+      "booth_shop_item_url": "https://wlily.booth.pm/items/3687295",
+      "booth_canonical_url": "https://booth.pm/ja/items/3687295",
+      "mapping_evidence": {
+        "method": "OGA explicitly states thumbnails match alphabetic archive order; its image filename UUID matches the BOOTH catalog thumbnail UUID",
+        "source_ids": [
+          "oga",
+          "shop-20240326"
+        ],
+        "matched_thumbnail_uuid": "0bc13d0f-4587-41b3-b5e8-b55e76aba5ac",
+        "booth_thumbnail_url": "https://booth.pximg.net/c/300x300_a2_g5/04c09f1e-e45a-4554-a412-29b753a8e08f/i/3687295/0bc13d0f-4587-41b3-b5e8-b55e76aba5ac_base_resized.jpg",
+        "scope": "character/product association; not proof of byte-identical downloaded archives"
+      },
+      "description_snapshots": [
+        {
+          "source_id": "item-3687295-20221116",
+          "source_url": "https://web.archive.org/web/20221116181011id_/https://wlily.booth.pm/items/3687295",
+          "capture_datetime": "Wed, 16 Nov 2022 18:10:11 GMT",
+          "extraction": "JSON-LD Product.description, checked literally against extracted page text",
+          "original_language": "ja (with English file-format terms)",
+          "original_text": "内容物:\n\nVRM\nblender file\npng",
+          "translation": {
+            "language": "en",
+            "translator": "assistant",
+            "text": "Contents:\n\nVRM\nBlender file\nPNG",
+            "status": "translation, not original creator text"
+          },
+          "offers_exact_json_ld": {
+            "priceCurrency": "JPY",
+            "@type": "AggregateOffer",
+            "lowPrice": "0",
+            "highPrice": "100"
+          },
+          "explicit_cc0_in_this_description": false
+        }
+      ],
+      "download_filename_observations": [
+        {
+          "source_id": "item-3687295-20221116",
+          "filename_exact": "dona.rar",
+          "displayed_size_exact": "1.89 MB",
+          "quote_exact": "dona\n\n.rar\n\n (1.89 MB)"
+        }
+      ],
+      "publication_date_note": "No original release/publication date recovered; snapshot dates are not release dates.",
+      "caveats": [
+        "BOOTH names dona.rar. OGA explicitly says dona was repackaged from RAR to ZIP.",
+        "Recovered early item description lists contents only and does not state a license. OGA labels the collection CC0; the uploader recalls CC0 on item pages. Do not misrepresent this early snapshot as original CC0 evidence."
+      ],
+      "images": [
+        {
+          "url": "https://booth.pximg.net/c/300x300_a2_g5/04c09f1e-e45a-4554-a412-29b753a8e08f/i/3687295/0bc13d0f-4587-41b3-b5e8-b55e76aba5ac_base_resized.jpg",
+          "url_source_id": "shop-20240326",
+          "source_id": "image-3687295-1",
+          "sha256": "56951918935fdb65168e667f27c9d2062c0833d8e6abc375b0ace349fcf07663",
+          "bytes": 44902,
+          "content_type": "image/jpeg",
+          "file": "booth/dona-1.jpg",
+          "dimensions": [
+            300,
+            300
+          ]
+        },
+        {
+          "url": "https://booth.pximg.net/c/300x300_a2_g5/04c09f1e-e45a-4554-a412-29b753a8e08f/i/3687295/12d76e94-e1a4-4e23-9be7-8ef0939eb83c_base_resized.jpg",
+          "url_source_id": "shop-20240326",
+          "source_id": "image-3687295-2",
+          "sha256": "f9c51b5ea67eb30127a586e94c1f678ecc878f3888f7fa15487101075404160d",
+          "bytes": 28861,
+          "content_type": "image/jpeg",
+          "file": "booth/dona-2.jpg",
+          "dimensions": [
+            300,
+            300
+          ]
+        },
+        {
+          "url": "https://booth.pximg.net/c/300x300_a2_g5/04c09f1e-e45a-4554-a412-29b753a8e08f/i/3687295/670a0459-3cd5-4063-9e7d-cb45d653cc7a_base_resized.jpg",
+          "url_source_id": "shop-20240326",
+          "source_id": "image-3687295-3",
+          "sha256": "e6da67ca2eb7d46e2c3b4cd2393d8c1edcba5ce77ccb13317eb8e5630e70e224",
+          "bytes": 37575,
+          "content_type": "image/jpeg",
+          "file": "booth/dona-3.jpg",
+          "dimensions": [
+            300,
+            300
+          ]
+        }
+      ]
+    },
+    {
+      "archive_filename": "fica2.0.zip",
+      "booth_item_id": "4561632",
+      "booth_title_exact": "fica2.0",
+      "booth_shop_item_url": "https://wlily.booth.pm/items/4561632",
+      "booth_canonical_url": "https://booth.pm/ja/items/4561632",
+      "mapping_evidence": {
+        "method": "OGA explicitly states thumbnails match alphabetic archive order; its image filename UUID matches the BOOTH catalog thumbnail UUID",
+        "source_ids": [
+          "oga",
+          "shop-20240326"
+        ],
+        "matched_thumbnail_uuid": "3abe867a-5523-4be4-b550-1d8af0097893",
+        "booth_thumbnail_url": "https://booth.pximg.net/c/300x300_a2_g5/04c09f1e-e45a-4554-a412-29b753a8e08f/i/4561632/3abe867a-5523-4be4-b550-1d8af0097893_base_resized.jpg",
+        "scope": "character/product association; not proof of byte-identical downloaded archives"
+      },
+      "description_snapshots": [
+        {
+          "source_id": "item-4561632-20230225",
+          "source_url": "https://web.archive.org/web/20230225204641id_/https://booth.pm/ja/items/4561632",
+          "capture_datetime": "Sat, 25 Feb 2023 20:46:41 GMT",
+          "extraction": "JSON-LD Product.description, checked literally against extracted page text",
+          "original_language": "ja (with English file-format terms)",
+          "original_text": "内容物:\n\nVRM\nblender file\npng\n\n利用規約：\n\nCC0\nhttps://creativecommons.jp/sciencecommons/aboutcc0/\nご自由に使ってください。",
+          "translation": {
+            "language": "en",
+            "translator": "assistant",
+            "text": "Contents:\n\nVRM\nBlender file\nPNG\n\nTerms of use:\n\nCC0\nhttps://creativecommons.jp/sciencecommons/aboutcc0/\nPlease use freely.",
+            "status": "translation, not original creator text"
+          },
+          "offers_exact_json_ld": {
+            "priceCurrency": "JPY",
+            "@type": "Offer",
+            "price": "0"
+          },
+          "explicit_cc0_in_this_description": true
+        }
+      ],
+      "download_filename_observations": [
+        {
+          "source_id": "item-4561632-20230225",
+          "filename_exact": "fica2.0.zip",
+          "displayed_size_exact": "535 KB",
+          "quote_exact": "fica2.0\n\n.zip\n\n (535 KB)"
+        }
+      ],
+      "publication_date_note": "No original release/publication date recovered; snapshot dates are not release dates.",
+      "caveats": [],
+      "images": [
+        {
+          "url": "https://booth.pximg.net/c/300x300_a2_g5/04c09f1e-e45a-4554-a412-29b753a8e08f/i/4561632/3abe867a-5523-4be4-b550-1d8af0097893_base_resized.jpg",
+          "url_source_id": "shop-20240326",
+          "source_id": "image-4561632-1",
+          "sha256": "70d80e644c71409be701ba2011f2433ea1c29a1df909b68b2caebba194ca6b7b",
+          "bytes": 49229,
+          "content_type": "image/jpeg",
+          "file": "booth/fica2.0-1.jpg",
+          "dimensions": [
+            300,
+            300
+          ]
+        },
+        {
+          "url": "https://booth.pximg.net/c/300x300_a2_g5/04c09f1e-e45a-4554-a412-29b753a8e08f/i/4561632/edd3f3ca-b468-4d09-91e0-0159d923997e_base_resized.jpg",
+          "url_source_id": "shop-20240326",
+          "source_id": "image-4561632-2",
+          "sha256": "13951831f11ce24a4c4069deb240526307957a6e90f6ec58705d702e4586247e",
+          "bytes": 33664,
+          "content_type": "image/jpeg",
+          "file": "booth/fica2.0-2.jpg",
+          "dimensions": [
+            300,
+            300
+          ]
+        },
+        {
+          "url": "https://booth.pximg.net/c/300x300_a2_g5/04c09f1e-e45a-4554-a412-29b753a8e08f/i/4561632/efc7e76d-c269-44cc-a073-c01e0102c483_base_resized.jpg",
+          "url_source_id": "shop-20240326",
+          "source_id": "image-4561632-3",
+          "sha256": "115f92dbfcd1ebb8481611574b237b5764c79a770e9c778d83a5ffb3a153689f",
+          "bytes": 33343,
+          "content_type": "image/jpeg",
+          "file": "booth/fica2.0-3.jpg",
+          "dimensions": [
+            300,
+            300
+          ]
+        },
+        {
+          "url": "https://booth.pximg.net/c/300x300_a2_g5/04c09f1e-e45a-4554-a412-29b753a8e08f/i/4561632/ef38b8be-51eb-4a3a-8a60-e3884e9671ef_base_resized.jpg",
+          "url_source_id": "shop-20240326",
+          "source_id": "image-4561632-4",
+          "sha256": "d7012d192ca8cd5358a301d2c5bf2f06caec789989de526543c25264236e2ad5",
+          "bytes": 22391,
+          "content_type": "image/jpeg",
+          "file": "booth/fica2.0-4.jpg",
+          "dimensions": [
+            300,
+            300
+          ]
+        },
+        {
+          "url": "https://booth.pximg.net/c/300x300_a2_g5/04c09f1e-e45a-4554-a412-29b753a8e08f/i/4561632/de8d93d9-a326-409b-b477-82bff63149ba_base_resized.jpg",
+          "url_source_id": "shop-20240326",
+          "source_id": "image-4561632-5",
+          "sha256": "46d4a385ebbe3468bae9f52f160ddf2071e66531403fd3be814ebe503e920e4f",
+          "bytes": 31313,
+          "content_type": "image/jpeg",
+          "file": "booth/fica2.0-5.jpg",
+          "dimensions": [
+            300,
+            300
+          ]
+        },
+        {
+          "url": "https://booth.pximg.net/c/300x300_a2_g5/04c09f1e-e45a-4554-a412-29b753a8e08f/i/4561632/50172827-55c1-4f59-833f-3900b175fc88_base_resized.jpg",
+          "url_source_id": "shop-20240326",
+          "source_id": "image-4561632-6",
+          "sha256": "d444b138e706a2158cc3825c339b0f56ecf139e1db334f31e7f281544df5e4b7",
+          "bytes": 23845,
+          "content_type": "image/jpeg",
+          "file": "booth/fica2.0-6.jpg",
+          "dimensions": [
+            300,
+            300
+          ]
+        },
+        {
+          "url": "https://booth.pximg.net/c/300x300_a2_g5/04c09f1e-e45a-4554-a412-29b753a8e08f/i/4561632/f6fc82f7-c218-47e1-8337-020ad204521c_base_resized.jpg",
+          "url_source_id": "shop-20240326",
+          "source_id": "image-4561632-7",
+          "sha256": "d7c675eb5273137b1f58de4ba93948ec2d1a38e908f8a739902fa95670db9779",
+          "bytes": 33493,
+          "content_type": "image/jpeg",
+          "file": "booth/fica2.0-7.jpg",
+          "dimensions": [
+            300,
+            300
+          ]
+        },
+        {
+          "url": "https://booth.pximg.net/c/300x300_a2_g5/04c09f1e-e45a-4554-a412-29b753a8e08f/i/4561632/65d6a0ff-6145-4269-8d59-8a98b6d66e6e_base_resized.jpg",
+          "url_source_id": "shop-20240326",
+          "source_id": "image-4561632-8",
+          "sha256": "1ecab1bfae072ed7b40459d57d34eae719a72a6d5227e59699b1a30dbd43a112",
+          "bytes": 31049,
+          "content_type": "image/jpeg",
+          "file": "booth/fica2.0-8.jpg",
+          "dimensions": [
+            300,
+            300
+          ]
+        },
+        {
+          "url": "https://booth.pximg.net/c/300x300_a2_g5/04c09f1e-e45a-4554-a412-29b753a8e08f/i/4561632/641c2d8c-131a-4a4d-b1b8-7acf9b6a24de_base_resized.jpg",
+          "url_source_id": "shop-20240326",
+          "source_id": "image-4561632-9",
+          "sha256": "39017a33292d837bdc81cf93ee6e12f78a926c9777a79a4ef173d9b93220f8cb",
+          "bytes": 35350,
+          "content_type": "image/jpeg",
+          "file": "booth/fica2.0-9.jpg",
+          "dimensions": [
+            300,
+            300
+          ]
+        },
+        {
+          "url": "https://booth.pximg.net/c/300x300_a2_g5/04c09f1e-e45a-4554-a412-29b753a8e08f/i/4561632/1f80d9d8-0870-4090-80a4-361e607116c2_base_resized.jpg",
+          "url_source_id": "shop-20240326",
+          "source_id": "image-4561632-10",
+          "sha256": "7739a40b040ad3a3ac593e97ab25a195288b1ab2c19085269a9bfb4b8345a3a1",
+          "bytes": 34420,
+          "content_type": "image/jpeg",
+          "file": "booth/fica2.0-10.jpg",
+          "dimensions": [
+            300,
+            300
+          ]
+        },
+        {
+          "url": "https://booth.pximg.net/c/300x300_a2_g5/04c09f1e-e45a-4554-a412-29b753a8e08f/i/4561632/7843f9d9-3405-429b-9382-2ef7ba56ba7b_base_resized.jpg",
+          "url_source_id": "shop-20240326",
+          "source_id": "image-4561632-11",
+          "sha256": "e70682443923a6704c433c576cc3107d55001ea6b2044374d58de0e2391139f0",
+          "bytes": 35543,
+          "content_type": "image/jpeg",
+          "file": "booth/fica2.0-11.jpg",
+          "dimensions": [
+            300,
+            300
+          ]
+        },
+        {
+          "url": "https://booth.pximg.net/c/300x300_a2_g5/04c09f1e-e45a-4554-a412-29b753a8e08f/i/4561632/d5597057-beb5-46b7-aabd-06258c821f88_base_resized.jpg",
+          "url_source_id": "shop-20240326",
+          "source_id": "image-4561632-12",
+          "sha256": "63d2d34eca3d6170b192c96d866ecfec3180b05335a91ea1d55e842d08f9624b",
+          "bytes": 34341,
+          "content_type": "image/jpeg",
+          "file": "booth/fica2.0-12.jpg",
+          "dimensions": [
+            300,
+            300
+          ]
+        }
+      ]
+    },
+    {
+      "archive_filename": "i.zip",
+      "booth_item_id": "4277902",
+      "booth_title_exact": "i",
+      "booth_shop_item_url": "https://wlily.booth.pm/items/4277902",
+      "booth_canonical_url": "https://booth.pm/ja/items/4277902",
+      "mapping_evidence": {
+        "method": "OGA explicitly states thumbnails match alphabetic archive order; its image filename UUID matches the BOOTH catalog thumbnail UUID",
+        "source_ids": [
+          "oga",
+          "shop-20240326"
+        ],
+        "matched_thumbnail_uuid": "e36d65cf-e77f-43af-b2ba-986be8eea03d",
+        "booth_thumbnail_url": "https://booth.pximg.net/c/300x300_a2_g5/04c09f1e-e45a-4554-a412-29b753a8e08f/i/4277902/e36d65cf-e77f-43af-b2ba-986be8eea03d_base_resized.jpg",
+        "scope": "character/product association; not proof of byte-identical downloaded archives"
+      },
+      "description_snapshots": [
+        {
+          "source_id": "item-4277902-20221203",
+          "source_url": "https://web.archive.org/web/20221203091046id_/https://booth.pm/ja/items/4277902",
+          "capture_datetime": "Sat, 03 Dec 2022 09:10:46 GMT",
+          "extraction": "JSON-LD Product.description, checked literally against extracted page text",
+          "original_language": "ja (with English file-format terms)",
+          "original_text": "内容物:\n\nVRM\nblender file\npng",
+          "translation": {
+            "language": "en",
+            "translator": "assistant",
+            "text": "Contents:\n\nVRM\nBlender file\nPNG",
+            "status": "translation, not original creator text"
+          },
+          "offers_exact_json_ld": {
+            "priceCurrency": "JPY",
+            "@type": "AggregateOffer",
+            "lowPrice": "0",
+            "highPrice": "100"
+          },
+          "explicit_cc0_in_this_description": false
+        }
+      ],
+      "download_filename_observations": [
+        {
+          "source_id": "item-4277902-20221203",
+          "filename_exact": "i.zip",
+          "displayed_size_exact": "2 MB",
+          "quote_exact": "i\n\n.zip\n\n (2 MB)"
+        }
+      ],
+      "publication_date_note": "No original release/publication date recovered; snapshot dates are not release dates.",
+      "caveats": [
+        "Recovered early item description lists contents only and does not state a license. OGA labels the collection CC0; the uploader recalls CC0 on item pages. Do not misrepresent this early snapshot as original CC0 evidence."
+      ],
+      "images": [
+        {
+          "url": "https://booth.pximg.net/c/300x300_a2_g5/04c09f1e-e45a-4554-a412-29b753a8e08f/i/4277902/e36d65cf-e77f-43af-b2ba-986be8eea03d_base_resized.jpg",
+          "url_source_id": "shop-20240326",
+          "source_id": "image-4277902-1",
+          "sha256": "069ae1b3ba5415da87a4f93a64d18b2ee0ba5f430af02b47ab8b0ba0ae6ed4b1",
+          "bytes": 28369,
+          "content_type": "image/jpeg",
+          "file": "booth/i-1.jpg",
+          "dimensions": [
+            300,
+            300
+          ]
+        },
+        {
+          "url": "https://booth.pximg.net/c/300x300_a2_g5/04c09f1e-e45a-4554-a412-29b753a8e08f/i/4277902/effc49ba-8b75-497e-9a77-a2563cf3a648_base_resized.jpg",
+          "url_source_id": "shop-20240326",
+          "source_id": "image-4277902-2",
+          "sha256": "2aae6b5cc8a899a2994d307d7d51edf461999dd06f8798b63143194c7f415a3c",
+          "bytes": 38852,
+          "content_type": "image/jpeg",
+          "file": "booth/i-2.jpg",
+          "dimensions": [
+            300,
+            300
+          ]
+        }
+      ]
+    },
+    {
+      "archive_filename": "ivuy.zip",
+      "booth_item_id": "4521710",
+      "booth_title_exact": "lgui",
+      "booth_shop_item_url": "https://wlily.booth.pm/items/4521710",
+      "booth_canonical_url": "https://booth.pm/ja/items/4521710",
+      "mapping_evidence": {
+        "method": "OGA explicitly states thumbnails match alphabetic archive order; its image filename UUID matches the BOOTH catalog thumbnail UUID",
+        "source_ids": [
+          "oga",
+          "shop-20240326"
+        ],
+        "matched_thumbnail_uuid": "66f31128-893d-4d40-ad30-0dd11d561b42",
+        "booth_thumbnail_url": "https://booth.pximg.net/c/300x300_a2_g5/04c09f1e-e45a-4554-a412-29b753a8e08f/i/4521710/66f31128-893d-4d40-ad30-0dd11d561b42_base_resized.jpg",
+        "scope": "character/product association; not proof of byte-identical downloaded archives"
+      },
+      "description_snapshots": [
+        {
+          "source_id": "item-4521710-20230221",
+          "source_url": "https://web.archive.org/web/20230221061431id_/https://booth.pm/ja/items/4521710",
+          "capture_datetime": "Tue, 21 Feb 2023 06:14:31 GMT",
+          "extraction": "JSON-LD Product.description, checked literally against extracted page text",
+          "original_language": "ja (with English file-format terms)",
+          "original_text": "内容物:\n\nVRM\nblender file\npng\n\n利用規約：\n\nCC0\nhttps://creativecommons.jp/sciencecommons/aboutcc0/\nご自由に使ってください。",
+          "translation": {
+            "language": "en",
+            "translator": "assistant",
+            "text": "Contents:\n\nVRM\nBlender file\nPNG\n\nTerms of use:\n\nCC0\nhttps://creativecommons.jp/sciencecommons/aboutcc0/\nPlease use freely.",
+            "status": "translation, not original creator text"
+          },
+          "offers_exact_json_ld": {
+            "priceCurrency": "JPY",
+            "@type": "Offer",
+            "price": "0"
+          },
+          "explicit_cc0_in_this_description": true
+        }
+      ],
+      "download_filename_observations": [
+        {
+          "source_id": "item-4521710-20230221",
+          "filename_exact": "ivuy.zip",
+          "displayed_size_exact": "413 KB",
+          "quote_exact": "ivuy\n\n.zip\n\n (413 KB)"
+        }
+      ],
+      "publication_date_note": "No original release/publication date recovered; snapshot dates are not release dates.",
+      "caveats": [],
+      "images": [
+        {
+          "url": "https://booth.pximg.net/c/300x300_a2_g5/04c09f1e-e45a-4554-a412-29b753a8e08f/i/4521710/66f31128-893d-4d40-ad30-0dd11d561b42_base_resized.jpg",
+          "url_source_id": "shop-20240326",
+          "source_id": "image-4521710-1",
+          "sha256": "215ad15c50c241db405f9c6f031d750bf0331fb37d2aa8c4b6945f1f182f9f71",
+          "bytes": 36633,
+          "content_type": "image/jpeg",
+          "file": "booth/ivuy-1.jpg",
+          "dimensions": [
+            300,
+            300
+          ]
+        },
+        {
+          "url": "https://booth.pximg.net/c/300x300_a2_g5/04c09f1e-e45a-4554-a412-29b753a8e08f/i/4521710/f1d758ae-e9c9-4fa9-9d6a-5a6069e903a3_base_resized.jpg",
+          "url_source_id": "shop-20240326",
+          "source_id": "image-4521710-2",
+          "sha256": "5d3bad04228d7b2cf315fd70753531139478c49bac387af99a4d2f70e1a488ac",
+          "bytes": 39096,
+          "content_type": "image/jpeg",
+          "file": "booth/ivuy-2.jpg",
+          "dimensions": [
+            300,
+            300
+          ]
+        },
+        {
+          "url": "https://booth.pximg.net/c/300x300_a2_g5/04c09f1e-e45a-4554-a412-29b753a8e08f/i/4521710/0a899dd8-ff8e-4048-b678-ec184058807c_base_resized.jpg",
+          "url_source_id": "shop-20240326",
+          "source_id": "image-4521710-3",
+          "sha256": "4d2398b960ba4befbcb63172098835d589439f4615b99191ec1654b5f8c3f574",
+          "bytes": 35171,
+          "content_type": "image/jpeg",
+          "file": "booth/ivuy-3.jpg",
+          "dimensions": [
+            300,
+            300
+          ]
+        },
+        {
+          "url": "https://booth.pximg.net/c/300x300_a2_g5/04c09f1e-e45a-4554-a412-29b753a8e08f/i/4521710/e607af4c-a88f-4c33-92b3-0970ff420e04_base_resized.jpg",
+          "url_source_id": "shop-20240326",
+          "source_id": "image-4521710-4",
+          "sha256": "d223f3d35ce7d626b169a700873d89d43da772ab93514fb03702e533082d0771",
+          "bytes": 60929,
+          "content_type": "image/jpeg",
+          "file": "booth/ivuy-4.jpg",
+          "dimensions": [
+            300,
+            300
+          ]
+        }
+      ]
+    },
+    {
+      "archive_filename": "k.zip",
+      "booth_item_id": "4293310",
+      "booth_title_exact": "k",
+      "booth_shop_item_url": "https://wlily.booth.pm/items/4293310",
+      "booth_canonical_url": "https://booth.pm/ja/items/4293310",
+      "mapping_evidence": {
+        "method": "OGA explicitly states thumbnails match alphabetic archive order; its image filename UUID matches the BOOTH catalog thumbnail UUID",
+        "source_ids": [
+          "oga",
+          "shop-20240326"
+        ],
+        "matched_thumbnail_uuid": "f28f731d-837f-4357-af49-ce6b02a80b87",
+        "booth_thumbnail_url": "https://booth.pximg.net/c/300x300_a2_g5/04c09f1e-e45a-4554-a412-29b753a8e08f/i/4293310/f28f731d-837f-4357-af49-ce6b02a80b87_base_resized.jpg",
+        "scope": "character/product association; not proof of byte-identical downloaded archives"
+      },
+      "description_snapshots": [
+        {
+          "source_id": "item-4293310-20221203",
+          "source_url": "https://web.archive.org/web/20221203091238id_/https://booth.pm/ja/items/4293310",
+          "capture_datetime": "Sat, 03 Dec 2022 09:12:38 GMT",
+          "extraction": "JSON-LD Product.description, checked literally against extracted page text",
+          "original_language": "ja (with English file-format terms)",
+          "original_text": "内容物:\n\nVRM\nblender file\npng",
+          "translation": {
+            "language": "en",
+            "translator": "assistant",
+            "text": "Contents:\n\nVRM\nBlender file\nPNG",
+            "status": "translation, not original creator text"
+          },
+          "offers_exact_json_ld": {
+            "priceCurrency": "JPY",
+            "@type": "AggregateOffer",
+            "lowPrice": "0",
+            "highPrice": "100"
+          },
+          "explicit_cc0_in_this_description": false
+        }
+      ],
+      "download_filename_observations": [
+        {
+          "source_id": "item-4293310-20221203",
+          "filename_exact": "k.zip",
+          "displayed_size_exact": "646 KB",
+          "quote_exact": "k\n\n.zip\n\n (646 KB)"
+        }
+      ],
+      "publication_date_note": "No original release/publication date recovered; snapshot dates are not release dates.",
+      "caveats": [
+        "Recovered early item description lists contents only and does not state a license. OGA labels the collection CC0; the uploader recalls CC0 on item pages. Do not misrepresent this early snapshot as original CC0 evidence."
+      ],
+      "images": [
+        {
+          "url": "https://booth.pximg.net/c/300x300_a2_g5/04c09f1e-e45a-4554-a412-29b753a8e08f/i/4293310/f28f731d-837f-4357-af49-ce6b02a80b87_base_resized.jpg",
+          "url_source_id": "shop-20240326",
+          "source_id": "image-4293310-1",
+          "sha256": "1b5b9da998ffeba2cbf25056dc95960cb0c4f3c09a66aeb342959c511f5c3cc2",
+          "bytes": 39340,
+          "content_type": "image/jpeg",
+          "file": "booth/k-1.jpg",
+          "dimensions": [
+            300,
+            300
+          ]
+        },
+        {
+          "url": "https://booth.pximg.net/c/300x300_a2_g5/04c09f1e-e45a-4554-a412-29b753a8e08f/i/4293310/5e538644-ee20-4df2-ad5a-217bf747f7d7_base_resized.jpg",
+          "url_source_id": "shop-20240326",
+          "source_id": "image-4293310-2",
+          "sha256": "8f4689f9f6acaa72a40335af03b862bbff6d062ee855ad7bdfa0877d8ccefb89",
+          "bytes": 34384,
+          "content_type": "image/jpeg",
+          "file": "booth/k-2.jpg",
+          "dimensions": [
+            300,
+            300
+          ]
+        }
+      ]
+    },
+    {
+      "archive_filename": "kugt.zip",
+      "booth_item_id": "4518972",
+      "booth_title_exact": "heq",
+      "booth_shop_item_url": "https://wlily.booth.pm/items/4518972",
+      "booth_canonical_url": "https://booth.pm/ja/items/4518972",
+      "mapping_evidence": {
+        "method": "OGA explicitly states thumbnails match alphabetic archive order; its image filename UUID matches the BOOTH catalog thumbnail UUID",
+        "source_ids": [
+          "oga",
+          "shop-20240326"
+        ],
+        "matched_thumbnail_uuid": "4a4e2d8f-eb31-467b-8c79-e54b7a552d2c",
+        "booth_thumbnail_url": "https://booth.pximg.net/c/300x300_a2_g5/04c09f1e-e45a-4554-a412-29b753a8e08f/i/4518972/4a4e2d8f-eb31-467b-8c79-e54b7a552d2c_base_resized.jpg",
+        "scope": "character/product association; not proof of byte-identical downloaded archives"
+      },
+      "description_snapshots": [
+        {
+          "source_id": "item-4518972-20230316",
+          "source_url": "https://web.archive.org/web/20230316102652id_/https://wlily.booth.pm/items/4518972",
+          "capture_datetime": "Thu, 16 Mar 2023 10:26:52 GMT",
+          "extraction": "JSON-LD Product.description, checked literally against extracted page text",
+          "original_language": "ja (with English file-format terms)",
+          "original_text": "内容物:\n\nVRM\nblender file\npng\n\n利用規約：\n\nCC0\nhttps://creativecommons.jp/sciencecommons/aboutcc0/\nご自由に使ってください。",
+          "translation": {
+            "language": "en",
+            "translator": "assistant",
+            "text": "Contents:\n\nVRM\nBlender file\nPNG\n\nTerms of use:\n\nCC0\nhttps://creativecommons.jp/sciencecommons/aboutcc0/\nPlease use freely.",
+            "status": "translation, not original creator text"
+          },
+          "offers_exact_json_ld": {
+            "priceCurrency": "JPY",
+            "@type": "Offer",
+            "price": "0"
+          },
+          "explicit_cc0_in_this_description": true
+        }
+      ],
+      "download_filename_observations": [
+        {
+          "source_id": "item-4518972-20230316",
+          "filename_exact": "kugt.zip",
+          "displayed_size_exact": "643 KB",
+          "quote_exact": "kugt\n\n.zip\n\n (643 KB)"
+        }
+      ],
+      "publication_date_note": "No original release/publication date recovered; snapshot dates are not release dates.",
+      "caveats": [],
+      "images": [
+        {
+          "url": "https://booth.pximg.net/c/300x300_a2_g5/04c09f1e-e45a-4554-a412-29b753a8e08f/i/4518972/4a4e2d8f-eb31-467b-8c79-e54b7a552d2c_base_resized.jpg",
+          "url_source_id": "shop-20240326",
+          "source_id": "image-4518972-1",
+          "sha256": "5c45a2a7192ab50e346ef53e9caf0be3de88ee13e96a9ee919b28d2f213acfcc",
+          "bytes": 42271,
+          "content_type": "image/jpeg",
+          "file": "booth/kugt-1.jpg",
+          "dimensions": [
+            300,
+            300
+          ]
+        },
+        {
+          "url": "https://booth.pximg.net/c/300x300_a2_g5/04c09f1e-e45a-4554-a412-29b753a8e08f/i/4518972/f75b5596-a945-4400-9bb6-41e5000389b5_base_resized.jpg",
+          "url_source_id": "shop-20240326",
+          "source_id": "image-4518972-2",
+          "sha256": "eb2438884ca653c10417521b1510988837c62b7ebb100670177d3e14e12b57b3",
+          "bytes": 38255,
+          "content_type": "image/jpeg",
+          "file": "booth/kugt-2.jpg",
+          "dimensions": [
+            300,
+            300
+          ]
+        },
+        {
+          "url": "https://booth.pximg.net/c/300x300_a2_g5/04c09f1e-e45a-4554-a412-29b753a8e08f/i/4518972/d62f1c89-78b7-46ad-ba84-4a42a7c09677_base_resized.jpg",
+          "url_source_id": "shop-20240326",
+          "source_id": "image-4518972-3",
+          "sha256": "29400594c9120014265ec5b9b5c24ea40a1808ebb0da43e510146c75f669e467",
+          "bytes": 42707,
+          "content_type": "image/jpeg",
+          "file": "booth/kugt-3.jpg",
+          "dimensions": [
+            300,
+            300
+          ]
+        },
+        {
+          "url": "https://booth.pximg.net/c/300x300_a2_g5/04c09f1e-e45a-4554-a412-29b753a8e08f/i/4518972/4299fc4f-60d5-490a-8f3f-adeffd93fa97_base_resized.jpg",
+          "url_source_id": "shop-20240326",
+          "source_id": "image-4518972-4",
+          "sha256": "99629b58c30dc819a3af38b4836a47c97a261ba2de140d3ec1c8b527d4da615d",
+          "bytes": 34497,
+          "content_type": "image/jpeg",
+          "file": "booth/kugt-4.jpg",
+          "dimensions": [
+            300,
+            300
+          ]
+        },
+        {
+          "url": "https://booth.pximg.net/c/300x300_a2_g5/04c09f1e-e45a-4554-a412-29b753a8e08f/i/4518972/19819c08-f2e3-4d2b-88a2-119559bf4a58_base_resized.jpg",
+          "url_source_id": "shop-20240326",
+          "source_id": "image-4518972-5",
+          "sha256": "617bf96b106cb27a7aa3374e7f904a7034d3c1e314a3cb12a07a6407682c99c5",
+          "bytes": 41164,
+          "content_type": "image/jpeg",
+          "file": "booth/kugt-5.jpg",
+          "dimensions": [
+            300,
+            300
+          ]
+        }
+      ]
+    },
+    {
+      "archive_filename": "qketuki.zip",
+      "booth_item_id": "4518809",
+      "booth_title_exact": "vampire",
+      "booth_shop_item_url": "https://wlily.booth.pm/items/4518809",
+      "booth_canonical_url": "https://booth.pm/ja/items/4518809",
+      "mapping_evidence": {
+        "method": "OGA explicitly states thumbnails match alphabetic archive order; its image filename UUID matches the BOOTH catalog thumbnail UUID",
+        "source_ids": [
+          "oga",
+          "shop-20240326"
+        ],
+        "matched_thumbnail_uuid": "28ae9adf-eb37-49e7-8e7c-1c970599e2f6",
+        "booth_thumbnail_url": "https://booth.pximg.net/c/300x300_a2_g5/04c09f1e-e45a-4554-a412-29b753a8e08f/i/4518809/28ae9adf-eb37-49e7-8e7c-1c970599e2f6_base_resized.jpg",
+        "scope": "character/product association; not proof of byte-identical downloaded archives"
+      },
+      "description_snapshots": [
+        {
+          "source_id": "item-4518809-20230221",
+          "source_url": "https://web.archive.org/web/20230221001608id_/https://booth.pm/ja/items/4518809",
+          "capture_datetime": "Tue, 21 Feb 2023 00:16:08 GMT",
+          "extraction": "JSON-LD Product.description, checked literally against extracted page text",
+          "original_language": "ja (with English file-format terms)",
+          "original_text": "内容物:\n\nVRM\nblender file\npng\n\n利用規約：\n\nCC0\nhttps://creativecommons.jp/sciencecommons/aboutcc0/\nご自由に使ってください。",
+          "translation": {
+            "language": "en",
+            "translator": "assistant",
+            "text": "Contents:\n\nVRM\nBlender file\nPNG\n\nTerms of use:\n\nCC0\nhttps://creativecommons.jp/sciencecommons/aboutcc0/\nPlease use freely.",
+            "status": "translation, not original creator text"
+          },
+          "offers_exact_json_ld": {
+            "priceCurrency": "JPY",
+            "@type": "Offer",
+            "price": "0"
+          },
+          "explicit_cc0_in_this_description": true
+        }
+      ],
+      "download_filename_observations": [
+        {
+          "source_id": "item-4518809-20230221",
+          "filename_exact": "Qketuki.zip",
+          "displayed_size_exact": "1.16 MB",
+          "quote_exact": "Qketuki\n\n.zip\n\n (1.16 MB)"
+        }
+      ],
+      "publication_date_note": "No original release/publication date recovered; snapshot dates are not release dates.",
+      "caveats": [
+        "Preserve BOOTH filename casing separately from the lowercase OGA reupload filename; do not silently normalize it."
+      ],
+      "images": [
+        {
+          "url": "https://booth.pximg.net/c/300x300_a2_g5/04c09f1e-e45a-4554-a412-29b753a8e08f/i/4518809/28ae9adf-eb37-49e7-8e7c-1c970599e2f6_base_resized.jpg",
+          "url_source_id": "shop-20240326",
+          "source_id": "image-4518809-1",
+          "sha256": "1253f25551d8bfa84c82a5428764e745c910c88963854f87437041bbfd33121b",
+          "bytes": 36214,
+          "content_type": "image/jpeg",
+          "file": "booth/qketuki-1.jpg",
+          "dimensions": [
+            300,
+            300
+          ]
+        },
+        {
+          "url": "https://booth.pximg.net/c/300x300_a2_g5/04c09f1e-e45a-4554-a412-29b753a8e08f/i/4518809/4d296bfb-798b-4b65-bf5c-fa82e0af5580_base_resized.jpg",
+          "url_source_id": "shop-20240326",
+          "source_id": "image-4518809-2",
+          "sha256": "d4709027175a857dbccbed28abd510da1d4c20f6885e7538a351da65c49fcf51",
+          "bytes": 33745,
+          "content_type": "image/jpeg",
+          "file": "booth/qketuki-2.jpg",
+          "dimensions": [
+            300,
+            300
+          ]
+        }
+      ]
+    }
+  ],
+  "sources": {
+    "djneko-20230210": {
+      "id": "djneko-20230210",
+      "request_url": "https://web.archive.org/web/20230210044409id_/https://wlily.booth.pm/items/4518618",
+      "final_url": "https://web.archive.org/web/20230210044409id_/https://wlily.booth.pm/items/4518618",
+      "retrieved_at_utc": "2026-12-03T11:09:16.437232+00:00",
+      "status": 200,
+      "bytes": 54365,
+      "sha256": "c8ffc47e5ed61ab57b59ed97db95d8bd1e793a36d86cfa29d3d6a8fe6205de13",
+      "content_type": "text/html; charset=utf-8",
+      "memento_datetime": "Fri, 10 Feb 2023 04:44:09 GMT"
+    },
+    "image-3687295-1": {
+      "id": "image-3687295-1",
+      "request_url": "https://booth.pximg.net/c/300x300_a2_g5/04c09f1e-e45a-4554-a412-29b753a8e08f/i/3687295/0bc13d0f-4587-41b3-b5e8-b55e76aba5ac_base_resized.jpg",
+      "final_url": "https://booth.pximg.net/c/300x300_a2_g5/04c09f1e-e45a-4554-a412-29b753a8e08f/i/3687295/0bc13d0f-4587-41b3-b5e8-b55e76aba5ac_base_resized.jpg",
+      "retrieved_at_utc": "2026-12-03T11:15:52.086043+00:00",
+      "status": 200,
+      "bytes": 44902,
+      "sha256": "56951918935fdb65168e667f27c9d2062c0833d8e6abc375b0ace349fcf07663",
+      "content_type": "image/jpeg",
+      "memento_datetime": null
+    },
+    "image-3687295-2": {
+      "id": "image-3687295-2",
+      "request_url": "https://booth.pximg.net/c/300x300_a2_g5/04c09f1e-e45a-4554-a412-29b753a8e08f/i/3687295/12d76e94-e1a4-4e23-9be7-8ef0939eb83c_base_resized.jpg",
+      "final_url": "https://booth.pximg.net/c/300x300_a2_g5/04c09f1e-e45a-4554-a412-29b753a8e08f/i/3687295/12d76e94-e1a4-4e23-9be7-8ef0939eb83c_base_resized.jpg",
+      "retrieved_at_utc": "2026-12-03T11:15:52.255027+00:00",
+      "status": 200,
+      "bytes": 28861,
+      "sha256": "f9c51b5ea67eb30127a586e94c1f678ecc878f3888f7fa15487101075404160d",
+      "content_type": "image/jpeg",
+      "memento_datetime": null
+    },
+    "image-3687295-3": {
+      "id": "image-3687295-3",
+      "request_url": "https://booth.pximg.net/c/300x300_a2_g5/04c09f1e-e45a-4554-a412-29b753a8e08f/i/3687295/670a0459-3cd5-4063-9e7d-cb45d653cc7a_base_resized.jpg",
+      "final_url": "https://booth.pximg.net/c/300x300_a2_g5/04c09f1e-e45a-4554-a412-29b753a8e08f/i/3687295/670a0459-3cd5-4063-9e7d-cb45d653cc7a_base_resized.jpg",
+      "retrieved_at_utc": "2026-12-03T11:15:52.643267+00:00",
+      "status": 200,
+      "bytes": 37575,
+      "sha256": "e6da67ca2eb7d46e2c3b4cd2393d8c1edcba5ce77ccb13317eb8e5630e70e224",
+      "content_type": "image/jpeg",
+      "memento_datetime": null
+    },
+    "image-4277902-1": {
+      "id": "image-4277902-1",
+      "request_url": "https://booth.pximg.net/c/300x300_a2_g5/04c09f1e-e45a-4554-a412-29b753a8e08f/i/4277902/e36d65cf-e77f-43af-b2ba-986be8eea03d_base_resized.jpg",
+      "final_url": "https://booth.pximg.net/c/300x300_a2_g5/04c09f1e-e45a-4554-a412-29b753a8e08f/i/4277902/e36d65cf-e77f-43af-b2ba-986be8eea03d_base_resized.jpg",
+      "retrieved_at_utc": "2026-12-03T11:15:51.199702+00:00",
+      "status": 200,
+      "bytes": 28369,
+      "sha256": "069ae1b3ba5415da87a4f93a64d18b2ee0ba5f430af02b47ab8b0ba0ae6ed4b1",
+      "content_type": "image/jpeg",
+      "memento_datetime": null
+    },
+    "image-4277902-2": {
+      "id": "image-4277902-2",
+      "request_url": "https://booth.pximg.net/c/300x300_a2_g5/04c09f1e-e45a-4554-a412-29b753a8e08f/i/4277902/effc49ba-8b75-497e-9a77-a2563cf3a648_base_resized.jpg",
+      "final_url": "https://booth.pximg.net/c/300x300_a2_g5/04c09f1e-e45a-4554-a412-29b753a8e08f/i/4277902/effc49ba-8b75-497e-9a77-a2563cf3a648_base_resized.jpg",
+      "retrieved_at_utc": "2026-12-03T11:15:51.509932+00:00",
+      "status": 200,
+      "bytes": 38852,
+      "sha256": "2aae6b5cc8a899a2994d307d7d51edf461999dd06f8798b63143194c7f415a3c",
+      "content_type": "image/jpeg",
+      "memento_datetime": null
+    },
+    "image-4293310-1": {
+      "id": "image-4293310-1",
+      "request_url": "https://booth.pximg.net/c/300x300_a2_g5/04c09f1e-e45a-4554-a412-29b753a8e08f/i/4293310/f28f731d-837f-4357-af49-ce6b02a80b87_base_resized.jpg",
+      "final_url": "https://booth.pximg.net/c/300x300_a2_g5/04c09f1e-e45a-4554-a412-29b753a8e08f/i/4293310/f28f731d-837f-4357-af49-ce6b02a80b87_base_resized.jpg",
+      "retrieved_at_utc": "2026-12-03T11:15:50.735688+00:00",
+      "status": 200,
+      "bytes": 39340,
+      "sha256": "1b5b9da998ffeba2cbf25056dc95960cb0c4f3c09a66aeb342959c511f5c3cc2",
+      "content_type": "image/jpeg",
+      "memento_datetime": null
+    },
+    "image-4293310-2": {
+      "id": "image-4293310-2",
+      "request_url": "https://booth.pximg.net/c/300x300_a2_g5/04c09f1e-e45a-4554-a412-29b753a8e08f/i/4293310/5e538644-ee20-4df2-ad5a-217bf747f7d7_base_resized.jpg",
+      "final_url": "https://booth.pximg.net/c/300x300_a2_g5/04c09f1e-e45a-4554-a412-29b753a8e08f/i/4293310/5e538644-ee20-4df2-ad5a-217bf747f7d7_base_resized.jpg",
+      "retrieved_at_utc": "2026-12-03T11:15:51.175877+00:00",
+      "status": 200,
+      "bytes": 34384,
+      "sha256": "8f4689f9f6acaa72a40335af03b862bbff6d062ee855ad7bdfa0877d8ccefb89",
+      "content_type": "image/jpeg",
+      "memento_datetime": null
+    },
+    "image-4518618-1": {
+      "id": "image-4518618-1",
+      "request_url": "https://booth.pximg.net/c/300x300_a2_g5/04c09f1e-e45a-4554-a412-29b753a8e08f/i/4518618/698b4ab3-08ce-4ed9-a77a-ac2dd8b05f26_base_resized.jpg",
+      "final_url": "https://booth.pximg.net/c/300x300_a2_g5/04c09f1e-e45a-4554-a412-29b753a8e08f/i/4518618/698b4ab3-08ce-4ed9-a77a-ac2dd8b05f26_base_resized.jpg",
+      "retrieved_at_utc": "2026-12-03T11:15:47.553310+00:00",
+      "status": 200,
+      "bytes": 25447,
+      "sha256": "a804b3ba4b960e459cb79df26289cb7d10808535df345f2d8ec31fcee1c739b2",
+      "content_type": "image/jpeg",
+      "memento_datetime": null
+    },
+    "image-4518618-2": {
+      "id": "image-4518618-2",
+      "request_url": "https://booth.pximg.net/c/300x300_a2_g5/04c09f1e-e45a-4554-a412-29b753a8e08f/i/4518618/a2d634db-fe93-41f3-9295-80dc6d8b15b3_base_resized.jpg",
+      "final_url": "https://booth.pximg.net/c/300x300_a2_g5/04c09f1e-e45a-4554-a412-29b753a8e08f/i/4518618/a2d634db-fe93-41f3-9295-80dc6d8b15b3_base_resized.jpg",
+      "retrieved_at_utc": "2026-12-03T11:15:47.925332+00:00",
+      "status": 200,
+      "bytes": 38673,
+      "sha256": "1bc05f9bbfac199eadde067b996e19b1bcde6b3bfeaf306d9b93c8700238873a",
+      "content_type": "image/jpeg",
+      "memento_datetime": null
+    },
+    "image-4518618-3": {
+      "id": "image-4518618-3",
+      "request_url": "https://booth.pximg.net/c/300x300_a2_g5/04c09f1e-e45a-4554-a412-29b753a8e08f/i/4518618/a8c950b9-2375-4e31-b5e6-da9f39a86e24_base_resized.jpg",
+      "final_url": "https://booth.pximg.net/c/300x300_a2_g5/04c09f1e-e45a-4554-a412-29b753a8e08f/i/4518618/a8c950b9-2375-4e31-b5e6-da9f39a86e24_base_resized.jpg",
+      "retrieved_at_utc": "2026-12-03T11:15:48.181126+00:00",
+      "status": 200,
+      "bytes": 39994,
+      "sha256": "0e295e8494dfe4f2913e8d75a8ac27787de8774465389e0a902cb5e1e9437f5c",
+      "content_type": "image/jpeg",
+      "memento_datetime": null
+    },
+    "image-4518618-4": {
+      "id": "image-4518618-4",
+      "request_url": "https://booth.pximg.net/c/300x300_a2_g5/04c09f1e-e45a-4554-a412-29b753a8e08f/i/4518618/b3f2a851-56a8-4f89-935c-e4e5bc3cb2a1_base_resized.jpg",
+      "final_url": "https://booth.pximg.net/c/300x300_a2_g5/04c09f1e-e45a-4554-a412-29b753a8e08f/i/4518618/b3f2a851-56a8-4f89-935c-e4e5bc3cb2a1_base_resized.jpg",
+      "retrieved_at_utc": "2026-12-03T11:15:48.902415+00:00",
+      "status": 200,
+      "bytes": 38147,
+      "sha256": "5874bcaf1c40d449307dea0b1abb887a74eead9fb00ff2d1bf934ca8c86f685d",
+      "content_type": "image/jpeg",
+      "memento_datetime": null
+    },
+    "image-4518618-5": {
+      "id": "image-4518618-5",
+      "request_url": "https://booth.pximg.net/c/300x300_a2_g5/04c09f1e-e45a-4554-a412-29b753a8e08f/i/4518618/8ede314f-2717-4f2c-a8e7-d4a5498abdb3_base_resized.jpg",
+      "final_url": "https://booth.pximg.net/c/300x300_a2_g5/04c09f1e-e45a-4554-a412-29b753a8e08f/i/4518618/8ede314f-2717-4f2c-a8e7-d4a5498abdb3_base_resized.jpg",
+      "retrieved_at_utc": "2026-12-03T11:15:49.725518+00:00",
+      "status": 200,
+      "bytes": 34498,
+      "sha256": "552e2a82442436ff4a1e4d5b9077d0ec8d617d2098f69380eab543317bff16f6",
+      "content_type": "image/jpeg",
+      "memento_datetime": null
+    },
+    "image-4518618-6": {
+      "id": "image-4518618-6",
+      "request_url": "https://booth.pximg.net/c/300x300_a2_g5/04c09f1e-e45a-4554-a412-29b753a8e08f/i/4518618/2cd1a227-419f-4706-be10-d3baa8082ca2_base_resized.jpg",
+      "final_url": "https://booth.pximg.net/c/300x300_a2_g5/04c09f1e-e45a-4554-a412-29b753a8e08f/i/4518618/2cd1a227-419f-4706-be10-d3baa8082ca2_base_resized.jpg",
+      "retrieved_at_utc": "2026-12-03T11:15:50.371785+00:00",
+      "status": 200,
+      "bytes": 39911,
+      "sha256": "fa5e0b750ca6715b28f20da6a8ea325d00b82b678577d3e314f10f4ca3073bc5",
+      "content_type": "image/jpeg",
+      "memento_datetime": null
+    },
+    "image-4518809-1": {
+      "id": "image-4518809-1",
+      "request_url": "https://booth.pximg.net/c/300x300_a2_g5/04c09f1e-e45a-4554-a412-29b753a8e08f/i/4518809/28ae9adf-eb37-49e7-8e7c-1c970599e2f6_base_resized.jpg",
+      "final_url": "https://booth.pximg.net/c/300x300_a2_g5/04c09f1e-e45a-4554-a412-29b753a8e08f/i/4518809/28ae9adf-eb37-49e7-8e7c-1c970599e2f6_base_resized.jpg",
+      "retrieved_at_utc": "2026-12-03T11:15:45.865177+00:00",
+      "status": 200,
+      "bytes": 36214,
+      "sha256": "1253f25551d8bfa84c82a5428764e745c910c88963854f87437041bbfd33121b",
+      "content_type": "image/jpeg",
+      "memento_datetime": null
+    },
+    "image-4518809-2": {
+      "id": "image-4518809-2",
+      "request_url": "https://booth.pximg.net/c/300x300_a2_g5/04c09f1e-e45a-4554-a412-29b753a8e08f/i/4518809/4d296bfb-798b-4b65-bf5c-fa82e0af5580_base_resized.jpg",
+      "final_url": "https://booth.pximg.net/c/300x300_a2_g5/04c09f1e-e45a-4554-a412-29b753a8e08f/i/4518809/4d296bfb-798b-4b65-bf5c-fa82e0af5580_base_resized.jpg",
+      "retrieved_at_utc": "2026-12-03T11:15:47.371005+00:00",
+      "status": 200,
+      "bytes": 33745,
+      "sha256": "d4709027175a857dbccbed28abd510da1d4c20f6885e7538a351da65c49fcf51",
+      "content_type": "image/jpeg",
+      "memento_datetime": null
+    },
+    "image-4518972-1": {
+      "id": "image-4518972-1",
+      "request_url": "https://booth.pximg.net/c/300x300_a2_g5/04c09f1e-e45a-4554-a412-29b753a8e08f/i/4518972/4a4e2d8f-eb31-467b-8c79-e54b7a552d2c_base_resized.jpg",
+      "final_url": "https://booth.pximg.net/c/300x300_a2_g5/04c09f1e-e45a-4554-a412-29b753a8e08f/i/4518972/4a4e2d8f-eb31-467b-8c79-e54b7a552d2c_base_resized.jpg",
+      "retrieved_at_utc": "2026-12-03T11:15:42.295310+00:00",
+      "status": 200,
+      "bytes": 42271,
+      "sha256": "5c45a2a7192ab50e346ef53e9caf0be3de88ee13e96a9ee919b28d2f213acfcc",
+      "content_type": "image/jpeg",
+      "memento_datetime": null
+    },
+    "image-4518972-2": {
+      "id": "image-4518972-2",
+      "request_url": "https://booth.pximg.net/c/300x300_a2_g5/04c09f1e-e45a-4554-a412-29b753a8e08f/i/4518972/f75b5596-a945-4400-9bb6-41e5000389b5_base_resized.jpg",
+      "final_url": "https://booth.pximg.net/c/300x300_a2_g5/04c09f1e-e45a-4554-a412-29b753a8e08f/i/4518972/f75b5596-a945-4400-9bb6-41e5000389b5_base_resized.jpg",
+      "retrieved_at_utc": "2026-12-03T11:15:43.703559+00:00",
+      "status": 200,
+      "bytes": 38255,
+      "sha256": "eb2438884ca653c10417521b1510988837c62b7ebb100670177d3e14e12b57b3",
+      "content_type": "image/jpeg",
+      "memento_datetime": null
+    },
+    "image-4518972-3": {
+      "id": "image-4518972-3",
+      "request_url": "https://booth.pximg.net/c/300x300_a2_g5/04c09f1e-e45a-4554-a412-29b753a8e08f/i/4518972/d62f1c89-78b7-46ad-ba84-4a42a7c09677_base_resized.jpg",
+      "final_url": "https://booth.pximg.net/c/300x300_a2_g5/04c09f1e-e45a-4554-a412-29b753a8e08f/i/4518972/d62f1c89-78b7-46ad-ba84-4a42a7c09677_base_resized.jpg",
+      "retrieved_at_utc": "2026-12-03T11:15:43.881627+00:00",
+      "status": 200,
+      "bytes": 42707,
+      "sha256": "29400594c9120014265ec5b9b5c24ea40a1808ebb0da43e510146c75f669e467",
+      "content_type": "image/jpeg",
+      "memento_datetime": null
+    },
+    "image-4518972-4": {
+      "id": "image-4518972-4",
+      "request_url": "https://booth.pximg.net/c/300x300_a2_g5/04c09f1e-e45a-4554-a412-29b753a8e08f/i/4518972/4299fc4f-60d5-490a-8f3f-adeffd93fa97_base_resized.jpg",
+      "final_url": "https://booth.pximg.net/c/300x300_a2_g5/04c09f1e-e45a-4554-a412-29b753a8e08f/i/4518972/4299fc4f-60d5-490a-8f3f-adeffd93fa97_base_resized.jpg",
+      "retrieved_at_utc": "2026-12-03T11:15:44.508533+00:00",
+      "status": 200,
+      "bytes": 34497,
+      "sha256": "99629b58c30dc819a3af38b4836a47c97a261ba2de140d3ec1c8b527d4da615d",
+      "content_type": "image/jpeg",
+      "memento_datetime": null
+    },
+    "image-4518972-5": {
+      "id": "image-4518972-5",
+      "request_url": "https://booth.pximg.net/c/300x300_a2_g5/04c09f1e-e45a-4554-a412-29b753a8e08f/i/4518972/19819c08-f2e3-4d2b-88a2-119559bf4a58_base_resized.jpg",
+      "final_url": "https://booth.pximg.net/c/300x300_a2_g5/04c09f1e-e45a-4554-a412-29b753a8e08f/i/4518972/19819c08-f2e3-4d2b-88a2-119559bf4a58_base_resized.jpg",
+      "retrieved_at_utc": "2026-12-03T11:15:45.405156+00:00",
+      "status": 200,
+      "bytes": 41164,
+      "sha256": "617bf96b106cb27a7aa3374e7f904a7034d3c1e314a3cb12a07a6407682c99c5",
+      "content_type": "image/jpeg",
+      "memento_datetime": null
+    },
+    "image-4521710-1": {
+      "id": "image-4521710-1",
+      "request_url": "https://booth.pximg.net/c/300x300_a2_g5/04c09f1e-e45a-4554-a412-29b753a8e08f/i/4521710/66f31128-893d-4d40-ad30-0dd11d561b42_base_resized.jpg",
+      "final_url": "https://booth.pximg.net/c/300x300_a2_g5/04c09f1e-e45a-4554-a412-29b753a8e08f/i/4521710/66f31128-893d-4d40-ad30-0dd11d561b42_base_resized.jpg",
+      "retrieved_at_utc": "2026-12-03T11:15:40.135139+00:00",
+      "status": 200,
+      "bytes": 36633,
+      "sha256": "215ad15c50c241db405f9c6f031d750bf0331fb37d2aa8c4b6945f1f182f9f71",
+      "content_type": "image/jpeg",
+      "memento_datetime": null
+    },
+    "image-4521710-2": {
+      "id": "image-4521710-2",
+      "request_url": "https://booth.pximg.net/c/300x300_a2_g5/04c09f1e-e45a-4554-a412-29b753a8e08f/i/4521710/f1d758ae-e9c9-4fa9-9d6a-5a6069e903a3_base_resized.jpg",
+      "final_url": "https://booth.pximg.net/c/300x300_a2_g5/04c09f1e-e45a-4554-a412-29b753a8e08f/i/4521710/f1d758ae-e9c9-4fa9-9d6a-5a6069e903a3_base_resized.jpg",
+      "retrieved_at_utc": "2026-12-03T11:15:40.900741+00:00",
+      "status": 200,
+      "bytes": 39096,
+      "sha256": "5d3bad04228d7b2cf315fd70753531139478c49bac387af99a4d2f70e1a488ac",
+      "content_type": "image/jpeg",
+      "memento_datetime": null
+    },
+    "image-4521710-3": {
+      "id": "image-4521710-3",
+      "request_url": "https://booth.pximg.net/c/300x300_a2_g5/04c09f1e-e45a-4554-a412-29b753a8e08f/i/4521710/0a899dd8-ff8e-4048-b678-ec184058807c_base_resized.jpg",
+      "final_url": "https://booth.pximg.net/c/300x300_a2_g5/04c09f1e-e45a-4554-a412-29b753a8e08f/i/4521710/0a899dd8-ff8e-4048-b678-ec184058807c_base_resized.jpg",
+      "retrieved_at_utc": "2026-12-03T11:15:41.346093+00:00",
+      "status": 200,
+      "bytes": 35171,
+      "sha256": "4d2398b960ba4befbcb63172098835d589439f4615b99191ec1654b5f8c3f574",
+      "content_type": "image/jpeg",
+      "memento_datetime": null
+    },
+    "image-4521710-4": {
+      "id": "image-4521710-4",
+      "request_url": "https://booth.pximg.net/c/300x300_a2_g5/04c09f1e-e45a-4554-a412-29b753a8e08f/i/4521710/e607af4c-a88f-4c33-92b3-0970ff420e04_base_resized.jpg",
+      "final_url": "https://booth.pximg.net/c/300x300_a2_g5/04c09f1e-e45a-4554-a412-29b753a8e08f/i/4521710/e607af4c-a88f-4c33-92b3-0970ff420e04_base_resized.jpg",
+      "retrieved_at_utc": "2026-12-03T11:15:41.579032+00:00",
+      "status": 200,
+      "bytes": 60929,
+      "sha256": "d223f3d35ce7d626b169a700873d89d43da772ab93514fb03702e533082d0771",
+      "content_type": "image/jpeg",
+      "memento_datetime": null
+    },
+    "image-4561632-1": {
+      "id": "image-4561632-1",
+      "request_url": "https://booth.pximg.net/c/300x300_a2_g5/04c09f1e-e45a-4554-a412-29b753a8e08f/i/4561632/3abe867a-5523-4be4-b550-1d8af0097893_base_resized.jpg",
+      "final_url": "https://booth.pximg.net/c/300x300_a2_g5/04c09f1e-e45a-4554-a412-29b753a8e08f/i/4561632/3abe867a-5523-4be4-b550-1d8af0097893_base_resized.jpg",
+      "retrieved_at_utc": "2026-12-03T11:15:34.844100+00:00",
+      "status": 200,
+      "bytes": 49229,
+      "sha256": "70d80e644c71409be701ba2011f2433ea1c29a1df909b68b2caebba194ca6b7b",
+      "content_type": "image/jpeg",
+      "memento_datetime": null
+    },
+    "image-4561632-10": {
+      "id": "image-4561632-10",
+      "request_url": "https://booth.pximg.net/c/300x300_a2_g5/04c09f1e-e45a-4554-a412-29b753a8e08f/i/4561632/1f80d9d8-0870-4090-80a4-361e607116c2_base_resized.jpg",
+      "final_url": "https://booth.pximg.net/c/300x300_a2_g5/04c09f1e-e45a-4554-a412-29b753a8e08f/i/4561632/1f80d9d8-0870-4090-80a4-361e607116c2_base_resized.jpg",
+      "retrieved_at_utc": "2026-12-03T11:15:39.148885+00:00",
+      "status": 200,
+      "bytes": 34420,
+      "sha256": "7739a40b040ad3a3ac593e97ab25a195288b1ab2c19085269a9bfb4b8345a3a1",
+      "content_type": "image/jpeg",
+      "memento_datetime": null
+    },
+    "image-4561632-11": {
+      "id": "image-4561632-11",
+      "request_url": "https://booth.pximg.net/c/300x300_a2_g5/04c09f1e-e45a-4554-a412-29b753a8e08f/i/4561632/7843f9d9-3405-429b-9382-2ef7ba56ba7b_base_resized.jpg",
+      "final_url": "https://booth.pximg.net/c/300x300_a2_g5/04c09f1e-e45a-4554-a412-29b753a8e08f/i/4561632/7843f9d9-3405-429b-9382-2ef7ba56ba7b_base_resized.jpg",
+      "retrieved_at_utc": "2026-12-03T11:15:39.434856+00:00",
+      "status": 200,
+      "bytes": 35543,
+      "sha256": "e70682443923a6704c433c576cc3107d55001ea6b2044374d58de0e2391139f0",
+      "content_type": "image/jpeg",
+      "memento_datetime": null
+    },
+    "image-4561632-12": {
+      "id": "image-4561632-12",
+      "request_url": "https://booth.pximg.net/c/300x300_a2_g5/04c09f1e-e45a-4554-a412-29b753a8e08f/i/4561632/d5597057-beb5-46b7-aabd-06258c821f88_base_resized.jpg",
+      "final_url": "https://booth.pximg.net/c/300x300_a2_g5/04c09f1e-e45a-4554-a412-29b753a8e08f/i/4561632/d5597057-beb5-46b7-aabd-06258c821f88_base_resized.jpg",
+      "retrieved_at_utc": "2026-12-03T11:15:39.892775+00:00",
+      "status": 200,
+      "bytes": 34341,
+      "sha256": "63d2d34eca3d6170b192c96d866ecfec3180b05335a91ea1d55e842d08f9624b",
+      "content_type": "image/jpeg",
+      "memento_datetime": null
+    },
+    "image-4561632-2": {
+      "id": "image-4561632-2",
+      "request_url": "https://booth.pximg.net/c/300x300_a2_g5/04c09f1e-e45a-4554-a412-29b753a8e08f/i/4561632/edd3f3ca-b468-4d09-91e0-0159d923997e_base_resized.jpg",
+      "final_url": "https://booth.pximg.net/c/300x300_a2_g5/04c09f1e-e45a-4554-a412-29b753a8e08f/i/4561632/edd3f3ca-b468-4d09-91e0-0159d923997e_base_resized.jpg",
+      "retrieved_at_utc": "2026-12-03T11:15:36.083473+00:00",
+      "status": 200,
+      "bytes": 33664,
+      "sha256": "13951831f11ce24a4c4069deb240526307957a6e90f6ec58705d702e4586247e",
+      "content_type": "image/jpeg",
+      "memento_datetime": null
+    },
+    "image-4561632-3": {
+      "id": "image-4561632-3",
+      "request_url": "https://booth.pximg.net/c/300x300_a2_g5/04c09f1e-e45a-4554-a412-29b753a8e08f/i/4561632/efc7e76d-c269-44cc-a073-c01e0102c483_base_resized.jpg",
+      "final_url": "https://booth.pximg.net/c/300x300_a2_g5/04c09f1e-e45a-4554-a412-29b753a8e08f/i/4561632/efc7e76d-c269-44cc-a073-c01e0102c483_base_resized.jpg",
+      "retrieved_at_utc": "2026-12-03T11:15:36.957407+00:00",
+      "status": 200,
+      "bytes": 33343,
+      "sha256": "115f92dbfcd1ebb8481611574b237b5764c79a770e9c778d83a5ffb3a153689f",
+      "content_type": "image/jpeg",
+      "memento_datetime": null
+    },
+    "image-4561632-4": {
+      "id": "image-4561632-4",
+      "request_url": "https://booth.pximg.net/c/300x300_a2_g5/04c09f1e-e45a-4554-a412-29b753a8e08f/i/4561632/ef38b8be-51eb-4a3a-8a60-e3884e9671ef_base_resized.jpg",
+      "final_url": "https://booth.pximg.net/c/300x300_a2_g5/04c09f1e-e45a-4554-a412-29b753a8e08f/i/4561632/ef38b8be-51eb-4a3a-8a60-e3884e9671ef_base_resized.jpg",
+      "retrieved_at_utc": "2026-12-03T11:15:36.989670+00:00",
+      "status": 200,
+      "bytes": 22391,
+      "sha256": "d7012d192ca8cd5358a301d2c5bf2f06caec789989de526543c25264236e2ad5",
+      "content_type": "image/jpeg",
+      "memento_datetime": null
+    },
+    "image-4561632-5": {
+      "id": "image-4561632-5",
+      "request_url": "https://booth.pximg.net/c/300x300_a2_g5/04c09f1e-e45a-4554-a412-29b753a8e08f/i/4561632/de8d93d9-a326-409b-b477-82bff63149ba_base_resized.jpg",
+      "final_url": "https://booth.pximg.net/c/300x300_a2_g5/04c09f1e-e45a-4554-a412-29b753a8e08f/i/4561632/de8d93d9-a326-409b-b477-82bff63149ba_base_resized.jpg",
+      "retrieved_at_utc": "2026-12-03T11:15:37.546504+00:00",
+      "status": 200,
+      "bytes": 31313,
+      "sha256": "46d4a385ebbe3468bae9f52f160ddf2071e66531403fd3be814ebe503e920e4f",
+      "content_type": "image/jpeg",
+      "memento_datetime": null
+    },
+    "image-4561632-6": {
+      "id": "image-4561632-6",
+      "request_url": "https://booth.pximg.net/c/300x300_a2_g5/04c09f1e-e45a-4554-a412-29b753a8e08f/i/4561632/50172827-55c1-4f59-833f-3900b175fc88_base_resized.jpg",
+      "final_url": "https://booth.pximg.net/c/300x300_a2_g5/04c09f1e-e45a-4554-a412-29b753a8e08f/i/4561632/50172827-55c1-4f59-833f-3900b175fc88_base_resized.jpg",
+      "retrieved_at_utc": "2026-12-03T11:15:37.716292+00:00",
+      "status": 200,
+      "bytes": 23845,
+      "sha256": "d444b138e706a2158cc3825c339b0f56ecf139e1db334f31e7f281544df5e4b7",
+      "content_type": "image/jpeg",
+      "memento_datetime": null
+    },
+    "image-4561632-7": {
+      "id": "image-4561632-7",
+      "request_url": "https://booth.pximg.net/c/300x300_a2_g5/04c09f1e-e45a-4554-a412-29b753a8e08f/i/4561632/f6fc82f7-c218-47e1-8337-020ad204521c_base_resized.jpg",
+      "final_url": "https://booth.pximg.net/c/300x300_a2_g5/04c09f1e-e45a-4554-a412-29b753a8e08f/i/4561632/f6fc82f7-c218-47e1-8337-020ad204521c_base_resized.jpg",
+      "retrieved_at_utc": "2026-12-03T11:15:38.268706+00:00",
+      "status": 200,
+      "bytes": 33493,
+      "sha256": "d7c675eb5273137b1f58de4ba93948ec2d1a38e908f8a739902fa95670db9779",
+      "content_type": "image/jpeg",
+      "memento_datetime": null
+    },
+    "image-4561632-8": {
+      "id": "image-4561632-8",
+      "request_url": "https://booth.pximg.net/c/300x300_a2_g5/04c09f1e-e45a-4554-a412-29b753a8e08f/i/4561632/65d6a0ff-6145-4269-8d59-8a98b6d66e6e_base_resized.jpg",
+      "final_url": "https://booth.pximg.net/c/300x300_a2_g5/04c09f1e-e45a-4554-a412-29b753a8e08f/i/4561632/65d6a0ff-6145-4269-8d59-8a98b6d66e6e_base_resized.jpg",
+      "retrieved_at_utc": "2026-12-03T11:15:38.491562+00:00",
+      "status": 200,
+      "bytes": 31049,
+      "sha256": "1ecab1bfae072ed7b40459d57d34eae719a72a6d5227e59699b1a30dbd43a112",
+      "content_type": "image/jpeg",
+      "memento_datetime": null
+    },
+    "image-4561632-9": {
+      "id": "image-4561632-9",
+      "request_url": "https://booth.pximg.net/c/300x300_a2_g5/04c09f1e-e45a-4554-a412-29b753a8e08f/i/4561632/641c2d8c-131a-4a4d-b1b8-7acf9b6a24de_base_resized.jpg",
+      "final_url": "https://booth.pximg.net/c/300x300_a2_g5/04c09f1e-e45a-4554-a412-29b753a8e08f/i/4561632/641c2d8c-131a-4a4d-b1b8-7acf9b6a24de_base_resized.jpg",
+      "retrieved_at_utc": "2026-12-03T11:15:38.902562+00:00",
+      "status": 200,
+      "bytes": 35350,
+      "sha256": "39017a33292d837bdc81cf93ee6e12f78a926c9777a79a4ef173d9b93220f8cb",
+      "content_type": "image/jpeg",
+      "memento_datetime": null
+    },
+    "image-4591712-1": {
+      "id": "image-4591712-1",
+      "request_url": "https://booth.pximg.net/c/300x300_a2_g5/04c09f1e-e45a-4554-a412-29b753a8e08f/i/4591712/0838c7cc-3b41-4681-91ec-135cb7581584_base_resized.jpg",
+      "final_url": "https://booth.pximg.net/c/300x300_a2_g5/04c09f1e-e45a-4554-a412-29b753a8e08f/i/4591712/0838c7cc-3b41-4681-91ec-135cb7581584_base_resized.jpg",
+      "retrieved_at_utc": "2026-12-03T11:15:32.625026+00:00",
+      "status": 200,
+      "bytes": 37790,
+      "sha256": "f4620d20d7e3f72230037d4ad9fa950666ceaf466f2c69df0861ebf185f9da11",
+      "content_type": "image/jpeg",
+      "memento_datetime": null
+    },
+    "image-4591712-2": {
+      "id": "image-4591712-2",
+      "request_url": "https://booth.pximg.net/c/300x300_a2_g5/04c09f1e-e45a-4554-a412-29b753a8e08f/i/4591712/1a431f95-1bea-4fe9-929f-c1120342cdd3_base_resized.jpg",
+      "final_url": "https://booth.pximg.net/c/300x300_a2_g5/04c09f1e-e45a-4554-a412-29b753a8e08f/i/4591712/1a431f95-1bea-4fe9-929f-c1120342cdd3_base_resized.jpg",
+      "retrieved_at_utc": "2026-12-03T11:15:33.069987+00:00",
+      "status": 200,
+      "bytes": 44170,
+      "sha256": "867acde195a26e2f4609f507c291bb312d7e30cf8d5f4b1e571a1ca084620911",
+      "content_type": "image/jpeg",
+      "memento_datetime": null
+    },
+    "image-4591712-3": {
+      "id": "image-4591712-3",
+      "request_url": "https://booth.pximg.net/c/300x300_a2_g5/04c09f1e-e45a-4554-a412-29b753a8e08f/i/4591712/bcd71316-b32d-4b9b-b4e3-feb90388fc48_base_resized.jpg",
+      "final_url": "https://booth.pximg.net/c/300x300_a2_g5/04c09f1e-e45a-4554-a412-29b753a8e08f/i/4591712/bcd71316-b32d-4b9b-b4e3-feb90388fc48_base_resized.jpg",
+      "retrieved_at_utc": "2026-12-03T11:15:33.326290+00:00",
+      "status": 200,
+      "bytes": 43976,
+      "sha256": "1b2aa4f68bfc0097da2f0f3240bd51ea644fc37921ceaaf5e8a6e1d4828eb39d",
+      "content_type": "image/jpeg",
+      "memento_datetime": null
+    },
+    "image-4591712-4": {
+      "id": "image-4591712-4",
+      "request_url": "https://booth.pximg.net/c/300x300_a2_g5/04c09f1e-e45a-4554-a412-29b753a8e08f/i/4591712/81b02240-c988-461e-94a1-18a3e90f9d49_base_resized.jpg",
+      "final_url": "https://booth.pximg.net/c/300x300_a2_g5/04c09f1e-e45a-4554-a412-29b753a8e08f/i/4591712/81b02240-c988-461e-94a1-18a3e90f9d49_base_resized.jpg",
+      "retrieved_at_utc": "2026-12-03T11:15:33.957708+00:00",
+      "status": 200,
+      "bytes": 44662,
+      "sha256": "82449dae03d0d6811522dd35d427a611b994dbdf3c998b45b49ca11204ca2c57",
+      "content_type": "image/jpeg",
+      "memento_datetime": null
+    },
+    "image-4591712-5": {
+      "id": "image-4591712-5",
+      "request_url": "https://booth.pximg.net/c/300x300_a2_g5/04c09f1e-e45a-4554-a412-29b753a8e08f/i/4591712/3f85c3d9-6cd1-440b-8b09-03101856e8d1_base_resized.jpg",
+      "final_url": "https://booth.pximg.net/c/300x300_a2_g5/04c09f1e-e45a-4554-a412-29b753a8e08f/i/4591712/3f85c3d9-6cd1-440b-8b09-03101856e8d1_base_resized.jpg",
+      "retrieved_at_utc": "2026-12-03T11:15:34.212210+00:00",
+      "status": 200,
+      "bytes": 44654,
+      "sha256": "893bb8f4ad44ae1eb4e2131ae811b1ea1a9d45a7c6234419e6087bef1e543ea8",
+      "content_type": "image/jpeg",
+      "memento_datetime": null
+    },
+    "image-5150623-1": {
+      "id": "image-5150623-1",
+      "request_url": "https://booth.pximg.net/c/300x300_a2_g5/04c09f1e-e45a-4554-a412-29b753a8e08f/i/5150623/750c4dc4-7967-447b-922a-72b5e17adb12_base_resized.jpg",
+      "final_url": "https://booth.pximg.net/c/300x300_a2_g5/04c09f1e-e45a-4554-a412-29b753a8e08f/i/5150623/750c4dc4-7967-447b-922a-72b5e17adb12_base_resized.jpg",
+      "retrieved_at_utc": "2026-12-03T11:15:30.186383+00:00",
+      "status": 200,
+      "bytes": 36850,
+      "sha256": "a685898309ce4b35e5efe4d6c818cf0c3689c45c28e50bd3fda82efbce8d006f",
+      "content_type": "image/jpeg",
+      "memento_datetime": null
+    },
+    "image-5150623-2": {
+      "id": "image-5150623-2",
+      "request_url": "https://booth.pximg.net/c/300x300_a2_g5/04c09f1e-e45a-4554-a412-29b753a8e08f/i/5150623/a32d43f1-6e8e-49a0-a943-a0add69d1e7f_base_resized.jpg",
+      "final_url": "https://booth.pximg.net/c/300x300_a2_g5/04c09f1e-e45a-4554-a412-29b753a8e08f/i/5150623/a32d43f1-6e8e-49a0-a943-a0add69d1e7f_base_resized.jpg",
+      "retrieved_at_utc": "2026-12-03T11:15:30.188240+00:00",
+      "status": 200,
+      "bytes": 22304,
+      "sha256": "3db85eda2dfdf583aac09aa58847767704a381e97ed72169f7ad2a5b396623df",
+      "content_type": "image/jpeg",
+      "memento_datetime": null
+    },
+    "image-5150623-3": {
+      "id": "image-5150623-3",
+      "request_url": "https://booth.pximg.net/c/300x300_a2_g5/04c09f1e-e45a-4554-a412-29b753a8e08f/i/5150623/4d7c0b60-c8c6-4c5e-a7f3-0997448cc0d8_base_resized.jpg",
+      "final_url": "https://booth.pximg.net/c/300x300_a2_g5/04c09f1e-e45a-4554-a412-29b753a8e08f/i/5150623/4d7c0b60-c8c6-4c5e-a7f3-0997448cc0d8_base_resized.jpg",
+      "retrieved_at_utc": "2026-12-03T11:15:30.189154+00:00",
+      "status": 200,
+      "bytes": 41805,
+      "sha256": "25e02c9a5586094a59f61970bb33e9712659737b035495999d1eb865bb878378",
+      "content_type": "image/jpeg",
+      "memento_datetime": null
+    },
+    "image-5150623-4": {
+      "id": "image-5150623-4",
+      "request_url": "https://booth.pximg.net/c/300x300_a2_g5/04c09f1e-e45a-4554-a412-29b753a8e08f/i/5150623/cfe87e73-8485-4281-8fef-55c99b667d7f_base_resized.jpg",
+      "final_url": "https://booth.pximg.net/c/300x300_a2_g5/04c09f1e-e45a-4554-a412-29b753a8e08f/i/5150623/cfe87e73-8485-4281-8fef-55c99b667d7f_base_resized.jpg",
+      "retrieved_at_utc": "2026-12-03T11:15:30.189682+00:00",
+      "status": 200,
+      "bytes": 39554,
+      "sha256": "4d7ba6632043f3b3dade1daf4c72a4f3d826bdfb63e77ed7745df62a3ab66cb2",
+      "content_type": "image/jpeg",
+      "memento_datetime": null
+    },
+    "image-5150623-5": {
+      "id": "image-5150623-5",
+      "request_url": "https://booth.pximg.net/c/300x300_a2_g5/04c09f1e-e45a-4554-a412-29b753a8e08f/i/5150623/b64d307a-a4d1-4e39-b3f6-5bfe6032a23a_base_resized.jpg",
+      "final_url": "https://booth.pximg.net/c/300x300_a2_g5/04c09f1e-e45a-4554-a412-29b753a8e08f/i/5150623/b64d307a-a4d1-4e39-b3f6-5bfe6032a23a_base_resized.jpg",
+      "retrieved_at_utc": "2026-12-03T11:15:31.380585+00:00",
+      "status": 200,
+      "bytes": 63319,
+      "sha256": "65bcc195e9a889662737964af8bdba6310512c244099bcb7a05e8a4828d619ca",
+      "content_type": "image/jpeg",
+      "memento_datetime": null
+    },
+    "image-5150623-6": {
+      "id": "image-5150623-6",
+      "request_url": "https://booth.pximg.net/c/300x300_a2_g5/04c09f1e-e45a-4554-a412-29b753a8e08f/i/5150623/1f19695a-3ecd-4c14-acd1-ebe9d2c4453f_base_resized.jpg",
+      "final_url": "https://booth.pximg.net/c/300x300_a2_g5/04c09f1e-e45a-4554-a412-29b753a8e08f/i/5150623/1f19695a-3ecd-4c14-acd1-ebe9d2c4453f_base_resized.jpg",
+      "retrieved_at_utc": "2026-12-03T11:15:32.196451+00:00",
+      "status": 200,
+      "bytes": 23832,
+      "sha256": "ee216f022f142142c2f2d1a5debf83bc9afef7e73d6cb36ed2c6794cdd5e0699",
+      "content_type": "image/jpeg",
+      "memento_datetime": null
+    },
+    "item-3687295-20221116": {
+      "id": "item-3687295-20221116",
+      "request_url": "https://web.archive.org/web/20221116181011id_/https://wlily.booth.pm/items/3687295",
+      "final_url": "https://web.archive.org/web/20221116181011id_/https://wlily.booth.pm/items/3687295",
+      "retrieved_at_utc": "2026-12-03T11:10:09.266262+00:00",
+      "status": 200,
+      "bytes": 57301,
+      "sha256": "72fc16f9df91a09bf90b9a0d462b2b04a2b8e463b3e2fd9f58603258977aa91b",
+      "content_type": "text/html; charset=utf-8",
+      "memento_datetime": "Wed, 16 Nov 2022 18:10:11 GMT"
+    },
+    "item-4277902-20221203": {
+      "id": "item-4277902-20221203",
+      "request_url": "https://web.archive.org/web/20221203091046id_/https://booth.pm/ja/items/4277902",
+      "final_url": "https://web.archive.org/web/20221203091046id_/https://booth.pm/ja/items/4277902",
+      "retrieved_at_utc": "2026-12-03T11:13:59.541726+00:00",
+      "status": 200,
+      "bytes": 129811,
+      "sha256": "9e3f87ad36bbb86acb862bc750ee3c2edd92ae04e98e2752473ac274e1ff3895",
+      "content_type": "text/html; charset=utf-8",
+      "memento_datetime": "Sat, 03 Dec 2022 09:10:46 GMT"
+    },
+    "item-4293310-20221203": {
+      "id": "item-4293310-20221203",
+      "request_url": "https://web.archive.org/web/20221203091238id_/https://booth.pm/ja/items/4293310",
+      "final_url": "https://web.archive.org/web/20221203091238id_/https://booth.pm/ja/items/4293310",
+      "retrieved_at_utc": "2026-12-03T11:14:05.070354+00:00",
+      "status": 200,
+      "bytes": 130907,
+      "sha256": "fbfd9c6abfedf55e3e095b453bb1bb5b98b4c98ab521a3dcb5b63666e708aa92",
+      "content_type": "text/html; charset=utf-8",
+      "memento_datetime": "Sat, 03 Dec 2022 09:12:38 GMT"
+    },
+    "item-4518809-20230221": {
+      "id": "item-4518809-20230221",
+      "request_url": "https://web.archive.org/web/20230221001608id_/https://booth.pm/ja/items/4518809",
+      "final_url": "https://web.archive.org/web/20230221001608id_/https://booth.pm/ja/items/4518809",
+      "retrieved_at_utc": "2026-12-03T11:13:59.543581+00:00",
+      "status": 200,
+      "bytes": 257415,
+      "sha256": "adf13529d29fc216718d2f8aa5a776b3456d367eaa4c02ecdf6d494a0c33e571",
+      "content_type": "text/html; charset=utf-8",
+      "memento_datetime": "Tue, 21 Feb 2023 00:16:08 GMT"
+    },
+    "item-4518972-20230316": {
+      "id": "item-4518972-20230316",
+      "request_url": "https://web.archive.org/web/20230316102652id_/https://wlily.booth.pm/items/4518972",
+      "final_url": "https://web.archive.org/web/20230316102652id_/https://wlily.booth.pm/items/4518972",
+      "retrieved_at_utc": "2026-12-03T11:10:11.515363+00:00",
+      "status": 200,
+      "bytes": 51639,
+      "sha256": "39068bf3916f9bfe971d4754619d7f2064c477f68d814a72951c31bdec1fcf37",
+      "content_type": "text/html; charset=utf-8",
+      "memento_datetime": "Thu, 16 Mar 2023 10:26:52 GMT"
+    },
+    "item-4521710-20230221": {
+      "id": "item-4521710-20230221",
+      "request_url": "https://web.archive.org/web/20230221061431id_/https://booth.pm/ja/items/4521710",
+      "final_url": "https://web.archive.org/web/20230221061431id_/https://booth.pm/ja/items/4521710",
+      "retrieved_at_utc": "2026-12-03T11:13:59.544537+00:00",
+      "status": 200,
+      "bytes": 261109,
+      "sha256": "3d5b66ff2aee3ed70a958219ee76f5a9f94b97121301e19e97c14d2dba9c0464",
+      "content_type": "text/html; charset=utf-8",
+      "memento_datetime": "Tue, 21 Feb 2023 06:14:31 GMT"
+    },
+    "item-4561632-20230225": {
+      "id": "item-4561632-20230225",
+      "request_url": "https://web.archive.org/web/20230225204641id_/https://booth.pm/ja/items/4561632",
+      "final_url": "https://web.archive.org/web/20230225204641id_/https://booth.pm/ja/items/4561632",
+      "retrieved_at_utc": "2026-12-03T11:13:59.542721+00:00",
+      "status": 200,
+      "bytes": 266798,
+      "sha256": "cce635305972dad73d51ba73bc19a8f98b4e2ac60c3a7f62017648823881140e",
+      "content_type": "text/html; charset=utf-8",
+      "memento_datetime": "Sat, 25 Feb 2023 20:46:41 GMT"
+    },
+    "item-4591712-20230306": {
+      "id": "item-4591712-20230306",
+      "request_url": "https://web.archive.org/web/20230306235659id_/https://wlily.booth.pm/items/4591712",
+      "final_url": "https://web.archive.org/web/20230306235659id_/https://wlily.booth.pm/items/4591712",
+      "retrieved_at_utc": "2026-12-03T11:10:09.264337+00:00",
+      "status": 200,
+      "bytes": 50344,
+      "sha256": "fdf95532523d207c248df2d6b8b0079412a5b8e3605f838fe682bea371d016cf",
+      "content_type": "text/html; charset=utf-8",
+      "memento_datetime": "Mon, 06 Mar 2023 23:56:59 GMT"
+    },
+    "item-4591712-20230318": {
+      "id": "item-4591712-20230318",
+      "request_url": "https://web.archive.org/web/20230318204702id_/https://booth.pm/ja/items/4591712",
+      "final_url": "https://web.archive.org/web/20230318204702id_/https://booth.pm/ja/items/4591712",
+      "retrieved_at_utc": "2026-12-03T11:14:46.811114+00:00",
+      "status": 200,
+      "bytes": 266962,
+      "sha256": "9aff116967830d48fb921ee0f3cbcbfc356e6ed9373c52e4468ba1baeaac0c94",
+      "content_type": "text/html; charset=utf-8",
+      "memento_datetime": "Sat, 18 Mar 2023 20:47:02 GMT"
+    },
+    "item-5150623-20241224": {
+      "id": "item-5150623-20241224",
+      "request_url": "https://web.archive.org/web/20241224220635id_/https://booth.pm/en/items/5150623",
+      "final_url": "https://web.archive.org/web/20241224220635id_/https://booth.pm/en/items/5150623",
+      "retrieved_at_utc": "2026-12-03T11:14:46.811971+00:00",
+      "status": 200,
+      "bytes": 11182,
+      "sha256": "dc62b465158d8aa94c97436bed377e2acbc6dc98a4a8bb0ac161be7771399cbf",
+      "content_type": "text/html; charset=utf-8",
+      "memento_datetime": "Tue, 24 Dec 2024 22:06:35 GMT"
+    },
+    "oga": {
+      "id": "oga",
+      "request_url": "https://opengameart.org/content/wlilys-characters",
+      "final_url": "https://opengameart.org/content/wlilys-characters",
+      "retrieved_at_utc": "2026-12-03T11:09:16.434543+00:00",
+      "status": 200,
+      "bytes": 47623,
+      "sha256": "0af3bdf5e1971c1a12edea93954bdf0cca968b58ad2f8e9128355df4054af306",
+      "content_type": "text/html; charset=utf-8",
+      "memento_datetime": null
+    },
+    "pixiv-current": {
+      "id": "pixiv-current",
+      "request_url": "https://www.pixiv.net/users/11277533",
+      "final_url": "https://www.pixiv.net/users/11277533",
+      "retrieved_at_utc": "2026-12-03T11:10:53.357110+00:00",
+      "status": 200,
+      "bytes": 76521,
+      "sha256": "0671b277e10f95b5a98c170d0c486c8a023098e67d3406c610d837905602d602",
+      "content_type": "text/html; charset=utf-8",
+      "memento_datetime": null
+    },
+    "shop-20221116": {
+      "id": "shop-20221116",
+      "request_url": "https://web.archive.org/web/20221116123141id_/https://wlily.booth.pm/",
+      "final_url": "https://web.archive.org/web/20221116123141id_/https://wlily.booth.pm/",
+      "retrieved_at_utc": "2026-12-03T11:10:09.265748+00:00",
+      "status": 200,
+      "bytes": 56721,
+      "sha256": "1e62ac3bce4361a4f1c056b7c06bbf4373369fdd88630e4a4cb40dde5a53bdd7",
+      "content_type": "text/html; charset=utf-8",
+      "memento_datetime": "Wed, 16 Nov 2022 12:31:41 GMT"
+    },
+    "shop-20240326": {
+      "id": "shop-20240326",
+      "request_url": "https://web.archive.org/web/20240326191850id_/https://wlily.booth.pm/",
+      "final_url": "https://web.archive.org/web/20240326191850id_/https://wlily.booth.pm/",
+      "retrieved_at_utc": "2026-12-03T11:09:16.438615+00:00",
+      "status": 200,
+      "bytes": 12332,
+      "sha256": "e6b3027f04b398370d3ac2a0076764493e64c85c96f691c46214f015b2263bf6",
+      "content_type": "text/html; charset=utf-8",
+      "memento_datetime": "Tue, 26 Mar 2024 19:18:50 GMT"
+    }
+  }
+}
