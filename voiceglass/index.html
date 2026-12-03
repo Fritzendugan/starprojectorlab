@@ -83,9 +83,9 @@ b,strong,th{font-weight:400}.brand-copy strong,.ey,.chip{letter-spacing:0}.cryst
 <label>Duration · seconds<input id="customDuration" type="number" min="2" max="12" step="0.5" value="6" required></label>
 <label class="guidePair"><input id="customLoop" type="checkbox" checked> Loop playback</label></div>
 <div class="btns"><button type="submit" id="generateCustom">Generate</button><button type="button" id="generatePlay">Generate &amp; play</button></div><p id="customStatus" class="hint" role="status">Generate to apply these settings. Nothing plays automatically.</p></form>
-<hr><div class="ey">The spectrogram is your canvas</div><h2>Draw a sound</h2><p class="sub">Draw left to right for time, up for higher frequency. Each stroke makes a tone; layered strokes make chords or bands. On release, the heatmap is recomputed from the actual synthesized audio—not painted pixels.</p>
-<div class="custom-grid"><label>Canvas · seconds<input id="drawDuration" type="number" min="2" max="12" step="1" value="8"></label><label>Brush width · Hz<select id="drawWidth"><option value="0">Pure tone</option><option value="80">80 Hz band</option><option value="200">200 Hz band</option><option value="350">350 Hz band</option></select></label><label>Stroke level<input id="drawLevel" type="range" min="5" max="100" value="65"></label></div>
-<div class="btns"><button id="drawToggle" aria-pressed="false">Draw on spectrogram</button><button id="returnBeforeDraw" disabled>Return to previous sound</button></div><p class="hint">Your previous sound is kept while you draw. Done returns to normal seeking without discarding the canvas. Use Play, Timeline → Loop, or save to A/B. Up to 48 strokes; Undo and Erase are available.</p></section>
+<hr><div class="ey">The spectrogram is your canvas</div><h2>Edit this sound</h2><p class="sub">Generate a sound, then edit its existing spectrogram in place. The audio, timeline, lens and playhead stay unchanged when you enter. Pen adds tones; Erase removes energy from the sound already there. The heatmap is recomputed from the edited audio.</p>
+<div class="custom-grid"><label>New blank · seconds<input id="drawDuration" type="number" min="2" max="12" step="1" value="8"></label><label>Brush width · Hz<select id="drawWidth"><option value="0">Pure tone</option><option value="80">80 Hz band</option><option value="200">200 Hz band</option><option value="350">350 Hz band</option></select></label><label>Stroke level<input id="drawLevel" type="range" min="5" max="100" value="65"></label></div>
+<div class="btns"><button id="drawToggle" aria-pressed="false">Edit current spectrogram</button><button id="newBlankCanvas">New blank canvas</button><button id="returnBeforeDraw" disabled>Return to previous sound</button></div><p class="hint">Edit works on the displayed sound, including a generated example or stopped recording. Use New blank canvas only to start from silence. Erase follows the left-hand frequency scale (minimum 100 Hz brush). Undo restores the audio; Done returns to seeking. Play, Loop and A/B use the edited sound. Up to 48 edits per pass.</p></section>
 <section id="guidePage" hidden><section class="guide capsule-guide"><div class="guided"><div><div class="innkeeper"><img src="data:image/webp;base64,UklGRtw3AABXRUJQVlA4INA3AABQsgCdASoEAQQBPi0SiEIhoSEYK1VQGALEpu4XVQ651do7LPbn9H5jvG/Tz6X+0/5D/Zf3z3k84fVXki85/9T/C/kv81f9V/4/ZV+nPYP/W7/ef4T/OfGD0oeaP/Qf9n1PP+h+43vs9Cb+d/6P/29lf6P3m2f+n92PiW/bv9yvaj1Un87tCnkHy3+L/uH+W/3/98+Pj6Lwb+ifxf/k/x/qF/J/uL+l/vH+O/6P+U/eH4+/53+Y8V/jJ/leod+Wf0j/RfmV/hf3C5B22voL+C/+n/jvIk1nve/916Pv8F/3uWYoNeSr/lf+//a/mV8Sf0L/Tf93/SfA3/Nf7Z/wfzg/f9DdpsSHQSkzJkKwWvdf4ItN0XvOemIRRfW41ta1rWta0uD48yKA3/I5Z/zXQSfaDpt73gZ7bdE7Z6fSIS6/m9Wb9zr+oeOpYgnFTLCIzKVBKZAWaNZOcrHZh7VBLHVXv9C+xeDlZL4D38feFS2aUT5Fg06LsHZUAW68j6gDfYXeHMvVpHYb5tBY6Fr/PFLE+b/frPmv38g7ntp75ZhORER7ckdIRD5dzYy7LKPX01Kca2SM/JgSLN2pluMNTsLrl7NaMf/Vlc3f1Cq+vbmmWj8MNRbUKqhY/iRAbbUi5m5Xbvd9QqGCh9viRWKdh94CmOBgd6Hg5W+DTz5PFh/Ok9vKvSrnePBnERjxdvoUtQl1edcWYlhmRE4yh12mQ9dAPoNFeBpcqwe1E98qclMVfHcKRfvNBPRT4oNKOhgdCgheTGx8BgLswapal7DzdW5x/wl5i7zMC1zF6oF80QwQNMoprKnOYN/99bK1AWmgVBErr2+8v8DiaLsLdW5hlrmBrS08DNncpwXHCIw0/kYT+m8d1QIirS6U4gFetziYnMKnIXYL8JTvCaVuNmjPqbkCt5wnpSQH6OdPCDuFxxHoP3RY6PjzX5UyZGHQvEBiQ6XgjlvgagXZJbG4FK/sXyy8X8euKR/rqcMAKUg4O9rp0+T67aTcqGdexmfDSjIxIPwYDWiEe+vmJCPYD4nxKWXwnKgyfZOKEdvvTfEc9Uxnv9wIuBIxmab0Q5K3uwoGDZ5nNvJ4s9qLOkCT7GQNn46uQgMO7wcqHJhRkIJix3ezlXQ8jEU+Gu4px5SE6VhrQkR9QkZvMgoeVdq/VJkPXvQagU1SufmDRM2yg3NZLew4LrTRJCNpsEVpf9T6flv08/y6iRABCDI5KlDheqoqtjmoyy4N2cfOacgtCTIHOv3G5kE3nK2KNm9s0mspoXwhgolggKGWyO1CRpPv1FfbdPRW0S2AY752FHiUrYvJBfHnsP8//cPZwSqzJVPWdsz3/+lfgXkDnAWvUPCrJQO6cNC66A1Sk2YzlB21NG9lgA1Fx7569rD+f+xxQ3fRTtGECYrKjUmw/PIx0rAF2N98ZsVp8zFvVrTWuTjNgPy/+yAztv1Hyl2Vc8pBqqP0oPELjpTK6NXcA9cugDWpDroXIaajV0wJiJmvDb8D+AkXEKgd2+/nbj4jYqO0bGu808QJ1m5lfwqCasnLMzGX7Ny9t5u+qm0tfLgU59vru6runGF9q+n2oinVXaiZXORovT+m8U4brreS35HtvIAsbOTx93vJ9uif0VNMlyJz1OgB6e25uj2dyUCpaeM+aMzJ12YlxCDCryasuh5A9LhZaeVlGEGzHxgm78DAyiE2f8Rm+jN/INOmOTVtPHnp6+U3pJqUFNlDLMPMaU3I1duDz6fB6hmtPcSYJ3hNWhcJVQEXAAnBuvYXoaSRdntnoPZh4uSYGZt3j//qy6KDOjQzcbVGMUlZh57C+teDv8hoR1ywV6IJXipTBxUC8c42PVp3kCccFQRLTVq8gulyjEqPSy5Wv0jK9JsB6zD7Jv+7xtvixdJLGMYxyx/sK9B3aP0AAP7/3Bg5HS+NE5+db//fvAA7QGoBZrQrNeXfhnalfENqfJ3jIxEieCBrjlI/6CLK0dgElFyY52sD5xbTuJix+2TvpG3Lq+izwWG/OQYY4k42iW4g3/8hiQu/03eaacy/ODq2k5SdJFFZw5asfKa28hqH4U1OXo4J2oP7s7SVSXUbycWLc/ZI/19j6uWQT+xb7oCuXbCBV7KeYlVnzhN2AHSZ0PCgEiyOx6xemBKEelS+xdnDvGqebOqsaUyIErUMAChWM+1FXo4dgaR9CJPja74S9F77h6v28KfLMOt0c80Vi+T2uv5626UFGLnS+8hdgtIX5dAr/uowshV8PjyjxZ2NXWbgpM5/yQ/yw9UQwCdxyAxT3ThyOQ3nxjrqFWESxicQZmgcGaXFI0P72sSpRqVNp56c8R6c/+W3VTue+M3pQcI/o9nEM61T+0aBKAjExGZF+8xaEPy20X68qXXrCS33XJWFpR+d2n3kFn8o9nP1pJAkiYn+iY4292DhAA/ayDlkJv/ag5kA4mD7wfv8FSwjbTJwGLmPdYhnkjvhsfCeKFs7QUvryXsSKfBtFS5MMRTMrB5lMpqZbUUe8C5f/frX7+n6bX9c5UMrLSD6fAYYFENG0h8Uj7HHE8k8IoSYXUSgp1e7xlE97kMAgUbLP5p3JtBAzSX1aSe6EuLw6c9hYFBwsRtFea6dRmwA9BGZ1D8dOn94BTIOQUZYH5lEXyWXkHaPnyuSn79LVC81/ITqIC5MnpfDenod2ud7oY6Bh1PfVyHkomQ2Ru5n+0dIV+NIKJHtDo2fXldR9YUqHoZapAQdKVCC3Pb7EYgp1Mr9nSagw8RgfxWlEbXgyX1GfUm+jBlaUm3k6ll+q/F5iDWZ94TTAsdlQb4y6NkBCvkPtGJmHBehijpQzSmH3PZ3jhn/Jgw2ER73kQGUqJSbsP1YFWkC64qT4OR1J0cYUhQ8wwn6ku94rDdp0bddtHiQ1+B0GfG68AEmrscH7j+PU7DB5h8mbLRF/O9ntkkaSxySEyEq/86iOGQ8SGz/wgJTAA0Gbw2ri/rDKwdjPSKiFzi5eqN965uWqCPBwo9Z64+2qS1v0bPLJ7DHuXF1kcoyHEdgU8dVvSIAeVTGXBqIJGbXISnVpkEfbxqyySI1XJ8C5ibgZTDy7YjmWCWQWxIx/7PyY6S+9lGdDTKV4YQc7r/NueGy+nbTXdNKk0Q5Nl6bAQRKxZzAivBQcrestdLGRKzX92Rifx9HDxvBEglmkL84tCwm3UtfZ2yN7pxpIdFR8d6OMrXV5Sw68jJyecEwMzz8yM6FnjDg6NWE5EopzLWraM68us10PPP/1ttNwOeLAh+np5qDIXz+/9/J1X3Nx/J6M8+iWjMNzKIrcdidD+pC92kGrALpNfLVWK0hbAYh10vZZH5/74sIO49k+VgsFACFuxndLG5O43yYI7PoZq0UcMQth8HyM0UOnYe7UsXK13F6idDyspzG0Er99PtoOjL4bur1GQFGcaGQdbmZOr4WZ2LU81bklknwprx9dYz++soBa4sYcrZclNcu1ML7ZW/7u6L4barE9kgjSZxnWC0kR1MWXL/5tytrQ4uvtmgQ8IlkrQT5QNOvGv7OBTAtxyUqYxGcAdE41eniHztxNVfg3E7HPnYAm1gYakLIrClAttDo3awfDJUzpuIkmViQAxY4A2TridwR9D4bYNTeAP0pGTfRUo7+/TIx7dtNarV/g92QXcDrl+6yA+YT+O70+pohc1ROFYmuP4/rxpLythQlF5fU7KLHOrTy5ngT8hb/JwhBkAEZ/jXGk28OuAKSFCBDN25PBPo62XaeQvYQi6FjzhJH9DFi6xrs5K176RS8Dc53srUkDKhPpl+GDu7an9CneHOH2k499COFZbd1kJltFUwW8KiiYVDkb5OjiMNqrH+CL9oxlQ53haFpJzstwlOx0B806ndEBebTkBNyaLwJOyUXCpd08uIqwXYooMoe/9mVmVqXnxOi72+C0BWNES6sC6Gjv1M278tmAeiS6Doevx9GK53gyLK92ca1u1QgWsLU3K8A+/lDeZ3ff+mGKFhYqwTkQE41amjeb0p08W9vQTVBCbfIJ+JP3a3wjg9mb+FveA0FAuiAcMJvcMTxrA2n076iZSJkCHxoYDRFuxM1qoytvIaaM+hTHkVzyszUR+zDDl43Um4yJAWxGgiOkYB3Y+9TeJV5zSQw76Yd/fkFH5QLc+nBQTwSD5//CaW9U73kRKcN9qsmFodjeYZiBEDYa7UG9Cw9oZQhDgCJkSPUg1CZD/+t2sDD9M5IkHhQ9r6idCbrGXUXGJqGNpZrI/5x7k35YEUpsVQ/X9WoyJSozG1cZkZup8sVoNdC8SiW68e0xRt8Lyf8DtMo+d0MvUx56QgF36X/r4Fqv38UvXDbXZ0Bi1MxVV1hU1ILRhe5XUwHSJPgYFy5V1z0f+MHa/omZGM6oeEcDt5bGAkCyNPwzc+MAJIc+izJY2cB7PecnaeiaachpGPOVukrnCWr6jv3PDlNq77BChFRT5jqdkXrO5iJ1y13tcnvZ8ogLkGQD7MlkfVbwC66DTXGc9lNkTDyTTpEeLgtwULgymFLp4t5HsHYB5fDOaOGjhZexiNbyOn/Vv5CtImkzR46E3WWi5lruPXKSRtx/fMdT5WjdLP8cNfCVPUO85jPs9bCiG+tXsoM5QFxWOt0Nff1ibHiZk5XG79oFzqCSWpFClyEttLO3ryqEK/pcn42rDxj4WE3LDNSinkUu8qwShlHSh6MKMQTDiQRYhyWPZQDLAwZvuG/1Fk369CRxmaV/q6Wh4DQiBoQ6D0QMikq/fCue8+fPaIP0a8Wf8y5nSNX3cbyMtTF91vlzHyRW/qt3bdKZfBWCl82i+LQ5VEvGzV0aMeUVzubxqG8rGSf6kR5RilmlJS70GGb1DoCCy1HiIIFXTFLrN8C1Vs/XlqhRemWug+Cj64kVYr9q5ypA/bY8qAJvBnhxAq796YYz5zUrsiuagzae4Hjxsegxkn34xyzLreNYmqS5SRXamqS9/A5r9t/cWl9+ykfhZt7+lMEKJT5Qa/COzQKCeUmigSlpd0DEA5cD/BcCH59B4sJVSJ+q2cTnw/K31brOqIhs6geIdrf9oHku9Jlv+I3fVScPEG5UI75bSgxBoaCgOqF9RVE9+Sg5ouVpor1fCM1KISuWQwVKEj7M25HFNP7aZ1Xo+g3hbkI89uZN1tiLZO96Ef/b07WqhbLgdfFwd2TTGvgfXSQB56fzPVt7gDAISEZ+apFSUqTlYkCO4U4laGaJa8Os6AOL07em9hpeUnB9qbP1qnBebDNYQ37SBUJIDJli/aFGA4r2wB3ot8dymZjsgt1Th8tsyslV+Re1QwokDfrl/y9Vf8MxUpZIpj3J1ZXpg0VTflrqojaOR1LgmSWs15s/2cczoK3DsxvMljV+Qn83gUP1xAS0k0LHBHecpsKv93o9NPsZKz5WewpbFvw56wwX0iqz1at3y86TFKFbuX7TpiDYto15t99/rpGB9M52dXyGo52kFaV6V1WImdlaKXqfqo8s8vWmXFQOinYpPkS+NbzaSxPJi8GUygX2E91UoEn6ae8fbhFC0RKFHQ78iBcZqK2OaA7jtK091Ud0CBNyJcKN3cTwgI5hx4SYBq+uQ7WU37cTRANHi7h4+642Sw+ceseHBARp2m3yqj0MOFehQNwkFGcvFHcHxglmnqZ9ty1fMIRHXGIBHjSV6fj2vPq7l0ot2VaDB628cnfuAI7l9g/E1c5a6+5zp+j0UCAowFDcZpNHGlAZp9FHUJZeZSHAxTcFIwXn0gZ+cMiR8Wahx+JtgaeKBzlQa3KSvm0kTrOKxahmh1vWV9XQ+XQd6PuBAIjMmuugGr8ayZGHjU7V4aK+GEfO4bk1kjSInH3XG/S6UXOPPT4wTIBmVn4xdO06LZSUCVl5J1fQuXQuUPCPexP+y5RfwGg8jRhQAobxwBl+PqEZ5RLv5ZPW/WYtJxvHvMq6Me8l9qWFfE8NP2JSIrXQXDrgkI/xM/vq3/ewcQrJSwgpYDI9ERFf2uoB53N5LFKoCWyx23sL+FdP6poSejVCXpBui0hh3TtaindIIaSSNYnkYvdv254PV+1x4rgul9vMgjLR1jwlBIgVIDvUmiIIHxIZjfOzh3Pl+7pc4TudRmj2Pi7Jipuys1t8/82ujTcC5TM0c9OSjxbndg1UogWbBE8OSe2lzjpmQQR06a4YfymiTsNyWAebcGp9LT59Xoqc6b9H6K2EqvRBPwLUDS1bBk7LNkyM74lFeDauwLjL7SeXQcQzgdBLtW07ALwf+O677snRuHfK7tRsJzEiRZkSLlYw8nXtcKGL3QgxvEZxy851McDU07C86M1g0kNwjjIQD6hASEPK2+p3/oWwNNvMzk5+y1EiYgU9CTUGZm40RsgEES6xyB6vyk/taF+rlqazVpyGv8Kz1Ttum5mE7ZgQCVW4CzY0kVukEFlBUOGt+2QhK2AkT6RQg5cDZ6Ts9I356Vt8bedSIVdWzArnInh/AibIUl2ngfnPd7uceIBhDJL/u5jeaahho+nPaMqocfCj86DOa0xqjWRcsn+9l4CkgziqmV9YDCS4ngAgGXt4Tuid41h1kQNXTFL1ncKfQ7EyvyOtUsHnTF5ccBeYNBuf6/D2UtTeGk0c0w08bGOQ9oZarifHOYF2s6pB+KYth7WE1ZyHKSTdGBgoFpMYrR35TIpGv8CT7IzIMdlRy3tPYGzQSYu5kAHEr8JtADSb6hyqRXvy449I5qHfAZpsUaxZRQQWTC4y0GkyMMKnloWIvBTSFPcKBSgo7BPWfPGOVM4hjGQSdvn5HMnhSlmxPL5CQOayNyZ3Lk7pMjmspGwi9xIKS0frgiC7IZiwUqn1wuRKLYYK3lRSOIT5hVUbROdrV3lWl+XhXcngONGn7gIwnfvXCZ5znpBuY0VZRIVOynoPQHPOladUF8G7Xszw+ZA4/uv7YGB7Wf+hYmCnnVnWiRDNGv9bfjZUxbybAk0OHEgOdICQwvXP/TfFpsOj/2Irx3jh86lqS6CwyiH3wcUCA9kgJMBgQlP9EEatEihof44I19J6blIYCcUmWIDCs82wLdA0gwujDDQPI8Hoco71qAzz+v2mfsPvk95Jz5X5nFZigZWezBTOjem7CGGCOuf0023T9EMPSmUXLVxmfF160hBPfUhYgU0OBuqUq8KRESJ9I9NS8KvXXLtbIzLZJLC+0ZXaCKwqfQ4weP2kDd2Qoe69SmLLg4VqW3qBi6VGejC28+U9UZNmn+bCbYN2M4CAaUcANe+loNu3p90HhQCFH0yUiC69Cu41TRzP/r4U22zkM/UM3xQNhVWSgVlK3WPgvufzSoVUZaIGrXU1++lDmwdetTOaxHcmyIEodVNd2aTOi5QeThRgS024781gkMJiDFBs4+Z0IL7wn4cgmPB1cplGd+wl4EUkr72l6YE6emSH6X43Ot1UE9gGsMoRJzFWtpkpvRHHHZIou8mYd9BKUT5SkCXQJWGppsrBoh++MpNKRYX7Qn60eBYxLABmpKKrASDmrys4JUwND43VFMpTEjfhZPVD7+m5a/8zzFDjobTPtij/bAF36lm+yLNlXmhsyBDJ9rYy/4gxgAEtPrnJkcODdrbU8+gNToMm9EDmMQueWiVbO8NiEEwMn9FsK4ZkCscp1d4HChzwbi9N5ZMKNYhM3eKf1D+YCpnVd2c8e7yUxAz02JTzs+yBDzC9/FC1pygnKXGY1j9K7yI4ASPsx/5VUxAqYXzImIvRHW5vHvix1VRaet2d5Nwe7aMhy970qwz4Lz4RWgb7K2cvLLHDvsKIpZbAUEA2rchEQZiLziLFvVFZwnmmtw9D066wLxgp6cZQ3/N9t3CA6NnE+yPhQ9/usfKcSXHpT2PWjdpqCSfN0s4nwzpZQ7febv5Eg0X9Aoap5kdJ9VVXUIFbmn06iUdc1/jRrb9BpXdKBbxo8rvNvD7Utag2iQy/g0adZhfc4IEEye20dsWChrdeE8nXAnLyXBKje+gjn1UUeEu+wuRww2OQ01qG6gebX0eKRgTMnLiWDV+TUXrKrZ5KKZJxe0BXuqfSm7DyGO7Yaw8/WxbpO57F3rVekT2swM+k1JDBKInBC3Rxwdz/Xv8Hdg4OmZrYzu2I8zJgPfSrJ1G+iczMLgSs75JFd/IMd7hoKjMLPllOJ4gGITrxAItH5f8aUZrnfuACG8IyTABVxlsILzuJ3+JuctmnOw2kjJ08WKx4qzJ30EXcDUIJLRX8F2fWydNXx6F9NgkBaTkwm329zA9dP7J8XSEy3v/3rKpK52I2FevL6Yqc25qw7AxvUX5NC4QF7wG8oj/58iNHZGM8RJNF04sneoO2Yoov8kQiZKFWue1cK00rrJlAjUAOik747ti98lnTnpbKj//dYtKzrnWB5XudVuf5bgApN6me4RtxgCxifKOCqtWsk86y3/sFDkju2bFEuGPOdZ09TBXpCIElMiXRqRq2ayikJKxJuxDJ523QMeTIG7gagM1fRBitBBO5b6UwhkcuyB0gH99KA8TG5O62VFr4dBnpFyjyo27dEoRs+6RKxANPIY8ZiEB7NN+oM80Fy8sfWcTJe1ZotwzkNlQfMJH8JP085GucOw+gVaISgRKq4HxvbeS7PYB+5vrJVIcdlVyu+jXALAT+nyKXUPFdsSeH9Q5DVhtoFer/mRqNf71XNcc1UC7Wj7Rs7hxWIrgu6dD2X7pHR5oN1CqIGGvVrW2W7tgvMAne7I02rbrA0xyaoKzg0pt4EKL7atdwIS65fGeT5SDY/YR5J2BaAajkBRP6PzvBMAbnhuVYbK+V7qTgvISuGrONK0EerzePGWUG+8QaWBgG298lhJN/Q3Ty7aOC+Xmmr8F2T67Z+zb0XehFhSIycLwbvCLg4IMqHjZCJJ7nTKj7Ixj5VsAzhl0iqKyR28i7iCURU3kP5DocevWmBozNpj0DIWPmQMVGJyczZcgOkYKelM7QdzonfBvEj+KAg2vLq0HcHTxRdoimuVT9IlUr6zhgRO1Hm+meUnP6W0K4hG8AmyyamUu9vsIyE7Ksoh0AxPltShlPGwABmAyVJ/o5y6kc90FL1Ux4tk3TzdUt7PORDHXZVG/JEP3RFgQmLhv1L5RgweV/C74jjJU3AsUdOCXiNkwkFWpH8a/dQkrPMua8NNVqA41N6PhvOW1n8tvBGKcCVGHuoep5a9oEEhyb4p/xsIjOD77LA9ZHmpDH/dqwBBNeagPG2sHUQ9LdclFzicEZd5LDAyIjcoIBgpCVKxDDbGbL9abu2o2YHL6i5WLOyPloBIuHAL4L6BVTOCwEo+dbeARCjQTZ+YBtkyMaVdZNu2yLBuEd8OlmJ7ly+5LDtmeCWu54CM9HukwQ/7qW5oY2GQmdx0TnQmJVa0+ZtmPj4R2Rg/0FsX2xifbi02+RPAgVPDeRzKlMEOZqHU4VbBbwtEDJI/z289zKyoT3kSd1h87ncVd/HEcx44XV2aJZUQcwmz7eJT0tlDJfXLao3P9YGpcM8tOYZ/6TB+iFAyZCiIdzOAW1d2ABqesJkkvnvzEK8QJQK3v3JxU+8/bi4ezeqS040abkExiIT5JCWM0slzD3dOlcSpeFJE5lq7v7LAeWstxb0A/qwAiOs1DdBVfNCmJbM9IedktiM9w4qz/bfhsvrYBWyXHREGhr6tslkYPctoCiW/kjiB1QzWNpIClO1EKOhmeMznre53u3PxidfrsAwmS2TDWPvGhxUkQXLLNISvqbvoWTWVEmM+7rDa/xVXxk1VbQcs/wy01mWKx+jigi9CHJzATa7hw80se2eUJZNyI2mUCQ12o+mTU+OvxbZ8t8F1cnF3Crn4Ch+nlqvFX0q7nr1gZpbYbXA/A967NQ1assXMO4p5op2I9IigEbQgGcvh3RdI/pdHZ0s4linUo9+H3GS4R4/0SfSiggzoEd+mO9ZP7vlo5aHuOQxmLwB83qMWhty7C1ohfz3A7Kgvk3jXLz/ekMW+JnvauOfD+9SYlvN2fPbfjlIOg2eOZu+GV/X76JIwGQQg9PAYSI/UjkqOCCc2as0nNR262iKAT75Cih9k5QEkaUvZ15Oh2YwDXchA2hMECBYNKw19Ce43snSZ1Kf273F2Sb+FFdoHcZy3J73DLCKBO3mulLqU/MfHDW4KM942Rfj1uZ1E2OYEFdu7RVO2i2fOxpHGbNuGFqvRI2aoSSg9jSjPvDfaCy1QOQ6DTtzH6bnUyUzpAu0wFRg+QEazFsyakHBrCdZ/bQBAtEJi/HvBPE3wxlLha45OZhFqLswwg4jO/zU1iuEqKgozsIki1+TW+nlhngkO/1hKl9qssNHgzr9fhMDH5mFGt5j+B1yX+XUh2MOXOV3plyB1xD/3FUHOX4f9g7tE+sHeOvYMygFn+86CUgJ63kOhCoO7mmFqR+XVq0aLE5Etc66UYLP4gOGsrlDIfpAITph8cdtTMXdq/5mKA+hIe1HVIQN8m5IdPp/bJ4QREM41dBCvjdhCZdYOMOBWwWygVD49qL7EilCsYSZbPq/2pZ700687mdiqFb6846a12ZVijLPvLy+PpvA2zfLluS4YpBNktVbqyWiLaQQfrcuC44Niq0T+4MjhVTHF9oVq+VtUnRgVL7qkbRiLo0c+Ef1fKme8KHmG8NFA37/uhermAMMTUtbcqXYwq4miiGYjvZ3s3jMNN/TB5veKjjUpx3TRPRkmb3o9r4sfvtwEswz7C6NSgu48WVULBfJqkD6Lw6uR+VQz8JHtaGqPUtKRuRDi3TSJ49Zlk8Qi/vecX+dqaSz2bMDXb/9KfV+9mG9YmJVqsYGn3BitMdsC/Y7UwFnHwbGOnV8SPLrif77umgjlx2XoOgfLBKZOKwYr7yzuJ5cz5oXf7GRF/CHb0DZ1Fxj9+LDPPlYCnkfnh1UDmAulwNziVYyt2x6ipB7NWdhX9Tig1gJhwdk40JVmWF9OuPx68zfyENqMdTMoG5sbOxt5mJycj9daaDlpHYJOSM54IYwYfA35V2oSlCX1WIHG/Qi+64lfb/6MrQn9yJK6AkBBv8An5uX9nA8QyXdgwqyTi+g3MmL6BlPMZU/rPGHZbKyastevtUcFypFsbZIbxrUNr/iN8ZLQV5h+QD4OIEEKfz02XgECxzYcYSA5ycjI/+LBwBNRPzdUKxba1D9vsIF5UHi8btnlt1WLXo1DjTTO5sClWeH3oRRpHIEcecZoqlyCLc6EgTT9BY8vqKWj75Uc1EXj2J+Y9+WtZZMtTZsrAfPJwvxgqJyQ+/ifKR33RrRwLAs13BgFm1VrNfVvs6EL7OCVPHlgYWRSGQXATeDw7UD6zC14w2161P8GJw2m4xtvqEoVwtjYfQLrOHQ9FnC1lMfoWtWy2tFq3H6qSK0eRtkpd/YngqcLmO76v8hAA+a7Mun05gYWgWcfHClM7cPBOnbJ8zBR+/u6IUAMnm08GFmr5FUZLqYkhomCJN5uRnnVB0QMc2tBDui0U8PRdCFFAxR/nnDQjvV+NHqv/78jADc6D+GqiusNDxflSI9Bn3jMWEKI4Q6Vly7j57xFGXU8E4UDkzG6KlPL7H4d5W4R5vg9eJjvwae6FvRENf4Y8LfTHN1+tOz2UvbpETgpnPCiUOVT1c5j4CCLcWuTOfzOWYtt0g+82bbonm2/aGAa7cEkyPS+EN9Gtij/z8QlGuwskXVDlepHVhcuZ4YK9CxPXVZkduJWfzH3ZCXZKljc0/YlZO3mV9hVwYnC/vp18Ur3lrkgwd8/CS09jQZmoY0/H7sFfOuNtSzLfaob/dCcn1PVIhDLSzO/5XTLkAAF8gGilzAD2iiu1xItwXJsXygJt//5ryEwS4Nc+miFVwC6QYMkIGG7AYkIohZDO2RbsBPxCRuw8Bo2nodq0GzMbyc2zXYmSFh89wrx1oGWY18IMa5xkOUN4hxFYCGI6u/FJoWqS+2XTTF3osDLWA2eeSaG5etwKbUQLwyMANR5ijWmz3DFblAixVwDfnNLsah/7/ELnKbudXXV5ymRE/tR913Rj6OaOeC3/npUGv448yjgBGeangZeCboyqSOhRDzk1rWcoD10cipb33s02jwvNlPaUXWbKrfk3djv/OIcODX1WYLkCReEJMIBBJjAxEvKsuYiMFmSPKLAWOEwIBX/BMzvhImmDSc1iaEf+jnKxoObZN0YOh1myZU6yP7lE728C6crJHJ0IO7bqyF+ULOkXOy0GChaxFZLZC5deg9CJIU+4AWY1aPym8diCUQt4lxfyvQtdzX/XFkNYTD64teS3IBs9H7VsDMmDl6eM8aFmIQWMKmrgUM4LtljEPdtxOl2/XXys9Efelie4hDCMYtLzpidbOzBu8wQCNYjZ7RZy36x0D626N/NxKucn+HYfJuAwqJhbKN5WONjM3mWwLUjUBY6CKdSRWwQb29sN+Cso3XINSTPms1f/sKg2wz/Tl/046Oq9ytjV0zBfcquDABz0gaJde4vZSyn1IiQsy+TdNwH8WMdyAkId6DMgPqveo+K3USPlgRGoIWko17gCrhcEFwH3Lqlbh+g2qoGn6Wh973ScpVVQpledf8KdM7hyTqNmzZHovHpIaWz9UYjkhHTUBsE64wwGWAcYP1AL+iVYb7LlCrwKJwBXbvgE+URMFK8+XPudcNPvF3hm2AiQZAcYiyCQnQrloxdIMPR02C2aV/WCw+TMQ4zkHg9xVvQYG9koCUOBteKX453dhtuwtp0A9HlnbTw2moTz7bkS3AtWGcbR3Vp/w/dlP5nO9GK6trXUN8QrBykptCdkz17YeYG8Hzj2qSUe6tR7u3YoAbw2WkbkQqeJuIq9+6ZX6zIADSuOwIne2XnwDv4ncBjFnB/dKYpk/HLb2bIXvf+3RTVumBuBCO1996PDILe2AvysyP2jaddZd6UcRvydI9RHCmxT7og1UaOVvJ5BCFS1aXDvKV0mL5Rmbr3okcXS93Qvzo5mbd5rPQTKAAlotExTB7wtJCgMcxhWCbnDkRRLeL/86wCv3Pxxdxa07zlYzYQL9yfYAe7dY9PqTLqQU9wzFTPC4raZPZQ9FjFfuOwa9fA55rf3YPPrYX/HmHj3LvTC+6q3/ZkXbMbDI78Uv9u1jPQqn0Xu6xT41ElsEa86ghCD3WUKKgthYdyZuumbrd7XPviWSw8Fwp1CzzqOvq5m0i3ofAIc23i7VuPqM19j+5Tq6C05t22o/cJ0kaHszdquq67mHmc6+7+1nOrc9oYuWZX/yX0eOEtcr8VwWPoRN/9s+AJoBy4fF+r4q7d+LlQtVH/C0fFVD4fb7+Uu5bp3/rex/qIxClGlNpYe8kHrZt4ZZgpoQ9OMggVhBbyxe/1UbrGxKWFpE1RlTHlbWLQiRThcyxs+9hR/Mn5fnUjQ+qS/k2xajaXGY7NCVk7qy2Y71ho5miY4CvwEydtXib+2EkDAWbeujMEh9P7x71zDxZ/khTGuQMGNXREmdj8PpaPNtm0v++j1ZnFc77aDgdnJSKt67dNP5miLah5GmU29Dn8Tm7lItHkvzc46h36O1TnHAQ8NLazXngYqt5af9SkIbw/l2rY6oOtm4N6OAZgbg8G8/TRRFRdi9TcdJKOxZp8ey+Q05aVfG8SRNo0HeYOaAa4GmXnqXgiTPQpFEa3qD5InA2ZjWdtAuWO91XGOj7uJEFr8B36DL93VIWwAhjg3j5d1aUlLr+UGmF0XiSX4Q7JjWhWv+pSvB6opG49ma8+Fo6b99QX4VTlhsjvGNoHDwRVcdmpUu3JQT3S93B4zsaTZkxBTqU+tzqtjdNY/9CBxM+JrD9Ghl8fI9BUS/oCFIxkkiU8/MGiunrPMjgpe7fU+NJJRzx+IJwCFyUAuLPZFJT7d9BPDW7weVdevcxIlg6cDHGT2UBRkV/rjHzgtuwkR2p2RyUMnfAhI7O9DxKS5I0HgTHqaNc7m14Tq8iBZDQJZvRxb/GHQKKfwCmJa6wiqzbr5/a5piJDxzia/PbtVi95JHi5f3VIGjbJQwUqABgU3Qikh2OaXQxsZD0SoNu1en6YFa55MBTQarTtuMN0xA4Bdl2Rl+7gZXsYs0Oc1mWyKmyhb9IPHtwZW2zkqIaOpd5sgh5ikUDOMgaGOWxk6z9nHXl7WG/tnbAirY8jRsFr9rjwQMk5MvelejmbA9ms+DwVciyy546HLaEfQJbQxwv3vBfRA4ib67HcNA0O9EmJw7ZUgDHs9Y53lNicPTMoZ6x3739Jg36YxkEr27Q57SAUcAvAWGf4nNR6uydOvNl5XXa55Ps3xg2ByvisNDCimqW2qQBbe+rjcQJQ04pHk2gTqJYCW1Mmz+8KR3/sPGt6/4VsDFvIL2beFrw1zgyWqWEn0+7DLFsuCLDpymW9ohXI/lpPKhOokSLSsQ9n3anpu66RUXJRFPf6Y0JvWe6i6JaXmefN/21wUv85yfy2R2/FMeJfTRAMWSfCfKe9fnt7uJVT1HHMwM2YLkViA2U+s4NxDAl+AqCjgP73Tf3mY5Vk4pOrK0lgOg9o5RguJ1uX55i+JPJkq5t2XKee8ItTZx+RX1IPm7DuoPHEFHkxulWho3/jUwmVnd9DnnHZ3c94BqWcVEEn4CdzIAndFXWp4Whupu+x6uHsvivR1DoIZSyJlxVbueM/zBN1AJNJKt7ru8wGnCHN53oWm0ih3csVEsA3pSEuAFzOF+gBsXx8coggbiG3Enb6+n78mbZbN+a9NFyIBCJuDndun72oAAy4Apty4ZQpAzRWQNBVPp27rOMlWtAURsRwF2BGOem3zbUHZyRbhsDs0xm2YLTgLn7dM6VZmAwFB5AJtCrAiGoFxFrb2iFbqHB7El/gtHn4ONcwD42c7RezJ6eq92Usg5IVuAiWC476XkCCOrRF9Ju8GzO6O9ZC1vEvpLXbxEM3MLeiUZ9FGQwioLq0fTI4ky0dmjaly+Pm8FgUcT0IDfOSwi+8HhH0TP5u83Tm7yy5glVrpQWhM/hU0wruUk+BYqzXGqTuQignHex6pSQMmhACoOmLD/YEC6JrAMmcB0RqmCy+mtHe7LMABamfU1SWTYP8zyeGahOnaWrhWiYqhjfRMTrEbB+hBjD4eBXVlTMukG0vtUV+DXP/sPLgdTnJhvjw3Jd5t3RzQvjo2bKJAzLAOKoaAFAxI4JWX/QDoPVyoh62Y0qN8IUGoUcs+Q9A9GSz8Mx1x2Y5mNpXSTiEGA4a6ZjXtMP6AmYmLxCZeDFb802E+XtqaBazsRXH7zRWNUcPyXXFT8Fxdyh/NEn8uk4avfTP6G8OQfUdEP1XT2195m5Uwy8dGY1vhhEdFO+kJGqnqmTjRPMAtglBVcmPTZ2wXck9rj8buC3pyU/D9g1R034EDfD1wZ/EjCUtXfgxVVbCqulAPMizh9r0QSSWoK4bLFh6j5z5kLOrR7c14U+GEevuBik8uvtiBFe6YxH4Oa69T79JzgcjU+/ffAmgPLuuwYz4ZIKYHU8UaxH44mRcbL+htB7sJkivAVfj0+yWAtowtmJCcE84bu8SULEJacF7cioC0iCiFsqm04oJFfQu53lF36ebrYMuYLZH2vDwaQYXYXtT0LClkXU6f6GP6GfUzH0l+cVPgZtACZaABOF8sVuah9aN0fvVmm/v/tdiQD69XBV6CPykJui4K9DSksIU02AEl806yKQOUPN4cpB8E/tagYyrIcApVHW0ZjjwM31Q+CwQ7tYriqfI8WN0/DubQAAp8OXKtCyvbO0TXiUw6SFv+h5PwGwv2fMP2WfijXHnZ/qVKbfpUn91ceVymH4Be3fkVtfMwHdBFBxoyaY5eaWwfG+KYuvbJYEJVv2AURnT6QKMajlZyms9BCyWxjWHYg+gWHD29UMLVvGxT9P9T5G0KPjqsr7oJF2QK+YJfqMEJGkZTK4Emj1B1gp+cwa6Swoy1G667to2tcPrwjdvEEm64b/z8mYoM/zM2XiUwjxo0mGOqZ8HFCQ2cB4FHMZVKf9U/h5tbvJ4qVg2jab6xGy2wSYvDsOxRvX8D2CJGABL2vwBU7rdbC9/9fMV1KRRbYrveBzlqJsDoYSczyldTEC9d7WLNL4lDYlbiTQIu8NxYLGPhQL+NwWx8EWjER1RjxUN6wpWemf67aVgcGoVz3otGBaznc/Ubp0DidCbMYLSIzVn5KVehFV+BymAE3Ez96vnZ+dkx5Tw9ORM+F59WM/4ilDMkoVV9HGiwqwq9F7LxP1Ths6Rz93XHrFXXSTZiw+grv8g6kjjf90WEJqRDJX9gn29ditroes9wb6cyLz7cL5HbYH8UnQdOSFLeEr6/i7UcF9q9dY0ft/Df8jxmDfGerW93GbxLa9VzbCPslErPtvX3vvsbuTQBM2Ys96E4zhHsk83HnI2okePE9NtflFJYWatviI2l+2NYut8lukR1pSLJmLYgPemURarWf6+6f+/QsYPkJxNCwEpPrOl12bCVZUn/Q704AjaPPCy2RyCVK4V0b6egZVZODlTYu9E30j9I9Nu09skiakHGZZHxF/EWaEu17U2i3YplzIx2M6WcVOhR6XBOL8woS67aeEBM8wWGBpoTAmROKnemZ0pSwBVzI2pS0tLenF7GzX+5vv37uqrzW35L2xQO5tqe7KkBKUxwcHmnf/mOmwFKactv9bsFqpvKt9tbHn/ybfwOvOwtmKZrkEwfBXsdR8Xf18HR2B42jSGc/WkT+rbpT5r8qoK6ky/qPM5INauyemnkplKagUO1b0hJQwDOW55V3JJtAtVaW13PA8mMrtu5yb0fsvslFvxmnoNbKukdnLBKPC2mYO8QVptIs++ULKK/Z/J8WuJnviDXqy23/buf6XagCx5achUn8SV4ibQHL2TevJkYRrBj17WIBBGbdxvyCG/IGyHRoSV1lJE1xRaIzTooFJ58xW/sCEthFjqL4O31NJd+0R8BOvtVx4ODo/nL2fWHeghveA8Tfx15DEkYzbHgtcZtcsoOiK6tc3w1V8y2ud0BYVsGGE1S8EPexw/QkZdsM9/D9I/rVzrwTLxVD4oNymu0xWeRnhvuHsduXTnd40/K5qCCvd2Z1RI02kyLZUlrWtyluXYSIg+4d97L9C5NiBqJKtlJKupfH7LN9wZxHttPSbz2V4Dvw5X8ZZn3SEuwgTBB+UFutsWvuru/Ub27XdaCCOjYkT8dKg0KG0ou6jYQNz+s9geMlwWAzqDF7j7fen1i5rezNh05ZraSjA4qH4m8rByECNAUlp99hbYVSP/dPeeYCbBWaaXI1MM7KjJUkfyBuqK2dYmH7G4mBFklK9KRHJzUCkAvn5L6+tg1qFCf0JWc3NqEEfoede7wEBh6cNQGn8gNofjgSR/98oQHY7L142pataYeFqx5DpCwvARw5iz8aAHgINaVY66+3aDR7ksRhP6IYcJeo+cAxyjfLqym/4QOImrynawOYlb2AZg3mn1TB2FhH51txUUd9kE0sqAdctOjNSHnjUb3y+01C1zW69+C86WEVTKsNHq9O/0FBPGaafUXhOvsGsQ2sAEpUuSGbCHt0iOdfdg+wQVwz2Zod/0vjI1QsxulKenBWajgODC7fSJw53oLrjzODsQmCQthklVvhjYYPGM8S1eK1QESe5yhcsgxYTJrHMA8XM3BE42MRc7AwaHovXudyHrlXXqhww2FT5EHR7V+R+a9D4V0DFI+lmt5m8jEOg8jj8cYhunnACFWxE+zu+XSFsuOTVaqVsd93xnixIxGVFpKPe4odAfBSK1kiTCSe8evpjw1jQ9ZjN6TPVXvK7MHI8MhmtDacHTQegcZP/5k9Zb83n0fhYyG3F/kF75cgqYE+mMh2594tl+NqL0SjggILMAN/S2bbvlLcMiGVt2VMztTNWy3Zd3tmjDFRBgj+v2fjV+kLdtrU2RDBHNo2v3iaaW90/DXFFUVqgNVNKO/bzyDElfHO1hkxhevbloeGD4Md7vSL/Jv12fInD7VImiHGC8BBf7GntQyeJTnPoCxxKRPftlu2xdHB9DqhzbbQCqTeATR5HJPPUDHSgD7qcB2gQP3WetrJBijxPIkAsefRSUBdVgm5OUVjLtEozpSW9mc33jwlAFfXCgYK8UOmEWNnARLMXq5ohzTV3fxE7n8BXYe7X/S/Z9wcBc/BQgX5gLH021Wd+q0ANphDbRPyiQc+FAJjm8xVfnQmNEg6QMNJYy2iCkr/IkqyeVMG8ymzdgsOfDeO8ZMbc8+DAWsODN0dE/wU123BcEis8t105rFxDAEVlaiWobF6GlJcjQjDb2I6fXkG7imxvQftSYDNXKWdqQbb5PD32U48vxK3qQOHstcQ9Jb+H00SGmBiFJcDzN62PLLyKCANVlWqzuhDAo/V/ehJRXyfxIjZ15NQn6UqTOCfM+HjODvmOYDbNDqhdR9vviWR5YU41+09Wil5Q1a20l5jbFRxXNj8xi+o50aeSaAqOTgEfQnSVHjy7dR9b+u1kkPwDlrDhRP7X3bXfEbH0E9ZbvwKeSt9Tr15Kv2FzyFAGf7L9USk/ZbWdcKVaXnUPS8Fh01TNrhPMaPAqWmBDLURvYxd4RFI65tf4ASgx2r4XtyH9j7TIM3AY3l4SET/3G10P1C+6wdbqH3beB51jb8Cuho8UnKYpPVpB5RJDhfUv/M8IXRhCABqLZsfl5DX7p5G7dV8vfJFji+Y7hA69jur7MGIi0JtCnE3NOifzRLiM7whDULbS/rRTN118kLvo6kuAMo/Dv+nVToq+LHhJZnp248TZbtXm3cmOnpL+bWWR1gNygSvFVB6DdIdZgGJc3nbXUgYr0FFDlSmQzuSMtnCP0dNLXJKyLKBkZvNXwd4exgwcEX2eCF2lkbrWs6rbfTyWJdpFo0cY1OiGKUFqZs7TlV2kZFdtLd895GaUg1VxNwEDg8wb3ftVTNoHGt8BNDq4KAieiwrzKrSp0SKXDBYeqrqECDfPuxIL5g+dYjL36be0iCwUcOx46Gu4YdOz6cpRVghK6wxOqIrlHoE9HIo4zk+paWNwoIFcZMQKULYW14ByIUHVFyY0dcYMVQPXhrgrAtRMYSfg8vHnO448AsS+XhWz7uYW7eLPKHDwI0C6GcfH/IV0XBhetCVnLaU0A/4yum7ouAB7J9EimOAAAAAA==" alt="Tia"><div><div class="ey">Tia’s listening room</div><h2>Choose a capsule</h2><p>Five little companions.<br>One thing to listen for at a time.</p></div></div>
 <div id="capsuleStage" class="capsule-stage" role="group" aria-label="Capsule lesson selection"><div class="capsule-center"><img id="capsuleCreature" alt=""><strong id="capsuleName">JELZE</strong><small id="capsuleKind">NEUTRAL · Foomy S</small></div></div>
 <div class="capsule-card"><span class="ey">Focus · <span id="capsuleCount">02 / 05</span></span><strong id="capsuleFocus">Resonance</strong><div class="capsule-arrows"><button id="prevCapsule" aria-label="Previous capsule">◀</button><button id="nextCapsule" aria-label="Next capsule">▶</button></div></div>
@@ -612,7 +612,7 @@ const SpectrumInk=(()=>{
  const cap=(x,a,b)=>Math.max(a,Math.min(b,x));
  function points(raw,duration){const bins=new Map();for(const p of raw.slice(0,3000)){if(!Number.isFinite(p.t)||!Number.isFinite(p.f))continue;const t=cap(p.t,0,duration);bins.set(Math.round(t*1000),{t,f:cap(p.f,30,5900)});}return [...bins.values()].sort((a,b)=>a.t-b.t);}
  function render(strokes,duration=8,rate=32000){
-  duration=cap(Number(duration)||8,2,12);const data=new Float32Array(Math.round(duration*rate));
+  duration=cap(Number(duration)||8,.04,300);const data=new Float32Array(Math.round(duration*rate));
   for(const [si,stroke] of strokes.slice(0,48).entries()){
    let p=points(stroke.points,duration);if(!p.length)continue;
    if(p.length===1||p.at(-1).t-p[0].t<.025){const c=p[0];p=[{t:cap(c.t-.04,0,duration),f:c.f},{t:cap(c.t+.04,0,duration),f:c.f}];}
@@ -636,9 +636,237 @@ const SpectrumInk=(()=>{
    const u=cap((px*dx+py*dy)/(dx*dx+dy*dy||1),0,1);best=Math.min(best,Math.hypot(px-u*dx,py-u*dy));}
   return best;
  }
- return {render,points,distance};
+ function mix(base,rate,stroke){
+  const tone=render([stroke],base.length/rate,rate).data;
+  if(tone.length!==base.length)throw Error('Stroke and source lengths differ');
+  // Scale the added layer only; the original is never globally normalized.
+  let gain=1;for(let i=0;i<base.length;i++){const y=tone[i];if(y>0)gain=Math.min(gain,(.98-base[i])/y);else if(y<0)gain=Math.min(gain,(-.98-base[i])/y);}
+  gain=Math.max(0,gain);const data=base.slice();for(let i=0;i<data.length;i++)if(tone[i]!==0)data[i]+=gain*tone[i];
+  return data;
+ }
+ return {render,points,distance,mix};
 })();
 if(typeof module!=='undefined')module.exports=SpectrumInk;
+</script><script>/* Voiceglass spectral eraser. No I/O, dependencies, synthesis or normalization.
+ * Classic script: SpectralEdit.erase(pcm, rate, stroke); also CommonJS.
+ *
+ * pcm: finite mono Float32Array; rate: integer 8000..192000 Hz.
+ * stroke: {points: [{t: seconds, f: Hz}, ...], width: full Hz, level: 0..1}.
+ * Width defaults to 120 Hz, with a 100 Hz minimum; level defaults to 1.
+ * Finite width/level values are clamped. Empty points or level=0 are no-ops.
+ * Points remain in drawing order (including verticals, backtracks and loops).
+ * Out-of-bounds paths are intersected, NOT moved onto the nearest audio edge.
+ *
+ * The swept brush is an ellipse with a 60 ms time radius and width/2 Hz
+ * frequency radius. Its inner 80% is a full cut at level=1; the outer 20%
+ * has a smoothstep feather. Repeated visits within ONE stroke use max, not
+ * multiplied attenuation. Separate calls compose in the caller's order.
+ *
+ * A 64 ms Hann STFT, 16 ms hop, real symmetric spectral mask and inverse
+ * overlap-add preserve phase (no transport delay). Only inverse-FFT DELTAS
+ * are added to a copy of the input. Samples outside affectedRange intervals
+ * are bit-identical, including signed zero. A stroke can affect PCM up to
+ * ~92 ms before/after its points: the brush radius plus half a window.
+ * File edges use zero padding and the same complete Hann-squared overlap
+ * normalization, not a truncated-window gain boost.
+ *
+ * There is finite time/frequency resolution: this is not independent pixel
+ * deletion, source separation, or a brick-wall notch. Short/steep paths and
+ * file boundaries have weaker selectivity; smooth transitions can ring.
+ * A real nonnegative gain preserves each STFT coefficient's phase, not all
+ * phases of a transient after overlap-add. Removal can raise waveform peaks
+ * by undoing cancellation; NOTHING clips/limits/rescales the result.
+ *
+ * Cost: one required full PCM copy, FFTs only near the stroke, and a local
+ * Float64 delta buffer per affected interval. Only read windows are checked
+ * for finite PCM; callers must supply finite PCM elsewhere. At most 8192
+ * points, rejecting rather than silently truncating overlong paths. No state
+ * carries between edits other than one immutable FFT/window plan.
+ */
+const SpectralEdit = (() => {
+  'use strict';
+  const TAU = 2 * Math.PI, TIME_RADIUS = 0.060, CORE = 0.8, MAX_POINTS = 8192;
+  const clamp = (x, lo, hi) => Math.max(lo, Math.min(hi, x));
+  let lastPlan;
+
+  function sizes(rate) {
+    if (!Number.isInteger(rate) || rate < 8000 || rate > 192000)
+      throw new RangeError('Expected sample rate in 8000..192000 Hz');
+    const hop = Math.round(rate * 0.016), window = 4 * hop;
+    let fft = 1;
+    while (fft < window) fft *= 2;
+    return {hop, window, fft};
+  }
+
+  function prepare(length, rate, stroke) {
+    const shape = sizes(rate);
+    if (!Number.isSafeInteger(length) || length < 0)
+      throw new RangeError('Expected nonnegative PCM sample count');
+    if (!stroke || !Array.isArray(stroke.points))
+      throw new TypeError('Expected stroke.points array');
+    if (stroke.points.length > MAX_POINTS)
+      throw new RangeError('A stroke supports at most 8192 points');
+    const width = stroke.width === undefined ? 120 : stroke.width;
+    const level = stroke.level === undefined ? 1 : stroke.level;
+    if (!Number.isFinite(width) || !Number.isFinite(level))
+      throw new RangeError('Expected finite brush width and level');
+    // A brush wider than the whole two-sided spectrum is unnecessary; this
+    // generous ceiling still permits a full-band cut centered at Nyquist/2.
+    const radius = clamp(width, 100, 2 * rate) / 2, strength = clamp(level, 0, 1);
+    const points = stroke.points;
+    for (const p of points) {
+      if (!p || !Number.isFinite(p.t) || !Number.isFinite(p.f) ||
+          Math.abs(p.t) > Number.MAX_SAFE_INTEGER || Math.abs(p.f) > Number.MAX_SAFE_INTEGER)
+        throw new RangeError('Expected finite, safely representable t/f coordinates');
+    }
+    const segments = [], intervals = [];
+    const half = shape.window / 2;
+    const firstPossible = -1, lastPossible = Math.ceil((length + half) / shape.hop) - 1;
+    if (length && strength) for (let i = 0; i < Math.max(1, points.length - 1) && points.length; i++) {
+      const a = points[i], b = points[Math.min(i + 1, points.length - 1)];
+      if (Math.min(a.f, b.f) - radius >= rate / 2 || Math.max(a.f, b.f) + radius <= 0) continue;
+      const first = Math.max(firstPossible, Math.ceil((Math.min(a.t, b.t) - TIME_RADIUS) * rate / shape.hop));
+      const last = Math.min(lastPossible, Math.floor((Math.max(a.t, b.t) + TIME_RADIUS) * rate / shape.hop));
+      if (first > last) continue;
+      const dx = (b.t - a.t) / TIME_RADIUS, dy = (b.f - a.f) / radius;
+      segments.push({a, b, first, last, dx, dy, inv: 1 / (dx * dx + dy * dy || 1)});
+    }
+    segments.sort((a, b) => a.first - b.first);
+    for (const s of segments) {
+      const prev = intervals[intervals.length - 1];
+      // Merge overlapping *synthesis* supports as well as adjacent frames;
+      // this lets each local delta be committed without overwriting another.
+      if (prev && s.first <= prev.last + shape.window / shape.hop) {
+        prev.last = Math.max(prev.last, s.last); prev.segments.push(s);
+      } else intervals.push({first: s.first, last: s.last, segments: [s]});
+    }
+    let frameCount = 0;
+    for (const r of intervals) {
+      r.start = Math.max(0, r.first * shape.hop - half);
+      r.end = Math.min(length, r.last * shape.hop + half);
+      frameCount += r.last - r.first + 1;
+    }
+    return {...shape, radius, strength, intervals, frameCount};
+  }
+
+  // Conservative bounds, end exclusive. frameCount is a scheduled upper bound;
+  // empty masks (e.g. a diagonal just outside the spectrum) skip the actual FFT.
+  function affectedRange(length, rate, stroke) {
+    const p = prepare(length, rate, stroke), r = p.intervals;
+    return {start: r.length ? r[0].start : 0, end: r.length ? r[r.length - 1].end : 0,
+      intervals: r.map(q => ({start: q.start, end: q.end})), frameCount: p.frameCount,
+      fftSize: p.fft, windowSize: p.window, hopSize: p.hop, width: p.radius * 2,
+      paddingSeconds: TIME_RADIUS + p.window / (2 * rate)};
+  }
+
+  function planFor(shape) {
+    if (lastPlan && lastPlan.size === shape.fft && lastPlan.window.length === shape.window) return lastPlan;
+    const size = shape.fft, reverse = new Uint32Array(size);
+    for (let i = 1; i < size; i++) reverse[i] = (reverse[i >> 1] >> 1) | ((i & 1) * size / 2);
+    lastPlan = {size, reverse,
+      cos: Float64Array.from({length: size / 2}, (_, i) => Math.cos(TAU * i / size)),
+      sin: Float64Array.from({length: size / 2}, (_, i) => Math.sin(TAU * i / size)),
+      // Periodic Hann: sum of four squared, quarter-window shifts is 3/2.
+      window: Float64Array.from({length: shape.window}, (_, i) => 0.5 - 0.5 * Math.cos(TAU * i / shape.window))};
+    return lastPlan;
+  }
+
+  function transform(re, im, p, inverse) {
+    const n = p.size;
+    for (let i = 0; i < n; i++) {
+      const j = p.reverse[i];
+      if (i < j) {
+        let v = re[i]; re[i] = re[j]; re[j] = v;
+        v = im[i]; im[i] = im[j]; im[j] = v;
+      }
+    }
+    for (let step = 2; step <= n; step *= 2) {
+      const half = step / 2, stride = n / step;
+      for (let base = 0; base < n; base += step) for (let k = 0, t = 0; k < half; k++, t += stride) {
+        const a = base + k, b = a + half, c = p.cos[t], s = inverse ? p.sin[t] : -p.sin[t];
+        const vr = re[b] * c - im[b] * s, vi = re[b] * s + im[b] * c;
+        re[b] = re[a] - vr; im[b] = im[a] - vi;
+        re[a] += vr; im[a] += vi;
+      }
+    }
+    if (inverse) for (let i = 0; i < n; i++) { re[i] /= n; im[i] /= n; }
+  }
+
+  function brush(mask, segment, time, binHz, radius) {
+    const {a, b, dx, dy, inv} = segment;
+    // Restrict bin visits to the part of this segment near this frame. A long
+    // diagonal does not force a whole-spectrum scan for each of its frames.
+    let f0 = a.f, f1 = b.f;
+    if (a.t !== b.t) {
+      const u0 = clamp((time - TIME_RADIUS - a.t) / (b.t - a.t), 0, 1);
+      const u1 = clamp((time + TIME_RADIUS - a.t) / (b.t - a.t), 0, 1);
+      f0 = a.f + (b.f - a.f) * u0; f1 = a.f + (b.f - a.f) * u1;
+    }
+    const low = Math.max(0, Math.ceil((Math.min(f0, f1) - radius) / binHz));
+    const high = Math.min(mask.length - 1, Math.floor((Math.max(f0, f1) + radius) / binHz));
+    const x = (time - a.t) / TIME_RADIUS;
+    let any = false;
+    for (let k = low; k <= high; k++) {
+      const y = (k * binHz - a.f) / radius, u = clamp((x * dx + y * dy) * inv, 0, 1);
+      const d2 = (x - u * dx) ** 2 + (y - u * dy) ** 2;
+      if (d2 >= 1) continue;
+      const v = clamp((Math.sqrt(d2) - CORE) / (1 - CORE), 0, 1);
+      const value = 1 - v * v * (3 - 2 * v);
+      mask[k] = Math.max(mask[k], value); any = true;
+    }
+    return any;
+  }
+
+  function erase(data, rate, stroke) {
+    if (!ArrayBuffer.isView(data) || Object.prototype.toString.call(data) !== '[object Float32Array]')
+      throw new TypeError('Expected mono Float32Array PCM');
+    const shape = prepare(data.length, rate, stroke);
+    // A fresh owned array even on no-op; never retain/mutate the caller's PCM.
+    const out = new Float32Array(data);
+    if (!shape.intervals.length) return out;
+    const plan = planFor(shape), n = shape.fft, half = shape.window / 2;
+    const re = new Float64Array(n), im = new Float64Array(n), mask = new Float64Array(n / 2 + 1);
+    for (const region of shape.intervals) {
+      const delta = new Float64Array(region.end - region.start);
+      let active = [], next = 0;
+      for (let frame = region.first; frame <= region.last; frame++) {
+        while (next < region.segments.length && region.segments[next].first <= frame) active.push(region.segments[next++]);
+        active = active.filter(s => s.last >= frame);
+        mask.fill(0);
+        let touched = false;
+        const center = frame * shape.hop;
+        for (const s of active) touched = brush(mask, s, center / rate, rate / n, shape.radius) || touched;
+        if (!touched) continue;
+        re.fill(0); im.fill(0);
+        const start = center - half;
+        for (let i = 0; i < shape.window; i++) {
+          const pos = start + i;
+          if (pos < 0 || pos >= data.length) continue;
+          const v = data[pos];
+          if (!Number.isFinite(v)) throw new RangeError('Non-finite PCM in affected window');
+          re[i] = v * plan.window[i];
+        }
+        transform(re, im, plan, false);
+        for (let k = 0; k <= n / 2; k++) {
+          const gainDelta = -shape.strength * mask[k];
+          re[k] *= gainDelta; im[k] *= gainDelta;
+          if (k > 0 && k < n / 2) { re[n - k] *= gainDelta; im[n - k] *= gainDelta; }
+        }
+        transform(re, im, plan, true);
+        for (let i = Math.max(0, -start); i < Math.min(shape.window, data.length - start); i++)
+          delta[start + i - region.start] += re[i] * plan.window[i] * (2 / 3);
+      }
+      for (let i = 0; i < delta.length; i++) if (delta[i] !== 0) {
+        const pos = region.start + i, value = Math.fround(data[pos] + delta[i]);
+        if (!Number.isFinite(value)) throw new RangeError('Spectral edit exceeds finite Float32 range');
+        out[pos] = value;
+      }
+    }
+    return out;
+  }
+  return Object.freeze({erase, affectedRange});
+})();
+if (typeof module !== 'undefined') module.exports = SpectralEdit;
 </script><script>'use strict';
 // Current work and A/B are independent in-memory takes, not three-second statistics pins.
 let shown='current',currentWork=null,takeLabel='',drawMode=false;
@@ -646,11 +874,11 @@ function copyTake(take){
  const s=new Take(take.rate,take.limit);s.n=take.n;s.next=take.next;
  s.chunks=take.chunks.map(c=>c.slice());s.frames=take.frames.slice();return s;
 }
-function captureView(copy=false){return {take:copy?copyTake(store):store,origin,exampleName,label:takeLabel,sec,lens:$('lens').value,markIn,markOut,loop,chain:$('chain').textContent,drawing:origin==='draw'&&store===inkTake?inkState():null};}
+function captureView(copy=false){return {take:copy?copyTake(store):store,origin,exampleName,label:takeLabel,sec,lens:$('lens').value,markIn,markOut,loop,chain:$('chain').textContent,viewStart:Scope.start,drawing:store===inkTake?inkState():null};}
 function restoreView(v,key='current'){
- release();stopSound(false);resetTake(v.take,v.origin);exampleName=v.exampleName;takeLabel=v.label;
+ if(drawMode)leaveDraw(false);release();stopSound(false);resetTake(v.take,v.origin);exampleName=v.exampleName;takeLabel=v.label;
  sec=clamp(v.sec,0,store.seconds);markIn=v.markIn;markOut=v.markOut;loop=v.loop;
- $('lens').value=v.lens;put('chain',v.chain);shown=key;if(v.drawing){inkStrokes=structuredClone(v.drawing.strokes);inkDuration=v.drawing.duration;inkTake=store;inkHistory=[];$('drawDuration').value=inkDuration;refreshInkTools();}compare();update();
+ $('lens').value=v.lens;put('chain',v.chain);shown=key;if(v.drawing)restoreInkState(v.drawing,store);Scope.setView(store,v.viewStart??0);compare();update();
 }
 function slotName(){return shown==='current'?'Current':shown;}
 function updateCompareControls(){
@@ -693,7 +921,7 @@ const Scope=(()=>{
  const colors=Array.from({length:256},(_,k)=>{let i=1,v=k/255;while(stops[i][0]<v)i++;const [a,b]=[stops[i-1],stops[i]],r=(v-a[0])/(b[0]-a[0]);return a[1].map((n,j)=>Math.round(n+(b[1][j]-n)*r));});
  let basis=null,lens='',cache=new Map(),viewStart=0,span=8;const left=43,right=53;
  function tile(frames,n,key){let tile=cache.get(n);if(!tile){const c=document.createElement('canvas');c.width=100;c.height=240;tile={c,ctx:c.getContext('2d'),used:0};cache.set(n,tile);}const count=Math.min(100,frames.length-100*n),missing=count-tile.used;if(missing>0){const image=tile.ctx.createImageData(missing,240);for(let x=0;x<missing;x++){const z=frames[100*n+tile.used+x][key];for(let j=0;j<240;j++){const k=4*((239-j)*missing+x),c=colors[z[j]],a=image.data;a[k]=c[0];a[k+1]=c[1];a[k+2]=c[2];a[k+3]=255;}}tile.ctx.putImageData(image,tile.used,0);tile.used=count;}return tile;}
- function draw(s){const {take,sec,key,live,overlay,lo,hi,example,drawing,loop,markIn,markOut}=s;span=drawing?take.seconds:8;
+ function draw(s){const {take,sec,key,live,overlay,lo,hi,example,drawing,loop,markIn,markOut}=s;span=8;
   const w=chart.clientWidth,h=chart.clientHeight,d=Math.min(2,window.devicePixelRatio||1);if(!w||!h||!take)return;
   if(basis!==take||lens!==key){if(basis!==take)viewStart=0;basis=take;lens=key;cache.clear();}
   const maxStart=Math.max(0,take.seconds-span);if(live)viewStart=maxStart;else if(sec<viewStart||sec>viewStart+span-.00001)viewStart=Math.min(maxStart,Math.floor(sec/span)*span);viewStart=Math.min(viewStart,maxStart);
@@ -709,11 +937,6 @@ const Scope=(()=>{
   function grid(y,label){g.fillStyle='#c4b695';g.fillText(label,left-6,y+3);g.strokeStyle='#d7c29426';g.beginPath();g.moveTo(left,y);g.lineTo(r,y);g.stroke();}
   [0,2000,4000,6000].forEach(v=>grid(Y(v),v===0?'0 Hz':v/1000+'k'));
   g.textAlign='center';for(let t=Math.ceil(viewStart);t<=viewStart+span;t++){const x=X(t);g.strokeStyle='#d7c29418';g.beginPath();g.moveTo(x,top);g.lineTo(x,bottom);g.stroke();if(t%2===0){g.fillStyle='#c4b695';g.fillText(t+'s',Math.min(r-7,Math.max(left,x)),h-6);}}
-  if(drawing){
-   if(loop){g.fillStyle='#ffda94';g.fillRect(X(markIn),top+1,X(markOut)-X(markIn),2);}
-   g.strokeStyle='#f1dfb6';g.setLineDash([4,4]);g.beginPath();g.moveTo(X(sec),top);g.lineTo(X(sec),bottom);g.stroke();g.setLineDash([]);
-   g.textAlign='right';g.fillStyle='#c4b695';g.font='10px InnMenu,monospace';g.fillText('Hz',left-6,top+18);return;
-  }
   // Exactly two pitch reference lines; no shaded bands or additional F0 grid.
   // Defaults are editable practice conventions, not universal gender thresholds.
   for(const v of [lo,hi]){const y=P(v);g.beginPath();g.moveTo(left,y);g.lineTo(r,y);g.lineWidth=3;g.setLineDash([5,6]);g.strokeStyle='#142a3cd0';g.stroke();g.lineWidth=1;g.strokeStyle='#8cccf0';g.stroke();}g.setLineDash([]);
@@ -738,7 +961,8 @@ const Scope=(()=>{
  function point(clientX,start=viewStart){return start+span*Math.max(0,Math.min(1,(clientX-chart.getBoundingClientRect().left-left)/(chart.clientWidth-right-left)));}
  function frequency(clientY){const r=chart.getBoundingClientRect();return 6000*Math.max(0,Math.min(1,(r.height-24-(clientY-r.top))/(r.height-36)));}
  function coordinates(t,f){const r=chart.getBoundingClientRect();return {x:r.left+left+(t-viewStart)/span*(r.width-left-right),y:r.top+r.height-24-f/6000*(r.height-36)};}
- return {draw,point,frequency,coordinates,get start(){return viewStart;},get span(){return span;}};
+ function setView(take,start){basis=take;viewStart=Math.max(0,Math.min(start,Math.max(0,take.seconds-span)));cache.clear();}
+ return {draw,point,frequency,coordinates,setView,get start(){return viewStart;},get span(){return span;}};
 })();
 </script><script> 'use strict';
 const $=id=>document.getElementById(id), put=(id,v)=>{const e=$(id);if(e.textContent!==String(v))e.textContent=v;};
@@ -834,36 +1058,82 @@ function generateCustom(play=false){
  }catch(e){msg('Could not generate: '+e.message);}
 }
 $('customForm').onsubmit=e=>{e.preventDefault();generateCustom(false);};$('generatePlay').onclick=()=>generateCustom(true);$('createOpen').onclick=()=>{if(studio.classList.contains('clean'))clean(false);drawer(true);page('createPage');};
-let inkStrokes=[],inkHistory=[],inkGesture=null,inkTake=null,beforeDraw=null,inkDuration=8,inkTool='pen';
-function inkState(){return {strokes:structuredClone(inkStrokes),duration:inkDuration};}
+// The editor adopts the displayed PCM. Entering it does not resynthesize, clear or rescale.
+let inkStrokes=[],inkHistory=[],inkGesture=null,inkTake=null,beforeDraw=null,inkDuration=8,inkTool='pen',inkBase=null,inkCache=null;
+function inkState(){return {strokes:structuredClone(inkStrokes),duration:inkDuration,base:inkBase};}
+function applyInkState(s){inkStrokes=structuredClone(s.strokes);inkDuration=s.duration;inkBase=s.base;inkCache=null;}
+function restoreInkState(s,take){applyInkState(s);inkTake=take;inkHistory=[];beforeDraw=null;refreshInkTools();}
 function inkCheckpoint(){inkHistory.push(inkState());if(inkHistory.length>40)inkHistory.shift();}
-function refreshInkTools(){for(const k of ['drawToggle'])$(k).setAttribute('aria-pressed',String(drawMode));$('drawTools').hidden=!drawMode;$('drawUndo').disabled=!inkHistory.length;$('drawClear').disabled=!inkStrokes.length;$('drawPen').setAttribute('aria-pressed',String(inkTool==='pen'));$('drawErase').setAttribute('aria-pressed',String(inkTool==='erase'));$('returnBeforeDraw').disabled=!beforeDraw;studio.classList.toggle('drawing',drawMode);}
+function refreshInkTools(){
+ $('drawToggle').setAttribute('aria-pressed',String(drawMode));$('drawTools').hidden=!drawMode;
+ $('drawUndo').disabled=!inkHistory.length;$('drawClear').disabled=!store?.n;
+ $('drawPen').setAttribute('aria-pressed',String(inkTool==='pen'));$('drawErase').setAttribute('aria-pressed',String(inkTool==='erase'));
+ $('returnBeforeDraw').disabled=!beforeDraw;studio.classList.toggle('drawing',drawMode);
+}
+function editedTake(data,previous){
+ if(data.length!==previous.n)throw Error('An edit must preserve the sound length');
+ // Preserve unchanged chunks/frames. Long captured takes need only local re-analysis.
+ let first=data.length,last=-1;
+ for(let i=0;i<data.length;i++)if(data[i]!==previous.chunks[Math.floor(i/previous.rate)][i%previous.rate]){first=Math.min(first,i);last=i;}
+ if(last<first)return previous;
+ const s=new Take(previous.rate,previous.limit,previous.analyze);s.n=previous.n;s.next=previous.next;s.chunks=previous.chunks.slice();s.frames=previous.frames.slice();
+ for(let k=Math.floor(first/s.rate);k<=Math.floor(last/s.rate);k++){s.chunks[k]=s.chunks[k].slice();s.chunks[k].set(data.subarray(k*s.rate,Math.min(data.length,(k+1)*s.rate)));}
+ for(let i=0;i<s.frames.length;i++){const end=s.frames[i].t;if(end>first&&end-s.win<=last){const f=s.analyze(s.slice(end-s.win,end),s.rate);f.t=end;s.frames[i]=f;}}
+ return s;
+}
 function renderInk(){
- stopSound(false);const result=SpectrumInk.render(inkStrokes,inkDuration),s=new Take(result.rate);s.push(result.data);const wasLoop=loop,inTime=markIn,outTime=markOut;
- resetTake(s,'draw');inkTake=s;takeLabel='Sound canvas · '+inkStrokes.length+' stroke'+(inkStrokes.length===1?'':'s');loop=wasLoop;markIn=clamp(inTime,0,s.seconds-.04);markOut=outTime===null?null:clamp(outTime,markIn+.04,s.seconds);$('lens').value='narrow';
- put('chain','Input: drawn time/frequency curves synthesized to PCM at '+result.rate+' Hz, then measured by the same spectrogram analyzer.');put('drawReadout',inkStrokes.length?'Rendered from audio · '+inkStrokes.length+'/48 strokes':'Time → · frequency ↑ · left Hz');refreshInkTools();update();return result;
+ if(!inkBase)return;
+ stopSound();const cursor=sec,view=Scope.start,wasLoop=loop,inTime=markIn,outTime=markOut,lens=$('lens').value;
+ const keys=inkStrokes.map(s=>JSON.stringify(s));let data=inkBase.data,start=0;
+ if(inkCache?.base===inkBase&&inkCache.keys.length<=keys.length&&inkCache.keys.every((k,i)=>k===keys[i])){data=inkCache.data;start=inkCache.keys.length;}
+ for(let i=start;i<inkStrokes.length;i++){const op=inkStrokes[i];data=op.mode==='erase'?SpectralEdit.erase(data,inkBase.rate,op):SpectrumInk.mix(data,inkBase.rate,op);}
+ inkCache={base:inkBase,keys,data};const s=editedTake(data,store);
+ resetTake(s,'draw');inkTake=s;takeLabel='Edited · '+inkBase.name;loop=wasLoop;markIn=inTime;markOut=outTime;sec=cursor;$('lens').value=lens;Scope.setView(s,view);
+ put('chain','Input: '+inkBase.name+'; spectral edits change the original PCM, then only affected analysis frames are recomputed.');
+ put('drawReadout','Editing current sound · '+inkStrokes.length+'/48 edits');refreshInkTools();update();return {data,rate:inkBase.rate,duration:inkDuration};
 }
 function enterDraw(){
  if(drawMode){leaveDraw(false);return;}
- if(live||pending)freeze(false);stopSound(false);
- if(store!==inkTake)beforeDraw={view:captureView(),shown};
+ if(live||pending)freeze(false);stopSound();
+ if(store!==inkTake||!inkBase){
+  beforeDraw={view:captureView(),shown};inkBase={data:store.slice(0,store.n),rate:store.rate,name:sourceName()};inkDuration=store.seconds;inkStrokes=[];inkHistory=[];inkCache=null;inkTake=store;
+ }else if(!beforeDraw)beforeDraw={view:captureView(),shown};
  if(studio.classList.contains('clean'))clean(false);drawer(false);drawMode=true;
- const requested=clamp(Number($('drawDuration').value)||8,2,12);if(requested!==inkDuration){inkCheckpoint();inkDuration=requested;inkStrokes=inkStrokes.map(s=>({...s,points:SpectrumInk.points(s.points,inkDuration)}));}
- renderInk();msg('Draw on the frequency grid. Release to render; Play to listen. Your previous sound is kept.');
+ refreshInkTools();update();put('drawReadout','Editing this sound · time and frequency unchanged');
+}
+function newBlankCanvas(){
+ if(live||pending)freeze(false);stopSound();
+ const saved={view:captureView(),shown},duration=clamp(Number($('drawDuration').value)||8,2,12),s=new Take(32000);s.push(new Float32Array(Math.round(duration*32000)));
+ resetTake(s,'draw');takeLabel='Blank canvas';inkBase={data:s.slice(0,s.n),rate:s.rate,name:'Blank canvas'};inkDuration=duration;inkStrokes=[];inkHistory=[];inkCache=null;inkTake=s;beforeDraw=saved;
+ if(studio.classList.contains('clean'))clean(false);drawer(false);drawMode=true;refreshInkTools();update();put('drawReadout','New blank canvas · prior sound kept');
 }
 function cancelInkGesture(){if(inkGesture&&chart.hasPointerCapture(inkGesture.id))chart.releasePointerCapture(inkGesture.id);inkGesture=null;$('inkPath').setAttribute('d','');}
 function leaveDraw(restore=false){cancelInkGesture();drawMode=false;refreshInkTools();if(restore&&beforeDraw){const v=beforeDraw;beforeDraw=null;restoreView(v.view,v.shown);refreshInkTools();}else update();}
-function addInkStroke(points,options={}){if(inkStrokes.length>=48){msg('48 strokes reached. Erase or undo a stroke to make room.');return false;}inkCheckpoint();inkStrokes.push({points:SpectrumInk.points(points,inkDuration),width:Number(options.width??$('drawWidth').value),level:Number(options.level??Number($('drawLevel').value)/100)});renderInk();return true;}
-function eraseInk(point){const d=inkStrokes.map(s=>SpectrumInk.distance(s,point)),m=Math.min(...d);if(m<2.4){inkCheckpoint();inkStrokes.splice(d.indexOf(m),1);renderInk();return true;}put('drawReadout','No stroke here · click closer to a line');return false;}
-function previewInk(){const d=inkGesture?.points.map((p,i)=>{const q=Scope.coordinates(p.t,p.f);return (i?'L':'M')+q.x.toFixed(1)+','+q.y.toFixed(1)}).join(' ')||'';$('inkPath').setAttribute('d',d);}
-chart.addEventListener('pointerdown',e=>{if(!drawMode)return;e.stopImmediatePropagation();if(e.button!==0||inkGesture)return;if(!$('drawer').hidden){drawer(false);return;}e.preventDefault();stopSound();const p={t:Scope.point(e.clientX),f:Scope.frequency(e.clientY)};if(inkTool==='erase'){eraseInk(p);return;}inkGesture={id:e.pointerId,points:[p]};chart.setPointerCapture(e.pointerId);put('drawReadout','Stroke preview · release to synthesize');previewInk();},true);
-chart.addEventListener('pointermove',e=>{if(!drawMode)return;e.stopImmediatePropagation();const t=Scope.point(e.clientX),f=Scope.frequency(e.clientY);if(inkGesture&&inkGesture.id===e.pointerId){const last=inkGesture.points.at(-1);if(inkGesture.points.length<3000&&(Math.abs(t-last.t)>.003||Math.abs(f-last.f)>5))inkGesture.points.push({t,f});previewInk();}else put('drawReadout','Cursor · '+fmt(t,2)+' s · '+fmt(f)+' Hz');},true);
-chart.addEventListener('pointerup',e=>{if(!drawMode)return;e.stopImmediatePropagation();if(inkGesture?.id===e.pointerId){const p=inkGesture.points;cancelInkGesture();addInkStroke(p);}},true);
-chart.addEventListener('pointercancel',e=>{if(!drawMode)return;e.stopImmediatePropagation();cancelInkGesture();put('drawReadout','Stroke cancelled');},true);
-$('drawToggle').onclick=enterDraw;$('drawDone').onclick=()=>leaveDraw(false);$('returnBeforeDraw').onclick=()=>leaveDraw(true);
+function addInkStroke(raw,options={}){
+ if(!drawMode||!inkBase)return false;
+ if(inkStrokes.length>=48){msg('48 edits reached. Undo an edit to make room.');return false;}
+ const mode=options.mode??'pen';
+ const points=mode==='erase'?raw.slice(0,3000).filter(p=>Number.isFinite(p.t)&&Number.isFinite(p.f)).map(p=>({t:clamp(p.t,0,inkDuration),f:clamp(p.f,30,5900)})):SpectrumInk.points(raw,inkDuration);if(!points.length)return false;
+ const op={mode,points,width:mode==='erase'?Math.max(100,Number(options.width??$('drawWidth').value)):Number(options.width??$('drawWidth').value),level:mode==='erase'?Number(options.level??1):Number(options.level??Number($('drawLevel').value)/100)};
+ inkCheckpoint();inkStrokes.push(op);try{renderInk();return true;}catch(e){inkStrokes.pop();inkHistory.pop();inkCache=null;msg('Edit failed; the previous sound is kept: '+e.message);refreshInkTools();return false;}
+}
+function eraseInk(point){return addInkStroke([point],{mode:'erase'});}
+function previewInk(){
+ const pts=inkGesture?.points||[],d=pts.map((p,i)=>{const q=Scope.coordinates(p.t,p.f);return (i?'L':'M')+q.x.toFixed(1)+','+q.y.toFixed(1)}).join(' ');
+ $('inkPath').setAttribute('d',d);$('inkPath').style.stroke=inkGesture?.tool==='erase'?'#ffab9d':'#f9efd8';$('inkPath').style.strokeWidth=inkGesture?.tool==='erase'?Math.max(4,Math.max(100,Number($('drawWidth').value))/6000*(chart.clientHeight-36)):2;
+}
+chart.addEventListener('pointerdown',e=>{
+ if(!drawMode)return;e.stopImmediatePropagation();if(e.button!==0||inkGesture)return;if(!$('drawer').hidden){drawer(false);return;}e.preventDefault();stopSound();
+ const t=Scope.point(e.clientX),f=Scope.frequency(e.clientY);if(t>store.seconds){put('drawReadout','End of this sound: '+fmt(store.seconds,2)+' s');return;}
+ inkGesture={id:e.pointerId,tool:inkTool,points:[{t,f}]};chart.setPointerCapture(e.pointerId);put('drawReadout',inkTool==='erase'?'Erase preview · release to edit audio':'Tone preview · release to add to this sound');previewInk();
+},true);
+chart.addEventListener('pointermove',e=>{if(!drawMode)return;e.stopImmediatePropagation();const t=clamp(Scope.point(e.clientX),0,inkDuration),f=Scope.frequency(e.clientY);if(inkGesture&&inkGesture.id===e.pointerId){const last=inkGesture.points.at(-1);if(inkGesture.points.length<3000&&(Math.abs(t-last.t)>.003||Math.abs(f-last.f)>5))inkGesture.points.push({t,f});previewInk();}else put('drawReadout','Cursor · '+fmt(t,2)+' s · '+fmt(f)+' Hz');},true);
+chart.addEventListener('pointerup',e=>{if(!drawMode)return;e.stopImmediatePropagation();if(inkGesture?.id===e.pointerId){const {points,tool}=inkGesture;cancelInkGesture();addInkStroke(points,{mode:tool});}},true);
+chart.addEventListener('pointercancel',e=>{if(!drawMode)return;e.stopImmediatePropagation();cancelInkGesture();put('drawReadout','Edit cancelled');},true);
+$('drawToggle').onclick=enterDraw;$('newBlankCanvas').onclick=newBlankCanvas;$('drawDone').onclick=()=>leaveDraw(false);$('returnBeforeDraw').onclick=()=>leaveDraw(true);
 $('drawPen').onclick=()=>{inkTool='pen';refreshInkTools();};$('drawErase').onclick=()=>{inkTool='erase';refreshInkTools();};
-$('drawUndo').onclick=()=>{if(!inkHistory.length)return;cancelInkGesture();const s=inkHistory.pop();inkStrokes=s.strokes;inkDuration=s.duration;$('drawDuration').value=inkDuration;renderInk();};
-$('drawClear').onclick=()=>{if(!inkStrokes.length)return;inkCheckpoint();inkStrokes=[];cancelInkGesture();renderInk();};
+$('drawUndo').onclick=()=>{if(!inkHistory.length)return;cancelInkGesture();applyInkState(inkHistory.pop());renderInk();};
+$('drawClear').onclick=()=>{if(!inkBase)return;inkCheckpoint();inkBase={data:new Float32Array(store.n),rate:store.rate,name:inkBase.name};inkStrokes=[];inkCache=null;cancelInkGesture();renderInk();};
 window.addEventListener('keydown',e=>{if(e.target.matches('input,select,textarea')||e.altKey||e.metaKey)return;if(drawMode&&e.ctrlKey&&e.key.toLowerCase()==='z'){e.preventDefault();$('drawUndo').click();}else if(!e.ctrlKey&&e.key.toLowerCase()==='d'){e.preventDefault();enterDraw();}});
 document.addEventListener('visibilitychange',()=>{if(document.hidden)cancelInkGesture();});customLabels();refreshInkTools();
 </script><script>/* Class-1 capsule poses recovered from the supplied Lufia II ROM. */
