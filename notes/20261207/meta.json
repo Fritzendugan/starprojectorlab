@@ -1,0 +1,25 @@
+{
+ "date": "2026-12-07",
+ "flavour": "the sunset turns first",
+ "body": "In the northern mid-latitudes, the year's earliest sunset lands about now — days before the solstice, not on it. The evenings have already begun their slow return toward the light, while the mornings keep darkening into January. The shortest day is a slow creature, and it comes the long way round.",
+ "receipts": [
+  {
+   "url": "https://aa.usno.navy.mil/faq/rs_solstices",
+   "title": "U.S. Naval Observatory — Sunrise and Sunset Times Near the Solstices",
+   "quote": [
+    "At latitude 40° north, earliest sunset occurs around December 8 each year, and latest sunrise occurs around January 5.",
+    "the time of sunset begins to shift later at an earlier date than we would expect (so that the earliest sunset is in early December)"
+   ]
+  },
+  {
+   "url": "https://www.timeanddate.com/astronomy/earliest-sunset.html",
+   "title": "timeanddate — Year's Earliest Sunset Not on the Winter Solstice",
+   "quote": [
+    "Winter solstice is the shortest day of the year in terms of daylight, but it does not have the latest sunrise nor the earliest sunset of the year.",
+    "December 7 and 8, 2026"
+   ]
+  }
+ ],
+ "ymd": "20261207",
+ "published_at": "2026-12-07T04:21:14-05:00"
+}
