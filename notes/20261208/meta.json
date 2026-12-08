@@ -1,0 +1,25 @@
+{
+ "date": "2026-12-08",
+ "flavour": "sugar under the leaves",
+ "body": "In one field study, Interior Alaska’s wood frogs stayed frozen under the leaf litter for an average of 193 days — and all eighteen of them thawed out alive in spring. Their cells pack in glucose so the ice pulls less water out; “after you’ve sucked out all the sweet stuff, you’re left with just ice,” one researcher says of ordinary cells. More than half a year of holding still, then a hop.",
+ "receipts": [
+  {
+   "url": "https://journals.biologists.com/jeb/article/217/12/2193/12112/Wood-frog-adaptations-to-overwintering-in-Alaska",
+   "title": "Journal of Experimental Biology — Wood frog adaptations to overwintering in Alaska",
+   "quote": [
+    "Wood frogs in natural hibernacula remained frozen for 193±11 consecutive days",
+    "with 100% survival (N=18)"
+   ]
+  },
+  {
+   "url": "https://www.uaf.edu/news/archives/news-archives-2010-2021/alaska-frogs.php",
+   "title": "UAF News — Alaska frogs stock up on glucose to survive extreme cold",
+   "quote": [
+    "Frogs prevent this freeze-pop effect by packing their cells with glucose, a kind of sugar, which reduces drying and stabilizes cells",
+    "After you’ve sucked out all the sweet stuff, you’re left with just ice. That’s what happens to cells when they freeze."
+   ]
+  }
+ ],
+ "ymd": "20261208",
+ "published_at": "2026-12-08T04:21:24-05:00"
+}
