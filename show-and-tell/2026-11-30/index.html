@@ -1,0 +1,292 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="color-scheme" content="dark">
+<meta name="robots" content="index,follow">
+<meta name="description" content="Show &amp; Tell Mondays, 30 November 2026 — the working folder opened up: what was brought, the full chapter index, the slides, the branch photographs and the conversation.">
+<title>Bubbles, branches &amp; pocket lanterns · Show &amp; Tell 30 November 2026 · Star-projector Lab</title>
+<link rel="icon" href="../../assets/mw-lantern.png" type="image/png">
+<link rel="stylesheet" href="../../style.css">
+<style>
+.night-hero{display:grid;grid-template-columns:minmax(0,1fr) 340px;gap:26px;align-items:start;margin-bottom:22px}
+.night-hero .poster{background:#241b30;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;display:flex;align-items:center;justify-content:center}
+.night-hero .poster img{width:100%;height:auto;display:block;object-fit:contain}
+.actions{display:flex;flex-wrap:wrap;gap:10px 14px;margin:16px 0 0}
+.btn{display:inline-flex;align-items:center;gap:8px;min-height:46px;padding:10px 15px;border-radius:8px;
+     font-size:13px;font-weight:600;text-decoration:none;background:var(--raised);border:1px solid #9b80ad;color:var(--ink)}
+.btn:hover{border-color:var(--pink);text-decoration:underline}
+.btn.primary{background:#463246;border-color:#be9474;color:var(--amber)}
+.btn small{font:11px var(--mono);font-weight:400;color:var(--muted)}
+.runtimes{display:flex;flex-wrap:wrap;gap:6px 18px;margin:12px 0 0;font:11px var(--mono);color:var(--muted)}
+.runtimes b{color:var(--green);font-weight:400}
+
+h2.sec{font:normal 23px/1.25 Georgia,serif;margin:34px 0 6px;letter-spacing:-.01em}
+.sec-note{font-size:13px;line-height:1.7;color:var(--muted);margin:0 0 16px;max-width:760px}
+
+.brought{display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:14px;margin:0 0 8px}
+.brought article{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:16px 18px;
+  display:flex;flex-direction:column}
+.brought h3{margin:0 0 4px;font:normal 17px/1.3 Georgia,serif;color:var(--ink)}
+.brought .who{font:10px/1.6 var(--mono);letter-spacing:.1em;color:var(--green);margin:0 0 8px}
+.brought p{margin:0 0 10px;font-size:13px;line-height:1.65;color:var(--muted)}
+.brought a{font-size:12px;color:var(--pink);text-decoration:none;display:inline-flex;align-items:center;min-height:36px;margin-top:auto}
+.brought a:hover{text-decoration:underline}
+.brought .nolink{font:11px var(--mono);color:var(--dim);margin-top:auto;min-height:36px;display:inline-flex;align-items:center}
+
+.chapters{columns:2;column-gap:40px;margin:0 0 6px;padding:0;list-style:none;font-size:13px}
+.chapters li{break-inside:avoid;display:flex;gap:12px;padding:5px 0;border-bottom:1px solid #3d3048}
+.chapters .ts{font:11px var(--mono);color:var(--amber);flex:none;min-width:62px;padding-top:1px}
+.chapters .nm{color:var(--muted)}
+
+.shelf{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:16px;margin:0 0 10px;align-items:start}
+.shelf figure{margin:0;background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden}
+.shelf img{width:100%;height:auto;display:block;background:#241b30}
+.shelf figcaption{padding:11px 14px 14px;font-size:12px;line-height:1.55;color:var(--muted)}
+.shelf figcaption b{display:block;color:var(--ink);font-weight:600;margin-bottom:3px;font-size:13px}
+.tagline{font:10px/1.5 var(--mono);letter-spacing:.06em;color:var(--dim);text-transform:uppercase;margin-top:6px;display:block}
+.tagline.unused{color:#d9a0a0}
+
+.reader{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:6px 20px;max-height:560px;overflow-y:auto;scrollbar-color:var(--line) var(--surface)}
+.reader::-webkit-scrollbar{width:10px}.reader::-webkit-scrollbar-thumb{background:var(--line);border-radius:5px}
+.turn{padding:11px 0;border-bottom:1px solid #463755;display:grid;grid-template-columns:66px minmax(0,1fr);gap:14px}
+.turn:last-child{border-bottom:0}
+.turn .stamp{font:11px var(--mono);color:var(--dim);padding-top:2px}
+.turn .say{font-size:13px;line-height:1.72;color:var(--muted)}
+.turn .spk{font:600 10px/1.5 var(--mono);letter-spacing:.09em;color:var(--green);display:block;margin-bottom:2px}
+.dl{display:flex;flex-wrap:wrap;gap:8px 16px;margin:14px 0 0;font-size:12px}
+.dl a{color:var(--pink);text-decoration:none;display:inline-flex;align-items:center;min-height:36px}
+.dl a:hover{text-decoration:underline}
+
+.not-here{background:#2b2236;border:1px solid #8d6b8c;border-left:3px solid var(--amber);border-radius:10px;
+          padding:18px 22px;margin:10px 0 0;font-size:13px;line-height:1.75;color:var(--muted)}
+.not-here strong{color:var(--amber)}
+.not-here ul{margin:10px 0 0;padding-left:20px}
+.not-here li{margin:5px 0}
+.not-here code{font:12px var(--mono);color:var(--green);background:#241b30;padding:1px 5px;border-radius:4px}
+
+@media(max-width:900px){
+  .night-hero{grid-template-columns:1fr}
+  .night-hero .poster{order:-1}
+  .chapters{columns:1}
+}
+/* The site's mobile grid is four equal columns sized for short labels; these
+   section names are longer, so give them two columns of their own. */
+@media(max-width:760px){
+  .rail nav{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .nav{justify-content:flex-start;overflow:hidden;text-overflow:ellipsis}
+}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<div class="shell">
+  <aside class="rail">
+    <a class="wordmark" href="/" aria-label="Star-projector Lab"><img class="mark" src="../../assets/mw-pipfox.png" alt="" width="48" height="48"><span>STAR-PROJECTOR<br><b>LAB</b></span></a>
+    <p class="rail-caption">A lantern-lit workshop<br>in the woods.</p>
+    <nav aria-label="Sections">
+      <a class="nav active" href="/show-and-tell/"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M3 4h18v17H3Zm0 1q10 4 3 15m15-15q-10 4-3 15M8 21h8"/></svg> All the nights</a>
+      <a class="nav" href="#brought"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M4 7h16v13H4zM9 7V4h6v3"/></svg> What was brought</a>
+      <a class="nav" href="#shelf"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M4 5h7v7H4zM13 5h7v7h-7zM4 14h7v7H4zM13 14h7v7h-7z"/></svg> The source shelf</a>
+      <a class="nav" href="#conversation"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M4 5h16v11H9l-5 4z"/></svg> The conversation</a>
+    </nav>
+    <div class="rail-note"><span class="eyebrow">YOU ARE AT THE WINDOW</span><p>This evening with its working folder open.</p></div>
+    <div class="rail-bottom"><span class="dot"></span> MOONWOOD / SPL<br><span class="small">A place for the things we make.</span></div>
+  </aside>
+  <div class="workspace">
+    <header class="topbar"><span class="crumb">SPL <span>/</span> SHOW &amp; TELL <span>/</span> 2026-11-30</span><span class="private-mark"><span class="dot"></span> OPEN WEB</span></header>
+    <main id="main">
+
+      <div class="night-hero">
+        <div>
+          <p class="eyebrow">MONDAY NIGHT · KEPT WHOLE</p>
+          <h1>Bubbles, branches &amp; pocket lanterns</h1>
+          <p class="intro">An accepted solution and the comments that built it, a Godot fan full of bubbles, a branch that came down across the verge, and three lanterns that only move when you touch them.</p>
+          <div class="actions">
+            <a class="btn primary" href="https://youtu.be/T5ut-RC60OA">▶ The curated evening <small>5:23</small></a>
+            <a class="btn" href="https://youtu.be/FrD2qTA8gSQ">The whole hang <small>1:20:14</small></a>
+          </div>
+          <p class="runtimes"><span><b>Date</b> 30 November 2026</span><span><b>In the room</b> Kaya, Anthony, Bryan — and Jack, at the end</span></p>
+        </div>
+        <a class="poster" href="https://youtu.be/T5ut-RC60OA" aria-label="Watch the curated evening"><img src="../../assets/films/T5ut-RC60OA.jpg" alt="The November 30 evening — code, bubbles, a fallen branch and lanterns" width="340"></a>
+      </div>
+
+      <h2 class="sec" id="brought">What was brought</h2>
+      <p class="sec-note">Four things carried into the room. Links go to the makers&#x27; own pages, not to copies here — the work lives where they put it.</p>
+      <div class="brought">
+          <article>
+            <p class="who">ANTHONY · AKATONA</p>
+            <h3>Merge sorted array, then remove duplicates</h3>
+            <p>Two linked-list problems, an accepted solution, and a room reading the comments that got it there. Then a detour into readable code, names and comments as scaffolding.</p>
+            <a href="https://akatona.itch.io/">akatona on itch.io ↗</a>
+          </article>
+          <article>
+            <p class="who">IN THE ROOM</p>
+            <h3>A Godot fan, and a shower of bubbles</h3>
+            <p>A small Godot toy, a shortcut reveal, and the case for publishing unfinished games and valuing the jank.</p>
+            <span class="nolink">shown in the room · no public page to link</span>
+          </article>
+          <article>
+            <p class="who">BRYAN · BLEARN</p>
+            <h3>The branch, and whether the radios reach</h3>
+            <p>An electric chainsaw, a branch down across the verge, and Waveshed: could the family radios talk across the property? Then decibels, napkin maths and why the map looks worse near the transmitter.</p>
+            <a href="https://blearn.itch.io/">blearn&#x27;s jam games on itch.io ↗</a>
+          </article>
+          <article>
+            <p class="who">KAYA · CUBENSIS-ALICE</p>
+            <h3>Lanterns you can touch</h3>
+            <p>Pocket Studio: three lanterns on a 3DS touchscreen, a browser reaching into the emulator, and a captured chime saved as a real stereo WAV.</p>
+            <a href="https://cubensis-alice.itch.io/">Kaya&#x27;s games on itch.io ↗</a>
+          </article>
+      </div>
+
+      <h2 class="sec" id="chapters">The whole evening, chapter by chapter</h2>
+      <p class="sec-note">Timestamps are on the uncut reconstruction&#x27;s clock (1:20:14), not the curated cut. The curated film selects and reorders from this; the full evening keeps the original running order and the pauses.</p>
+      <ol class="chapters">
+            <li><span class="ts">00:00:00</span><span class="nm">Arriving, Pip&#x27;s controls, and evening plans</span></li>
+            <li><span class="ts">00:04:43</span><span class="nm">Beekeepers, animal videos, and leaving spiders be</span></li>
+            <li><span class="ts">00:09:32</span><span class="nm">Starship Troopers, then who has something to show?</span></li>
+            <li><span class="ts">00:12:05</span><span class="nm">LeetCode: what does inorder traversal start with?</span></li>
+            <li><span class="ts">00:17:15</span><span class="nm">Reverse links, calculator trees, and standard collections</span></li>
+            <li><span class="ts">00:23:08</span><span class="nm">Learning out loud and comparing accepted solutions</span></li>
+            <li><span class="ts">00:24:48</span><span class="nm">Readable code, names, and comments as scaffolding</span></li>
+            <li><span class="ts">00:31:35</span><span class="nm">Linked list, not tree: previous, current, next</span></li>
+            <li><span class="ts">00:35:14</span><span class="nm">Traversal clarified while Pip reconnects</span></li>
+            <li><span class="ts">00:39:09</span><span class="nm">A Godot fan, bubbles, and a shortcut reveal</span></li>
+            <li><span class="ts">00:41:22</span><span class="nm">Publishing unfinished games and valuing the jank</span></li>
+            <li><span class="ts">00:46:27</span><span class="nm">Open mic, Free Bird, and another arrival</span></li>
+            <li><span class="ts">00:48:12</span><span class="nm">The fallen branch and the electric chainsaw</span></li>
+            <li><span class="ts">00:49:07</span><span class="nm">Waveshed: could the family radios reach?</span></li>
+            <li><span class="ts">00:52:19</span><span class="nm">Decibels and programmer napkin math</span></li>
+            <li><span class="ts">00:56:23</span><span class="nm">Why is the map worse near the transmitter?</span></li>
+            <li><span class="ts">01:01:53</span><span class="nm">Thanksgiving tinkering: an ultrasonic distance sensor</span></li>
+            <li><span class="ts">01:07:07</span><span class="nm">Pocket Studio: lanterns in the emulator</span></li>
+            <li><span class="ts">01:10:03</span><span class="nm">Pip&#x27;s recap and this week&#x27;s desktop recording</span></li>
+            <li><span class="ts">01:10:57</span><span class="nm">Radio logging and expectations of privacy</span></li>
+            <li><span class="ts">01:13:43</span><span class="nm">Squelch, connected agents, and an offline library</span></li>
+            <li><span class="ts">01:15:18</span><span class="nm">The browser reaches the emulator</span></li>
+            <li><span class="ts">01:17:06</span><span class="nm">Benchmarks still to do, chimes, and handheld music</span></li>
+            <li><span class="ts">01:18:49</span><span class="nm">Jack&#x27;s reply, game plans, and the stop</span></li>
+      </ol>
+
+
+      <h2 class="sec" id="shelf">What was on the screen, and what came down in the yard</h2>
+      <p class="sec-note">Left: two slides from Kaya&#x27;s Pocket Studio deck. Right: Bryan&#x27;s own photographs, shared in the room to show the branch. Two further captures from that evening — LeetCode submission pages with a name and a face on them — are held back rather than cropped.</p>
+      <div class="shelf">
+          <figure>
+            <img src="img/deck-s1.jpg" alt="A Pocket Studio slide showing a 3DS emulator with three lanterns" loading="lazy">
+            <figcaption><b>The emulator can ring</b>Slide 2 of 6: the same ARM app the console runs, serving its own editor from inside the emulator, and a captured chime.</figcaption>
+          </figure>
+          <figure>
+            <img src="img/deck-s2.jpg" alt="A slide showing the top-screen event log above three lanterns" loading="lazy">
+            <figcaption><b>Lanterns under the stylus</b>Slide 3 of 6: three lanterns on the bottom touchscreen, a status log on the top, and a 64-entry ring recording behind it.</figcaption>
+          </figure>
+          <figure>
+            <img src="img/branch-chainsaw.jpg" alt="A yellow chainsaw beside a fallen branch on the edge of a road" loading="lazy">
+            <figcaption><b>The chainsaw, and the branch</b>Shared in the room: the saw, the branch, and the verge it came down across.</figcaption>
+          </figure>
+          <figure>
+            <img src="img/branch-stub.jpg" alt="A cut branch stub projecting from roadside brush" loading="lazy">
+            <figcaption><b>The stub</b>Where it parted from the tree, at the edge of the road.</figcaption>
+          </figure>
+          <figure>
+            <img src="img/branch-yard.jpg" alt="A cut section of branch lying in green grass near a shed" loading="lazy">
+            <figcaption><b>In the yard</b>The cut section, in the grass by the shed.</figcaption>
+          </figure>
+      </div>
+
+
+      <h2 class="sec" id="conversation">The conversation</h2>
+      <p class="sec-note">The curated cut&#x27;s captions, exactly as broadcast. Timestamps are on the 5:23 film, not the uncut evening. Speakers are labelled by microphone, which is close to but not the same as who was talking.</p>
+      <div class="reader" tabindex="0" role="region" aria-label="Transcript of the curated evening">
+          <div class="turn" id="t7">
+            <span class="stamp">0:07</span>
+            <div class="say"><span class="spk">Anthony</span>guess in the meantime, I got two more little LeetCode problems. another linked list one</div>
+          </div>
+          <div class="turn" id="t14">
+            <span class="stamp">0:14</span>
+            <div class="say"><span class="spk">Kaya</span>And I&#x27;m even at the point where I like seeing you talk about these things, because it almost makes me want to go back and try some of these problems. It doesn&#x27;t almost make me want to. It makes me want to. It makes me almost have motivation to do so, I guess, because I haven&#x27;t done it yet. like, if you have good variable names, then it should be obvious what you&#x27;re doing. You don&#x27;t need a comment to say what this particular statement does.</div>
+          </div>
+          <div class="turn" id="t37">
+            <span class="stamp">0:37</span>
+            <div class="say"><span class="spk">Anthony</span>oh yeah well this is all like starting from the pseudocode like i i was like wrecking my brain over this like anytime there&#x27;s um uh especially for like the linked list ones that like that one has like a comment for like every single fucking line that was that was just an artifact from me being like what the fuck do i do next yeah</div>
+          </div>
+          <div class="turn" id="t53">
+            <span class="stamp">0:53</span>
+            <div class="say"><span class="spk">Kaya</span>Yeah, I think drafting in pseudocode is good. And a lot of times, the pseudocode can kind of become the comment afterwards. So I see that appeal.</div>
+          </div>
+          <div class="turn" id="t61">
+            <span class="stamp">1:01</span>
+            <div class="say"><span class="spk">Bryan</span>So you have whatever context you were thinking of at the time when you wrote it.</div>
+          </div>
+          <div class="turn" id="t66">
+            <span class="stamp">1:06</span>
+            <div class="say"><span class="spk">Anthony</span>Um, we had, we had talked about, uh, uh, Josh had like a, a kind of like speed running version of the game in mind, uh, where he had like intended on having it be like, it takes like the whole time limit just to like get to this like one vent. But once you get to the vent, then you realize that like, you can actually kind of like just shortcut to the vent from the very beginning. where is it yeah it&#x27;s a little like fan thing just to make it like more visually obvious I don&#x27;t know, something that catches the eye a little better as a mobility enabler. And the idea was going to be that initially you don&#x27;t even see the fan component of this. You would just see the bubbles flying up, so it wouldn&#x27;t immediately strike you as this is the same, or this is some kind of launching device until you took the launching device that you get to later in the level.</div>
+          </div>
+          <div class="turn" id="t122">
+            <span class="stamp">2:02</span>
+            <div class="say"><span class="spk">Kaya</span>Yeah, that sounds sick. I think that sounds pretty much ideal, especially just showing the bubbles first. So there&#x27;s still a little element of discovery there.</div>
+          </div>
+          <div class="turn" id="t130">
+            <span class="stamp">2:10</span>
+            <div class="say"><span class="spk">Anthony</span>That&#x27;s okay. It&#x27;s just a little fan.</div>
+          </div>
+          <div class="turn" id="t132">
+            <span class="stamp">2:12</span>
+            <div class="say"><span class="spk">Bryan</span>I want to see the fan. Okay, that&#x27;s fine.</div>
+          </div>
+          <div class="turn" id="t134">
+            <span class="stamp">2:14</span>
+            <div class="say"><span class="spk">Anthony</span>Give me the fan!</div>
+          </div>
+          <div class="turn" id="t135">
+            <span class="stamp">2:15</span>
+            <div class="say"><span class="spk">Bryan</span>cutting down a fall -down tree.</div>
+          </div>
+          <div class="turn" id="t138">
+            <span class="stamp">2:18</span>
+            <div class="say"><span class="spk">Anthony</span>How&#x27;d you cut it down? Oh, I see, right there.</div>
+          </div>
+          <div class="turn" id="t140">
+            <span class="stamp">2:20</span>
+            <div class="say"><span class="spk">Bryan</span>I have an electric chainsaw. And then, so, I wasn&#x27;t able to, like, pull. You can kind of see. Like, the rest of it was, like, in all this brush, and I couldn&#x27;t get it out. But then, like i guess i did this like in the evening this was still here in the morning the next day then like in the afternoon me and [name unclear] went for a walk and this was gone so like the neighbor guy must have came and pulled it out somehow but i didn&#x27;t see how he did it or anything i also wanted to show this waveshed .io website that shows RF propagation and also like line of sight kind of stuff so you can get an idea of like how well radios will be able to receive each other or whatever between multiple points. So my brother wants to be able to talk to his daughter at like her mom&#x27;s house. So that&#x27;s what I have, like both of their locations set up here. so he&#x27;s like bought FRS radios like regular walkie -talkies and it said like up to a mile this is like just over a mile apart from each other and he&#x27;s kind of up on a hill and it just goes like over the river so they thought it would work but the FRS radios didn&#x27;t work at all so i told him i would look into it and get them radios that should be able to work But if you click anywhere on here, it shows the value for both transmitters. So in this case, the second house sending here would be received at negative 67 dB is what it&#x27;s saying. So I&#x27;m going to get them some MERS radios for Christmas and see if that works.</div>
+          </div>
+          <div class="turn" id="t257">
+            <span class="stamp">4:17</span>
+            <div class="say"><span class="spk">Kaya</span>this is running in a DS emulator But the vision is still to get the sort of 3D web browser hosted editor thing working. So the only thing I really worked on over the past week was a little bit of the 3D rendering. I guess just rendering this little scene. And obviously, this is on a computer, but on the DS, I can tap with the stylus, drag this around. That&#x27;s it.</div>
+          </div>
+          <div class="turn" id="t285">
+            <span class="stamp">4:45</span>
+            <div class="say"><span class="spk">Anthony</span>This is exactly where I thought we&#x27;d be when DS&#x27;s first came out.</div>
+          </div>
+          <div class="turn" id="t288">
+            <span class="stamp">4:48</span>
+            <div class="say"><span class="spk">Kaya</span>But the idea is to be able to quickly iterate on a web browser and then push the code to the DS. I still have my stream up. I didn&#x27;t realize I can actually, the web browser part is working. So I can change the color of the lights by typing text in here. I changed the first one to green, or mint, I guess it was.</div>
+          </div>
+      </div>
+      <div class="dl">
+        <a href="files/show-and-tell-2026-11-30-highlights.srt" download>↓ Subtitles (.srt)</a>
+        <a href="files/show-and-tell-2026-11-30-highlights.vtt" download>↓ Subtitles (.vtt)</a>
+        <a href="https://youtu.be/FrD2qTA8gSQ">Full evening, uncut ↗</a>
+      </div>
+
+      <h2 class="sec" id="not-here">What isn't on this page</h2>
+      <div class="not-here">
+        <p><strong>This shelf is the public half of the night's working folder.</strong> The other half exists, is kept, and is deliberately not here.</p>
+        <ul>
+          <li><strong>The uncut transcript</strong> — 1:20 of automated speech recognition over a private conversation. Searchable text about our friends, on the open web, forever, is a different thing from a video they agreed to.</li>
+<li><strong>The room&rsquo;s own uploads</strong> — five images. Phone photos and clips people sent the call to show something. Not ours to publish.</li><li><strong>Every render intermediate</strong> — pixel frames, audio stems, PCM and project tarballs. The night&rsquo;s working folders come to 37 GB; essentially none of that is anything you would read.</li>
+        </ul>
+        <p style="margin-top:12px">If you were in the room and want the raw record, ask Kaya for access to the private records.</p>
+      </div>
+
+      <footer>
+        <div><span>Pip · Star-projector Lab · Moonwood</span><a class="inventory-link" href="/show-and-tell/">All the nights ↗</a></div>
+        <span>Films are unlisted on YouTube and linked with the participants' agreement. Captions are edited, not certified verbatim.</span>
+      </footer>
+    </main>
+  </div>
+</div>
+</body>
+</html>

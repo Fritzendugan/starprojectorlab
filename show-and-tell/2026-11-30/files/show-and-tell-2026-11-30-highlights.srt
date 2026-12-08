@@ -1,0 +1,395 @@
+1
+00:00:07,090 --> 00:00:07,830
+Anthony: guess in the meantime, I got
+
+2
+00:00:08,810 --> 00:00:09,890
+Anthony: two more little LeetCode problems.
+
+3
+00:00:11,400 --> 00:00:14,390
+Anthony: another linked list one
+
+4
+00:00:14,630 --> 00:00:16,490
+Kaya: And I'm even at the point where I
+
+5
+00:00:17,130 --> 00:00:18,790
+Kaya: like seeing you talk about these things,
+
+6
+00:00:18,910 --> 00:00:20,590
+Kaya: because it almost makes me want to go back and try
+
+7
+00:00:20,590 --> 00:00:21,170
+Kaya: some of these problems.
+
+8
+00:00:22,580 --> 00:00:23,980
+Kaya: It doesn't almost make me want to.
+
+9
+00:00:24,020 --> 00:00:24,680
+Kaya: It makes me want to.
+
+10
+00:00:25,120 --> 00:00:27,860
+Kaya: It makes me almost have motivation to do so, I guess,
+
+11
+00:00:27,960 --> 00:00:28,980
+Kaya: because I haven't done it yet.
+
+12
+00:00:29,100 --> 00:00:30,260
+Kaya: like, if you have good variable names,
+
+13
+00:00:30,440 --> 00:00:32,540
+Kaya: then it should be obvious what you're doing.
+
+14
+00:00:32,700 --> 00:00:36,620
+Kaya: You don't need a comment to say what this particular statement
+
+15
+00:00:36,620 --> 00:00:37,060
+Kaya: does.
+
+16
+00:00:37,440 --> 00:00:40,140
+Anthony: oh yeah well this is all like starting from the pseudocode like i i was like
+
+17
+00:00:40,140 --> 00:00:46,120
+Anthony: wrecking my brain over this like anytime there's um uh especially for like the linked list ones
+
+18
+00:00:46,120 --> 00:00:49,780
+Anthony: that like that one has like a comment for like every single fucking line that was that was just
+
+19
+00:00:49,780 --> 00:00:53,400
+Anthony: an artifact from me being like what the fuck do i do next yeah
+
+20
+00:00:53,737 --> 00:00:55,377
+Kaya: Yeah, I think drafting in pseudocode is good.
+
+21
+00:00:55,897 --> 00:00:58,017
+Kaya: And a lot of times, the pseudocode
+
+22
+00:00:58,017 --> 00:00:59,497
+Kaya: can kind of become the comment afterwards.
+
+23
+00:00:59,717 --> 00:01:01,077
+Kaya: So I see that appeal.
+
+24
+00:01:01,397 --> 00:01:05,117
+Bryan: So you have whatever context you were thinking of
+
+25
+00:01:05,117 --> 00:01:06,397
+Bryan: at the time when you wrote it.
+
+26
+00:01:06,617 --> 00:01:13,427
+Anthony: Um, we had, we had talked about, uh, uh, Josh had like a, a kind of like speed running
+
+27
+00:01:13,427 --> 00:01:21,147
+Anthony: version of the game in mind, uh, where he had like intended on having it be like, it
+
+28
+00:01:21,547 --> 00:01:24,067
+Anthony: takes like the whole time limit just to like get to this like one vent.
+
+29
+00:01:24,147 --> 00:01:27,067
+Anthony: But once you get to the vent, then you realize that like, you can actually kind of like just
+
+30
+00:01:27,067 --> 00:01:28,347
+Anthony: shortcut to the vent from the very beginning.
+
+31
+00:01:28,673 --> 00:01:34,833
+Anthony: where is it yeah it's a little like fan thing just to make it like more visually
+
+32
+00:01:34,833 --> 00:01:35,153
+Anthony: obvious
+
+33
+00:01:41,673 --> 00:01:43,373
+Anthony: I don't know, something that catches the eye a little better
+
+34
+00:01:43,373 --> 00:01:45,673
+Anthony: as a mobility enabler.
+
+35
+00:01:45,963 --> 00:01:47,463
+Anthony: And the idea was going to be that initially
+
+36
+00:01:47,463 --> 00:01:50,673
+Anthony: you don't even see the fan component of this.
+
+37
+00:01:50,693 --> 00:01:52,473
+Anthony: You would just see the bubbles flying up,
+
+38
+00:01:52,573 --> 00:01:54,453
+Anthony: so it wouldn't immediately strike you as
+
+39
+00:01:55,033 --> 00:01:57,713
+Anthony: this is the same, or this is some kind of launching device
+
+40
+00:01:57,713 --> 00:02:00,473
+Anthony: until you took the launching device that you get to later in the level.
+
+41
+00:02:02,323 --> 00:02:03,283
+Kaya: Yeah, that sounds sick.
+
+42
+00:02:03,463 --> 00:02:05,903
+Kaya: I think that sounds pretty much ideal, especially just showing
+
+43
+00:02:05,903 --> 00:02:06,623
+Kaya: the bubbles first.
+
+44
+00:02:06,843 --> 00:02:10,183
+Kaya: So there's still a little element of discovery there.
+
+45
+00:02:10,303 --> 00:02:11,203
+Anthony: That's okay. It's just a little fan.
+
+46
+00:02:12,647 --> 00:02:13,507
+Bryan: I want to see the fan.
+
+47
+00:02:13,603 --> 00:02:14,363
+Bryan: Okay, that's fine.
+
+48
+00:02:14,973 --> 00:02:15,713
+Anthony: Give me the fan!
+
+49
+00:02:15,973 --> 00:02:17,213
+Bryan: cutting down a fall -down tree.
+
+50
+00:02:18,783 --> 00:02:19,403
+Anthony: How'd you cut it down?
+
+51
+00:02:19,623 --> 00:02:20,643
+Anthony: Oh, I see, right there.
+
+52
+00:02:20,073 --> 00:02:23,163
+Bryan: I have an electric chainsaw.
+
+53
+00:02:23,663 --> 00:02:24,803
+Bryan: And then, so,
+
+54
+00:02:25,203 --> 00:02:26,563
+Bryan: I wasn't able to, like, pull.
+
+55
+00:02:27,263 --> 00:02:28,303
+Bryan: You can kind of see.
+
+56
+00:02:28,543 --> 00:02:30,003
+Bryan: Like, the rest of it was, like,
+
+57
+00:02:30,003 --> 00:02:30,763
+Bryan: in all this brush,
+
+58
+00:02:30,843 --> 00:02:31,723
+Bryan: and I couldn't get it out.
+
+59
+00:02:32,163 --> 00:02:32,763
+Bryan: But then,
+
+60
+00:02:32,953 --> 00:02:40,093
+Bryan: like i guess i did this like in the evening this was still here in the morning the
+
+61
+00:02:40,093 --> 00:02:45,533
+Bryan: next day then like in the afternoon me and [name unclear] went for a walk and this was gone so like the
+
+62
+00:02:45,533 --> 00:02:49,313
+Bryan: neighbor guy must have came and pulled it out somehow but i didn't see how he did it or anything
+
+63
+00:02:49,557 --> 00:02:59,307
+Bryan: i also wanted to show this waveshed .io website that shows RF
+
+64
+00:03:01,037 --> 00:03:03,557
+Bryan: propagation and also like line of sight
+
+65
+00:03:04,447 --> 00:03:07,927
+Bryan: kind of stuff so you can get an idea of like how well radios
+
+66
+00:03:07,927 --> 00:03:11,437
+Bryan: will be able to receive each other or
+
+67
+00:03:11,437 --> 00:03:13,457
+Bryan: whatever between multiple points.
+
+68
+00:03:13,857 --> 00:03:23,477
+Bryan: So my brother wants to be able to talk to his daughter at like her mom's
+
+69
+00:03:23,477 --> 00:03:23,797
+Bryan: house.
+
+70
+00:03:24,957 --> 00:03:26,537
+Bryan: So that's what I have,
+
+71
+00:03:26,597 --> 00:03:29,897
+Bryan: like both of their locations set up here.
+
+72
+00:03:30,090 --> 00:03:37,880
+Bryan: so he's like bought FRS radios like regular walkie -talkies and it said
+
+73
+00:03:37,880 --> 00:03:44,030
+Bryan: like up to a mile this is like just over a mile apart from each other and he's kind of up on a
+
+74
+00:03:44,030 --> 00:03:49,670
+Bryan: hill and it just goes like over the river so they thought it would work but the FRS radios didn't
+
+75
+00:03:49,670 --> 00:03:55,580
+Bryan: work at all so i told him i would look into it and get them radios that should be able to work
+
+76
+00:03:55,900 --> 00:03:57,940
+Bryan: But if you click anywhere on here,
+
+77
+00:03:58,020 --> 00:04:02,420
+Bryan: it shows the value for both transmitters.
+
+78
+00:04:02,660 --> 00:04:07,470
+Bryan: So in this case, the second house sending here
+
+79
+00:04:07,470 --> 00:04:12,540
+Bryan: would be received at negative 67 dB is what it's saying.
+
+80
+00:04:12,890 --> 00:04:16,370
+Bryan: So I'm going to get them some MERS radios for Christmas
+
+81
+00:04:16,370 --> 00:04:17,490
+Bryan: and see if that works.
+
+82
+00:04:17,800 --> 00:04:23,960
+Kaya: this is running in a DS emulator
+
+83
+00:04:24,077 --> 00:04:28,317
+Kaya: But the vision is still to get the sort of 3D web browser
+
+84
+00:04:28,317 --> 00:04:29,477
+Kaya: hosted editor thing working.
+
+85
+00:04:29,817 --> 00:04:31,617
+Kaya: So the only thing I really worked on over the past week
+
+86
+00:04:31,617 --> 00:04:32,817
+Kaya: was a little bit of the 3D rendering.
+
+87
+00:04:32,977 --> 00:04:34,757
+Kaya: I guess just rendering this little scene.
+
+88
+00:04:34,937 --> 00:04:37,317
+Kaya: And obviously, this is on a computer, but on the DS,
+
+89
+00:04:37,437 --> 00:04:39,917
+Kaya: I can tap with the stylus, drag this around.
+
+90
+00:04:44,877 --> 00:04:45,377
+Kaya: That's it.
+
+91
+00:04:45,707 --> 00:04:47,967
+Anthony: This is exactly where I thought we'd be when DS's first came out.
+
+92
+00:04:48,200 --> 00:04:51,520
+Kaya: But the idea is to be able to quickly iterate on a web
+
+93
+00:04:51,520 --> 00:04:54,560
+Kaya: browser and then push the code to the DS.
+
+94
+00:04:54,593 --> 00:04:55,253
+Kaya: I still have my stream up.
+
+95
+00:04:55,373 --> 00:04:58,983
+Kaya: I didn't realize I can actually, the web browser part is working.
+
+96
+00:04:59,063 --> 00:05:04,683
+Kaya: So I can change the color of the lights by typing text in here.
+
+97
+00:05:05,103 --> 00:05:05,503
+Kaya: I
+
+98
+00:05:08,683 --> 00:05:12,553
+Kaya: changed the first one to green, or mint,
+
+99
+00:05:12,693 --> 00:05:13,313
+Kaya: I guess it was.

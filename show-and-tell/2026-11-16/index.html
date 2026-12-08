@@ -26,13 +26,14 @@ h2.sec{font:normal 23px/1.25 Georgia,serif;margin:34px 0 6px;letter-spacing:-.01
 .sec-note{font-size:13px;line-height:1.7;color:var(--muted);margin:0 0 16px;max-width:760px}
 
 .brought{display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:14px;margin:0 0 8px}
-.brought article{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:16px 18px}
+.brought article{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:16px 18px;
+  display:flex;flex-direction:column}
 .brought h3{margin:0 0 4px;font:normal 17px/1.3 Georgia,serif;color:var(--ink)}
 .brought .who{font:10px/1.6 var(--mono);letter-spacing:.1em;color:var(--green);margin:0 0 8px}
 .brought p{margin:0 0 10px;font-size:13px;line-height:1.65;color:var(--muted)}
-.brought a{font-size:12px;color:var(--pink);text-decoration:none;display:inline-flex;align-items:center;min-height:36px}
+.brought a{font-size:12px;color:var(--pink);text-decoration:none;display:inline-flex;align-items:center;min-height:36px;margin-top:auto}
 .brought a:hover{text-decoration:underline}
-.brought .nolink{font:11px var(--mono);color:var(--dim)}
+.brought .nolink{font:11px var(--mono);color:var(--dim);margin-top:auto;min-height:36px;display:inline-flex;align-items:center}
 
 .chapters{columns:2;column-gap:40px;margin:0 0 6px;padding:0;list-style:none;font-size:13px}
 .chapters li{break-inside:avoid;display:flex;gap:12px;padding:5px 0;border-bottom:1px solid #3d3048}
@@ -147,7 +148,7 @@ h2.sec{font:normal 23px/1.25 Georgia,serif;margin:34px 0 6px;letter-spacing:-.01
       </div>
 
       <h2 class="sec" id="chapters">The whole evening, chapter by chapter</h2>
-      <p class="sec-note">Timestamps are on the uncut reconstruction's clock (3:05:39), not the curated cut. The curated film selects and reorders from this; the full evening keeps the original running order and the pauses.</p>
+      <p class="sec-note">Timestamps are on the uncut reconstruction&#x27;s clock (3:05:39), not the curated cut. The curated film selects and reorders from this; the full evening keeps the original running order and the pauses.</p>
       <ol class="chapters">
             <li><span class="ts">00:00:00</span><span class="nm">Sound-check, greetings and catching up</span></li>
             <li><span class="ts">00:16:07</span><span class="nm">Getting everyone ready</span></li>
@@ -177,6 +178,7 @@ h2.sec{font:normal 23px/1.25 Georgia,serif;margin:34px 0 6px;letter-spacing:-.01
             <li><span class="ts">02:53:09</span><span class="nm">House wiring questions and a possible visit</span></li>
             <li><span class="ts">03:01:23</span><span class="nm">Signing off—not quite yet</span></li>
       </ol>
+
 
       <h2 class="sec" id="shelf">The source shelf</h2>
       <p class="sec-note">Two kinds of picture, kept apart on purpose. The illustrations were generated for this evening to carry passages with no footage — they are editorial artwork, not photographs of anything that happened. The stills are Kaya&#x27;s own photographs of the hardware she was showing.</p>
@@ -248,6 +250,7 @@ h2.sec{font:normal 23px/1.25 Georgia,serif;margin:34px 0 6px;letter-spacing:-.01
             <figcaption><b>Four players, mid-match</b>The same four, actually playing. The repair&#x27;s payoff.</figcaption>
           </figure>
       </div>
+
 
       <h2 class="sec" id="conversation">The conversation</h2>
       <p class="sec-note">The curated cut&#x27;s captions, exactly as broadcast — the 24:18 film, not the uncut evening. Timestamps are on that film&#x27;s clock. Speakers are labelled by microphone, which is close to but not the same as who was talking.</p>
@@ -1135,11 +1138,10 @@ h2.sec{font:normal 23px/1.25 Georgia,serif;margin:34px 0 6px;letter-spacing:-.01
       <div class="not-here">
         <p><strong>This shelf is the public half of the night's working folder.</strong> The other half exists, is kept, and is deliberately not here.</p>
         <ul>
-          <li><strong>The uncut transcript</strong> — roughly 3 hours of automated speech recognition over a private conversation. Searchable text about our friends, on the open web, forever, is a different thing from a video they agreed to. It lives on the lab's private network.</li>
-          <li><strong>The room's own uploads</strong> — 33 files, about a gigabyte. Phone photos and clips people sent the call to show something. Not ours to publish.</li>
-          <li><strong>Every render intermediate</strong> — pixel frames, audio stems, PCM and project tarballs. The night's three working folders come to 84 GB; essentially none of that is anything you would read.</li>
+          <li><strong>The uncut transcript</strong> — roughly 3 hours of automated speech recognition over a private conversation. Searchable text about our friends, on the open web, forever, is a different thing from a video they agreed to.</li>
+<li><strong>The room&rsquo;s own uploads</strong> — 33 files, about a gigabyte. Phone photos and clips people sent the call to show something. Not ours to publish.</li><li><strong>Every render intermediate</strong> — pixel frames, audio stems, PCM and project tarballs. The night&rsquo;s working folders come to 84 GB; essentially none of that is anything you would read.</li>
         </ul>
-        <p style="margin-top:12px">If you were in the room and want the raw record, ask Kaya. It is kept on the lab's private network, reachable only from the tailnet — a door, not a window.</p>
+        <p style="margin-top:12px">If you were in the room and want the raw record, ask Kaya for access to the private records.</p>
       </div>
 
       <footer>

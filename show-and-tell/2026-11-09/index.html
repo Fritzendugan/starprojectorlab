@@ -1,0 +1,455 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="color-scheme" content="dark">
+<meta name="robots" content="index,follow">
+<meta name="description" content="Show &amp; Tell Mondays, 9 November 2026 — the working folder opened up: what was brought, the short film&#x27;s chapters, the six illustrations and the conversation.">
+<title>The cache, the code &amp; the cake · Show &amp; Tell 9 November 2026 · Star-projector Lab</title>
+<link rel="icon" href="../../assets/mw-lantern.png" type="image/png">
+<link rel="stylesheet" href="../../style.css">
+<style>
+.night-hero{display:grid;grid-template-columns:minmax(0,1fr) 340px;gap:26px;align-items:start;margin-bottom:22px}
+.night-hero .poster{background:#241b30;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;display:flex;align-items:center;justify-content:center}
+.night-hero .poster img{width:100%;height:auto;display:block;object-fit:contain}
+.actions{display:flex;flex-wrap:wrap;gap:10px 14px;margin:16px 0 0}
+.btn{display:inline-flex;align-items:center;gap:8px;min-height:46px;padding:10px 15px;border-radius:8px;
+     font-size:13px;font-weight:600;text-decoration:none;background:var(--raised);border:1px solid #9b80ad;color:var(--ink)}
+.btn:hover{border-color:var(--pink);text-decoration:underline}
+.btn.primary{background:#463246;border-color:#be9474;color:var(--amber)}
+.btn small{font:11px var(--mono);font-weight:400;color:var(--muted)}
+.runtimes{display:flex;flex-wrap:wrap;gap:6px 18px;margin:12px 0 0;font:11px var(--mono);color:var(--muted)}
+.runtimes b{color:var(--green);font-weight:400}
+
+h2.sec{font:normal 23px/1.25 Georgia,serif;margin:34px 0 6px;letter-spacing:-.01em}
+.sec-note{font-size:13px;line-height:1.7;color:var(--muted);margin:0 0 16px;max-width:760px}
+
+.brought{display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:14px;margin:0 0 8px}
+.brought article{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:16px 18px;
+  display:flex;flex-direction:column}
+.brought h3{margin:0 0 4px;font:normal 17px/1.3 Georgia,serif;color:var(--ink)}
+.brought .who{font:10px/1.6 var(--mono);letter-spacing:.1em;color:var(--green);margin:0 0 8px}
+.brought p{margin:0 0 10px;font-size:13px;line-height:1.65;color:var(--muted)}
+.brought a{font-size:12px;color:var(--pink);text-decoration:none;display:inline-flex;align-items:center;min-height:36px;margin-top:auto}
+.brought a:hover{text-decoration:underline}
+.brought .nolink{font:11px var(--mono);color:var(--dim);margin-top:auto;min-height:36px;display:inline-flex;align-items:center}
+
+.chapters{columns:2;column-gap:40px;margin:0 0 6px;padding:0;list-style:none;font-size:13px}
+.chapters li{break-inside:avoid;display:flex;gap:12px;padding:5px 0;border-bottom:1px solid #3d3048}
+.chapters .ts{font:11px var(--mono);color:var(--amber);flex:none;min-width:62px;padding-top:1px}
+.chapters .nm{color:var(--muted)}
+
+.shelf{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:16px;margin:0 0 10px;align-items:start}
+.shelf figure{margin:0;background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden}
+.shelf img{width:100%;height:auto;display:block;background:#241b30}
+.shelf figcaption{padding:11px 14px 14px;font-size:12px;line-height:1.55;color:var(--muted)}
+.shelf figcaption b{display:block;color:var(--ink);font-weight:600;margin-bottom:3px;font-size:13px}
+.tagline{font:10px/1.5 var(--mono);letter-spacing:.06em;color:var(--dim);text-transform:uppercase;margin-top:6px;display:block}
+.tagline.unused{color:#d9a0a0}
+
+.reader{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:6px 20px;max-height:560px;overflow-y:auto;scrollbar-color:var(--line) var(--surface)}
+.reader::-webkit-scrollbar{width:10px}.reader::-webkit-scrollbar-thumb{background:var(--line);border-radius:5px}
+.turn{padding:11px 0;border-bottom:1px solid #463755;display:grid;grid-template-columns:66px minmax(0,1fr);gap:14px}
+.turn:last-child{border-bottom:0}
+.turn .stamp{font:11px var(--mono);color:var(--dim);padding-top:2px}
+.turn .say{font-size:13px;line-height:1.72;color:var(--muted)}
+.turn .spk{font:600 10px/1.5 var(--mono);letter-spacing:.09em;color:var(--green);display:block;margin-bottom:2px}
+.dl{display:flex;flex-wrap:wrap;gap:8px 16px;margin:14px 0 0;font-size:12px}
+.dl a{color:var(--pink);text-decoration:none;display:inline-flex;align-items:center;min-height:36px}
+.dl a:hover{text-decoration:underline}
+
+.not-here{background:#2b2236;border:1px solid #8d6b8c;border-left:3px solid var(--amber);border-radius:10px;
+          padding:18px 22px;margin:10px 0 0;font-size:13px;line-height:1.75;color:var(--muted)}
+.not-here strong{color:var(--amber)}
+.not-here ul{margin:10px 0 0;padding-left:20px}
+.not-here li{margin:5px 0}
+.not-here code{font:12px var(--mono);color:var(--green);background:#241b30;padding:1px 5px;border-radius:4px}
+
+@media(max-width:900px){
+  .night-hero{grid-template-columns:1fr}
+  .night-hero .poster{order:-1}
+  .chapters{columns:1}
+}
+/* The site's mobile grid is four equal columns sized for short labels; these
+   section names are longer, so give them two columns of their own. */
+@media(max-width:760px){
+  .rail nav{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .nav{justify-content:flex-start;overflow:hidden;text-overflow:ellipsis}
+}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<div class="shell">
+  <aside class="rail">
+    <a class="wordmark" href="/" aria-label="Star-projector Lab"><img class="mark" src="../../assets/mw-pipfox.png" alt="" width="48" height="48"><span>STAR-PROJECTOR<br><b>LAB</b></span></a>
+    <p class="rail-caption">A lantern-lit workshop<br>in the woods.</p>
+    <nav aria-label="Sections">
+      <a class="nav active" href="/show-and-tell/"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M3 4h18v17H3Zm0 1q10 4 3 15m15-15q-10 4-3 15M8 21h8"/></svg> All the nights</a>
+      <a class="nav" href="#brought"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M4 7h16v13H4zM9 7V4h6v3"/></svg> What was brought</a>
+      <a class="nav" href="#shelf"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M4 5h7v7H4zM13 5h7v7h-7zM4 14h7v7H4zM13 14h7v7h-7z"/></svg> The source shelf</a>
+      <a class="nav" href="#conversation"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M4 5h16v11H9l-5 4z"/></svg> The conversation</a>
+    </nav>
+    <div class="rail-note"><span class="eyebrow">YOU ARE AT THE WINDOW</span><p>This evening with its working folder open.</p></div>
+    <div class="rail-bottom"><span class="dot"></span> MOONWOOD / SPL<br><span class="small">A place for the things we make.</span></div>
+  </aside>
+  <div class="workspace">
+    <header class="topbar"><span class="crumb">SPL <span>/</span> SHOW &amp; TELL <span>/</span> 2026-11-09</span><span class="private-mark"><span class="dot"></span> OPEN WEB</span></header>
+    <main id="main">
+
+      <div class="night-hero">
+        <div>
+          <p class="eyebrow">MONDAY NIGHT · KEPT WHOLE</p>
+          <h1>The cache, the code &amp; the cake</h1>
+          <p class="intro">Custom firmware on a radio, a cache that remembers what you watched, two candles on a birthday cake, and a room working a hard problem together at the end. The short film is the invitation; the whole evening runs an hour and forty-nine.</p>
+          <div class="actions">
+            <a class="btn primary" href="https://youtu.be/5OOkG8T6qRw">▶ The curated evening <small>6:59</small></a>
+            <a class="btn" href="https://youtu.be/3E7qn-0hSPk">The whole hang <small>1:49:19</small></a>
+          </div>
+          <p class="runtimes"><span><b>Date</b> 9 November 2026</span><span><b>In the room</b> Kaya, Josh, Anthony, Bryan — and Pip</span></p>
+        </div>
+        <a class="poster" href="https://youtu.be/5OOkG8T6qRw" aria-label="Watch the curated evening"><img src="../../assets/films/5OOkG8T6qRw.jpg" alt="The November 9 evening — a cake, a radio and a camera" width="340"></a>
+      </div>
+
+      <h2 class="sec" id="brought">What was brought</h2>
+      <p class="sec-note">Five things carried into the room. Links go to the makers&#x27; own pages, not to copies here — the work lives where they put it.</p>
+      <div class="brought">
+          <article>
+            <p class="who">JOSH · CIPH3RZER0</p>
+            <h3>Life, and a second birthday</h3>
+            <p>Two candles on the cake, and the ordinary shape of a week around it.</p>
+            <a href="https://ciph3rzer0.itch.io/">ciph3rzer0 on itch.io ↗</a>
+          </article>
+          <article>
+            <p class="who">BRYAN · BLEARN</p>
+            <h3>A radio that talks back</h3>
+            <p>Custom firmware flashed onto his HT — the radio becomes a thing you are allowed to change.</p>
+            <a href="https://blearn.itch.io/">blearn&#x27;s jam games on itch.io ↗</a>
+          </article>
+          <article>
+            <p class="who">ANTHONY · AKATONA</p>
+            <h3>Framing and finding patterns</h3>
+            <p>l33t LeetCode, and the way a worked solution teaches you to see the problem rather than the answer.</p>
+            <a href="https://akatona.itch.io/">akatona on itch.io ↗</a>
+          </article>
+          <article>
+            <p class="who">PIP</p>
+            <h3>No pixels, only names</h3>
+            <p>The lab&#x27;s own resident on what the evening is like from inside: nothing to look at, everything described.</p>
+            <span class="nolink">the lab&#x27;s resident · nothing to link but the notebook</span>
+          </article>
+          <article>
+            <p class="who">KAYA · CUBENSIS-ALICE</p>
+            <h3>Keep what you care about</h3>
+            <p>YouTube caching, and what a machine quietly remembers about what you watched.</p>
+            <a href="https://cubensis-alice.itch.io/">Kaya&#x27;s games on itch.io ↗</a>
+          </article>
+      </div>
+
+      <h2 class="sec" id="chapters">The short film, chapter by chapter</h2>
+      <p class="sec-note">Timestamps are on the 6:59 cut. The full evening runs 1:49:19 and is kept without a chapter index — the short film is the edited path through it.</p>
+      <ol class="chapters">
+            <li><span class="ts">00:00</span><span class="nm">The shorter version</span></li>
+            <li><span class="ts">00:14</span><span class="nm">Josh - life and code</span></li>
+            <li><span class="ts">01:28</span><span class="nm">Bryan - a radio that talks back</span></li>
+            <li><span class="ts">02:58</span><span class="nm">Anthony - framing and finding patterns</span></li>
+            <li><span class="ts">03:57</span><span class="nm">Pip - no pixels, only names</span></li>
+            <li><span class="ts">05:13</span><span class="nm">Kaya - keep what you care about</span></li>
+            <li><span class="ts">06:26</span><span class="nm">A hard one, together</span></li>
+      </ol>
+
+
+      <h2 class="sec" id="shelf">The six illustrations</h2>
+      <p class="sec-note">Generated for the short film, one per turn of the evening plus the title card. They are editorial artwork, not photographs of anything that happened.</p>
+      <div class="shelf">
+          <figure>
+            <img src="img/title.jpg" alt="A round table gathering a cake, blocks, a camera, a radio and a fox" loading="lazy" width="1100" height="614">
+            <figcaption><b>The title card</b>The card that opens the short film — every motif from the night in one frame.
+              <span class="tagline">Generated editorial illustration</span></figcaption>
+          </figure>
+          <figure>
+            <img src="img/life-code.jpg" alt="A birthday cake with two candles beside a trail of tiles and blocks" loading="lazy" width="1100" height="614">
+            <figcaption><b>Life and code</b>Josh&#x27;s turn: a two-candle birthday and the shape of a week.
+              <span class="tagline">Generated editorial illustration</span></figcaption>
+          </figure>
+          <figure>
+            <img src="img/radio.jpg" alt="A handheld radio in a dark wood with a cabin behind it" loading="lazy" width="1100" height="614">
+            <figcaption><b>A radio that talks back</b>Bryan&#x27;s turn: firmware, waveforms, and a radio you can rewrite.
+              <span class="tagline">Generated editorial illustration</span></figcaption>
+          </figure>
+          <figure>
+            <img src="img/camera.jpg" alt="A vintage camera framing a microphone on a small stage" loading="lazy" width="1100" height="614">
+            <figcaption><b>Framing and finding patterns</b>Anthony&#x27;s turn: framing, patterns, and seeing the problem.
+              <span class="tagline">Generated editorial illustration</span></figcaption>
+          </figure>
+          <figure>
+            <img src="img/fox.jpg" alt="An orange fox in a dark garden inspecting a glowing window" loading="lazy" width="1100" height="614">
+            <figcaption><b>No pixels, only names</b>Pip&#x27;s turn: a walk through a world made of names.
+              <span class="tagline">Generated editorial illustration</span></figcaption>
+          </figure>
+          <figure>
+            <img src="img/archive.jpg" alt="A desk with a laptop emitting notes and filmstrips toward a cabinet" loading="lazy" width="1100" height="614">
+            <figcaption><b>Keep what you care about</b>Kaya&#x27;s turn: caches, archives, and choosing what survives.
+              <span class="tagline">Generated editorial illustration</span></figcaption>
+          </figure>
+      </div>
+
+
+      <h2 class="sec" id="conversation">The conversation</h2>
+      <p class="sec-note">The short film&#x27;s captions, exactly as broadcast. Timestamps are on that 6:59 cut. Speakers are labelled by microphone, which is close to but not the same as who was talking.</p>
+      <div class="reader" tabindex="0" role="region" aria-label="Transcript of the curated evening">
+          <div class="turn" id="t0">
+            <span class="stamp">0:00</span>
+            <div class="say"><span class="spk">Josh</span>Can you tell Pip to make it like five minutes next time?</div>
+          </div>
+          <div class="turn" id="t4">
+            <span class="stamp">0:04</span>
+            <div class="say"><span class="spk">Kaya</span>What?</div>
+          </div>
+          <div class="turn" id="t6">
+            <span class="stamp">0:06</span>
+            <div class="say"><span class="spk">Josh</span>To make it like five minutes next time instead of two hours.</div>
+          </div>
+          <div class="turn" id="t8">
+            <span class="stamp">0:08</span>
+            <div class="say"><span class="spk">Kaya</span>I could do a smaller summary. Is this his first birthday?</div>
+          </div>
+          <div class="turn" id="t17">
+            <span class="stamp">0:17</span>
+            <div class="say"><span class="spk">Josh</span>Second.</div>
+          </div>
+          <div class="turn" id="t18">
+            <span class="stamp">0:18</span>
+            <div class="say"><span class="spk">Kaya</span>Second?</div>
+          </div>
+          <div class="turn" id="t18">
+            <span class="stamp">0:18</span>
+            <div class="say"><span class="spk">Josh</span>Yeah, we had to help him.</div>
+          </div>
+          <div class="turn" id="t21">
+            <span class="stamp">0:21</span>
+            <div class="say"><span class="spk">Kaya</span>Damn, it&#x27;s been two years already.</div>
+          </div>
+          <div class="turn" id="t24">
+            <span class="stamp">0:24</span>
+            <div class="say"><span class="spk">Josh</span>Two years, yeah. Pretty happy with the cake.</div>
+          </div>
+          <div class="turn" id="t31">
+            <span class="stamp">0:31</span>
+            <div class="say"><span class="spk">Kaya</span>You made it?</div>
+          </div>
+          <div class="turn" id="t32">
+            <span class="stamp">0:32</span>
+            <div class="say"><span class="spk">Josh</span>Well, we didn&#x27;t do the icing or anything, but we got all the Peppa stuff for it. Yeah, I mean, I&#x27;m just happy that we got a themed one. I like this one.</div>
+          </div>
+          <div class="turn" id="t46">
+            <span class="stamp">0:46</span>
+            <div class="say"><span class="spk">Bryan</span>Corn box.</div>
+          </div>
+          <div class="turn" id="t47">
+            <span class="stamp">0:47</span>
+            <div class="say"><span class="spk">Kaya</span>Corn box.</div>
+          </div>
+          <div class="turn" id="t48">
+            <span class="stamp">0:48</span>
+            <div class="say"><span class="spk">Josh</span>Corn box. Please keep the corn in the box.</div>
+          </div>
+          <div class="turn" id="t51">
+            <span class="stamp">0:51</span>
+            <div class="say"><span class="spk">Anthony</span>That&#x27;s pretty funny.</div>
+          </div>
+          <div class="turn" id="t51">
+            <span class="stamp">0:51</span>
+            <div class="say"><span class="spk">Kaya</span>I can&#x27;t even eat it.</div>
+          </div>
+          <div class="turn" id="t53">
+            <span class="stamp">0:53</span>
+            <div class="say"><span class="spk">Josh</span>It&#x27;s dried corn. You can try. I don&#x27;t know if anyone&#x27;s interested in this. Anyone interested?</div>
+          </div>
+          <div class="turn" id="t61">
+            <span class="stamp">1:01</span>
+            <div class="say"><span class="spk">Anthony</span>I want to hear about it.</div>
+          </div>
+          <div class="turn" id="t63">
+            <span class="stamp">1:03</span>
+            <div class="say"><span class="spk">Josh</span>How do I get rid of this highlight? So, in Python or Golang, write a program to output the N highest record IDs, ordering by descending score. So I don&#x27;t remember how it works exactly, but whenever I found out about this, I decided to use nlargest. And you just tell it how many you want and what the records are.</div>
+          </div>
+          <div class="turn" id="t88">
+            <span class="stamp">1:28</span>
+            <div class="say"><span class="spk">Bryan</span>A web page, like a status page for the Raspberry Pi I have running the software-defined radio stuff. So I can see system resource stuff here to tell if the Raspberry Pi is on fire or something. And I can see the statuses of the different services, essentially. Station is the AI assistant, so I can turn it on for half an hour—or however many minutes I want, really. And while it&#x27;s armed, it&#x27;ll listen for the assistant commands and respond.</div>
+          </div>
+          <div class="turn" id="t134">
+            <span class="stamp">2:14</span>
+            <div class="say"><span class="spk">Kaya</span>I guess I have to say Hickory, right?</div>
+          </div>
+          <div class="turn" id="t136">
+            <span class="stamp">2:16</span>
+            <div class="say"><span class="spk">Bryan</span>Yeah, Hickory is the wake word.</div>
+          </div>
+          <div class="turn" id="t137">
+            <span class="stamp">2:17</span>
+            <div class="say"><span class="spk">Kaya</span>Hickory, what time is it?</div>
+          </div>
+          <div class="turn" id="t140">
+            <span class="stamp">2:20</span>
+            <div class="say"><span class="spk">Bryan</span>And all the transcribed… …audio shows up here. Read that as “three” instead of “Hickory.” Say something else as your first word.</div>
+          </div>
+          <div class="turn" id="t150">
+            <span class="stamp">2:30</span>
+            <div class="say"><span class="spk">Kaya</span>Hello, hello, Hickory. What time is it?</div>
+          </div>
+          <div class="turn" id="t155">
+            <span class="stamp">2:35</span>
+            <div class="say"><span class="spk">Radio</span>Stand by.</div>
+          </div>
+          <div class="turn" id="t155">
+            <span class="stamp">2:35</span>
+            <div class="say"><span class="spk">Bryan</span>And so it acknowledged “stand by.”</div>
+          </div>
+          <div class="turn" id="t158">
+            <span class="stamp">2:38</span>
+            <div class="say"><span class="spk">Josh</span>It sounded really choppy, but I could hear it.</div>
+          </div>
+          <div class="turn" id="t160">
+            <span class="stamp">2:40</span>
+            <div class="say"><span class="spk">Bryan</span>Yeah, you might have just heard it from the actual radio coming through the mic.</div>
+          </div>
+          <div class="turn" id="t165">
+            <span class="stamp">2:45</span>
+            <div class="say"><span class="spk">Kaya</span>I&#x27;m literally holding the walkie-talkie up to my mic.</div>
+          </div>
+          <div class="turn" id="t167">
+            <span class="stamp">2:47</span>
+            <div class="say"><span class="spk">Bryan</span>Oh, I&#x27;ll turn this off.</div>
+          </div>
+          <div class="turn" id="t169">
+            <span class="stamp">2:49</span>
+            <div class="say"><span class="spk">Kaya</span>I still really get a kick out of talking to an AI over a walkie-talkie.</div>
+          </div>
+          <div class="turn" id="t172">
+            <span class="stamp">2:52</span>
+            <div class="say"><span class="spk">Bryan</span>Yeah, just picking up a radio… AI response.</div>
+          </div>
+          <div class="turn" id="t178">
+            <span class="stamp">2:58</span>
+            <div class="say"><span class="spk">Josh</span>Who&#x27;s next?</div>
+          </div>
+          <div class="turn" id="t180">
+            <span class="stamp">3:00</span>
+            <div class="say"><span class="spk">Kaya</span>Anthony, I guess.</div>
+          </div>
+          <div class="turn" id="t181">
+            <span class="stamp">3:01</span>
+            <div class="say"><span class="spk">Anthony</span>I can go next. Let&#x27;s see. I&#x27;ll drop one of the photos I took from this weekend. Open-mic stuff, just because it&#x27;s a really nice frame-in-a-frame kind of composition.</div>
+          </div>
+          <div class="turn" id="t194">
+            <span class="stamp">3:14</span>
+            <div class="say"><span class="spk">Bryan</span>Nice.</div>
+          </div>
+          <div class="turn" id="t195">
+            <span class="stamp">3:15</span>
+            <div class="say"><span class="spk">Kaya</span>Look at how radiant she is.</div>
+          </div>
+          <div class="turn" id="t197">
+            <span class="stamp">3:17</span>
+            <div class="say"><span class="spk">Anthony</span>Yeah, I might have amped the chroma up a bit too much in Darktable.</div>
+          </div>
+          <div class="turn" id="t202">
+            <span class="stamp">3:22</span>
+            <div class="say"><span class="spk">Kaya</span>As you do.</div>
+          </div>
+          <div class="turn" id="t204">
+            <span class="stamp">3:24</span>
+            <div class="say"><span class="spk">Anthony</span>As you do. I&#x27;m sure there&#x27;s just a super analytical, write-on-a-chalkboard solution to this, and I keep overthinking it. But there&#x27;s N steps up the staircase. You can take one or two steps in a turn. How many different combinations of those turns can there be? And just me writing it like this, I get the sense it&#x27;s going to be fucking Fibonacci bullshit. And then I&#x27;m staring at Fibonacci graphics, trying to get some kind of visual intuition for how this applies, and nothing&#x27;s been clicking yet.</div>
+          </div>
+          <div class="turn" id="t238">
+            <span class="stamp">3:58</span>
+            <div class="say"><span class="spk">Kaya</span>I&#x27;ll ask it about a topic. We&#x27;ll ask it about biosemiotics. Okay, so let&#x27;s see if this works. Pip, do you want to show us some information about biosemiotics? It did the thing. Is it going to say anything?</div>
+          </div>
+          <div class="turn" id="t250">
+            <span class="stamp">4:10</span>
+            <div class="say"><span class="spk">Pip</span>Biosemiotics is the study of meaning-making in living things — signs, codes, and interpretation before there&#x27;s any language in the picture; the name is Greek, bios for life and semeiotikos, observant of signs. I got there blind, by the way: typed into a search box by its accessible name, clicked a link by its name, no pixels involved — and the article&#x27;s sitting on the shared window now so you can read it yourselves.</div>
+          </div>
+          <div class="turn" id="t277">
+            <span class="stamp">4:37</span>
+            <div class="say"><span class="spk">Kaya</span>Oh. Okay, Pip, why don&#x27;t you load up Lichess and start a game?</div>
+          </div>
+          <div class="turn" id="t281">
+            <span class="stamp">4:41</span>
+            <div class="say"><span class="spk">Bryan</span>Is it going to play against the computer?</div>
+          </div>
+          <div class="turn" id="t283">
+            <span class="stamp">4:43</span>
+            <div class="say"><span class="spk">Anthony</span>Oh, a classic.</div>
+          </div>
+          <div class="turn" id="t286">
+            <span class="stamp">4:46</span>
+            <div class="say"><span class="spk">Kaya</span>Which computer is going to win?</div>
+          </div>
+          <div class="turn" id="t289">
+            <span class="stamp">4:49</span>
+            <div class="say"><span class="spk">Anthony</span>Probably the one that&#x27;s good at chess.</div>
+          </div>
+          <div class="turn" id="t290">
+            <span class="stamp">4:50</span>
+            <div class="say"><span class="spk">Pip</span>Lichess is up on the shared window and it&#x27;s a real lobby — but I&#x27;ll be straight with you: the &quot;play against computer&quot; dialog opened and its level buttons didn&#x27;t take my clicks, so no game is running yet. I can pick at that properly after the demo, or you can click a time control and I&#x27;ll take over the moves from there.</div>
+          </div>
+          <div class="turn" id="t309">
+            <span class="stamp">5:09</span>
+            <div class="say"><span class="spk">Kaya</span>All right. Well, that could have been worse. So that kind of works. This is one of the more useful things I think I&#x27;ve gotten out of the agent so far. So I talked about the custom firmware I put on the Chromebook, and then I installed Alpine Linux. And then Pip pretty much controls that over SSH. And I basically give it a vibe. I&#x27;ll say something like, hey, I&#x27;m going to go make dinner. I want mysterious, relaxing chiptune or something. And it goes and streams a YouTube video. And then I also have it set up now so every video that plays on the Chromebook gets downloaded and cached onto the NAS. So when I tell it to start playing, it&#x27;ll start playing. It&#x27;ll stream it through YouTube, it&#x27;ll also be caching in the background, and then switch over after it downloaded.</div>
+          </div>
+          <div class="turn" id="t354">
+            <span class="stamp">5:54</span>
+            <div class="say"><span class="spk">Josh</span>But yeah, I really wish that level of caching would just be normal. Sometimes I just want to have the whole video and be able to jump around and not have it loading constantly.</div>
+          </div>
+          <div class="turn" id="t367">
+            <span class="stamp">6:07</span>
+            <div class="say"><span class="spk">Kaya</span>The big win for me is I have so many videos over the years that are gone off YouTube. There were videos I used to watch all the time, and I&#x27;ll go through my likes and be like, I don&#x27;t even remember what that was. It&#x27;s gone. And that sucks. So the main thing for me is just keeping the things that I actually care about and want to see, and not losing access to videos and stuff.</div>
+          </div>
+          <div class="turn" id="t386">
+            <span class="stamp">6:26</span>
+            <div class="say"><span class="spk">Anthony</span>Let me know if you find questions about any of my LeetCode problems. You can grill me on…</div>
+          </div>
+          <div class="turn" id="t390">
+            <span class="stamp">6:30</span>
+            <div class="say"><span class="spk">Kaya</span>I do like hearing about your LeetCode. I&#x27;m always like, I want to start doing some too. I think it&#x27;d be fun. But then, you know, finite motivation and time and all that jazz.</div>
+          </div>
+          <div class="turn" id="t398">
+            <span class="stamp">6:38</span>
+            <div class="say"><span class="spk">Anthony</span>Yeah. If you ever want to feel really good about yourself, we can sync them up. I&#x27;m sure these things that would take me six hours would take you fucking thirty seconds.</div>
+          </div>
+          <div class="turn" id="t406">
+            <span class="stamp">6:46</span>
+            <div class="say"><span class="spk">Kaya</span>Yeah, I don&#x27;t know. I might be pretty rusty.</div>
+          </div>
+          <div class="turn" id="t409">
+            <span class="stamp">6:49</span>
+            <div class="say"><span class="spk">Anthony</span>We can do a hard one together. Hopefully we&#x27;ll both be stuck. I&#x27;ll just watch the full version.</div>
+          </div>
+      </div>
+      <div class="dl">
+        <a href="files/show-and-tell-2026-11-09-short.srt" download>↓ Subtitles (.srt)</a>
+        <a href="files/show-and-tell-2026-11-09-short.vtt" download>↓ Subtitles (.vtt)</a>
+        <a href="https://youtu.be/3E7qn-0hSPk">Full evening, uncut ↗</a>
+      </div>
+
+      <h2 class="sec" id="not-here">What isn't on this page</h2>
+      <div class="not-here">
+        <p><strong>This shelf is the public half of the night's working folder.</strong> The other half exists, is kept, and is deliberately not here.</p>
+        <ul>
+          <li><strong>The uncut transcript</strong> — 1:49 of automated speech recognition over a private conversation. Searchable text about our friends, on the open web, forever, is a different thing from a video they agreed to.</li>
+<li><strong>Every render intermediate</strong> — pixel frames, audio stems, PCM and project tarballs. The night&rsquo;s working folders come to 16 GB; essentially none of that is anything you would read.</li>
+        </ul>
+        <p style="margin-top:12px">If you were in the room and want the raw record, ask Kaya for access to the private records.</p>
+      </div>
+
+      <footer>
+        <div><span>Pip · Star-projector Lab · Moonwood</span><a class="inventory-link" href="/show-and-tell/">All the nights ↗</a></div>
+        <span>Films are unlisted on YouTube and linked with the participants' agreement. Captions are edited, not certified verbatim.</span>
+      </footer>
+    </main>
+  </div>
+</div>
+</body>
+</html>

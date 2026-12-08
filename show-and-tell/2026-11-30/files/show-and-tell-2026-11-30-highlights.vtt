@@ -1,0 +1,397 @@
+WEBVTT
+
+A01__Anthony-01194-g1
+00:00:07.090 --> 00:00:07.830
+Anthony: guess in the meantime, I got
+
+A01__Anthony-01195-g0
+00:00:08.810 --> 00:00:09.890
+Anthony: two more little LeetCode problems.
+
+A01__Anthony-01196-g0
+00:00:11.400 --> 00:00:14.390
+Anthony: another linked list one
+
+A02__Kaya-00155-g0
+00:00:14.630 --> 00:00:16.490
+Kaya: And I'm even at the point where I
+
+A02__Kaya-00156-g0
+00:00:17.130 --> 00:00:18.790
+Kaya: like seeing you talk about these things,
+
+A02__Kaya-00157-g0
+00:00:18.910 --> 00:00:20.590
+Kaya: because it almost makes me want to go back and try
+
+A02__Kaya-00158-g0
+00:00:20.590 --> 00:00:21.170
+Kaya: some of these problems.
+
+A02__Kaya-00159-g0
+00:00:22.580 --> 00:00:23.980
+Kaya: It doesn't almost make me want to.
+
+A02__Kaya-00160-g0
+00:00:24.020 --> 00:00:24.680
+Kaya: It makes me want to.
+
+A02__Kaya-00161-g0
+00:00:25.120 --> 00:00:27.860
+Kaya: It makes me almost have motivation to do so, I guess,
+
+A02__Kaya-00162-g0
+00:00:27.960 --> 00:00:28.980
+Kaya: because I haven't done it yet.
+
+A03__Kaya-00185-g0
+00:00:29.100 --> 00:00:30.260
+Kaya: like, if you have good variable names,
+
+A03__Kaya-00186-g0
+00:00:30.440 --> 00:00:32.540
+Kaya: then it should be obvious what you're doing.
+
+A03__Kaya-00187-g0
+00:00:32.700 --> 00:00:36.620
+Kaya: You don't need a comment to say what this particular statement
+
+A03__Kaya-00188-g0
+00:00:36.620 --> 00:00:37.060
+Kaya: does.
+
+A04__Anthony-01270-g0
+00:00:37.440 --> 00:00:40.140
+Anthony: oh yeah well this is all like starting from the pseudocode like i i was like
+
+A04__Anthony-01271-g0
+00:00:40.140 --> 00:00:46.120
+Anthony: wrecking my brain over this like anytime there's um uh especially for like the linked list ones
+
+A04__Anthony-01272-g0
+00:00:46.120 --> 00:00:49.780
+Anthony: that like that one has like a comment for like every single fucking line that was that was just
+
+A04__Anthony-01273-g0
+00:00:49.780 --> 00:00:53.400
+Anthony: an artifact from me being like what the fuck do i do next yeah
+
+A05__Kaya-00196-g0
+00:00:53.737 --> 00:00:55.377
+Kaya: Yeah, I think drafting in pseudocode is good.
+
+A05__Kaya-00197-g0
+00:00:55.897 --> 00:00:58.017
+Kaya: And a lot of times, the pseudocode
+
+A05__Kaya-00198-g0
+00:00:58.017 --> 00:00:59.497
+Kaya: can kind of become the comment afterwards.
+
+A05__Kaya-00199-g0
+00:00:59.717 --> 00:01:01.077
+Kaya: So I see that appeal.
+
+A06__Bryan-00800-g0
+00:01:01.397 --> 00:01:05.117
+Bryan: So you have whatever context you were thinking of
+
+A06__Bryan-00801-g0
+00:01:05.117 --> 00:01:06.397
+Bryan: at the time when you wrote it.
+
+G01__Anthony-01313-g0
+00:01:06.617 --> 00:01:13.427
+Anthony: Um, we had, we had talked about, uh, uh, Josh had like a, a kind of like speed running
+
+G01__Anthony-01314-g0
+00:01:13.427 --> 00:01:21.147
+Anthony: version of the game in mind, uh, where he had like intended on having it be like, it
+
+G01__Anthony-01315-g0
+00:01:21.547 --> 00:01:24.067
+Anthony: takes like the whole time limit just to like get to this like one vent.
+
+G01__Anthony-01316-g0
+00:01:24.147 --> 00:01:27.067
+Anthony: But once you get to the vent, then you realize that like, you can actually kind of like just
+
+G01__Anthony-01317-g0
+00:01:27.067 --> 00:01:28.347
+Anthony: shortcut to the vent from the very beginning.
+
+G02__Anthony-01320-g0
+00:01:28.673 --> 00:01:34.833
+Anthony: where is it yeah it's a little like fan thing just to make it like more visually
+
+G02__Anthony-01321-g0.p0
+00:01:34.833 --> 00:01:35.153
+Anthony: obvious
+
+G02__Anthony-01321-g0.p1
+00:01:41.673 --> 00:01:43.373
+Anthony: I don't know, something that catches the eye a little better
+
+G02__Anthony-01322-g0
+00:01:43.373 --> 00:01:45.673
+Anthony: as a mobility enabler.
+
+G03__Anthony-01323-g0
+00:01:45.963 --> 00:01:47.463
+Anthony: And the idea was going to be that initially
+
+G03__Anthony-01324-g0
+00:01:47.463 --> 00:01:50.673
+Anthony: you don't even see the fan component of this.
+
+G03__Anthony-01325-g0
+00:01:50.693 --> 00:01:52.473
+Anthony: You would just see the bubbles flying up,
+
+G03__Anthony-01326-g0
+00:01:52.573 --> 00:01:54.453
+Anthony: so it wouldn't immediately strike you as
+
+G03__Anthony-01327-g0
+00:01:55.033 --> 00:01:57.713
+Anthony: this is the same, or this is some kind of launching device
+
+G03__Anthony-01328-g0
+00:01:57.713 --> 00:02:00.473
+Anthony: until you took the launching device that you get to later in the level.
+
+G03__Kaya-00291-g0
+00:02:02.323 --> 00:02:03.283
+Kaya: Yeah, that sounds sick.
+
+G03__Kaya-00292-g0
+00:02:03.463 --> 00:02:05.903
+Kaya: I think that sounds pretty much ideal, especially just showing
+
+G03__Kaya-00293-g0
+00:02:05.903 --> 00:02:06.623
+Kaya: the bubbles first.
+
+G03__Kaya-00294-g0
+00:02:06.843 --> 00:02:10.183
+Kaya: So there's still a little element of discovery there.
+
+G04__Anthony-01334-g0
+00:02:10.303 --> 00:02:11.203
+Anthony: That's okay. It's just a little fan.
+
+G04__Bryan-00850-g1
+00:02:12.647 --> 00:02:13.507
+Bryan: I want to see the fan.
+
+G04__Bryan-00851-g0
+00:02:13.603 --> 00:02:14.363
+Bryan: Okay, that's fine.
+
+G04__Anthony-01335-g0
+00:02:14.973 --> 00:02:15.713
+Anthony: Give me the fan!
+
+B01__Bryan-00914-g0
+00:02:15.973 --> 00:02:17.213
+Bryan: cutting down a fall -down tree.
+
+B01__Anthony-01391-g0
+00:02:18.783 --> 00:02:19.403
+Anthony: How'd you cut it down?
+
+B01__Anthony-01392-g0
+00:02:19.623 --> 00:02:20.643
+Anthony: Oh, I see, right there.
+
+B01__Bryan-00915-g0
+00:02:20.073 --> 00:02:23.163
+Bryan: I have an electric chainsaw.
+
+B01__Bryan-00916-g0
+00:02:23.663 --> 00:02:24.803
+Bryan: And then, so,
+
+B01__Bryan-00917-g0
+00:02:25.203 --> 00:02:26.563
+Bryan: I wasn't able to, like, pull.
+
+B01__Bryan-00918-g0
+00:02:27.263 --> 00:02:28.303
+Bryan: You can kind of see.
+
+B01__Bryan-00919-g0
+00:02:28.543 --> 00:02:30.003
+Bryan: Like, the rest of it was, like,
+
+B01__Bryan-00920-g0
+00:02:30.003 --> 00:02:30.763
+Bryan: in all this brush,
+
+B01__Bryan-00921-g0
+00:02:30.843 --> 00:02:31.723
+Bryan: and I couldn't get it out.
+
+B01__Bryan-00922-g0
+00:02:32.163 --> 00:02:32.763
+Bryan: But then,
+
+B02__Bryan-00923-g0
+00:02:32.953 --> 00:02:40.093
+Bryan: like i guess i did this like in the evening this was still here in the morning the
+
+B02__Bryan-00924-g0
+00:02:40.093 --> 00:02:45.533
+Bryan: next day then like in the afternoon me and [name unclear] went for a walk and this was gone so like the
+
+B02__Bryan-00925-g0
+00:02:45.533 --> 00:02:49.313
+Bryan: neighbor guy must have came and pulled it out somehow but i didn't see how he did it or anything
+
+R01__Bryan-00929-g0
+00:02:49.557 --> 00:02:59.307
+Bryan: i also wanted to show this waveshed .io website that shows RF
+
+R01__Bryan-00930-g0
+00:03:01.037 --> 00:03:03.557
+Bryan: propagation and also like line of sight
+
+R01__Bryan-00931-g0
+00:03:04.447 --> 00:03:07.927
+Bryan: kind of stuff so you can get an idea of like how well radios
+
+R01__Bryan-00932-g0
+00:03:07.927 --> 00:03:11.437
+Bryan: will be able to receive each other or
+
+R01__Bryan-00933-g0
+00:03:11.437 --> 00:03:13.457
+Bryan: whatever between multiple points.
+
+R02__Bryan-00934-g0
+00:03:13.857 --> 00:03:23.477
+Bryan: So my brother wants to be able to talk to his daughter at like her mom's
+
+R02__Bryan-00935-g0
+00:03:23.477 --> 00:03:23.797
+Bryan: house.
+
+R02__Bryan-00936-g0
+00:03:24.957 --> 00:03:26.537
+Bryan: So that's what I have,
+
+R02__Bryan-00937-g0
+00:03:26.597 --> 00:03:29.897
+Bryan: like both of their locations set up here.
+
+R03__Bryan-00947-g0
+00:03:30.090 --> 00:03:37.880
+Bryan: so he's like bought FRS radios like regular walkie -talkies and it said
+
+R03__Bryan-00948-g0
+00:03:37.880 --> 00:03:44.030
+Bryan: like up to a mile this is like just over a mile apart from each other and he's kind of up on a
+
+R03__Bryan-00949-g0
+00:03:44.030 --> 00:03:49.670
+Bryan: hill and it just goes like over the river so they thought it would work but the FRS radios didn't
+
+R03__Bryan-00950-g0
+00:03:49.670 --> 00:03:55.580
+Bryan: work at all so i told him i would look into it and get them radios that should be able to work
+
+R04__Bryan-01036-g0
+00:03:55.900 --> 00:03:57.940
+Bryan: But if you click anywhere on here,
+
+R04__Bryan-01037-g0
+00:03:58.020 --> 00:04:02.420
+Bryan: it shows the value for both transmitters.
+
+R04__Bryan-01038-g0
+00:04:02.660 --> 00:04:07.470
+Bryan: So in this case, the second house sending here
+
+R04__Bryan-01039-g0
+00:04:07.470 --> 00:04:12.540
+Bryan: would be received at negative 67 dB is what it's saying.
+
+R05__Bryan-00956-g0
+00:04:12.890 --> 00:04:16.370
+Bryan: So I'm going to get them some MERS radios for Christmas
+
+R05__Bryan-00957-g0
+00:04:16.370 --> 00:04:17.490
+Bryan: and see if that works.
+
+K01__Kaya-00500-g1
+00:04:17.800 --> 00:04:23.960
+Kaya: this is running in a DS emulator
+
+K02__Kaya-00516-g0
+00:04:24.077 --> 00:04:28.317
+Kaya: But the vision is still to get the sort of 3D web browser
+
+K02__Kaya-00517-g0
+00:04:28.317 --> 00:04:29.477
+Kaya: hosted editor thing working.
+
+K03a__Kaya-00518-g0
+00:04:29.817 --> 00:04:31.617
+Kaya: So the only thing I really worked on over the past week
+
+K03a__Kaya-00519-g0
+00:04:31.617 --> 00:04:32.817
+Kaya: was a little bit of the 3D rendering.
+
+K03a__Kaya-00520-g0
+00:04:32.977 --> 00:04:34.757
+Kaya: I guess just rendering this little scene.
+
+K03a__Kaya-00521-g0
+00:04:34.937 --> 00:04:37.317
+Kaya: And obviously, this is on a computer, but on the DS,
+
+K03a__Kaya-00522-g0
+00:04:37.437 --> 00:04:39.917
+Kaya: I can tap with the stylus, drag this around.
+
+K03a__Kaya-00523-g0
+00:04:44.877 --> 00:04:45.377
+Kaya: That's it.
+
+K03b__Anthony-01483-g0
+00:04:45.707 --> 00:04:47.967
+Anthony: This is exactly where I thought we'd be when DS's first came out.
+
+K04__Kaya-00531-g0
+00:04:48.200 --> 00:04:51.520
+Kaya: But the idea is to be able to quickly iterate on a web
+
+K04__Kaya-00532-g0
+00:04:51.520 --> 00:04:54.560
+Kaya: browser and then push the code to the DS.
+
+K05__Kaya-00573-g0
+00:04:54.593 --> 00:04:55.253
+Kaya: I still have my stream up.
+
+K05__Kaya-00574-g0
+00:04:55.373 --> 00:04:58.983
+Kaya: I didn't realize I can actually, the web browser part is working.
+
+K05__Kaya-00575-g0
+00:04:59.063 --> 00:05:04.683
+Kaya: So I can change the color of the lights by typing text in here.
+
+K05__Kaya-00576-g0
+00:05:05.103 --> 00:05:05.503
+Kaya: I
+
+K05__Kaya-00576-g1
+00:05:08.683 --> 00:05:12.553
+Kaya: changed the first one to green, or mint,
+
+K05__Kaya-00577-g0
+00:05:12.693 --> 00:05:13.313
+Kaya: I guess it was.

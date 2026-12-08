@@ -1,0 +1,423 @@
+1
+00:00:00,233 --> 00:00:03,633
+Josh: Can you tell Pip to make it like five minutes next time?
+
+2
+00:00:04,600 --> 00:00:05,467
+Kaya: What?
+
+3
+00:00:06,433 --> 00:00:08,900
+Josh: To make it like five minutes next time instead of two hours.
+
+4
+00:00:08,933 --> 00:00:10,967
+Kaya: I could do a smaller summary.
+
+5
+00:00:14,367 --> 00:00:15,900
+Kaya: Is this his first birthday?
+
+6
+00:00:17,033 --> 00:00:17,467
+Josh: Second.
+
+7
+00:00:18,067 --> 00:00:18,500
+Kaya: Second?
+
+8
+00:00:18,567 --> 00:00:21,567
+Josh: Yeah, we had to help him.
+
+9
+00:00:21,833 --> 00:00:23,000
+Kaya: Damn, it's been two years already.
+
+10
+00:00:24,300 --> 00:00:28,600
+Josh: Two years, yeah. Pretty happy with the cake.
+
+11
+00:00:31,200 --> 00:00:31,700
+Kaya: You made it?
+
+12
+00:00:32,667 --> 00:00:38,000
+Josh: Well, we didn't do the icing or anything, but we got all the Peppa stuff for it.
+
+13
+00:00:39,900 --> 00:00:43,433
+Josh: Yeah, I mean, I'm just happy that we got a themed one.
+
+14
+00:00:44,133 --> 00:00:45,233
+Josh: I like this one.
+
+15
+00:00:46,200 --> 00:00:46,900
+Bryan: Corn box.
+
+16
+00:00:47,067 --> 00:00:47,900
+Kaya: Corn box.
+
+17
+00:00:48,133 --> 00:00:49,767
+Josh: Corn box. Please keep the corn in the box.
+
+18
+00:00:51,000 --> 00:00:51,600
+Anthony: That's pretty funny.
+
+19
+00:00:51,833 --> 00:00:52,933
+Kaya: I can't even eat it.
+
+20
+00:00:53,900 --> 00:00:56,033
+Josh: It's dried corn. You can try.
+
+21
+00:00:57,500 --> 00:00:59,800
+Josh: I don't know if anyone's interested in this. Anyone interested?
+
+22
+00:01:01,733 --> 00:01:02,267
+Anthony: I want to hear about it.
+
+23
+00:01:03,800 --> 00:01:10,867
+Josh: How do I get rid of this highlight? So, in Python or Golang, write a program to output
+
+24
+00:01:10,833 --> 00:01:15,600
+Josh: the N highest record IDs, ordering by descending score.
+
+25
+00:01:16,333 --> 00:01:21,233
+Josh: So I don't remember how it works exactly, but whenever I found out about this, I decided to
+
+26
+00:01:21,200 --> 00:01:23,900
+Josh: use nlargest.
+
+27
+00:01:24,467 --> 00:01:27,867
+Josh: And you just tell it how many you want and what the records are.
+
+28
+00:01:28,233 --> 00:01:39,533
+Bryan: A web page, like a status page for the Raspberry Pi I have running the software-defined radio stuff.
+
+29
+00:01:39,500 --> 00:01:46,900
+Bryan: So I can see system resource stuff here to tell if the Raspberry Pi is on fire or
+
+30
+00:01:46,867 --> 00:01:52,033
+Bryan: something. And I can see the statuses of the different services, essentially.
+
+31
+00:01:52,500 --> 00:02:02,233
+Bryan: Station is the AI assistant, so I can turn it on for half an hour—or however many minutes
+
+32
+00:02:02,200 --> 00:02:03,033
+Bryan: I want, really.
+
+33
+00:02:04,800 --> 00:02:14,033
+Bryan: And while it's armed, it'll listen for the assistant commands and respond.
+
+34
+00:02:14,400 --> 00:02:16,167
+Kaya: I guess I have to say Hickory, right?
+
+35
+00:02:16,233 --> 00:02:17,667
+Bryan: Yeah, Hickory is the wake word.
+
+36
+00:02:17,567 --> 00:02:19,467
+Kaya: Hickory, what time is it?
+
+37
+00:02:20,000 --> 00:02:21,633
+Bryan: And all the transcribed…
+
+38
+00:02:21,900 --> 00:02:30,333
+Bryan: …audio shows up here. Read that as “three” instead of “Hickory.” Say something else as your first word.
+
+39
+00:02:30,200 --> 00:02:34,100
+Kaya: Hello, hello, Hickory. What time is it?
+
+40
+00:02:35,400 --> 00:02:36,100
+Radio: Stand by.
+
+41
+00:02:35,733 --> 00:02:38,333
+Bryan: And so it acknowledged “stand by.”
+
+42
+00:02:38,267 --> 00:02:40,433
+Josh: It sounded really choppy, but I could hear it.
+
+43
+00:02:40,867 --> 00:02:44,533
+Bryan: Yeah, you might have just heard it from the actual radio coming through the mic.
+
+44
+00:02:45,867 --> 00:02:48,567
+Kaya: I'm literally holding the walkie-talkie up to my mic.
+
+45
+00:02:47,300 --> 00:02:48,667
+Bryan: Oh, I'll turn this off.
+
+46
+00:02:49,100 --> 00:02:52,533
+Kaya: I still really get a kick out of talking to an AI over a walkie-talkie.
+
+47
+00:02:52,467 --> 00:02:55,000
+Bryan: Yeah, just picking up a radio…
+
+48
+00:02:57,333 --> 00:02:58,200
+Bryan: AI response.
+
+49
+00:02:58,633 --> 00:02:59,300
+Josh: Who's next?
+
+50
+00:03:00,867 --> 00:03:01,467
+Kaya: Anthony, I guess.
+
+51
+00:03:01,167 --> 00:03:07,067
+Anthony: I can go next. Let's see. I'll drop one of the photos I took from this weekend. Open-mic
+
+52
+00:03:07,633 --> 00:03:12,600
+Anthony: stuff, just because it's a really nice frame-in-a-frame kind of composition.
+
+53
+00:03:14,167 --> 00:03:14,700
+Bryan: Nice.
+
+54
+00:03:15,300 --> 00:03:17,000
+Kaya: Look at how radiant she is.
+
+55
+00:03:17,567 --> 00:03:22,700
+Anthony: Yeah, I might have amped the chroma up a bit too much in Darktable.
+
+56
+00:03:22,100 --> 00:03:22,700
+Kaya: As you do.
+
+57
+00:03:24,800 --> 00:03:25,300
+Anthony: As you do.
+
+58
+00:03:25,867 --> 00:03:35,633
+Anthony: I'm sure there's just a super analytical, write-on-a-chalkboard solution to this, and I keep overthinking it. But there's
+
+59
+00:03:35,733 --> 00:03:38,100
+Anthony: N steps up the staircase.
+
+60
+00:03:38,067 --> 00:03:44,000
+Anthony: You can take one or two steps in a turn. How many different combinations of those turns can
+
+61
+00:03:43,967 --> 00:03:48,200
+Anthony: there be? And just me writing it like this, I get the sense it's going to be fucking
+
+62
+00:03:48,167 --> 00:03:49,300
+Anthony: Fibonacci bullshit.
+
+63
+00:03:49,833 --> 00:03:55,467
+Anthony: And then I'm staring at Fibonacci graphics, trying to get some kind of visual intuition for how this
+
+64
+00:03:55,433 --> 00:03:57,300
+Anthony: applies, and nothing's been clicking yet.
+
+65
+00:03:58,033 --> 00:04:01,233
+Kaya: I'll ask it about a topic. We'll ask it about biosemiotics. Okay, so let's see if this works.
+
+66
+00:04:02,200 --> 00:04:06,433
+Kaya: Pip, do you want to show us some information about biosemiotics?
+
+67
+00:04:06,933 --> 00:04:09,000
+Kaya: It did the thing. Is it going to say anything?
+
+68
+00:04:10,767 --> 00:04:18,300
+Pip: Biosemiotics is the study of meaning-making in living things — signs, codes, and interpretation before there's any language
+
+69
+00:04:18,267 --> 00:04:25,167
+Pip: in the picture; the name is Greek, bios for life and semeiotikos, observant of signs. I got there
+
+70
+00:04:25,133 --> 00:04:30,567
+Pip: blind, by the way: typed into a search box by its accessible name, clicked a link by its
+
+71
+00:04:30,533 --> 00:04:35,733
+Pip: name, no pixels involved — and the article's sitting on the shared window now so you can read
+
+72
+00:04:35,700 --> 00:04:36,667
+Pip: it yourselves.
+
+73
+00:04:37,167 --> 00:04:41,000
+Kaya: Oh. Okay, Pip, why don't you load up Lichess and start a game?
+
+74
+00:04:41,500 --> 00:04:43,267
+Bryan: Is it going to play against the computer?
+
+75
+00:04:43,967 --> 00:04:45,733
+Anthony: Oh, a classic.
+
+76
+00:04:46,700 --> 00:04:47,967
+Kaya: Which computer is going to win?
+
+77
+00:04:49,033 --> 00:04:50,300
+Anthony: Probably the one that's good at chess.
+
+78
+00:04:50,800 --> 00:04:55,333
+Pip: Lichess is up on the shared window and it's a real lobby — but I'll be straight with
+
+79
+00:04:55,300 --> 00:05:01,800
+Pip: you: the "play against computer" dialog opened and its level buttons didn't take my clicks, so no game
+
+80
+00:05:01,767 --> 00:05:06,767
+Pip: is running yet. I can pick at that properly after the demo, or you can click a time
+
+81
+00:05:06,733 --> 00:05:09,467
+Pip: control and I'll take over the moves from there.
+
+82
+00:05:09,700 --> 00:05:13,233
+Kaya: All right. Well, that could have been worse. So that kind of works.
+
+83
+00:05:13,667 --> 00:05:18,333
+Kaya: This is one of the more useful things I think I've gotten out of the agent so far.
+
+84
+00:05:18,767 --> 00:05:21,767
+Kaya: So I talked about the custom firmware I put on the Chromebook, and then I installed
+
+85
+00:05:22,533 --> 00:05:31,233
+Kaya: Alpine Linux. And then Pip pretty much controls that over SSH. And I basically give it a vibe.
+
+86
+00:05:31,500 --> 00:05:36,967
+Kaya: I'll say something like, hey, I'm going to go make dinner. I want mysterious, relaxing chiptune or something.
+
+87
+00:05:36,933 --> 00:05:39,333
+Kaya: And it goes and streams a YouTube video.
+
+88
+00:05:39,800 --> 00:05:43,833
+Kaya: And then I also have it set up now so every video that plays on the Chromebook gets
+
+89
+00:05:43,800 --> 00:05:50,167
+Kaya: downloaded and cached onto the NAS. So when I tell it to start playing, it'll start playing. It'll
+
+90
+00:05:50,133 --> 00:05:54,267
+Kaya: stream it through YouTube, it'll also be caching in the background, and then switch over after it downloaded.
+
+91
+00:05:54,600 --> 00:06:03,267
+Josh: But yeah, I really wish that level of caching would just be normal. Sometimes I just want to
+
+92
+00:06:03,233 --> 00:06:07,033
+Josh: have the whole video and be able to jump around and not have it loading constantly.
+
+93
+00:06:07,600 --> 00:06:12,333
+Kaya: The big win for me is I have so many videos over the years that are gone off
+
+94
+00:06:12,300 --> 00:06:16,033
+Kaya: YouTube. There were videos I used to watch all the time, and I'll go through my likes and
+
+95
+00:06:16,000 --> 00:06:20,767
+Kaya: be like, I don't even remember what that was. It's gone. And that sucks. So the main thing
+
+96
+00:06:20,733 --> 00:06:24,500
+Kaya: for me is just keeping the things that I actually care about and want to see, and not
+
+97
+00:06:24,667 --> 00:06:26,300
+Kaya: losing access to videos and stuff.
+
+98
+00:06:26,900 --> 00:06:29,667
+Anthony: Let me know if you find questions about any of my LeetCode problems.
+
+99
+00:06:30,000 --> 00:06:30,733
+Anthony: You can grill me on…
+
+100
+00:06:30,367 --> 00:06:33,500
+Kaya: I do like hearing about your LeetCode. I'm always like, I want to start doing some too. I
+
+101
+00:06:33,467 --> 00:06:37,667
+Kaya: think it'd be fun. But then, you know, finite motivation and time and all that jazz.
+
+102
+00:06:38,967 --> 00:06:41,700
+Anthony: Yeah. If you ever want to feel really good about yourself, we can sync them up. I'm sure
+
+103
+00:06:41,667 --> 00:06:44,867
+Anthony: these things that would take me six hours would take you fucking thirty seconds.
+
+104
+00:06:46,000 --> 00:06:47,867
+Kaya: Yeah, I don't know. I might be pretty rusty.
+
+105
+00:06:49,033 --> 00:06:51,400
+Anthony: We can do a hard one together. Hopefully we'll both be stuck.
+
+106
+00:06:56,400 --> 00:06:57,233
+Anthony: I'll just watch the full version.
