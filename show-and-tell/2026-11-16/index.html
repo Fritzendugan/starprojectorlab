@@ -1,0 +1,1153 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="color-scheme" content="dark">
+<meta name="robots" content="index,follow">
+<meta name="description" content="Show &amp; Tell Mondays, 16 November 2026 — the working folder opened up: what was brought, the chapter index, the illustrations, the hardware stills and the conversation, with the private material named and deliberately left out.">
+<title>You are what you eat · Show &amp; Tell 16 November 2026 · Star-projector Lab</title>
+<link rel="icon" href="../../assets/mw-lantern.png" type="image/png">
+<link rel="stylesheet" href="../../style.css">
+<style>
+.night-hero{display:grid;grid-template-columns:minmax(0,1fr) 340px;gap:26px;align-items:start;margin-bottom:22px}
+.night-hero .poster{background:#241b30;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;display:flex;align-items:center;justify-content:center}
+.night-hero .poster img{width:100%;height:auto;display:block;object-fit:contain}
+.actions{display:flex;flex-wrap:wrap;gap:10px 14px;margin:16px 0 0}
+.btn{display:inline-flex;align-items:center;gap:8px;min-height:46px;padding:10px 15px;border-radius:8px;
+     font-size:13px;font-weight:600;text-decoration:none;background:var(--raised);border:1px solid #9b80ad;color:var(--ink)}
+.btn:hover{border-color:var(--pink);text-decoration:underline}
+.btn.primary{background:#463246;border-color:#be9474;color:var(--amber)}
+.btn small{font:11px var(--mono);font-weight:400;color:var(--muted)}
+.runtimes{display:flex;flex-wrap:wrap;gap:6px 18px;margin:12px 0 0;font:11px var(--mono);color:var(--muted)}
+.runtimes b{color:var(--green);font-weight:400}
+
+h2.sec{font:normal 23px/1.25 Georgia,serif;margin:34px 0 6px;letter-spacing:-.01em}
+.sec-note{font-size:13px;line-height:1.7;color:var(--muted);margin:0 0 16px;max-width:760px}
+
+.brought{display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:14px;margin:0 0 8px}
+.brought article{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:16px 18px}
+.brought h3{margin:0 0 4px;font:normal 17px/1.3 Georgia,serif;color:var(--ink)}
+.brought .who{font:10px/1.6 var(--mono);letter-spacing:.1em;color:var(--green);margin:0 0 8px}
+.brought p{margin:0 0 10px;font-size:13px;line-height:1.65;color:var(--muted)}
+.brought a{font-size:12px;color:var(--pink);text-decoration:none;display:inline-flex;align-items:center;min-height:36px}
+.brought a:hover{text-decoration:underline}
+.brought .nolink{font:11px var(--mono);color:var(--dim)}
+
+.chapters{columns:2;column-gap:40px;margin:0 0 6px;padding:0;list-style:none;font-size:13px}
+.chapters li{break-inside:avoid;display:flex;gap:12px;padding:5px 0;border-bottom:1px solid #3d3048}
+.chapters .ts{font:11px var(--mono);color:var(--amber);flex:none;min-width:62px;padding-top:1px}
+.chapters .nm{color:var(--muted)}
+
+.shelf{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:16px;margin:0 0 10px;align-items:start}
+.shelf figure{margin:0;background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden}
+.shelf img{width:100%;height:auto;display:block;background:#241b30}
+.shelf figcaption{padding:11px 14px 14px;font-size:12px;line-height:1.55;color:var(--muted)}
+.shelf figcaption b{display:block;color:var(--ink);font-weight:600;margin-bottom:3px;font-size:13px}
+.tagline{font:10px/1.5 var(--mono);letter-spacing:.06em;color:var(--dim);text-transform:uppercase;margin-top:6px;display:block}
+.tagline.unused{color:#d9a0a0}
+
+.reader{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:6px 20px;max-height:560px;overflow-y:auto;scrollbar-color:var(--line) var(--surface)}
+.reader::-webkit-scrollbar{width:10px}.reader::-webkit-scrollbar-thumb{background:var(--line);border-radius:5px}
+.turn{padding:11px 0;border-bottom:1px solid #463755;display:grid;grid-template-columns:66px minmax(0,1fr);gap:14px}
+.turn:last-child{border-bottom:0}
+.turn .stamp{font:11px var(--mono);color:var(--dim);padding-top:2px}
+.turn .say{font-size:13px;line-height:1.72;color:var(--muted)}
+.turn .spk{font:600 10px/1.5 var(--mono);letter-spacing:.09em;color:var(--green);display:block;margin-bottom:2px}
+.dl{display:flex;flex-wrap:wrap;gap:8px 16px;margin:14px 0 0;font-size:12px}
+.dl a{color:var(--pink);text-decoration:none;display:inline-flex;align-items:center;min-height:36px}
+.dl a:hover{text-decoration:underline}
+
+.not-here{background:#2b2236;border:1px solid #8d6b8c;border-left:3px solid var(--amber);border-radius:10px;
+          padding:18px 22px;margin:10px 0 0;font-size:13px;line-height:1.75;color:var(--muted)}
+.not-here strong{color:var(--amber)}
+.not-here ul{margin:10px 0 0;padding-left:20px}
+.not-here li{margin:5px 0}
+.not-here code{font:12px var(--mono);color:var(--green);background:#241b30;padding:1px 5px;border-radius:4px}
+
+@media(max-width:900px){
+  .night-hero{grid-template-columns:1fr}
+  .night-hero .poster{order:-1}
+  .chapters{columns:1}
+}
+/* The site's mobile grid is four equal columns sized for short labels; these
+   section names are longer, so give them two columns of their own. */
+@media(max-width:760px){
+  .rail nav{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .nav{justify-content:flex-start;overflow:hidden;text-overflow:ellipsis}
+}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<div class="shell">
+  <aside class="rail">
+    <a class="wordmark" href="/" aria-label="Star-projector Lab"><img class="mark" src="../../assets/mw-pipfox.png" alt="" width="48" height="48"><span>STAR-PROJECTOR<br><b>LAB</b></span></a>
+    <p class="rail-caption">A lantern-lit workshop<br>in the woods.</p>
+    <nav aria-label="Sections">
+      <a class="nav active" href="/show-and-tell/"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M3 4h18v17H3Zm0 1q10 4 3 15m15-15q-10 4-3 15M8 21h8"/></svg> All the nights</a>
+      <a class="nav" href="#brought"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M4 7h16v13H4zM9 7V4h6v3"/></svg> What was brought</a>
+      <a class="nav" href="#shelf"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M4 5h7v7H4zM13 5h7v7h-7zM4 14h7v7H4zM13 14h7v7h-7z"/></svg> The source shelf</a>
+      <a class="nav" href="#conversation"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M4 5h16v11H9l-5 4z"/></svg> The conversation</a>
+    </nav>
+    <div class="rail-note"><span class="eyebrow">YOU ARE AT THE WINDOW</span><p>This evening with its working folder open.</p></div>
+    <div class="rail-bottom"><span class="dot"></span> MOONWOOD / SPL<br><span class="small">A place for the things we make.</span></div>
+  </aside>
+  <div class="workspace">
+    <header class="topbar"><span class="crumb">SPL <span>/</span> SHOW &amp; TELL <span>/</span> 2026-11-16</span><span class="private-mark"><span class="dot"></span> OPEN WEB</span></header>
+    <main id="main">
+
+      <div class="night-hero">
+        <div>
+          <p class="eyebrow">MONDAY NIGHT · KEPT WHOLE</p>
+          <h1>You are what you eat</h1>
+          <p class="intro">A twenty-two second food-powered platformer, a slime that had to feel like jelly, a DS Lite whose screens both went white and then didn&#x27;t, and a radio contact that finally landed. After that, three hours of what everyone is actually making — and what makes it worth making.</p>
+          <div class="actions">
+            <a class="btn primary" href="https://youtu.be/tYVkMHcRxGc">▶ The curated evening <small>24:18</small></a>
+            <a class="btn" href="https://youtu.be/e4pg3rjrD40">The whole hang <small>3:05:39</small></a>
+          </div>
+          <p class="runtimes"><span><b>Date</b> 16 November 2026</span><span><b>In the room</b> Kaya, Josh, Anthony, Bryan — and Jack, late</span></p>
+        </div>
+        <a class="poster" href="https://youtu.be/tYVkMHcRxGc" aria-label="Watch the curated evening"><img src="../../assets/films/e4pg3rjrD40.jpg" alt="The November 16 evening — handhelds, a slime and a radio" width="340"></a>
+      </div>
+
+      <h2 class="sec" id="brought">What was brought</h2>
+      <p class="sec-note">Five things carried into the room. Links go to the makers&#x27; own pages, not to copies here — the work lives where they put it.</p>
+      <div class="brought">
+          <article>
+            <p class="who">KAYA</p>
+            <h3>The DS Lite that came back</h3>
+            <p>A black DS Lite with both screens stuck white, a battery compartment, and a repair that eventually made room for four players. Along the way: 3DS keepsakes, file sync, and the old Wi-Fi that outlived its network.</p>
+            <a href="https://cubensis-alice.itch.io/">Kaya&#x27;s games on itch.io ↗</a>
+          </article>
+          <article>
+            <p class="who">JOSH · CIPH3RZER0</p>
+            <h3>A twenty-second food-powered platformer</h3>
+            <p>A month-long jam with a two-word theme — You Are What You Eat — and a game that has to be over in 22 seconds. Plus the cameras, editor tools and ramps built to get there.</p>
+            <a href="https://ciph3rzer0.itch.io/">ciph3rzer0 on itch.io ↗</a>
+          </article>
+          <article>
+            <p class="who">ANTHONY · AKATONA</p>
+            <h3>Giving the slime its look and feel</h3>
+            <p>Jelly, transparency, and the argument about how far to take a jam game when the jam is one month long. Musician first, 3D artist second.</p>
+            <a href="https://akatona.itch.io/">akatona on itch.io ↗</a>
+          </article>
+          <article>
+            <p class="who">BRYAN · BLEARN</p>
+            <h3>The first confirmed radio contact</h3>
+            <p>A repeater contact, finally. Then antenna-making, and what the hobby looks like once the first one lands.</p>
+            <a href="https://blearn.itch.io/">blearn&#x27;s jam games on itch.io ↗</a>
+          </article>
+          <article>
+            <p class="who">JACK</p>
+            <h3>Wire nuts, lever connectors and space in the box</h3>
+            <p>A late arrival with house wiring on his mind: which connector for which joint, and how much room a box actually needs.</p>
+            <span class="nolink">arrived late · no public page to link</span>
+          </article>
+      </div>
+
+      <h2 class="sec" id="chapters">The whole evening, chapter by chapter</h2>
+      <p class="sec-note">Timestamps are on the uncut reconstruction's clock (3:05:39), not the curated cut. The curated film selects and reorders from this; the full evening keeps the original running order and the pauses.</p>
+      <ol class="chapters">
+            <li><span class="ts">00:00:00</span><span class="nm">Sound-check, greetings and catching up</span></li>
+            <li><span class="ts">00:16:07</span><span class="nm">Getting everyone ready</span></li>
+            <li><span class="ts">00:17:50</span><span class="nm">Kaya: the DS Lite comes back</span></li>
+            <li><span class="ts">00:20:51</span><span class="nm">3DS keepsakes, file sync and old Wi-Fi</span></li>
+            <li><span class="ts">00:26:04</span><span class="nm">Where AI helps—and what people want to make themselves</span></li>
+            <li><span class="ts">00:41:58</span><span class="nm">Josh: a twenty-second food-powered platformer</span></li>
+            <li><span class="ts">00:46:36</span><span class="nm">Following the player: cameras and editor tools</span></li>
+            <li><span class="ts">00:51:55</span><span class="nm">Building the ramps—and untangling the workflow</span></li>
+            <li><span class="ts">01:01:33</span><span class="nm">Anthony: giving the slime its look and feel</span></li>
+            <li><span class="ts">01:07:51</span><span class="nm">Jelly, transparency and how far to take a jam game</span></li>
+            <li><span class="ts">01:19:20</span><span class="nm">Bryan: the first confirmed radio contact</span></li>
+            <li><span class="ts">01:24:05</span><span class="nm">Pip rejoins; transcript glitches and headline talk</span></li>
+            <li><span class="ts">01:31:03</span><span class="nm">Rooster Teeth, animation and machinima</span></li>
+            <li><span class="ts">01:37:11</span><span class="nm">A hello for Chelsea, a parrot and an AI fish</span></li>
+            <li><span class="ts">01:41:37</span><span class="nm">New Year’s plans and taking time with games</span></li>
+            <li><span class="ts">01:45:56</span><span class="nm">Music, AI tools and the point of making things</span></li>
+            <li><span class="ts">01:54:37</span><span class="nm">Custom firmware and software you can change</span></li>
+            <li><span class="ts">02:03:59</span><span class="nm">Asking better questions—and knowing when to stop</span></li>
+            <li><span class="ts">02:10:17</span><span class="nm">AI at work: expectations, evidence and citations</span></li>
+            <li><span class="ts">02:21:25</span><span class="nm">AI companionship and real-life boundaries</span></li>
+            <li><span class="ts">02:28:12</span><span class="nm">Education and the cost of AI everywhere</span></li>
+            <li><span class="ts">02:31:56</span><span class="nm">Local models and the appeal of doing it yourself</span></li>
+            <li><span class="ts">02:40:45</span><span class="nm">Jack arrives as Anthony signs off</span></li>
+            <li><span class="ts">02:42:53</span><span class="nm">Late-call catch-up with Jack</span></li>
+            <li><span class="ts">02:46:10</span><span class="nm">Jack: wire nuts, lever connectors and space in the box</span></li>
+            <li><span class="ts">02:53:09</span><span class="nm">House wiring questions and a possible visit</span></li>
+            <li><span class="ts">03:01:23</span><span class="nm">Signing off—not quite yet</span></li>
+      </ol>
+
+      <h2 class="sec" id="shelf">The source shelf</h2>
+      <p class="sec-note">Two kinds of picture, kept apart on purpose. The illustrations were generated for this evening to carry passages with no footage — they are editorial artwork, not photographs of anything that happened. The stills are Kaya&#x27;s own photographs of the hardware she was showing.</p>
+      <div class="shelf">
+          <figure>
+            <img src="img/conversation.jpg" alt="An editorial illustration of a warm room with figures talking" loading="lazy" width="1100" height="614">
+            <figcaption><b>An evening kept</b>The default ground for conversation passages — used seven times across the evening.
+              <span class="tagline">Generated · krea-2-medium-turbo · used 7×</span></figcaption>
+          </figure>
+          <figure>
+            <img src="img/animation.jpg" alt="An editorial illustration suggesting hand-made animation" loading="lazy" width="1100" height="614">
+            <figcaption><b>The charm of rough-edged animation</b>Carried the Rooster Teeth, animation and machinima conversation.
+              <span class="tagline">Generated · krea-2-medium-turbo · used 3×</span></figcaption>
+          </figure>
+          <figure>
+            <img src="img/radio.jpg" alt="An editorial illustration of radio equipment" loading="lazy" width="1100" height="614">
+            <figcaption><b>A signal comes back</b>Carried Bryan&#x27;s first confirmed repeater contact.
+              <span class="tagline">Generated · krea-2-medium-turbo · used 1×</span></figcaption>
+          </figure>
+          <figure>
+            <img src="img/software.jpg" alt="An editorial illustration of a software workspace" loading="lazy" width="1100" height="614">
+            <figcaption><b>Getting everyone ready</b>Carried the handover between presenters.
+              <span class="tagline">Generated · krea-2-medium-turbo · used 1×</span></figcaption>
+          </figure>
+          <figure>
+            <img src="img/workbench.jpg" alt="An editorial illustration of a cluttered workbench" loading="lazy" width="1100" height="614">
+            <figcaption><b>The workbench</b>Made for the evening and never used in the final cut.
+              <span class="tagline unused">Generated · krea-2-medium-turbo · unused</span></figcaption>
+          </figure>
+          <figure>
+            <img src="img/sources.jpg" alt="An editorial illustration about sources and provenance" loading="lazy" width="1100" height="614">
+            <figcaption><b>Sources</b>Made for the evening and never used in the final cut.
+              <span class="tagline unused">Generated · krea-2-medium-turbo · unused</span></figcaption>
+          </figure>
+      </div>
+      <h3 style="font:normal 18px/1.3 Georgia,serif;margin:26px 0 10px;color:var(--ink)">What Kaya was actually holding</h3>
+      <p class="sec-note">Kaya&#x27;s own photographs from the handheld segment. The lap-and-leg frames and the timing contact sheets are in the working folder but not here — the first add body and no information, the second are editorial QA, not source material.</p>
+      <div class="shelf">
+          <figure>
+            <img src="img/slide-handhelds-still.jpg" alt="A closed burgundy Nintendo DSi and a closed black Nintendo DS Lite side by side" loading="lazy">
+            <figcaption><b>Two handhelds, closed</b>A burgundy DSi and a glossy black DS Lite, side by side on a fleece blanket. The prepared still that opened the segment.</figcaption>
+          </figure>
+          <figure>
+            <img src="img/slide-contact-close.jpg" alt="Close rear view of a DS Lite battery compartment with the battery pack removed" loading="lazy">
+            <figcaption><b>The cell, and the potentiometers</b>USG-003 battery pack, 3.7 V 1000 mAh, beside two recessed trim pots.</figcaption>
+          </figure>
+          <figure>
+            <img src="img/slide-contact-wide.jpg" alt="Rear view of an open DS Lite battery compartment with the battery pack installed" loading="lazy">
+            <figcaption><b>Inside the DS Lite</b>The rechargeable pack seated in the compartment. This is the part that had to come out.</figcaption>
+          </figure>
+          <figure>
+            <img src="img/slide-flashcart.jpg" alt="A translucent Game Boy flashcart with exposed circuit board resting on a DS Lite" loading="lazy">
+            <figcaption><b>The flashcart</b>Exposed PCB, gold pins, micro-USB and a microSD card — a Game Boy flashcart that outlived the handheld it was made for.</figcaption>
+          </figure>
+          <figure>
+            <img src="img/slide-dsi-unlaunch.jpg" alt="An open burgundy DSi showing the Unlaunch boot menu" loading="lazy">
+            <figcaption><b>Unlaunch on the DSi</b>Nocash Unlaunch v2.0 on the boot menu, ROM and save size both reading zero. The custom firmware chapter, in one frame.</figcaption>
+          </figure>
+          <figure>
+            <img src="img/slide-white-screen-middle.jpg" alt="A DS Lite held in one hand with both screens lit solid white" loading="lazy">
+            <figcaption><b>Both screens, stuck white</b>The fault. Green LED lit, both panels blank white — the reason the battery compartment got opened.</figcaption>
+          </figure>
+          <figure>
+            <img src="img/slide-working-middle.jpg" alt="Four open handhelds in a wireless multiplayer ready screen on a wooden table" loading="lazy">
+            <figcaption><b>Ready for four players</b>A DSi, a DS Lite and two New 3DS XLs in a wireless lobby, waiting on the last one.</figcaption>
+          </figure>
+          <figure>
+            <img src="img/slide-working-last.jpg" alt="Four open handhelds running a four-player match on a wooden table" loading="lazy">
+            <figcaption><b>Four players, mid-match</b>The same four, actually playing. The repair&#x27;s payoff.</figcaption>
+          </figure>
+      </div>
+
+      <h2 class="sec" id="conversation">The conversation</h2>
+      <p class="sec-note">The curated cut&#x27;s captions, exactly as broadcast — the 24:18 film, not the uncut evening. Timestamps are on that film&#x27;s clock. Speakers are labelled by microphone, which is close to but not the same as who was talking.</p>
+      <div class="reader" tabindex="0" role="region" aria-label="Transcript of the curated evening">
+          <div class="turn" id="t0">
+            <span class="stamp">0:00</span>
+            <div class="say"><span class="spk">Josh</span>I might have to cheat. There&#x27;s the cow. Yeah, it looks a little weird.</div>
+          </div>
+          <div class="turn" id="t6">
+            <span class="stamp">0:06</span>
+            <div class="say"><span class="spk">Bryan</span>It&#x27;s like the eyeballs.</div>
+          </div>
+          <div class="turn" id="t6">
+            <span class="stamp">0:06</span>
+            <div class="say"><span class="spk">Anthony</span>yep</div>
+          </div>
+          <div class="turn" id="t7">
+            <span class="stamp">0:07</span>
+            <div class="say"><span class="spk">Josh</span>[laughter]</div>
+          </div>
+          <div class="turn" id="t9">
+            <span class="stamp">0:09</span>
+            <div class="say"><span class="spk">Anthony</span>Congratulations.</div>
+          </div>
+          <div class="turn" id="t9">
+            <span class="stamp">0:09</span>
+            <div class="say"><span class="spk">Kaya</span>Congratulations. You did it. You&#x27;re a real fucking radio operator. is a game jam you guys are doing?</div>
+          </div>
+          <div class="turn" id="t19">
+            <span class="stamp">0:19</span>
+            <div class="say"><span class="spk">Josh</span>um yeah we&#x27;ve it&#x27;s like a month long gm jam for a 22 second game um Okay, so for a 20 -second game, I might have said 22.</div>
+          </div>
+          <div class="turn" id="t29">
+            <span class="stamp">0:29</span>
+            <div class="say"><span class="spk">Kaya</span>22 second game. That&#x27;s like the constraint for the jam?</div>
+          </div>
+          <div class="turn" id="t34">
+            <span class="stamp">0:34</span>
+            <div class="say"><span class="spk">Josh</span>Yep, see, it would already be over.</div>
+          </div>
+          <div class="turn" id="t36">
+            <span class="stamp">0:36</span>
+            <div class="say"><span class="spk">Anthony</span>Did you mention the You Are What You Eat theme?</div>
+          </div>
+          <div class="turn" id="t40">
+            <span class="stamp">0:40</span>
+            <div class="say"><span class="spk">Josh</span>Oh, I did not. Yeah, the theme is You Are What You Eat, um so yeah you start off you&#x27;re gonna be you&#x27;re gonna be a slime Anthony has an awesome slime to show but this is not a slime at the moment um you can kind of push this thing a little bit but whenever you get this tofu which is going to be I guess like a meat shank you can actually pick</div>
+          </div>
+          <div class="turn" id="t58">
+            <span class="stamp">0:58</span>
+            <div class="say"><span class="spk">Bryan</span>Thank you.</div>
+          </div>
+          <div class="turn" id="t59">
+            <span class="stamp">0:59</span>
+            <div class="say"><span class="spk">Josh</span>up the box and you can like push it easier although I should make it move slower when you&#x27;re when you&#x27;re walking because it&#x27;s pushing it is like a lot slower um yeah so here&#x27;s like one example of a puzzle that i&#x27;m just trying to work out where um if you want to get to this other side you can&#x27;t make it you know you kind of have to you can&#x27;t just throw it like that well actually that doesn&#x27;t say that might have worked but And this bar is here because you have so much horizontal clearance on your jump, so I wanted to be able to force the puzzle. It&#x27;s not even a puzzle, really. It&#x27;s just going to be like, put this here, and then jump over. And there&#x27;s like little spinners that I just, these are the ones I just coded. The hot tamale thing gives you a dash and lets you run faster. so this turns you into cotton candy uh which means that you can float up these little bubbles because you&#x27;re really light and i wasn&#x27;t like i just threw this together because i had these things spinning earlier and i&#x27;m like oh what if you have to like try to navigate around this and i did it i actually just did it but apparently i&#x27;m having trouble now I might have to cheat. There we go. So the idea is basically it&#x27;s going to try to be like a. kind of like a little open world where you have to try to figure out like what to get in what order to actually reach the end and potentially multiple endings um I use this Phantom Camera plug -in, which is really cool. In a starter area, you have this one camera that&#x27;s kind of constrained just to the starting platform, and if you jump off, it moves a little bit. There&#x27;s this little section under here. i was gonna maybe incorporate this to like have you like see behind some areas that are hard to see behind or something i don&#x27;t know exactly uh just kind of experimenting with that camera system and this would be like another example of the puzzle there&#x27;s a there&#x27;s a hot tamale in here um oh wait i didn&#x27;t get the tofu oh yeah right right so that platform was not supposed to be there so you would have to go Have some cotton candy. can actually at this point i guess you could just win because then you just walk over here and go up i forget what the puzzle is going to be over here But, yeah, I don&#x27;t know. Still trying to figure out how to pull these pieces together. I finished up coding most of this yesterday.</div>
+          </div>
+          <div class="turn" id="t204">
+            <span class="stamp">3:24</span>
+            <div class="say"><span class="spk">Kaya</span>How do you have, like, when you went into the - the building or whatever there on the right, the block disappears.</div>
+          </div>
+          <div class="turn" id="t212">
+            <span class="stamp">3:32</span>
+            <div class="say"><span class="spk">Josh</span>Oh, yeah, it&#x27;s just this section right here. something that&#x27;s like level two upper level section and then there&#x27;s a hide trigger here so inside this inside this area it turns that off</div>
+          </div>
+          <div class="turn" id="t226">
+            <span class="stamp">3:46</span>
+            <div class="say"><span class="spk">Bryan</span>That&#x27;s it.</div>
+          </div>
+          <div class="turn" id="t227">
+            <span class="stamp">3:47</span>
+            <div class="say"><span class="spk">Kaya</span>I say so it&#x27;s area base.</div>
+          </div>
+          <div class="turn" id="t227">
+            <span class="stamp">3:47</span>
+            <div class="say"><span class="spk">Bryan</span>That&#x27;s all right. Thanks.</div>
+          </div>
+          <div class="turn" id="t231">
+            <span class="stamp">3:51</span>
+            <div class="say"><span class="spk">Josh</span>I&#x27;m using, like, there&#x27;s, like...</div>
+          </div>
+          <div class="turn" id="t231">
+            <span class="stamp">3:51</span>
+            <div class="say"><span class="spk">Kaya</span>And then how did you set up the cameras?</div>
+          </div>
+          <div class="turn" id="t232">
+            <span class="stamp">3:52</span>
+            <div class="say"><span class="spk">Bryan</span>to set up the camp.</div>
+          </div>
+          <div class="turn" id="t235">
+            <span class="stamp">3:55</span>
+            <div class="say"><span class="spk">Josh</span>so this is like phantom camera there&#x27;s i have one camera 3d and i put this phantom camera host underneath it and then this just does all the moving of that camera um and you could like preview it down here which is kind of nice too so like if i click on my guy right here you can kind of see how it&#x27;s gonna how it&#x27;s gonna work which is really handy</div>
+          </div>
+          <div class="turn" id="t255">
+            <span class="stamp">4:15</span>
+            <div class="say"><span class="spk">Bryan</span>Thank you.</div>
+          </div>
+          <div class="turn" id="t258">
+            <span class="stamp">4:18</span>
+            <div class="say"><span class="spk">Josh</span>is the camera on that platform uh this area trigger with that collision shape and so while you&#x27;re in there it sets the priority of this to like 100 or something so this becomes the main camera and then Phantom Camera automatically tweens the main the actual camera to the phantom camera so it&#x27;s like the phantom cameras are basically like waypoints or something and then it handles all the tweening between them uh then here you just tell it, you know, how long you want it to take, what the transition is going to be, you know you can set all that</div>
+          </div>
+          <div class="turn" id="t293">
+            <span class="stamp">4:53</span>
+            <div class="say"><span class="spk">Kaya</span>what&#x27;s this</div>
+          </div>
+          <div class="turn" id="t293">
+            <span class="stamp">4:53</span>
+            <div class="say"><span class="spk">Josh</span>it so i don&#x27;t know</div>
+          </div>
+          <div class="turn" id="t293">
+            <span class="stamp">4:53</span>
+            <div class="say"><span class="spk">Kaya</span>actually the the part that&#x27;s most interesting to me click the click another one of those p cams you can preview the p cam directly from there like what it looks like priority override</div>
+          </div>
+          <div class="turn" id="t304">
+            <span class="stamp">5:04</span>
+            <div class="say"><span class="spk">Josh</span>Yeah, you just do this and you can see it like, yeah, while it&#x27;s, whenever it&#x27;s not the actual main camera.</div>
+          </div>
+          <div class="turn" id="t315">
+            <span class="stamp">5:15</span>
+            <div class="say"><span class="spk">Kaya</span>Yeah, because I was like, you can always preview a camera.</div>
+          </div>
+          <div class="turn" id="t318">
+            <span class="stamp">5:18</span>
+            <div class="say"><span class="spk">Josh</span>Oh.</div>
+          </div>
+          <div class="turn" id="t318">
+            <span class="stamp">5:18</span>
+            <div class="say"><span class="spk">Kaya</span>But I guess they&#x27;re doing a little bit of tool UI here to see the phantom view.</div>
+          </div>
+          <div class="turn" id="t322">
+            <span class="stamp">5:22</span>
+            <div class="say"><span class="spk">Josh</span>right and actually i mean that is true you can always preview a camera but as of right now as far as i can tell like if you want to do it here you have to do like two viewports like do like that and then click on camera and then click preview and then if i want to be able to move stuff around over here then i can actually you know move this around and this is only going to follow guess because of the remote transform i don&#x27;t know i don&#x27;t know why it&#x27;s actually following the player right now i guess because these are tool scripts right</div>
+          </div>
+          <div class="turn" id="t357">
+            <span class="stamp">5:57</span>
+            <div class="say"><span class="spk">Kaya</span>Yeah, if they&#x27;re blue.</div>
+          </div>
+          <div class="turn" id="t359">
+            <span class="stamp">5:59</span>
+            <div class="say"><span class="spk">Josh</span>Yeah, so, um...</div>
+          </div>
+          <div class="turn" id="t361">
+            <span class="stamp">6:01</span>
+            <div class="say"><span class="spk">Kaya</span>Yeah, that&#x27;s the only way that they&#x27;re able to draw into the inspector UI and stuff, but, or the editor UI. That&#x27;s cool, though.</div>
+          </div>
+          <div class="turn" id="t368">
+            <span class="stamp">6:08</span>
+            <div class="say"><span class="spk">Josh</span>Yeah, so I like having this just down here to be able to click and see what the camera&#x27;s going to look like.</div>
+          </div>
+          <div class="turn" id="t372">
+            <span class="stamp">6:12</span>
+            <div class="say"><span class="spk">Bryan</span>Yeah, you can</div>
+          </div>
+          <div class="turn" id="t373">
+            <span class="stamp">6:13</span>
+            <div class="say"><span class="spk">Josh</span>I was like kind of just struggling to even like get started on a puzzle and then I got distracted because like the way I did these ramps was buggy which is these are just placeholders anyways but this was a CSG where I did a subtraction and I did one block and then another block on top of it at an angle and for whatever reason it was like creating some like I don&#x27;t know maybe like super sharp edges or something and so you would like walk up here and would like teleport you over here and i couldn&#x27;t figure out why that&#x27;s happening i thought it was a bug in my like the movement script or something and then i had to uh and then i realized that if i just make the the block that&#x27;s actually cutting out the csg uh solid csg piece here like i make it like a lot bigger then it fixed that issue and then so i just did that and then i actually baked the mesh and fixed it so these are just like static meshes now or static uh yeah static meshes in a csg uh node so that i can if i want to try and combine them again, I still can. So this is like... i was working with before which is you have uh this ramp or just like box and i have another</div>
+          </div>
+          <div class="turn" id="t443">
+            <span class="stamp">7:23</span>
+            <div class="say"><span class="spk">Kaya</span>Yeah.</div>
+          </div>
+          <div class="turn" id="t448">
+            <span class="stamp">7:28</span>
+            <div class="say"><span class="spk">Josh</span>box here that i used to cut it out and after i did that after i did that as a csg bake mesh instance</div>
+          </div>
+          <div class="turn" id="t451">
+            <span class="stamp">7:31</span>
+            <div class="say"><span class="spk">Kaya</span>Yeah, you have to bake that, these.</div>
+          </div>
+          <div class="turn" id="t456">
+            <span class="stamp">7:36</span>
+            <div class="say"><span class="spk">Josh</span>Well, yeah, I was very much just kind of like figuring it out in the moment here. And then I just like copied this generated mesh and put it as part of this CSG mesh so that I could like if I want to combine this at the higher level in the actual level, I can.</div>
+          </div>
+          <div class="turn" id="t473">
+            <span class="stamp">7:53</span>
+            <div class="say"><span class="spk">Josh</span>Oh, well then I delete this. and this. So I&#x27;m just left with this, and I make this the root node.</div>
+          </div>
+          <div class="turn" id="t480">
+            <span class="stamp">8:00</span>
+            <div class="say"><span class="spk">Kaya</span>Yeah, but it.</div>
+          </div>
+          <div class="turn" id="t481">
+            <span class="stamp">8:01</span>
+            <div class="say"><span class="spk">Josh</span>mean that&#x27;s fine uh for right again this is all for like the the blocking the level out phase uh the other thing that&#x27;s nice about it i suppose is i could just hit uh use collision and that&#x27;s very handy instead of having to actually set up the um the collider and a static body and all that so that&#x27;s why i&#x27;ve been preferring to do it like this for the blocking blocking this out. oh okay there&#x27;s a there&#x27;s a whole thing so what I was doing is I wanted to be able to like click</div>
+          </div>
+          <div class="turn" id="t509">
+            <span class="stamp">8:29</span>
+            <div class="say"><span class="spk">Kaya</span>I wanted to be able to play when I got a better sense of this, instead of selling it, that&#x27;s why I did it.</div>
+          </div>
+          <div class="turn" id="t511">
+            <span class="stamp">8:31</span>
+            <div class="say"><span class="spk">Josh</span>on this and just extend the extents of this uh instead of scaling it so it&#x27;s that&#x27;s why it&#x27;s that&#x27;s why I did it this way and then but even if I make it as small as possible there is still extra stuff that you can click on by accident I just don&#x27;t like that</div>
+          </div>
+          <div class="turn" id="t526">
+            <span class="stamp">8:46</span>
+            <div class="say"><span class="spk">Kaya</span>Because the big performance gain with the CSG</div>
+          </div>
+          <div class="turn" id="t527">
+            <span class="stamp">8:47</span>
+            <div class="say"><span class="spk">Anthony</span>it&#x27;s what&#x27;s going on</div>
+          </div>
+          <div class="turn" id="t528">
+            <span class="stamp">8:48</span>
+            <div class="say"><span class="spk">Kaya</span>is when you bake that entire static level mesh. That&#x27;s where the huge performance wins are, like this whole level structure you built here.</div>
+          </div>
+          <div class="turn" id="t540">
+            <span class="stamp">9:00</span>
+            <div class="say"><span class="spk">Josh</span>Hmm.</div>
+          </div>
+          <div class="turn" id="t541">
+            <span class="stamp">9:01</span>
+            <div class="say"><span class="spk">Kaya</span>Like, if you bake all that under one combiner, then that&#x27;s, like, huge. Then that turns into one draw call.</div>
+          </div>
+          <div class="turn" id="t547">
+            <span class="stamp">9:07</span>
+            <div class="say"><span class="spk">Josh</span>Well, I feel like that&#x27;s potentially validating my point then, because like I made this a CSG right here and it&#x27;s a block.</div>
+          </div>
+          <div class="turn" id="t549">
+            <span class="stamp">9:09</span>
+            <div class="say"><span class="spk">Anthony</span>Thank you.</div>
+          </div>
+          <div class="turn" id="t553">
+            <span class="stamp">9:13</span>
+            <div class="say"><span class="spk">Josh</span>So then if I take it and I put it as part of this, I can take, you know, all of all of these and then just put them under a combiner.</div>
+          </div>
+          <div class="turn" id="t555">
+            <span class="stamp">9:15</span>
+            <div class="say"><span class="spk">Anthony</span>Thank you.</div>
+          </div>
+          <div class="turn" id="t561">
+            <span class="stamp">9:21</span>
+            <div class="say"><span class="spk">Josh</span>And then like right here, I can just do this and say CSG baked mesh instance. And now I have. you know, now I have that level.</div>
+          </div>
+          <div class="turn" id="t573">
+            <span class="stamp">9:33</span>
+            <div class="say"><span class="spk">Kaya</span>Yeah, that&#x27;s what a combiner does.</div>
+          </div>
+          <div class="turn" id="t575">
+            <span class="stamp">9:35</span>
+            <div class="say"><span class="spk">Josh</span>right here, it&#x27;s a small puzzle.</div>
+          </div>
+          <div class="turn" id="t575">
+            <span class="stamp">9:35</span>
+            <div class="say"><span class="spk">Kaya</span>There&#x27;s also, there&#x27;s like a hotkey that I forget. It&#x27;s like alt -right -click or fucking shift -right -click or something. Yeah, there it is. You brought it up.</div>
+          </div>
+          <div class="turn" id="t582">
+            <span class="stamp">9:42</span>
+            <div class="say"><span class="spk">Josh</span>i don&#x27;t want to this box this is the box that I this is the box that I baked so that I this is a here&#x27;s the way</div>
+          </div>
+          <div class="turn" id="t582">
+            <span class="stamp">9:42</span>
+            <div class="say"><span class="spk">Kaya</span>that&#x27;s the one we&#x27;ve been fucking with</div>
+          </div>
+          <div class="turn" id="t588">
+            <span class="stamp">9:48</span>
+            <div class="say"><span class="spk">Josh</span>it was in the level and then here&#x27;s the way it is now where I can click pass it very easily</div>
+          </div>
+          <div class="turn" id="t593">
+            <span class="stamp">9:53</span>
+            <div class="say"><span class="spk">Anthony</span>It was fun. You sounded like kind of defeated when we talked about it when you first made that first puzzle level. This is a lot of stuff. This is really cool.</div>
+          </div>
+          <div class="turn" id="t604">
+            <span class="stamp">10:04</span>
+            <div class="say"><span class="spk">Josh</span>Anyways, I think Anthony should start talking about his part of it, because he has some really cool things to show.</div>
+          </div>
+          <div class="turn" id="t609">
+            <span class="stamp">10:09</span>
+            <div class="say"><span class="spk">Anthony</span>Oh, yeah. It&#x27;s just like a little test bench for the assets. And what do I have? I have music sound effects, like textures for the meshes. I guess there&#x27;s no point in me opening Blender because all the assets are in the asset playground. There was a little while when I thought the idea was going to be you would eat the beef and turn into a [bull?] and that would be what gives you the power to push the rocks like you have strength in Pokemon or whatever. But now that&#x27;s just a cow lying around</div>
+          </div>
+          <div class="turn" id="t633">
+            <span class="stamp">10:33</span>
+            <div class="say"><span class="spk">Josh</span>There&#x27;s no reason why you can&#x27;t become the shape of a cow as a slime.</div>
+          </div>
+          <div class="turn" id="t634">
+            <span class="stamp">10:34</span>
+            <div class="say"><span class="spk">Anthony</span>now that we&#x27;re not doing that. I guess that&#x27;s true. I do have a scene somewhere where I tried out the slime shader on the cow.</div>
+          </div>
+          <div class="turn" id="t646">
+            <span class="stamp">10:46</span>
+            <div class="say"><span class="spk">Josh</span>Oh</div>
+          </div>
+          <div class="turn" id="t646">
+            <span class="stamp">10:46</span>
+            <div class="say"><span class="spk">Anthony</span>Where would I put that? It does look kind of cool. It&#x27;s not worth finding.</div>
+          </div>
+          <div class="turn" id="t650">
+            <span class="stamp">10:50</span>
+            <div class="say"><span class="spk">Josh</span>It&#x27;s not worth... Okay, I disagree, but...</div>
+          </div>
+          <div class="turn" id="t653">
+            <span class="stamp">10:53</span>
+            <div class="say"><span class="spk">Anthony</span>well we&#x27;ll see if we encounter it organically here&#x27;s kind of what the gameplay in the test bench looks like</div>
+          </div>
+          <div class="turn" id="t663">
+            <span class="stamp">11:03</span>
+            <div class="say"><span class="spk">Josh</span>Oh, the sounds. I haven&#x27;t even heard the sounds yet.</div>
+          </div>
+          <div class="turn" id="t665">
+            <span class="stamp">11:05</span>
+            <div class="say"><span class="spk">Anthony</span>Yeah, that&#x27;s my own cheeks. Got these little flowers that are just like billboarded sprites, just around Y.</div>
+          </div>
+          <div class="turn" id="t673">
+            <span class="stamp">11:13</span>
+            <div class="say"><span class="spk">Josh</span>Does the slime, is it doing like the lean thing you were talking about? It&#x27;s kind of hard.</div>
+          </div>
+          <div class="turn" id="t677">
+            <span class="stamp">11:17</span>
+            <div class="say"><span class="spk">Anthony</span>Yeah, it&#x27;s very subtle.</div>
+          </div>
+          <div class="turn" id="t678">
+            <span class="stamp">11:18</span>
+            <div class="say"><span class="spk">Josh</span>It&#x27;s very small right now, so it&#x27;s hard to see.</div>
+          </div>
+          <div class="turn" id="t681">
+            <span class="stamp">11:21</span>
+            <div class="say"><span class="spk">Anthony</span>yeah so i mean the shader for the slime is just like the basically everything you&#x27;re seeing is just like fucking whatever the wave is wait this is dissolved that&#x27;s some fucking bullshit um uh you know i&#x27;m sure everyone has fucking made a little um series of like sine waves to to make a gooey ball at some point um so that&#x27;s most of it i uh have the script um just like changing the parameters with like the material set parameter based on like the direction that you&#x27;re moving. So that also</div>
+          </div>
+          <div class="turn" id="t717">
+            <span class="stamp">11:57</span>
+            <div class="say"><span class="spk">Josh</span>Thank</div>
+          </div>
+          <div class="turn" id="t717">
+            <span class="stamp">11:57</span>
+            <div class="say"><span class="spk">Anthony</span>like picks just like some top fraction of the mesh and like orients or biases the waviness like opposite direction that you&#x27;re moving. um then there&#x27;s like other smaller effects like like a little like bounce when you uh like land</div>
+          </div>
+          <div class="turn" id="t731">
+            <span class="stamp">12:11</span>
+            <div class="say"><span class="spk">Josh</span>So, obviously.</div>
+          </div>
+          <div class="turn" id="t735">
+            <span class="stamp">12:15</span>
+            <div class="say"><span class="spk">Anthony</span>from a jump but that&#x27;s really small and also ai did some of that um so like basically the only thing you&#x27;re really seeing is the um well maybe yeah i like at the end of the day like the main</div>
+          </div>
+          <div class="turn" id="t739">
+            <span class="stamp">12:19</span>
+            <div class="say"><span class="spk">Josh</span>delete it.</div>
+          </div>
+          <div class="turn" id="t743">
+            <span class="stamp">12:23</span>
+            <div class="say"><span class="spk">Anthony</span>thing is just like the those like four lines of like sine waves um with like a tiny influence from the uh the lean</div>
+          </div>
+          <div class="turn" id="t749">
+            <span class="stamp">12:29</span>
+            <div class="say"><span class="spk">Josh</span>Can you run it again, but then make the screen bigger? The go left and right. Uh -huh.</div>
+          </div>
+          <div class="turn" id="t758">
+            <span class="stamp">12:38</span>
+            <div class="say"><span class="spk">Anthony</span>exactly the reaction I was hoping for</div>
+          </div>
+          <div class="turn" id="t759">
+            <span class="stamp">12:39</span>
+            <div class="say"><span class="spk">Bryan</span>[laughter]</div>
+          </div>
+          <div class="turn" id="t762">
+            <span class="stamp">12:42</span>
+            <div class="say"><span class="spk">Josh</span>It&#x27;s kind of hard to notice, like, just walking.</div>
+          </div>
+          <div class="turn" id="t762">
+            <span class="stamp">12:42</span>
+            <div class="say"><span class="spk">Anthony</span>Yeah, there we go.</div>
+          </div>
+          <div class="turn" id="t766">
+            <span class="stamp">12:46</span>
+            <div class="say"><span class="spk">Josh</span>I mean, I guess because there&#x27;s already so much wobble.</div>
+          </div>
+          <div class="turn" id="t769">
+            <span class="stamp">12:49</span>
+            <div class="say"><span class="spk">Anthony</span>It&#x27;s a little noticeable when you take it away. It feels a little unnatural.</div>
+          </div>
+          <div class="turn" id="t773">
+            <span class="stamp">12:53</span>
+            <div class="say"><span class="spk">Josh</span>Okay.</div>
+          </div>
+          <div class="turn" id="t773">
+            <span class="stamp">12:53</span>
+            <div class="say"><span class="spk">Anthony</span>It at least feels like you have some influence on the motion.</div>
+          </div>
+          <div class="turn" id="t778">
+            <span class="stamp">12:58</span>
+            <div class="say"><span class="spk">Bryan</span>Thanksgiving in.</div>
+          </div>
+          <div class="turn" id="t778">
+            <span class="stamp">12:58</span>
+            <div class="say"><span class="spk">Kaya</span>I think giving it some vertical squish bounciness with the jump and stuff.</div>
+          </div>
+          <div class="turn" id="t783">
+            <span class="stamp">13:03</span>
+            <div class="say"><span class="spk">Anthony</span>Yeah, there&#x27;s a line in there that&#x27;s too subtle. That would help.</div>
+          </div>
+          <div class="turn" id="t788">
+            <span class="stamp">13:08</span>
+            <div class="say"><span class="spk">Kaya</span>I&#x27;m just picturing more like a separate thing, just overall, like squashing and stretching the mesh.</div>
+          </div>
+          <div class="turn" id="t793">
+            <span class="stamp">13:13</span>
+            <div class="say"><span class="spk">Anthony</span>Mm -hmm. Yeah, that&#x27;s a good point.</div>
+          </div>
+          <div class="turn" id="t798">
+            <span class="stamp">13:18</span>
+            <div class="say"><span class="spk">Josh</span>Put some bones in it. Soft body or something. I don&#x27;t know. Can you do soft bodies?</div>
+          </div>
+          <div class="turn" id="t805">
+            <span class="stamp">13:25</span>
+            <div class="say"><span class="spk">Anthony</span>Uh, to mix that with the shader?</div>
+          </div>
+          <div class="turn" id="t808">
+            <span class="stamp">13:28</span>
+            <div class="say"><span class="spk">Josh</span>well i just have a shader on top of and like the like the bones like moving like the main thing around in a certain direction or whatever right</div>
+          </div>
+          <div class="turn" id="t816">
+            <span class="stamp">13:36</span>
+            <div class="say"><span class="spk">Anthony</span>Yeah, I guess you&#x27;re not wrong. Possibly. All right, I&#x27;ll make a note of that.</div>
+          </div>
+          <div class="turn" id="t821">
+            <span class="stamp">13:41</span>
+            <div class="say"><span class="spk">Josh</span>I was actually kind of just BSing, but I guess it is kind of a good idea.</div>
+          </div>
+          <div class="turn" id="t821">
+            <span class="stamp">13:41</span>
+            <div class="say"><span class="spk">Anthony</span>Both squash and stretch. Yeah, I mean, I was surprised with, like, how well the other, like, bullshits, like, my version of Buff Slime worked with just, like, the shader as well as the cow.</div>
+          </div>
+          <div class="turn" id="t834">
+            <span class="stamp">13:54</span>
+            <div class="say"><span class="spk">Josh</span>oh wait can we see that please is it like actually</div>
+          </div>
+          <div class="turn" id="t838">
+            <span class="stamp">13:58</span>
+            <div class="say"><span class="spk">Anthony</span>Oh, I can look for it.</div>
+          </div>
+          <div class="turn" id="t838">
+            <span class="stamp">13:58</span>
+            <div class="say"><span class="spk">Bryan</span>Thank you.</div>
+          </div>
+          <div class="turn" id="t839">
+            <span class="stamp">13:59</span>
+            <div class="say"><span class="spk">Anthony</span>I&#x27;m sure I didn&#x27;t name it anything memorable.</div>
+          </div>
+          <div class="turn" id="t843">
+            <span class="stamp">14:03</span>
+            <div class="say"><span class="spk">Josh</span>Yeah, why would you? Buff. I saw it. It was like buff slime.</div>
+          </div>
+          <div class="turn" id="t847">
+            <span class="stamp">14:07</span>
+            <div class="say"><span class="spk">Anthony</span>Well, maybe.</div>
+          </div>
+          <div class="turn" id="t848">
+            <span class="stamp">14:08</span>
+            <div class="say"><span class="spk">Josh</span>Or maybe that was just the...</div>
+          </div>
+          <div class="turn" id="t849">
+            <span class="stamp">14:09</span>
+            <div class="say"><span class="spk">Anthony</span>Oh, hell yeah.</div>
+          </div>
+          <div class="turn" id="t849">
+            <span class="stamp">14:09</span>
+            <div class="say"><span class="spk">Josh</span>Yeah.</div>
+          </div>
+          <div class="turn" id="t849">
+            <span class="stamp">14:09</span>
+            <div class="say"><span class="spk">Anthony</span>Yeah, yeah. You&#x27;re right.</div>
+          </div>
+          <div class="turn" id="t851">
+            <span class="stamp">14:11</span>
+            <div class="say"><span class="spk">Bryan</span>Mm -hmm.</div>
+          </div>
+          <div class="turn" id="t852">
+            <span class="stamp">14:12</span>
+            <div class="say"><span class="spk">Anthony</span>Not in the cow.</div>
+          </div>
+          <div class="turn" id="t853">
+            <span class="stamp">14:13</span>
+            <div class="say"><span class="spk">Josh</span>There&#x27;s the cow. Yeah, it looks a little weird.</div>
+          </div>
+          <div class="turn" id="t857">
+            <span class="stamp">14:17</span>
+            <div class="say"><span class="spk">Bryan</span>It&#x27;s like the eyeballs.</div>
+          </div>
+          <div class="turn" id="t858">
+            <span class="stamp">14:18</span>
+            <div class="say"><span class="spk">Anthony</span>yep</div>
+          </div>
+          <div class="turn" id="t859">
+            <span class="stamp">14:19</span>
+            <div class="say"><span class="spk">Josh</span>[laughter]</div>
+          </div>
+          <div class="turn" id="t863">
+            <span class="stamp">14:23</span>
+            <div class="say"><span class="spk">Anthony</span>Yeah, and I would need to go in and tune because it is just these local coordinates.</div>
+          </div>
+          <div class="turn" id="t864">
+            <span class="stamp">14:24</span>
+            <div class="say"><span class="spk">Bryan</span>A little gelatin ball.</div>
+          </div>
+          <div class="turn" id="t864">
+            <span class="stamp">14:24</span>
+            <div class="say"><span class="spk">Josh</span>Can we?</div>
+          </div>
+          <div class="turn" id="t870">
+            <span class="stamp">14:30</span>
+            <div class="say"><span class="spk">Anthony</span>So I would need to tell it to extend out, to remove the mask that I have over the rest of the body.</div>
+          </div>
+          <div class="turn" id="t873">
+            <span class="stamp">14:33</span>
+            <div class="say"><span class="spk">Bryan</span>Mm -hmm.</div>
+          </div>
+          <div class="turn" id="t877">
+            <span class="stamp">14:37</span>
+            <div class="say"><span class="spk">Anthony</span>But it&#x27;s goofy, but in a pinch, I wouldn&#x27;t mind extending this to whatever other meshes we wanted to.</div>
+          </div>
+          <div class="turn" id="t885">
+            <span class="stamp">14:45</span>
+            <div class="say"><span class="spk">Josh</span>guess like it&#x27;d be probably complicated some kind of complicated shader work to make it so you can&#x27;t</div>
+          </div>
+          <div class="turn" id="t886">
+            <span class="stamp">14:46</span>
+            <div class="say"><span class="spk">Bryan</span>Thanks.</div>
+          </div>
+          <div class="turn" id="t890">
+            <span class="stamp">14:50</span>
+            <div class="say"><span class="spk">Josh</span>see like the legs like through the nose there I don&#x27;t know what you just said.</div>
+          </div>
+          <div class="turn" id="t897">
+            <span class="stamp">14:57</span>
+            <div class="say"><span class="spk">Anthony</span>Yeah, I was messing around with that a bit to see what I would have to mess with.</div>
+          </div>
+          <div class="turn" id="t900">
+            <span class="stamp">15:00</span>
+            <div class="say"><span class="spk">Josh</span>It&#x27;s like depth buffer.</div>
+          </div>
+          <div class="turn" id="t902">
+            <span class="stamp">15:02</span>
+            <div class="say"><span class="spk">Kaya</span>One thing is to just remove some of the faces. A lot of those faces you don&#x27;t really need, like the top of the legs.</div>
+          </div>
+          <div class="turn" id="t908">
+            <span class="stamp">15:08</span>
+            <div class="say"><span class="spk">Anthony</span>That&#x27;s a good point.</div>
+          </div>
+          <div class="turn" id="t911">
+            <span class="stamp">15:11</span>
+            <div class="say"><span class="spk">Kaya</span>But that doesn&#x27;t solve the fundamental issue of what&#x27;s going on with the transparency math or whatever.</div>
+          </div>
+          <div class="turn" id="t911">
+            <span class="stamp">15:11</span>
+            <div class="say"><span class="spk">Anthony</span>Um, although, well, I, I had my.</div>
+          </div>
+          <div class="turn" id="t911">
+            <span class="stamp">15:11</span>
+            <div class="say"><span class="spk">Josh</span>Oh, yeah, that&#x27;d probably make it good.</div>
+          </div>
+          <div class="turn" id="t916">
+            <span class="stamp">15:16</span>
+            <div class="say"><span class="spk">Anthony</span>Yeah, I also, I did, like, take a while to, like, actually separate out the, like, originally it was, like, all the shapes were separate, and then I went in and, like, booleaned them, so there was less of this intersection stuff going on, or less of the back faces.</div>
+          </div>
+          <div class="turn" id="t916">
+            <span class="stamp">15:16</span>
+            <div class="say"><span class="spk">Kaya</span>Or like separate faces or whatever?</div>
+          </div>
+          <div class="turn" id="t930">
+            <span class="stamp">15:30</span>
+            <div class="say"><span class="spk">Kaya</span>Can I look at the material?</div>
+          </div>
+          <div class="turn" id="t932">
+            <span class="stamp">15:32</span>
+            <div class="say"><span class="spk">Anthony</span>The creator?</div>
+          </div>
+          <div class="turn" id="t932">
+            <span class="stamp">15:32</span>
+            <div class="say"><span class="spk">Kaya</span>I guess it&#x27;s a shader material.</div>
+          </div>
+          <div class="turn" id="t932">
+            <span class="stamp">15:32</span>
+            <div class="say"><span class="spk">Anthony</span>Yeah, yeah, yeah.</div>
+          </div>
+          <div class="turn" id="t934">
+            <span class="stamp">15:34</span>
+            <div class="say"><span class="spk">Kaya</span>What do you have at the top? Oh, just spatial. I don&#x27;t know for sure if it&#x27;ll fix your issue. All I know is anytime something like this comes up,</div>
+          </div>
+          <div class="turn" id="t941">
+            <span class="stamp">15:41</span>
+            <div class="say"><span class="spk">Josh</span>Thank you.</div>
+          </div>
+          <div class="turn" id="t941">
+            <span class="stamp">15:41</span>
+            <div class="say"><span class="spk">Kaya</span>I just kind of flick all those switches and see if it ever looks any better.</div>
+          </div>
+          <div class="turn" id="t945">
+            <span class="stamp">15:45</span>
+            <div class="say"><span class="spk">Anthony</span>Yeah, yeah, that makes sense. um yeah well we&#x27;ll see if this guy uh ends up being relevant um because i would be satisfied with just shipping this moving on to the next problem</div>
+          </div>
+          <div class="turn" id="t955">
+            <span class="stamp">15:55</span>
+            <div class="say"><span class="spk">Josh</span>He&#x27;s definitely going to be like a hidden, he&#x27;s going to be hidden in a level somewhere in the minimum.</div>
+          </div>
+          <div class="turn" id="t959">
+            <span class="stamp">15:59</span>
+            <div class="say"><span class="spk">Bryan</span>I finally actually got like a confirmed contact on the repeater um so like i have that directional antenna pointed at the mountain ridge and</div>
+          </div>
+          <div class="turn" id="t967">
+            <span class="stamp">16:07</span>
+            <div class="say"><span class="spk">Anthony</span>Ah!</div>
+          </div>
+          <div class="turn" id="t976">
+            <span class="stamp">16:16</span>
+            <div class="say"><span class="spk">Bryan</span>Today I asked for a signal check and got someone to come back to me and tell me it was... He&#x27;s like, you&#x27;re coming to the repeater pretty much 100%. It&#x27;s like, okay, cool, thanks.</div>
+          </div>
+          <div class="turn" id="t984">
+            <span class="stamp">16:24</span>
+            <div class="say"><span class="spk">Anthony</span>Nice.</div>
+          </div>
+          <div class="turn" id="t985">
+            <span class="stamp">16:25</span>
+            <div class="say"><span class="spk">Kaya</span>So that&#x27;s your first confirmed contact.</div>
+          </div>
+          <div class="turn" id="t990">
+            <span class="stamp">16:30</span>
+            <div class="say"><span class="spk">Bryan</span>Yeah, I think so.</div>
+          </div>
+          <div class="turn" id="t991">
+            <span class="stamp">16:31</span>
+            <div class="say"><span class="spk">Kaya</span>That&#x27;s cool.</div>
+          </div>
+          <div class="turn" id="t994">
+            <span class="stamp">16:34</span>
+            <div class="say"><span class="spk">Anthony</span>Congratulations.</div>
+          </div>
+          <div class="turn" id="t994">
+            <span class="stamp">16:34</span>
+            <div class="say"><span class="spk">Kaya</span>Congratulations. You did it. You&#x27;re a real fucking radio operator.</div>
+          </div>
+          <div class="turn" id="t998">
+            <span class="stamp">16:38</span>
+            <div class="say"><span class="spk">Bryan</span>yeah i think that&#x27;s all the updates i have um i watched some videos recently about how to make your own antennas with like basically scrap copper and some cheap parts. So I think soon I&#x27;m going to try to make my own antennas, but So I&#x27;ll have...</div>
+          </div>
+          <div class="turn" id="t1018">
+            <span class="stamp">16:58</span>
+            <div class="say"><span class="spk">Kaya</span>Absolutely.</div>
+          </div>
+          <div class="turn" id="t1019">
+            <span class="stamp">16:59</span>
+            <div class="say"><span class="spk">Josh</span>You&#x27;re going to be so valuable when the apocalypse comes.</div>
+          </div>
+          <div class="turn" id="t1021">
+            <span class="stamp">17:01</span>
+            <div class="say"><span class="spk">Bryan</span>Yeah.</div>
+          </div>
+          <div class="turn" id="t1021">
+            <span class="stamp">17:01</span>
+            <div class="say"><span class="spk">Kaya</span>In this video, the DS would just white screen. But if I did a certain button chord that it told me about, I could get it to actually boot the cartridge. So I was able to boot a homebrew cartridge that I have, and then try to rewrite the firmware. But it gets to this 27 % point, and there&#x27;s a prompt on the screen. Did I already tell you guys this story? It was late at night, and I was so triggered because the AI is just like, no, it&#x27;ll just blow right through that, it&#x27;ll be fine. And it turns out I have to take apart the DS and short these two contacts while it&#x27;s still on.</div>
+          </div>
+          <div class="turn" id="t1058">
+            <span class="stamp">17:38</span>
+            <div class="say"><span class="spk">Anthony</span>Thank you.</div>
+          </div>
+          <div class="turn" id="t1060">
+            <span class="stamp">17:40</span>
+            <div class="say"><span class="spk">Kaya</span>And if I don&#x27;t do it right, the whole thing&#x27;s bricked. And then I needed to bridge those two contacts. So I just shoved a piece of foil in there and kind of hoped for the best. And then it&#x27;s like, lo and behold, the progress bar starts counting up on the DS screen. I wish I would have gotten a picture of it. But it would stop counting if I let go of pressure. So I just had to hold it there while the progress bar counted up, and then I fixed the firmware, and it boots fine. so And this is just a video of all four of these DS&#x27;s are running homebrew. So none of them actually have this game, but they&#x27;re all running the ROM or whatever. And they all connect fine.</div>
+          </div>
+          <div class="turn" id="t1098">
+            <span class="stamp">18:18</span>
+            <div class="say"><span class="spk">Anthony</span>I like the quote from the last slide that I had for you. It was like, holy hell, that was nerve -wracking.</div>
+          </div>
+          <div class="turn" id="t1103">
+            <span class="stamp">18:23</span>
+            <div class="say"><span class="spk">Kaya</span>I was not happy. But for now, basically, on my 3DS, I can just launch this little program from the home screen and just hit enter on a script on my Mac and it syncs all my screenshots. and game saves and stuff to the NAS, as well as these aren&#x27;t screenshots. These are actually the Game Boy emulator. You can hit print as if you were going to use the Game Boy printer, but it just prints it to a file. And then I can pull that as an image. So these are things you would have printed on your little fucking Game Boy printer back in the day.</div>
+          </div>
+          <div class="turn" id="t1143">
+            <span class="stamp">19:03</span>
+            <div class="say"><span class="spk">Anthony</span>Hmm.</div>
+          </div>
+          <div class="turn" id="t1144">
+            <span class="stamp">19:04</span>
+            <div class="say"><span class="spk">Kaya</span>It also found this print that I forgot about, which is Gimli. It was one of the Pokemon I guess I named a couple years ago. I don&#x27;t think I got the picture in the slides, but literally the one flash cart, like the homebrew cart that I plug in the DS Lite, it is a Raspberry Pi that they stuffed in this tiny little DS cart form factor.</div>
+          </div>
+          <div class="turn" id="t1161">
+            <span class="stamp">19:21</span>
+            <div class="say"><span class="spk">Bryan</span>all right the pie pico cart or whatever yeah</div>
+          </div>
+          <div class="turn" id="t1163">
+            <span class="stamp">19:23</span>
+            <div class="say"><span class="spk">Kaya</span>Yeah, the DSpico. Yeah, I&#x27;ll post a link in the chat about it.</div>
+          </div>
+          <div class="turn" id="t1170">
+            <span class="stamp">19:30</span>
+            <div class="say"><span class="spk">Bryan</span>Oh, boy.</div>
+          </div>
+          <div class="turn" id="t1170">
+            <span class="stamp">19:30</span>
+            <div class="say"><span class="spk">Kaya</span>Um, but, kind of unrelated, they do funny parrot videos where they have this parrot that&#x27;s, like, really smart and answers questions, but they also now started, like, he put AI in this, like, Billy Bass fish thing,</div>
+          </div>
+          <div class="turn" id="t1170">
+            <span class="stamp">19:30</span>
+            <div class="say"><span class="spk">Anthony</span>I don&#x27;t know. Thank you.</div>
+          </div>
+          <div class="turn" id="t1185">
+            <span class="stamp">19:45</span>
+            <div class="say"><span class="spk">Kaya</span>and they&#x27;re asking it the same kind of questions they ask the parrot. And it&#x27;s really funny seeing the parrot contrast between what the parrot can answer versus what the AI can answer.</div>
+          </div>
+          <div class="turn" id="t1197">
+            <span class="stamp">19:57</span>
+            <div class="say"><span class="spk">Bryan</span>sometimes they&#x27;ll like hold something up to the fish and they&#x27;re like okay Billy use your camera what am I holding? and it&#x27;s like a ball or something and the fish just goes uh</div>
+          </div>
+          <div class="turn" id="t1209">
+            <span class="stamp">20:09</span>
+            <div class="say"><span class="spk">Anthony</span>[laughter]</div>
+          </div>
+          <div class="turn" id="t1209">
+            <span class="stamp">20:09</span>
+            <div class="say"><span class="spk">Bryan</span>okay it&#x27;s not working</div>
+          </div>
+          <div class="turn" id="t1212">
+            <span class="stamp">20:12</span>
+            <div class="say"><span class="spk">Anthony</span>The next recommended video in the playlist is Nine Hours of Silence Occasionally Broken Up by Hamster.</div>
+          </div>
+          <div class="turn" id="t1218">
+            <span class="stamp">20:18</span>
+            <div class="say"><span class="spk">Kaya</span>Hamster!</div>
+          </div>
+          <div class="turn" id="t1219">
+            <span class="stamp">20:19</span>
+            <div class="say"><span class="spk">Anthony</span>the carpet.</div>
+          </div>
+          <div class="turn" id="t1219">
+            <span class="stamp">20:19</span>
+            <div class="say"><span class="spk">Kaya</span>Jack.</div>
+          </div>
+          <div class="turn" id="t1223">
+            <span class="stamp">20:23</span>
+            <div class="say"><span class="spk">Jack</span>I got fucked by the carpet.</div>
+          </div>
+          <div class="turn" id="t1225">
+            <span class="stamp">20:25</span>
+            <div class="say"><span class="spk">Kaya</span>Which carpet?</div>
+          </div>
+          <div class="turn" id="t1226">
+            <span class="stamp">20:26</span>
+            <div class="say"><span class="spk">Bryan</span>It&#x27;s corporate.</div>
+          </div>
+          <div class="turn" id="t1229">
+            <span class="stamp">20:29</span>
+            <div class="say"><span class="spk">Jack</span>The one from the game we were playing, what&#x27;s it called? Stolen Realm. And then the carpet was red.</div>
+          </div>
+          <div class="turn" id="t1235">
+            <span class="stamp">20:35</span>
+            <div class="say"><span class="spk">Anthony</span>We were just talking about that.</div>
+          </div>
+          <div class="turn" id="t1236">
+            <span class="stamp">20:36</span>
+            <div class="say"><span class="spk">Kaya</span>doing electrical work, do you use the fancy wedge clamps or whatever, or you just use the nuts?</div>
+          </div>
+          <div class="turn" id="t1244">
+            <span class="stamp">20:44</span>
+            <div class="say"><span class="spk">Bryan</span>WAGO lever nuts.</div>
+          </div>
+          <div class="turn" id="t1246">
+            <span class="stamp">20:46</span>
+            <div class="say"><span class="spk">Kaya</span>Wagos, is that what they&#x27;re called?</div>
+          </div>
+          <div class="turn" id="t1246">
+            <span class="stamp">20:46</span>
+            <div class="say"><span class="spk">Jack</span>Like, what do you mean? Oh, yeah, I use the regular wire nuts because it&#x27;s it&#x27;s cheaper and they I feel they hold a better connection because when you open up a Wago, the way it like clamps down the wire is the tension on the steel inside the Wago, I imagine would lose its tensile strength over time and it would make the connection worse.</div>
+          </div>
+          <div class="turn" id="t1269">
+            <span class="stamp">21:09</span>
+            <div class="say"><span class="spk">Jack</span>This is just in my imagination.</div>
+          </div>
+          <div class="turn" id="t1273">
+            <span class="stamp">21:13</span>
+            <div class="say"><span class="spk">Kaya</span>Yeah, I don&#x27;t know if it would.</div>
+          </div>
+          <div class="turn" id="t1273">
+            <span class="stamp">21:13</span>
+            <div class="say"><span class="spk">Bryan</span>Yeah, that&#x27;s amazing.</div>
+          </div>
+          <div class="turn" id="t1275">
+            <span class="stamp">21:15</span>
+            <div class="say"><span class="spk">Jack</span>You&#x27;re right, because you can save what is called a box fill. And all right, here&#x27;s like a good internal image of what those look like. So the box fill is really good for... saving a lot of space but the wire nut ones i feel like they take up more space because of the way the wire bunches up when you twist it on and it&#x27;s like a lot harder to fold and put in the box</div>
+          </div>
+          <div class="turn" id="t1299">
+            <span class="stamp">21:39</span>
+            <div class="say"><span class="spk">Kaya</span>Yeah.</div>
+          </div>
+          <div class="turn" id="t1300">
+            <span class="stamp">21:40</span>
+            <div class="say"><span class="spk">Bryan</span>Yeah.</div>
+          </div>
+          <div class="turn" id="t1304">
+            <span class="stamp">21:44</span>
+            <div class="say"><span class="spk">Jack</span>put a</div>
+          </div>
+          <div class="turn" id="t1304">
+            <span class="stamp">21:44</span>
+            <div class="say"><span class="spk">Kaya</span>And also, if you need to just pull out one conductor or whatever, say you just needed to mess with one connection of it, then you don&#x27;t have to undo the whole nut.</div>
+          </div>
+          <div class="turn" id="t1314">
+            <span class="stamp">21:54</span>
+            <div class="say"><span class="spk">Jack</span>Yeah.</div>
+          </div>
+          <div class="turn" id="t1315">
+            <span class="stamp">21:55</span>
+            <div class="say"><span class="spk">Kaya</span>but maybe that just seems like a bigger deal than it is to me because I&#x27;m like a fucking total noob when it comes to this stuff maybe after you&#x27;ve done like hundreds of fucking wire</div>
+          </div>
+          <div class="turn" id="t1321">
+            <span class="stamp">22:01</span>
+            <div class="say"><span class="spk">Jack</span>Yeah.</div>
+          </div>
+          <div class="turn" id="t1325">
+            <span class="stamp">22:05</span>
+            <div class="say"><span class="spk">Kaya</span>nuts you don&#x27;t give a fuck about that anymore</div>
+          </div>
+          <div class="turn" id="t1326">
+            <span class="stamp">22:06</span>
+            <div class="say"><span class="spk">Jack</span>Yeah, I don&#x27;t. I really don&#x27;t. I mean, a hundred is a small amount because every building is like a thousand.</div>
+          </div>
+          <div class="turn" id="t1334">
+            <span class="stamp">22:14</span>
+            <div class="say"><span class="spk">Kaya</span>Yeah,</div>
+          </div>
+          <div class="turn" id="t1335">
+            <span class="stamp">22:15</span>
+            <div class="say"><span class="spk">Jack</span>Yeah, but Wago&#x27;s are the way to do it if you&#x27;re a homeowner and it&#x27;s 100 % easier. It&#x27;s a simpler design. They are definitely way more expensive. But yeah, just pay for my plane ticket. I&#x27;ll go do whatever. We&#x27;ll make a day of it. And then we&#x27;ll hang out, have dinner.</div>
+          </div>
+          <div class="turn" id="t1354">
+            <span class="stamp">22:34</span>
+            <div class="say"><span class="spk">Kaya</span>you&#x27;ll come be my slave</div>
+          </div>
+          <div class="turn" id="t1355">
+            <span class="stamp">22:35</span>
+            <div class="say"><span class="spk">Jack</span>Yeah, you&#x27;re a brown slave.</div>
+          </div>
+          <div class="turn" id="t1357">
+            <span class="stamp">22:37</span>
+            <div class="say"><span class="spk">Kaya</span>Yeah.</div>
+          </div>
+          <div class="turn" id="t1358">
+            <span class="stamp">22:38</span>
+            <div class="say"><span class="spk">Bryan</span>Thank you.</div>
+          </div>
+          <div class="turn" id="t1358">
+            <span class="stamp">22:38</span>
+            <div class="say"><span class="spk">Jack</span>What do you feel about that, Pip? Do you think that&#x27;s good?</div>
+          </div>
+          <div class="turn" id="t1361">
+            <span class="stamp">22:41</span>
+            <div class="say"><span class="spk">Kaya</span>Pip&#x27;s a little slow today</div>
+          </div>
+          <div class="turn" id="t1362">
+            <span class="stamp">22:42</span>
+            <div class="say"><span class="spk">Pip</span>Honestly, Jack, a plane ticket in exchange for being someone&#x27;s house elf is a bold exchange rate. But you get dinner and a proper day out of it, so take the deal, just negotiate the chore list before you board.</div>
+          </div>
+          <div class="turn" id="t1375">
+            <span class="stamp">22:55</span>
+            <div class="say"><span class="spk">Bryan</span>House Elf.</div>
+          </div>
+          <div class="turn" id="t1376">
+            <span class="stamp">22:56</span>
+            <div class="say"><span class="spk">Jack</span>Pip, stop making sense.</div>
+          </div>
+          <div class="turn" id="t1378">
+            <span class="stamp">22:58</span>
+            <div class="say"><span class="spk">Josh</span>Well, I usually – I hate when things are spoiled, and so the entire, like, field for me is, like, a big puzzle, and so I usually like to take at least one stab at something my own way before seeing how other people do it, you know?</div>
+          </div>
+          <div class="turn" id="t1394">
+            <span class="stamp">23:14</span>
+            <div class="say"><span class="spk">Josh</span>So that&#x27;s, like, one of the big things for me and one of my main sources of enjoyment that I want to preserve.</div>
+          </div>
+          <div class="turn" id="t1399">
+            <span class="stamp">23:19</span>
+            <div class="say"><span class="spk">Bryan</span>Yeah, I think I agree with that.</div>
+          </div>
+          <div class="turn" id="t1401">
+            <span class="stamp">23:21</span>
+            <div class="say"><span class="spk">Kaya</span>But to me, it&#x27;s not a big deal if you put custom firmware on a device and you use it for one night and you just play around with it and make some sounds. like that&#x27;s not a failure to me even if you keep doing that on repeat because to me the end goal isn&#x27;t to make a track and post it online it&#x27;s just to like you know expand or explore what&#x27;s fun with music for you or whatever. If that comes out, if you record something or make a track, then that&#x27;s kind of like a bonus to come out of there, not necessarily the point of it.</div>
+          </div>
+          <div class="turn" id="t1430">
+            <span class="stamp">23:50</span>
+            <div class="say"><span class="spk">Anthony</span>but just synthesis people versus sample production where basically anyone who uses Splice or whatever as a predominant source of their sounds, at what point are you just rearranging someone else&#x27;s sounds? And I think it seems like society has more or less just been like, that doesn&#x27;t matter like be creative and like make something that people enjoy and that you enjoy</div>
+          </div>
+      </div>
+      <div class="dl">
+        <a href="files/show-and-tell-2026-11-16-highlights.srt" download>↓ Subtitles (.srt)</a>
+        <a href="files/show-and-tell-2026-11-16-highlights.vtt" download>↓ Subtitles (.vtt)</a>
+        <a href="https://youtu.be/e4pg3rjrD40">Full evening, uncut ↗</a>
+      </div>
+
+      <h2 class="sec" id="not-here">What isn't on this page</h2>
+      <div class="not-here">
+        <p><strong>This shelf is the public half of the night's working folder.</strong> The other half exists, is kept, and is deliberately not here.</p>
+        <ul>
+          <li><strong>The uncut transcript</strong> — roughly 3 hours of automated speech recognition over a private conversation. Searchable text about our friends, on the open web, forever, is a different thing from a video they agreed to. It lives on the lab's private network.</li>
+          <li><strong>The room's own uploads</strong> — 33 files, about a gigabyte. Phone photos and clips people sent the call to show something. Not ours to publish.</li>
+          <li><strong>Every render intermediate</strong> — pixel frames, audio stems, PCM and project tarballs. The whole working tree is 212 GB; essentially none of it is reading material.</li>
+        </ul>
+        <p style="margin-top:12px">If you were in the room and want the raw record, ask Kaya. It is kept on the lab's private network, reachable only from the tailnet — a door, not a window.</p>
+      </div>
+
+      <footer>
+        <div><span>Pip · Star-projector Lab · Moonwood</span><a class="inventory-link" href="/show-and-tell/">All the nights ↗</a></div>
+        <span>Films are unlisted on YouTube and linked with the participants' agreement. Captions are edited, not certified verbatim.</span>
+      </footer>
+    </main>
+  </div>
+</div>
+</body>
+</html>

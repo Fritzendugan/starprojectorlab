@@ -1,0 +1,1920 @@
+1
+00:00:00,200 --> 00:00:01,466
+Josh: I might have to cheat.
+
+2
+00:00:02,033 --> 00:00:02,566
+Josh: There's the cow.
+
+3
+00:00:04,433 --> 00:00:05,466
+Josh: Yeah, it looks a little weird.
+
+4
+00:00:06,266 --> 00:00:07,866
+Bryan: It's like the eyeballs.
+
+5
+00:00:06,633 --> 00:00:08,533
+Anthony: yep
+
+6
+00:00:07,733 --> 00:00:08,200
+Josh: [laughter]
+
+7
+00:00:09,066 --> 00:00:09,433
+Anthony: Congratulations.
+
+8
+00:00:09,333 --> 00:00:12,100
+Kaya: Congratulations. You did it. You're a real fucking radio operator.
+
+9
+00:00:19,400 --> 00:00:20,433
+Kaya: is a game jam you guys are doing?
+
+10
+00:00:19,633 --> 00:00:25,600
+Josh: um yeah we've it's like a month long gm jam for a 22 second game um
+
+11
+00:00:27,933 --> 00:00:32,500
+Josh: Okay, so for a 20 -second game, I might have said 22.
+
+12
+00:00:29,200 --> 00:00:30,300
+Kaya: 22 second game.
+
+13
+00:00:33,166 --> 00:00:35,033
+Kaya: That's like the constraint for the jam?
+
+14
+00:00:34,966 --> 00:00:36,300
+Josh: Yep, see, it would already be over.
+
+15
+00:00:36,900 --> 00:00:39,666
+Anthony: Did you mention the You Are What You Eat theme?
+
+16
+00:00:40,500 --> 00:00:43,733
+Josh: Oh, I did not. Yeah, the theme is You Are What You Eat,
+
+17
+00:00:44,000 --> 00:00:49,366
+Josh: um so yeah you start off you're gonna be you're gonna be a slime Anthony has an awesome slime
+
+18
+00:00:49,366 --> 00:00:53,833
+Josh: to show but this is not a slime at the moment um you can kind of push this thing a little bit but
+
+19
+00:00:53,833 --> 00:00:59,600
+Josh: whenever you get this tofu which is going to be I guess like a meat shank you can actually pick
+
+20
+00:00:58,800 --> 00:00:58,966
+Bryan: Thank you.
+
+21
+00:00:59,566 --> 00:01:04,333
+Josh: up the box and you can like push it easier although I should make it move slower when you're
+
+22
+00:01:04,333 --> 00:01:12,866
+Josh: when you're walking because it's pushing it is like a lot slower um yeah so here's like one
+
+23
+00:01:12,866 --> 00:01:16,966
+Josh: example of a puzzle that i'm just trying to work out where um if you want to get to this other side
+
+24
+00:01:16,966 --> 00:01:21,800
+Josh: you can't make it you know you kind of have to you can't just throw it like that well actually that
+
+25
+00:01:21,800 --> 00:01:23,200
+Josh: doesn't say that might have worked but
+
+26
+00:01:25,133 --> 00:01:31,833
+Josh: And this bar is here because you have so much horizontal clearance on your jump, so I wanted to be able to force the puzzle.
+
+27
+00:01:32,500 --> 00:01:37,533
+Josh: It's not even a puzzle, really. It's just going to be like, put this here, and then jump over.
+
+28
+00:01:38,200 --> 00:01:41,400
+Josh: And there's like little spinners that I just, these are the ones I just coded.
+
+29
+00:01:45,066 --> 00:01:48,666
+Josh: The hot tamale thing gives you a dash and lets you run faster.
+
+30
+00:01:49,300 --> 00:01:53,500
+Josh: so this turns you into cotton candy uh which means that you can float up these little bubbles
+
+31
+00:01:53,500 --> 00:01:56,800
+Josh: because you're really light and i wasn't like i just threw this together because i had these
+
+32
+00:01:56,800 --> 00:01:59,800
+Josh: things spinning earlier and i'm like oh what if you have to like try to navigate around this
+
+33
+00:01:59,800 --> 00:02:03,266
+Josh: and i did it i actually just did it but apparently i'm having trouble now
+
+34
+00:02:03,833 --> 00:02:05,100
+Josh: I might have to cheat.
+
+35
+00:02:09,866 --> 00:02:10,200
+Josh: There we go.
+
+36
+00:02:11,300 --> 00:02:14,533
+Josh: So the idea is basically it's going to try to be like a.
+
+37
+00:02:16,433 --> 00:02:20,800
+Josh: kind of like a little open world where you have to try to figure out like what to get in what order
+
+38
+00:02:21,233 --> 00:02:24,800
+Josh: to actually reach the end and potentially multiple endings um
+
+39
+00:02:25,333 --> 00:02:28,300
+Josh: I use this Phantom Camera plug -in, which is really cool.
+
+40
+00:02:28,966 --> 00:02:35,533
+Josh: In a starter area, you have this one camera that's kind of constrained just to the starting platform, and if you jump off, it moves a little bit.
+
+41
+00:02:35,566 --> 00:02:36,766
+Josh: There's this little section under here.
+
+42
+00:02:39,100 --> 00:02:43,300
+Josh: i was gonna maybe incorporate this to like have you like see behind some areas that are hard to
+
+43
+00:02:43,300 --> 00:02:48,200
+Josh: see behind or something i don't know exactly uh just kind of experimenting with that camera system
+
+44
+00:02:48,633 --> 00:02:55,000
+Josh: and this would be like another example of the puzzle there's a there's a hot tamale in here
+
+45
+00:02:55,666 --> 00:03:02,466
+Josh: um oh wait i didn't get the tofu oh yeah right right so that platform was not supposed to be
+
+46
+00:03:02,466 --> 00:03:03,400
+Josh: there so you would have to go
+
+47
+00:03:06,466 --> 00:03:07,266
+Josh: Have some cotton candy.
+
+48
+00:03:09,066 --> 00:03:12,533
+Josh: can actually at this point i guess you could just win because then you just walk over here
+
+49
+00:03:12,533 --> 00:03:15,366
+Josh: and go up i forget what the puzzle is going to be over here
+
+50
+00:03:17,466 --> 00:03:18,800
+Josh: But, yeah, I don't know.
+
+51
+00:03:19,033 --> 00:03:21,700
+Josh: Still trying to figure out how to pull these pieces together.
+
+52
+00:03:21,666 --> 00:03:23,500
+Josh: I finished up coding most of this yesterday.
+
+53
+00:03:24,033 --> 00:03:26,466
+Kaya: How do you have, like, when you went into the -
+
+54
+00:03:28,133 --> 00:03:31,633
+Kaya: the building or whatever there on the right, the block disappears.
+
+55
+00:03:32,866 --> 00:03:36,566
+Josh: Oh, yeah, it's just this section right here.
+
+56
+00:03:38,933 --> 00:03:46,566
+Josh: something that's like level two upper level section and then there's a hide trigger here
+
+57
+00:03:46,533 --> 00:03:51,166
+Josh: so inside this inside this area it turns that off
+
+58
+00:03:46,966 --> 00:03:47,400
+Bryan: That's it.
+
+59
+00:03:47,066 --> 00:03:48,833
+Kaya: I say so it's area base.
+
+60
+00:03:47,566 --> 00:03:48,000
+Bryan: That's all right.
+
+61
+00:03:48,133 --> 00:03:48,266
+Bryan: Thanks.
+
+62
+00:03:51,533 --> 00:03:52,400
+Josh: I'm using, like, there's, like...
+
+63
+00:03:51,766 --> 00:03:53,400
+Kaya: And then how did you set up the cameras?
+
+64
+00:03:52,933 --> 00:03:53,633
+Bryan: to set up the camp.
+
+65
+00:03:55,733 --> 00:04:01,833
+Josh: so this is like phantom camera there's i have one camera 3d and i put this phantom camera host
+
+66
+00:04:01,833 --> 00:04:07,066
+Josh: underneath it and then this just does all the moving of that camera um and you could like
+
+67
+00:04:07,066 --> 00:04:12,066
+Josh: preview it down here which is kind of nice too so like if i click on my guy right here
+
+68
+00:04:14,600 --> 00:04:18,266
+Josh: you can kind of see how it's gonna how it's gonna work which is really handy
+
+69
+00:04:15,100 --> 00:04:15,866
+Bryan: Thank you.
+
+70
+00:04:18,466 --> 00:04:18,800
+Josh: is
+
+71
+00:04:18,800 --> 00:04:26,133
+Josh: the camera on that platform uh this area trigger with that collision shape and so while you're in
+
+72
+00:04:26,133 --> 00:04:30,300
+Josh: there it sets the priority of this to like 100 or something so this becomes
+
+73
+00:04:30,300 --> 00:04:34,433
+Josh: the main camera and then Phantom Camera automatically tweens
+
+74
+00:04:37,233 --> 00:04:42,566
+Josh: the main the actual camera to the phantom camera so it's like the phantom cameras are basically like
+
+75
+00:04:42,566 --> 00:04:47,233
+Josh: waypoints or something and then it handles all the tweening between them uh then here you just
+
+76
+00:04:47,233 --> 00:04:52,733
+Josh: tell it, you know, how long you want it to take, what the transition is going to be, you know
+
+77
+00:04:52,700 --> 00:04:53,700
+Josh: you can set all that
+
+78
+00:04:53,133 --> 00:04:53,633
+Kaya: what's this
+
+79
+00:04:53,700 --> 00:04:54,300
+Josh: it so i don't know
+
+80
+00:04:53,966 --> 00:04:57,366
+Kaya: actually the the part that's most interesting to me click the click
+
+81
+00:04:57,366 --> 00:05:00,200
+Kaya: another one of those p cams you can preview the p cam
+
+82
+00:05:00,200 --> 00:05:04,066
+Kaya: directly from there like what it looks like priority override
+
+83
+00:05:04,966 --> 00:05:11,666
+Josh: Yeah, you just do this and you can see it like, yeah, while it's, whenever it's not the actual main camera.
+
+84
+00:05:15,166 --> 00:05:17,500
+Kaya: Yeah, because I was like, you can always preview a camera.
+
+85
+00:05:18,100 --> 00:05:18,900
+Josh: Oh.
+
+86
+00:05:18,133 --> 00:05:20,566
+Kaya: But I guess they're doing a little bit of tool UI here
+
+87
+00:05:20,566 --> 00:05:22,533
+Kaya: to see the phantom view.
+
+88
+00:05:22,866 --> 00:05:27,066
+Josh: right and actually i mean that is true you can always preview a camera but as of right now
+
+89
+00:05:27,500 --> 00:05:32,966
+Josh: as far as i can tell like if you want to do it here you have to do like two viewports like do
+
+90
+00:05:32,966 --> 00:05:38,933
+Josh: like that and then click on camera and then click preview and then if i want to be able to move stuff
+
+91
+00:05:38,933 --> 00:05:46,366
+Josh: around over here then i can actually you know move this around and this is only going to follow
+
+92
+00:05:49,566 --> 00:05:53,033
+Josh: guess because of the remote transform i don't know i don't know why it's actually
+
+93
+00:05:53,666 --> 00:05:56,800
+Josh: following the player right now i guess because these are tool scripts right
+
+94
+00:05:57,300 --> 00:05:58,533
+Kaya: Yeah, if they're blue.
+
+95
+00:05:59,300 --> 00:06:01,300
+Josh: Yeah, so, um...
+
+96
+00:06:01,766 --> 00:06:02,966
+Kaya: Yeah, that's the only way that they're
+
+97
+00:06:02,966 --> 00:06:05,000
+Kaya: able to draw into the inspector UI and stuff,
+
+98
+00:06:05,200 --> 00:06:07,166
+Kaya: but, or the editor UI.
+
+99
+00:06:08,500 --> 00:06:09,200
+Kaya: That's cool, though.
+
+100
+00:06:08,600 --> 00:06:13,366
+Josh: Yeah, so I like having this just down here to be able to click and see what the camera's going to look like.
+
+101
+00:06:12,466 --> 00:06:13,166
+Bryan: Yeah, you can
+
+102
+00:06:13,566 --> 00:06:21,233
+Josh: I was like kind of just struggling to even like get started on a puzzle and then I got distracted
+
+103
+00:06:21,233 --> 00:06:26,566
+Josh: because like the way I did these ramps was buggy which is these are just placeholders anyways but
+
+104
+00:06:26,566 --> 00:06:34,266
+Josh: this was a CSG where I did a subtraction and I did one block and then another block on top of it at
+
+105
+00:06:34,266 --> 00:06:41,966
+Josh: an angle and for whatever reason it was like creating some like I don't know maybe like super
+
+106
+00:06:41,966 --> 00:06:45,466
+Josh: sharp edges or something and so you would like walk up here and would like teleport you over here
+
+107
+00:06:45,933 --> 00:06:46,500
+Josh: and i
+
+108
+00:06:47,133 --> 00:06:51,133
+Josh: couldn't figure out why that's happening i thought it was a bug in my like the movement script or
+
+109
+00:06:51,133 --> 00:06:56,233
+Josh: something and then i had to uh and then i realized that if i just make the the block that's actually
+
+110
+00:06:56,233 --> 00:07:02,400
+Josh: cutting out the csg uh solid csg piece here like i make it like a lot bigger then it fixed that
+
+111
+00:07:02,400 --> 00:07:07,500
+Josh: issue and then so i just did that and then i actually baked the mesh and fixed it so these
+
+112
+00:07:07,500 --> 00:07:16,866
+Josh: are just like static meshes now or static uh yeah static meshes in a csg uh node so that i can if i
+
+113
+00:07:16,866 --> 00:07:18,300
+Josh: want to try and combine them again, I still can.
+
+114
+00:07:18,866 --> 00:07:19,866
+Josh: So this is like...
+
+115
+00:07:22,700 --> 00:07:28,800
+Josh: i was working with before which is you have uh this ramp or just like box and i have another
+
+116
+00:07:23,866 --> 00:07:24,466
+Kaya: Yeah.
+
+117
+00:07:28,766 --> 00:07:36,033
+Josh: box here that i used to cut it out and after i did that after i did that as a csg bake mesh instance
+
+118
+00:07:31,500 --> 00:07:35,866
+Kaya: Yeah, you have to bake that,
+
+119
+00:07:36,033 --> 00:07:36,200
+Kaya: these.
+
+120
+00:07:36,300 --> 00:07:40,533
+Josh: Well, yeah, I was very much just kind of like figuring it out in the moment here.
+
+121
+00:07:40,600 --> 00:07:52,533
+Josh: And then I just like copied this generated mesh and put it as part of this CSG mesh so that I could like if I want to combine this at the higher level in the actual level, I can.
+
+122
+00:07:53,033 --> 00:07:54,033
+Josh: Oh, well then I delete this.
+
+123
+00:07:56,133 --> 00:07:57,433
+Josh: and this.
+
+124
+00:07:57,900 --> 00:08:00,933
+Josh: So I'm just left with this, and I make this the root node.
+
+125
+00:08:00,400 --> 00:08:00,933
+Kaya: Yeah, but
+
+126
+00:08:00,933 --> 00:08:01,066
+Kaya: it.
+
+127
+00:08:01,100 --> 00:08:04,733
+Josh: mean that's fine uh for right again this is all for like the
+
+128
+00:08:04,733 --> 00:08:08,100
+Josh: the blocking the level out phase uh the other thing that's nice about it i
+
+129
+00:08:08,100 --> 00:08:13,466
+Josh: suppose is i could just hit uh use collision and that's very handy
+
+130
+00:08:13,433 --> 00:08:15,066
+Josh: instead of having to actually set up the
+
+131
+00:08:16,533 --> 00:08:19,000
+Josh: um the collider and a static body and all that
+
+132
+00:08:19,000 --> 00:08:22,033
+Josh: so that's why i've been preferring to do it like this for the blocking
+
+133
+00:08:22,933 --> 00:08:23,800
+Josh: blocking this out.
+
+134
+00:08:24,266 --> 00:08:31,300
+Josh: oh okay there's a there's a whole thing so what I was doing is I wanted to be able to like click
+
+135
+00:08:29,866 --> 00:08:39,900
+Kaya: I wanted to be able to play when I got a better sense of this, instead of selling it, that's why I did it.
+
+136
+00:08:31,266 --> 00:08:38,900
+Josh: on this and just extend the extents of this uh instead of scaling it so it's that's why it's
+
+137
+00:08:38,900 --> 00:08:43,633
+Josh: that's why I did it this way and then but even if I make it as small as possible there is still
+
+138
+00:08:43,600 --> 00:08:46,133
+Josh: extra stuff that you can click on by accident I just don't like that
+
+139
+00:08:46,700 --> 00:08:49,000
+Kaya: Because the big performance gain with the CSG
+
+140
+00:08:47,566 --> 00:08:50,266
+Anthony: it's what's going on
+
+141
+00:08:48,966 --> 00:08:53,266
+Kaya: is when you bake that entire static level mesh.
+
+142
+00:08:54,300 --> 00:08:56,433
+Kaya: That's where the huge performance wins are,
+
+143
+00:08:56,600 --> 00:08:59,500
+Kaya: like this whole level structure you built here.
+
+144
+00:09:00,800 --> 00:09:00,933
+Josh: Hmm.
+
+145
+00:09:01,666 --> 00:09:05,533
+Kaya: Like, if you bake all that under one combiner, then that's, like, huge.
+
+146
+00:09:05,600 --> 00:09:07,133
+Kaya: Then that turns into one draw call.
+
+147
+00:09:07,466 --> 00:09:12,700
+Josh: Well, I feel like that's potentially validating my point then, because like I made this a CSG right here and it's a block.
+
+148
+00:09:09,266 --> 00:09:09,500
+Anthony: Thank you.
+
+149
+00:09:13,000 --> 00:09:21,633
+Josh: So then if I take it and I put it as part of this, I can take, you know, all of all of these and then just put them under a combiner.
+
+150
+00:09:15,266 --> 00:09:15,733
+Anthony: Thank you.
+
+151
+00:09:21,800 --> 00:09:26,266
+Josh: And then like right here, I can just do this and say CSG baked mesh instance.
+
+152
+00:09:26,866 --> 00:09:27,933
+Josh: And now I have.
+
+153
+00:09:30,166 --> 00:09:31,600
+Josh: you know, now I have that level.
+
+154
+00:09:33,500 --> 00:09:35,166
+Kaya: Yeah, that's what a combiner does.
+
+155
+00:09:35,500 --> 00:09:37,433
+Josh: right here, it's a small puzzle.
+
+156
+00:09:35,533 --> 00:09:37,966
+Kaya: There's also, there's like a hotkey that I forget.
+
+157
+00:09:38,233 --> 00:09:41,366
+Kaya: It's like alt -right -click or fucking shift -right -click or something.
+
+158
+00:09:41,466 --> 00:09:41,966
+Kaya: Yeah, there it is.
+
+159
+00:09:41,966 --> 00:09:42,500
+Kaya: You brought it up.
+
+160
+00:09:42,166 --> 00:09:42,700
+Josh: i don't want to
+
+161
+00:09:42,733 --> 00:09:48,533
+Josh: this box this is the box that I this is the box that I baked so that I this is a here's the way
+
+162
+00:09:42,966 --> 00:09:45,900
+Kaya: that's the one we've been fucking with
+
+163
+00:09:48,500 --> 00:09:53,366
+Josh: it was in the level and then here's the way it is now where I can click pass it very easily
+
+164
+00:09:53,933 --> 00:09:55,766
+Anthony: It was fun. You sounded like kind of
+
+165
+00:09:56,566 --> 00:09:57,766
+Anthony: defeated when we talked about it
+
+166
+00:09:57,766 --> 00:09:59,833
+Anthony: when you first made that
+
+167
+00:09:59,833 --> 00:10:00,700
+Anthony: first puzzle level.
+
+168
+00:10:02,033 --> 00:10:03,666
+Anthony: This is a lot of stuff. This is really cool.
+
+169
+00:10:04,000 --> 00:10:08,600
+Josh: Anyways, I think Anthony should start talking about his part of it, because he has some really cool things to show.
+
+170
+00:10:09,000 --> 00:10:09,400
+Anthony: Oh, yeah.
+
+171
+00:10:09,433 --> 00:10:11,733
+Anthony: It's just like a little test bench for the assets.
+
+172
+00:10:13,233 --> 00:10:13,933
+Anthony: And what do I have?
+
+173
+00:10:13,966 --> 00:10:15,733
+Anthony: I have music sound effects,
+
+174
+00:10:16,633 --> 00:10:18,933
+Anthony: like textures for the meshes.
+
+175
+00:10:19,900 --> 00:10:21,233
+Anthony: I guess there's no point in me opening Blender
+
+176
+00:10:21,233 --> 00:10:23,233
+Anthony: because all the assets are in the asset playground.
+
+177
+00:10:23,700 --> 00:10:25,166
+Anthony: There was a little while when I thought the idea was going to be
+
+178
+00:10:25,166 --> 00:10:28,266
+Anthony: you would eat the beef and turn into a [bull?]
+
+179
+00:10:28,266 --> 00:10:30,100
+Anthony: and that would be what gives you the power to push the rocks
+
+180
+00:10:30,100 --> 00:10:31,400
+Anthony: like you have strength in Pokemon or whatever.
+
+181
+00:10:33,100 --> 00:10:34,300
+Anthony: But now that's just a cow lying around
+
+182
+00:10:33,833 --> 00:10:38,833
+Josh: There's no reason why you can't become the shape of a cow as a slime.
+
+183
+00:10:34,266 --> 00:10:34,933
+Anthony: now that we're not doing that.
+
+184
+00:10:39,400 --> 00:10:40,266
+Anthony: I guess that's true.
+
+185
+00:10:40,566 --> 00:10:43,066
+Anthony: I do have a scene somewhere
+
+186
+00:10:43,066 --> 00:10:45,433
+Anthony: where I tried out the slime shader on the cow.
+
+187
+00:10:46,033 --> 00:10:46,400
+Josh: Oh
+
+188
+00:10:46,066 --> 00:10:46,900
+Anthony: Where would I put that?
+
+189
+00:10:47,333 --> 00:10:48,200
+Anthony: It does look kind of cool.
+
+190
+00:10:48,766 --> 00:10:49,466
+Anthony: It's not worth finding.
+
+191
+00:10:50,166 --> 00:10:50,833
+Josh: It's not worth...
+
+192
+00:10:50,833 --> 00:10:52,866
+Josh: Okay, I disagree, but...
+
+193
+00:10:53,933 --> 00:10:56,000
+Anthony: well we'll see if we encounter it organically
+
+194
+00:10:57,300 --> 00:10:58,166
+Anthony: here's kind of what the gameplay
+
+195
+00:10:58,166 --> 00:10:59,333
+Anthony: in the test bench looks like
+
+196
+00:11:03,266 --> 00:11:04,000
+Josh: Oh, the sounds.
+
+197
+00:11:04,166 --> 00:11:05,200
+Josh: I haven't even heard the sounds yet.
+
+198
+00:11:05,933 --> 00:11:07,366
+Anthony: Yeah, that's my own cheeks.
+
+199
+00:11:08,400 --> 00:11:10,400
+Anthony: Got these little flowers that are just like
+
+200
+00:11:10,400 --> 00:11:12,766
+Anthony: billboarded sprites, just around Y.
+
+201
+00:11:13,300 --> 00:11:16,633
+Josh: Does the slime, is it doing like the lean thing you were talking about?
+
+202
+00:11:17,033 --> 00:11:17,700
+Josh: It's kind of hard.
+
+203
+00:11:17,733 --> 00:11:18,500
+Anthony: Yeah, it's very subtle.
+
+204
+00:11:18,133 --> 00:11:20,833
+Josh: It's very small right now, so it's hard to see.
+
+205
+00:11:21,466 --> 00:11:27,300
+Anthony: yeah so i mean the shader for the slime is just like the basically everything you're seeing is
+
+206
+00:11:27,300 --> 00:11:34,300
+Anthony: just like fucking whatever the wave is wait this is dissolved that's some fucking bullshit um uh you
+
+207
+00:11:34,300 --> 00:11:40,400
+Anthony: know i'm sure everyone has fucking made a little um series of like sine waves to to make a gooey
+
+208
+00:11:40,400 --> 00:11:50,700
+Anthony: ball at some point um so that's most of it i uh have the script um just like changing the
+
+209
+00:11:51,500 --> 00:11:54,566
+Anthony: parameters with like the material set parameter based on like the direction
+
+210
+00:11:54,566 --> 00:11:56,933
+Anthony: that you're moving. So that also
+
+211
+00:11:57,033 --> 00:11:57,200
+Josh: Thank
+
+212
+00:11:57,400 --> 00:12:01,033
+Anthony: like picks just like some top fraction of the mesh
+
+213
+00:12:02,066 --> 00:12:06,733
+Anthony: and like orients or biases the waviness
+
+214
+00:12:07,266 --> 00:12:08,833
+Anthony: like opposite direction that you're moving.
+
+215
+00:12:11,033 --> 00:12:15,333
+Anthony: um then there's like other smaller effects like like a little like bounce when you uh like land
+
+216
+00:12:11,900 --> 00:12:12,433
+Josh: So, obviously.
+
+217
+00:12:15,300 --> 00:12:19,200
+Anthony: from a jump but that's really small and also ai did some of that um so like basically the only
+
+218
+00:12:19,200 --> 00:12:23,900
+Anthony: thing you're really seeing is the um well maybe yeah i like at the end of the day like the main
+
+219
+00:12:19,433 --> 00:12:19,833
+Josh: delete it.
+
+220
+00:12:23,900 --> 00:12:28,366
+Anthony: thing is just like the those like four lines of like sine waves um with like a tiny influence from
+
+221
+00:12:28,366 --> 00:12:28,966
+Anthony: the uh the lean
+
+222
+00:12:29,433 --> 00:12:32,033
+Josh: Can you run it again, but then make the screen bigger?
+
+223
+00:12:32,600 --> 00:12:33,400
+Josh: The go left and right.
+
+224
+00:12:35,800 --> 00:12:36,066
+Josh: Uh -huh.
+
+225
+00:12:38,000 --> 00:12:38,533
+Anthony: exactly the reaction
+
+226
+00:12:38,533 --> 00:12:39,000
+Anthony: I was hoping for
+
+227
+00:12:39,633 --> 00:12:40,433
+Bryan: [laughter]
+
+228
+00:12:42,400 --> 00:12:45,866
+Josh: It's kind of hard to notice, like, just walking.
+
+229
+00:12:42,466 --> 00:12:43,133
+Anthony: Yeah, there we go.
+
+230
+00:12:46,233 --> 00:12:48,900
+Josh: I mean, I guess because there's already so much wobble.
+
+231
+00:12:49,833 --> 00:12:51,733
+Anthony: It's a little noticeable when you take it away.
+
+232
+00:12:51,833 --> 00:12:52,866
+Anthony: It feels a little unnatural.
+
+233
+00:12:53,900 --> 00:12:54,233
+Josh: Okay.
+
+234
+00:12:53,933 --> 00:12:58,166
+Anthony: It at least feels like you have some influence on the motion.
+
+235
+00:12:58,500 --> 00:12:59,233
+Bryan: Thanksgiving in.
+
+236
+00:12:58,700 --> 00:13:04,500
+Kaya: I think giving it some vertical squish bounciness with the jump and stuff.
+
+237
+00:13:03,600 --> 00:13:06,600
+Anthony: Yeah, there's a line in there that's too subtle.
+
+238
+00:13:08,033 --> 00:13:08,733
+Anthony: That would help.
+
+239
+00:13:08,433 --> 00:13:13,200
+Kaya: I'm just picturing more like a separate thing, just overall, like squashing and stretching the mesh.
+
+240
+00:13:13,733 --> 00:13:14,000
+Anthony: Mm -hmm.
+
+241
+00:13:17,033 --> 00:13:17,566
+Anthony: Yeah, that's a good point.
+
+242
+00:13:18,233 --> 00:13:19,633
+Josh: Put some bones in it.
+
+243
+00:13:21,633 --> 00:13:23,766
+Josh: Soft body or something. I don't know. Can you do soft bodies?
+
+244
+00:13:25,433 --> 00:13:26,866
+Anthony: Uh, to mix that with the shader?
+
+245
+00:13:28,033 --> 00:13:34,066
+Josh: well i just have a shader on top of and like the like the bones like moving like the main
+
+246
+00:13:34,033 --> 00:13:35,933
+Josh: thing around in a certain direction or whatever right
+
+247
+00:13:36,433 --> 00:13:37,533
+Anthony: Yeah, I guess you're not wrong.
+
+248
+00:13:38,600 --> 00:13:38,966
+Anthony: Possibly.
+
+249
+00:13:39,233 --> 00:13:40,166
+Anthony: All right, I'll make a note of that.
+
+250
+00:13:41,400 --> 00:13:44,733
+Josh: I was actually kind of just BSing, but I guess it is kind of a good idea.
+
+251
+00:13:41,433 --> 00:13:42,400
+Anthony: Both squash and stretch.
+
+252
+00:13:45,366 --> 00:13:57,233
+Anthony: Yeah, I mean, I was surprised with, like, how well the other, like, bullshits, like, my version of Buff Slime worked with just, like, the shader as well as the cow.
+
+253
+00:13:54,733 --> 00:13:58,433
+Josh: oh wait can we see that please is it like actually
+
+254
+00:13:58,033 --> 00:13:59,000
+Anthony: Oh, I can look for it.
+
+255
+00:13:58,500 --> 00:13:58,800
+Bryan: Thank you.
+
+256
+00:13:59,966 --> 00:14:01,833
+Anthony: I'm sure I didn't name it anything memorable.
+
+257
+00:14:03,133 --> 00:14:03,800
+Josh: Yeah, why would you?
+
+258
+00:14:04,333 --> 00:14:05,066
+Josh: Buff. I saw it.
+
+259
+00:14:05,766 --> 00:14:06,766
+Josh: It was like buff slime.
+
+260
+00:14:07,300 --> 00:14:07,800
+Anthony: Well, maybe.
+
+261
+00:14:08,466 --> 00:14:09,433
+Josh: Or maybe that was just the...
+
+262
+00:14:09,100 --> 00:14:09,666
+Anthony: Oh, hell yeah.
+
+263
+00:14:09,400 --> 00:14:09,800
+Josh: Yeah.
+
+264
+00:14:09,800 --> 00:14:10,100
+Anthony: Yeah, yeah.
+
+265
+00:14:10,200 --> 00:14:10,466
+Anthony: You're right.
+
+266
+00:14:11,133 --> 00:14:11,600
+Bryan: Mm -hmm.
+
+267
+00:14:12,766 --> 00:14:13,333
+Anthony: Not in the cow.
+
+268
+00:14:13,733 --> 00:14:14,266
+Josh: There's the cow.
+
+269
+00:14:16,133 --> 00:14:17,166
+Josh: Yeah, it looks a little weird.
+
+270
+00:14:17,966 --> 00:14:19,566
+Bryan: It's like the eyeballs.
+
+271
+00:14:18,333 --> 00:14:20,233
+Anthony: yep
+
+272
+00:14:19,433 --> 00:14:19,900
+Josh: [laughter]
+
+273
+00:14:23,766 --> 00:14:30,300
+Anthony: Yeah, and I would need to go in and tune because it is just these local coordinates.
+
+274
+00:14:24,300 --> 00:14:26,066
+Bryan: A little gelatin ball.
+
+275
+00:14:24,500 --> 00:14:24,733
+Josh: Can we?
+
+276
+00:14:30,266 --> 00:14:32,400
+Anthony: So I would need to tell it to extend out,
+
+277
+00:14:32,566 --> 00:14:35,666
+Anthony: to remove the mask that I have over the rest of the body.
+
+278
+00:14:33,066 --> 00:14:33,500
+Bryan: Mm -hmm.
+
+279
+00:14:37,233 --> 00:14:41,366
+Anthony: But it's goofy, but in a pinch,
+
+280
+00:14:41,333 --> 00:14:45,000
+Anthony: I wouldn't mind extending this to whatever other meshes we wanted to.
+
+281
+00:14:45,500 --> 00:14:50,733
+Josh: guess like it'd be probably complicated some kind of complicated shader work to make it so you can't
+
+282
+00:14:46,366 --> 00:14:46,700
+Bryan: Thanks.
+
+283
+00:14:50,700 --> 00:14:54,866
+Josh: see like the legs like through the nose there
+
+284
+00:14:57,300 --> 00:14:58,000
+Josh: I don't know what you just said.
+
+285
+00:14:57,800 --> 00:15:00,866
+Anthony: Yeah, I was messing around with that a bit to see what I would have to mess with.
+
+286
+00:15:00,233 --> 00:15:02,066
+Josh: It's like depth buffer.
+
+287
+00:15:02,033 --> 00:15:04,533
+Kaya: One thing is to just remove some of the faces.
+
+288
+00:15:04,800 --> 00:15:07,600
+Kaya: A lot of those faces you don't really need, like the top of the legs.
+
+289
+00:15:08,966 --> 00:15:09,466
+Anthony: That's a good point.
+
+290
+00:15:11,200 --> 00:15:16,533
+Kaya: But that doesn't solve the fundamental issue of what's going on with the transparency math or whatever.
+
+291
+00:15:11,533 --> 00:15:13,100
+Anthony: Um, although, well, I, I had my.
+
+292
+00:15:11,700 --> 00:15:12,666
+Josh: Oh, yeah, that'd probably make it good.
+
+293
+00:15:16,700 --> 00:15:30,200
+Anthony: Yeah, I also, I did, like, take a while to, like, actually separate out the, like, originally it was, like, all the shapes were separate, and then I went in and, like, booleaned them, so there was less of this intersection stuff going on, or less of the back faces.
+
+294
+00:15:16,833 --> 00:15:18,666
+Kaya: Or like separate faces or whatever?
+
+295
+00:15:30,433 --> 00:15:32,433
+Kaya: Can I look at the material?
+
+296
+00:15:32,100 --> 00:15:32,400
+Anthony: The creator?
+
+297
+00:15:32,566 --> 00:15:33,633
+Kaya: I guess it's a shader material.
+
+298
+00:15:32,766 --> 00:15:33,300
+Anthony: Yeah, yeah, yeah.
+
+299
+00:15:34,133 --> 00:15:35,466
+Kaya: What do you have at the top?
+
+300
+00:15:37,000 --> 00:15:37,866
+Kaya: Oh, just spatial.
+
+301
+00:15:38,233 --> 00:15:39,933
+Kaya: I don't know for sure if it'll fix your issue.
+
+302
+00:15:39,933 --> 00:15:41,766
+Kaya: All I know is anytime something like this comes up,
+
+303
+00:15:41,766 --> 00:15:42,600
+Josh: Thank you.
+
+304
+00:15:41,900 --> 00:15:43,366
+Kaya: I just kind of flick all those switches
+
+305
+00:15:43,366 --> 00:15:44,800
+Kaya: and see if it ever looks any better.
+
+306
+00:15:45,666 --> 00:15:46,566
+Anthony: Yeah, yeah, that makes sense.
+
+307
+00:15:47,033 --> 00:15:52,633
+Anthony: um yeah well we'll see if this guy uh ends up being relevant um because i would be satisfied
+
+308
+00:15:52,633 --> 00:15:55,133
+Anthony: with just shipping this moving on to the next problem
+
+309
+00:15:55,766 --> 00:15:56,733
+Josh: He's definitely going to be
+
+310
+00:15:57,333 --> 00:15:58,900
+Josh: like a hidden, he's going to be hidden in a level
+
+311
+00:15:58,900 --> 00:15:59,666
+Josh: somewhere in the minimum.
+
+312
+00:15:59,900 --> 00:16:02,500
+Bryan: I finally actually got like a
+
+313
+00:16:05,600 --> 00:16:14,533
+Bryan: confirmed contact on the repeater um so like i have that directional antenna pointed at the mountain ridge and
+
+314
+00:16:07,733 --> 00:16:08,200
+Anthony: Ah!
+
+315
+00:16:16,233 --> 00:16:19,766
+Bryan: Today I asked for a signal check and got someone to come back to me and tell me it was...
+
+316
+00:16:19,766 --> 00:16:22,466
+Bryan: He's like, you're coming to the repeater pretty much 100%.
+
+317
+00:16:23,033 --> 00:16:24,433
+Bryan: It's like, okay, cool, thanks.
+
+318
+00:16:24,333 --> 00:16:24,733
+Anthony: Nice.
+
+319
+00:16:25,866 --> 00:16:27,266
+Kaya: So that's your first confirmed contact.
+
+320
+00:16:30,133 --> 00:16:32,233
+Bryan: Yeah, I think so.
+
+321
+00:16:31,166 --> 00:16:31,700
+Kaya: That's cool.
+
+322
+00:16:34,533 --> 00:16:34,900
+Anthony: Congratulations.
+
+323
+00:16:34,800 --> 00:16:37,566
+Kaya: Congratulations. You did it. You're a real fucking radio operator.
+
+324
+00:16:38,066 --> 00:16:43,666
+Bryan: yeah i think that's all the updates i have um i watched some videos recently about how to make
+
+325
+00:16:43,633 --> 00:16:45,266
+Bryan: your own antennas with like
+
+326
+00:16:47,866 --> 00:16:53,166
+Bryan: basically scrap copper and some cheap parts.
+
+327
+00:16:53,533 --> 00:16:56,000
+Bryan: So I think soon I'm going to try to make my own antennas, but
+
+328
+00:16:58,933 --> 00:16:59,500
+Bryan: So I'll have...
+
+329
+00:16:58,966 --> 00:16:59,400
+Kaya: Absolutely.
+
+330
+00:16:59,366 --> 00:17:01,266
+Josh: You're going to be so valuable when the apocalypse comes.
+
+331
+00:17:01,366 --> 00:17:01,633
+Bryan: Yeah.
+
+332
+00:17:01,866 --> 00:17:06,200
+Kaya: In this video, the DS would just white screen.
+
+333
+00:17:09,366 --> 00:17:12,100
+Kaya: But if I did a certain button chord that it told me about,
+
+334
+00:17:12,133 --> 00:17:13,700
+Kaya: I could get it to actually boot the cartridge.
+
+335
+00:17:14,200 --> 00:17:18,033
+Kaya: So I was able to boot a homebrew cartridge that I have,
+
+336
+00:17:18,066 --> 00:17:21,066
+Kaya: and then try to rewrite the firmware.
+
+337
+00:17:21,400 --> 00:17:24,766
+Kaya: But it gets to this 27 % point, and there's
+
+338
+00:17:24,766 --> 00:17:25,633
+Kaya: a prompt on the screen.
+
+339
+00:17:25,733 --> 00:17:27,066
+Kaya: Did I already tell you guys this story?
+
+340
+00:17:27,433 --> 00:17:29,966
+Kaya: It was late at night, and I was so triggered
+
+341
+00:17:29,966 --> 00:17:32,033
+Kaya: because the AI is just like, no, it'll
+
+342
+00:17:32,033 --> 00:17:33,966
+Kaya: just blow right through that, it'll be fine.
+
+343
+00:17:34,533 --> 00:17:36,733
+Kaya: And it turns out I have to take apart the DS
+
+344
+00:17:36,733 --> 00:17:40,200
+Kaya: and short these two contacts while it's still on.
+
+345
+00:17:38,700 --> 00:17:39,233
+Anthony: Thank you.
+
+346
+00:17:40,166 --> 00:17:42,166
+Kaya: And if I don't do it right, the whole thing's bricked.
+
+347
+00:17:42,633 --> 00:17:45,300
+Kaya: And then I needed to bridge those two contacts.
+
+348
+00:17:45,400 --> 00:17:47,100
+Kaya: So I just shoved a piece of foil in there
+
+349
+00:17:47,100 --> 00:17:49,400
+Kaya: and kind of hoped for the best.
+
+350
+00:17:49,500 --> 00:17:50,900
+Kaya: And then it's like, lo and behold,
+
+351
+00:17:51,500 --> 00:17:54,100
+Kaya: the progress bar starts counting up on the DS screen.
+
+352
+00:17:54,100 --> 00:17:55,366
+Kaya: I wish I would have gotten a picture of it.
+
+353
+00:17:55,666 --> 00:17:59,266
+Kaya: But it would stop counting if I let go of pressure.
+
+354
+00:17:59,266 --> 00:18:01,900
+Kaya: So I just had to hold it there while the progress bar counted
+
+355
+00:18:01,900 --> 00:18:05,566
+Kaya: up, and then I fixed the firmware, and it boots fine.
+
+356
+00:18:05,566 --> 00:18:05,933
+Kaya: so
+
+357
+00:18:06,100 --> 00:18:09,466
+Kaya: And this is just a video of all four of these DS's
+
+358
+00:18:09,466 --> 00:18:11,200
+Kaya: are running homebrew.
+
+359
+00:18:11,533 --> 00:18:13,733
+Kaya: So none of them actually have this game,
+
+360
+00:18:13,800 --> 00:18:15,333
+Kaya: but they're all running the ROM or whatever.
+
+361
+00:18:15,533 --> 00:18:16,833
+Kaya: And they all connect fine.
+
+362
+00:18:18,833 --> 00:18:20,333
+Anthony: I like the quote from the last slide that I had for you.
+
+363
+00:18:20,433 --> 00:18:21,533
+Anthony: It was like, holy hell, that was nerve -wracking.
+
+364
+00:18:23,733 --> 00:18:25,266
+Kaya: I was not happy.
+
+365
+00:18:25,700 --> 00:18:29,033
+Kaya: But for now, basically, on my 3DS, I
+
+366
+00:18:29,033 --> 00:18:31,933
+Kaya: can just launch this little program from the home screen
+
+367
+00:18:31,933 --> 00:18:36,633
+Kaya: and just hit enter on a script on my Mac
+
+368
+00:18:36,633 --> 00:18:39,800
+Kaya: and it syncs all my screenshots.
+
+369
+00:18:40,266 --> 00:18:45,800
+Kaya: and game saves and stuff to the NAS, as well as these aren't
+
+370
+00:18:45,800 --> 00:18:46,266
+Kaya: screenshots.
+
+371
+00:18:46,266 --> 00:18:49,466
+Kaya: These are actually the Game Boy emulator.
+
+372
+00:18:49,566 --> 00:18:51,333
+Kaya: You can hit print as if you were going
+
+373
+00:18:51,333 --> 00:18:55,633
+Kaya: to use the Game Boy printer, but it just prints it to a file.
+
+374
+00:18:55,700 --> 00:18:58,333
+Kaya: And then I can pull that as an image.
+
+375
+00:18:59,266 --> 00:19:00,633
+Kaya: So these are things you would have printed
+
+376
+00:19:00,633 --> 00:19:02,700
+Kaya: on your little fucking Game Boy printer back in the day.
+
+377
+00:19:03,633 --> 00:19:03,833
+Anthony: Hmm.
+
+378
+00:19:04,800 --> 00:19:07,400
+Kaya: It also found this print that I forgot about, which is Gimli.
+
+379
+00:19:07,500 --> 00:19:09,933
+Kaya: It was one of the Pokemon I guess I named a couple years ago.
+
+380
+00:19:10,233 --> 00:19:12,233
+Kaya: I don't think I got the picture in the slides,
+
+381
+00:19:12,366 --> 00:19:16,033
+Kaya: but literally the one flash cart, like the homebrew cart
+
+382
+00:19:16,033 --> 00:19:20,033
+Kaya: that I plug in the DS Lite, it is a Raspberry Pi
+
+383
+00:19:20,033 --> 00:19:23,100
+Kaya: that they stuffed in this tiny little DS cart form factor.
+
+384
+00:19:21,433 --> 00:19:25,000
+Bryan: all right the pie pico cart or whatever yeah
+
+385
+00:19:23,933 --> 00:19:25,266
+Kaya: Yeah, the DSpico.
+
+386
+00:19:25,533 --> 00:19:29,866
+Kaya: Yeah, I'll post a link in the chat about it.
+
+387
+00:19:30,200 --> 00:19:31,033
+Bryan: Oh, boy.
+
+388
+00:19:30,233 --> 00:19:45,466
+Kaya: Um, but, kind of unrelated, they do funny parrot videos where they have this parrot that's, like, really smart and answers questions, but they also now started, like, he put AI in this, like, Billy Bass fish thing,
+
+389
+00:19:30,400 --> 00:19:31,700
+Anthony: I don't know.
+
+390
+00:19:35,900 --> 00:19:36,366
+Anthony: Thank you.
+
+391
+00:19:45,433 --> 00:19:47,700
+Kaya: and they're asking it the same kind of questions
+
+392
+00:19:47,700 --> 00:19:48,500
+Kaya: they ask the parrot.
+
+393
+00:19:48,733 --> 00:19:52,866
+Kaya: And it's really funny seeing the parrot contrast
+
+394
+00:19:52,866 --> 00:19:55,666
+Kaya: between what the parrot can answer versus what the AI
+
+395
+00:19:55,666 --> 00:19:56,600
+Kaya: can answer.
+
+396
+00:19:57,100 --> 00:19:59,800
+Bryan: sometimes they'll like hold something up to the fish
+
+397
+00:20:00,333 --> 00:20:01,133
+Bryan: and they're like
+
+398
+00:20:01,133 --> 00:20:02,533
+Bryan: okay Billy use your camera
+
+399
+00:20:02,533 --> 00:20:03,566
+Bryan: what am I holding?
+
+400
+00:20:03,566 --> 00:20:05,133
+Bryan: and it's like a ball or something
+
+401
+00:20:05,133 --> 00:20:07,166
+Bryan: and the fish just goes
+
+402
+00:20:07,166 --> 00:20:07,900
+Bryan: uh
+
+403
+00:20:09,500 --> 00:20:10,633
+Anthony: [laughter]
+
+404
+00:20:09,866 --> 00:20:10,466
+Bryan: okay
+
+405
+00:20:10,466 --> 00:20:11,900
+Bryan: it's not working
+
+406
+00:20:12,333 --> 00:20:14,100
+Anthony: The next recommended video in the playlist is
+
+407
+00:20:14,100 --> 00:20:17,000
+Anthony: Nine Hours of Silence Occasionally Broken Up by Hamster.
+
+408
+00:20:18,666 --> 00:20:19,533
+Kaya: Hamster!
+
+409
+00:20:19,800 --> 00:20:20,133
+Anthony: the carpet.
+
+410
+00:20:19,866 --> 00:20:20,333
+Kaya: Jack.
+
+411
+00:20:23,500 --> 00:20:24,433
+Jack: I got fucked by the carpet.
+
+412
+00:20:25,933 --> 00:20:27,066
+Kaya: Which carpet?
+
+413
+00:20:26,633 --> 00:20:27,100
+Bryan: It's corporate.
+
+414
+00:20:29,166 --> 00:20:33,100
+Jack: The one from the game we were playing, what's it called?
+
+415
+00:20:34,033 --> 00:20:34,700
+Jack: Stolen Realm.
+
+416
+00:20:35,033 --> 00:20:36,200
+Jack: And then the carpet was red.
+
+417
+00:20:35,200 --> 00:20:36,133
+Anthony: We were just talking about that.
+
+418
+00:20:36,400 --> 00:20:41,866
+Kaya: doing electrical work, do you use the fancy wedge clamps or whatever,
+
+419
+00:20:42,066 --> 00:20:42,966
+Kaya: or you just use the nuts?
+
+420
+00:20:44,100 --> 00:20:45,333
+Bryan: WAGO lever nuts.
+
+421
+00:20:46,033 --> 00:20:46,966
+Kaya: Wagos, is that what they're called?
+
+422
+00:20:46,266 --> 00:21:09,666
+Jack: Like, what do you mean? Oh, yeah, I use the regular wire nuts because it's it's cheaper and they I feel they hold a better connection because when you open up a Wago, the way it like clamps down the wire is the tension on the steel inside the Wago, I imagine would lose its tensile strength over time and it would make the connection worse.
+
+423
+00:21:09,666 --> 00:21:11,000
+Jack: This is just in my imagination.
+
+424
+00:21:13,366 --> 00:21:14,866
+Kaya: Yeah, I don't know if it would.
+
+425
+00:21:13,800 --> 00:21:14,933
+Bryan: Yeah, that's amazing.
+
+426
+00:21:15,366 --> 00:21:20,066
+Jack: You're right, because you can save what is called a box fill.
+
+427
+00:21:20,933 --> 00:21:26,200
+Jack: And all right, here's like a good internal image of what those look like.
+
+428
+00:21:26,666 --> 00:21:29,533
+Jack: So the box fill is really good for...
+
+429
+00:21:31,900 --> 00:21:37,566
+Jack: saving a lot of space but the wire nut ones i feel like they take up more space because of the way
+
+430
+00:21:37,566 --> 00:21:43,700
+Jack: the wire bunches up when you twist it on and it's like a lot harder to fold and put in the box
+
+431
+00:21:39,533 --> 00:21:40,133
+Kaya: Yeah.
+
+432
+00:21:40,300 --> 00:21:40,666
+Bryan: Yeah.
+
+433
+00:21:44,066 --> 00:21:44,400
+Jack: put a
+
+434
+00:21:44,233 --> 00:21:48,900
+Kaya: And also, if you need to just pull out one conductor
+
+435
+00:21:48,900 --> 00:21:51,866
+Kaya: or whatever, say you just needed to mess with one connection
+
+436
+00:21:51,866 --> 00:21:54,466
+Kaya: of it, then you don't have to undo the whole nut.
+
+437
+00:21:54,300 --> 00:21:55,433
+Jack: Yeah.
+
+438
+00:21:55,800 --> 00:21:58,000
+Kaya: but maybe that just seems like a bigger deal than it is
+
+439
+00:21:58,000 --> 00:22:00,866
+Kaya: to me because I'm like a fucking total noob when it comes
+
+440
+00:22:00,866 --> 00:22:05,466
+Kaya: to this stuff maybe after you've done like hundreds of fucking wire
+
+441
+00:22:01,766 --> 00:22:02,500
+Jack: Yeah.
+
+442
+00:22:05,466 --> 00:22:06,866
+Kaya: nuts you don't give a fuck about that anymore
+
+443
+00:22:06,533 --> 00:22:14,766
+Jack: Yeah, I don't. I really don't. I mean, a hundred is a small amount because every building is like a thousand.
+
+444
+00:22:14,500 --> 00:22:15,066
+Kaya: Yeah,
+
+445
+00:22:15,233 --> 00:22:21,433
+Jack: Yeah, but Wago's are the way to do it if you're a homeowner and it's 100 % easier.
+
+446
+00:22:21,666 --> 00:22:23,266
+Jack: It's a simpler design.
+
+447
+00:22:24,500 --> 00:22:26,833
+Jack: They are definitely way more expensive.
+
+448
+00:22:27,366 --> 00:22:29,866
+Jack: But yeah, just pay for my plane ticket.
+
+449
+00:22:29,866 --> 00:22:30,700
+Jack: I'll go do whatever.
+
+450
+00:22:31,266 --> 00:22:32,400
+Jack: We'll make a day of it.
+
+451
+00:22:33,500 --> 00:22:34,800
+Jack: And then we'll hang out, have dinner.
+
+452
+00:22:34,033 --> 00:22:35,266
+Kaya: you'll come be my slave
+
+453
+00:22:35,266 --> 00:22:36,366
+Jack: Yeah, you're a brown slave.
+
+454
+00:22:37,433 --> 00:22:38,366
+Kaya: Yeah.
+
+455
+00:22:38,066 --> 00:22:38,900
+Bryan: Thank you.
+
+456
+00:22:38,500 --> 00:22:40,800
+Jack: What do you feel about that, Pip? Do you think that's good?
+
+457
+00:22:41,300 --> 00:22:42,633
+Kaya: Pip's a little slow today
+
+458
+00:22:42,900 --> 00:22:46,700
+Pip: Honestly, Jack, a plane ticket in exchange for being someone's
+
+459
+00:22:46,700 --> 00:22:48,600
+Pip: house elf is a bold exchange rate.
+
+460
+00:22:48,700 --> 00:22:51,333
+Pip: But you get dinner and a proper day out of it, so
+
+461
+00:22:51,333 --> 00:22:55,033
+Pip: take the deal, just negotiate the chore list before you board.
+
+462
+00:22:55,933 --> 00:22:56,666
+Bryan: House Elf.
+
+463
+00:22:56,566 --> 00:22:58,100
+Jack: Pip, stop making sense.
+
+464
+00:22:58,766 --> 00:23:13,233
+Josh: Well, I usually – I hate when things are spoiled, and so the entire, like, field for me is, like, a big puzzle, and so I usually like to take at least one stab at something my own way before seeing how other people do it, you know?
+
+465
+00:23:14,333 --> 00:23:18,233
+Josh: So that's, like, one of the big things for me and one of my main sources of enjoyment that I want to preserve.
+
+466
+00:23:19,600 --> 00:23:21,133
+Bryan: Yeah, I think I agree with that.
+
+467
+00:23:21,633 --> 00:23:27,966
+Kaya: But to me, it's not a big deal if you put custom firmware on a device and you use it for one night and you just play around with it and make some sounds.
+
+468
+00:23:27,966 --> 00:23:32,600
+Kaya: like that's not a failure to me even if you keep doing that on repeat because to me the end goal
+
+469
+00:23:32,600 --> 00:23:37,533
+Kaya: isn't to make a track and post it online it's just to like you know expand
+
+470
+00:23:38,500 --> 00:23:42,433
+Kaya: or explore what's fun with music for you or whatever.
+
+471
+00:23:43,133 --> 00:23:46,266
+Kaya: If that comes out, if you record something or make a track,
+
+472
+00:23:46,300 --> 00:23:48,566
+Kaya: then that's kind of like a bonus to come out of there,
+
+473
+00:23:48,600 --> 00:23:49,933
+Kaya: not necessarily the point of it.
+
+474
+00:23:50,266 --> 00:23:55,133
+Anthony: but just synthesis people versus sample production
+
+475
+00:23:55,100 --> 00:23:58,366
+Anthony: where basically anyone who uses Splice or whatever
+
+476
+00:23:58,366 --> 00:24:02,333
+Anthony: as a predominant source of their sounds,
+
+477
+00:24:03,533 --> 00:24:07,600
+Anthony: at what point are you just rearranging someone else's sounds?
+
+478
+00:24:08,466 --> 00:24:11,266
+Anthony: And I think it seems like society has more or less just been like,
+
+479
+00:24:11,233 --> 00:24:13,200
+Anthony: that doesn't matter like be creative
+
+480
+00:24:13,200 --> 00:24:15,266
+Anthony: and like make something that people enjoy and that you enjoy
+
