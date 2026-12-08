@@ -54,6 +54,11 @@
 .projector-hero .sisters img{width:66px;height:66px;object-fit:contain;filter:drop-shadow(0 0 12px rgba(201,167,255,.5))}
 .projector-hero .sisters img+img{margin-left:-6px;transform:translateY(6px)}
 .projector-hero .sister-note{position:relative;font:italic 12px Georgia,serif;color:#c9b5dd;margin:.2rem 0 0}
+.projector-hero .hero-new{position:relative;margin:1.15rem 0 0}
+.projector-hero .hero-new a{display:inline-block;min-height:44px;padding:9px 18px;border:1px solid #be9474;border-radius:999px;background:#463246cc;color:var(--amber);font:11px/1.5 var(--mono);letter-spacing:.03em;text-decoration:none;white-space:nowrap;transition:background .2s ease,box-shadow .2s ease}
+.projector-hero .hero-new a b{font-weight:600;color:#f8f1fb}
+.projector-hero .hero-new a .arrow{font-size:13px;line-height:1;margin-left:5px;color:var(--amber)}
+.projector-hero .hero-new a:hover,.projector-hero .hero-new a:focus-visible{background:#5a3f57;box-shadow:0 0 26px -8px var(--amber);text-decoration:underline}
 .room-heading h2{text-shadow:0 0 18px rgba(201,167,255,.4)}
 .card{transition:box-shadow .25s ease,border-color .25s ease}
 .card:hover,.card:focus-within{box-shadow:0 0 0 1px var(--room-color),0 0 32px -6px var(--room-color)}
@@ -81,7 +86,7 @@
 .tailnet-door{margin:20px 0 0;padding:14px 0 0;border-top:1px solid var(--line);font-size:12px;color:var(--dim);line-height:1.7}
 .tailnet-door a{color:var(--muted)}
 .tailnet-door a:hover{color:var(--green);text-shadow:0 0 10px currentColor}
-@media(max-width:760px){.elsewhere{grid-template-columns:1fr}.projector-hero{padding:2.6rem 1.2rem 2.4rem}}
+@media(max-width:760px){.elsewhere{grid-template-columns:1fr}.projector-hero{padding:2.6rem 1.2rem 2.4rem}.projector-hero .hero-new a{font-size:10px;padding:8px 14px}.projector-hero .hero-new a .hn-tail{display:none}}
 </style>
 </head>
 <body>
@@ -117,6 +122,7 @@
           <img src="assets/mw-rainbow.png" alt="Rainbow, a white unicorn with a silver horn and pink mane">
         </div>
         <p class="sister-note">The pegasisters saved you a spot.</p>
+        <p class="hero-new"><a href="/brb/">New at the window · <b>BRB, six passes</b><span class="hn-tail"> — six saves of one canvas</span> <span class="arrow" aria-hidden="true">↗</span></a></p>
       </div>
 
       <section class="room room-media" id="room-writing" aria-label="The writing desk">
