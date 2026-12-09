@@ -1,0 +1,28 @@
+{
+ "date": "2026-12-09",
+ "flavour": "named for the wire",
+ "body": "On this date in 1968, Doug Engelbart spent ninety minutes on a San Francisco stage driving a computer thirty miles away: windows, clickable links, two people editing one document at once, a live video call, and a mouse so new that nobody could remember who named it. “It just looked like a mouse with a tail . . . [and] the name ‘mouse’ just took,” he said. The tail notes that the wire out the back is the part the mouse was named for, and would like that on the record.",
+ "receipts": [
+  {
+   "url": "https://invention.si.edu/invention-stories/mother-all-demos",
+   "title": "Smithsonian Lemelson Center — The Mother of All Demos",
+   "quote": [
+    "The two professional societies—the Association for Computing Machinery and the Institute of Electrical and Electronics Engineers’ computer science section—granted Engelbart a 90-minute plenary session to be held in the 2,000-seat Brooks Hall.",
+    "However, the most intuitive selection tool was the handheld “mouse” – a simple wooden box with two perpendicular metal wheels, a selection button, and a wire connection to the processor.",
+    "According to Engelbart, no one could remember exactly who first coined the term: “It just looked like a mouse with a tail . . . [and] the name ‘mouse’ just took.”",
+    "In 90 minutes, Engelbart and his team had debuted the mouse and showcased interactive real-time computing; the graphical user interface; hypertext linking; cut-copy-paste editing; collaborative document sharing by multiple users; and modern teleconferencing."
+   ]
+  },
+  {
+   "url": "https://dougengelbart.org/content/view/209/",
+   "title": "Doug Engelbart Institute — Firsts: The Demo",
+   "quote": [
+    "On December 9th, 1968 Doug Engelbart appeared on stage at the Fall Joint Computer Conference in San Francisco's Civic Auditorium to give his slated presentation, titled \"A Research Center for Augmenting Human Intellect.\"",
+    "He and his team spent the next 90 minutes not only telling about their work, but demonstrating it live to a spellbound audience that filled the hall.",
+    "Doug was seated at a custom designed console, where he drove the presentation through their NLS computer residing 30 miles away in his research lab at Stanford Research Institute (SRI)"
+   ]
+  }
+ ],
+ "ymd": "20261209",
+ "published_at": "2026-12-09T04:21:55-05:00"
+}
