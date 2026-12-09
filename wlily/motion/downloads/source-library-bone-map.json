@@ -1,0 +1,460 @@
+{
+  "source_file": "https://pip.mdna.in/wlily/motion/downloads/AnimationLibrary_Godot_Standard.glb",
+  "sha256": "1b7bf67866360665426bb99e4c71bd619f19b408453c24e30f0c3071601eee5c",
+  "bytes": 6671104,
+  "source_receipt": {
+    "source": "https://store.godotengine.org/asset/quaternius/universal-animation-library/download/44/",
+    "final_url_without_ephemeral_query": "https://fra1.digitaloceanspaces.com/asset-store-prod/assets/64/Universal_Animation_LibraryStandard.zip",
+    "content_type": "application/x-zip-compressed",
+    "bytes": 14541205,
+    "sha256": "18ff1a7215f4852b320203e8aaf02a1578b5c8eef9027fbaedfcedc7b85a3ac2"
+  },
+  "edition": "Standard-1.0, official Godot asset-store endpoint 44; not the entire 120+ pack or current itch v3",
+  "license": "CC0 1.0 Universal, verified License.txt",
+  "profile": "SkeletonProfileHumanoid",
+  "mapping_direction": "Godot profile bone -> actual source glTF bone name",
+  "bone_map": {
+    "Root": "root",
+    "Hips": "DEF-hips",
+    "Spine": "DEF-spine.001",
+    "Chest": "DEF-spine.002",
+    "UpperChest": "DEF-spine.003",
+    "Neck": "DEF-neck",
+    "Head": "DEF-head",
+    "LeftShoulder": "DEF-shoulder.L",
+    "LeftUpperArm": "DEF-upper_arm.L",
+    "LeftLowerArm": "DEF-forearm.L",
+    "LeftHand": "DEF-hand.L",
+    "LeftUpperLeg": "DEF-thigh.L",
+    "LeftLowerLeg": "DEF-shin.L",
+    "LeftFoot": "DEF-foot.L",
+    "LeftToes": "DEF-toe.L",
+    "LeftThumbMetacarpal": "DEF-thumb.01.L",
+    "LeftThumbProximal": "DEF-thumb.02.L",
+    "LeftThumbDistal": "DEF-thumb.03.L",
+    "LeftIndexProximal": "DEF-f_index.01.L",
+    "LeftIndexIntermediate": "DEF-f_index.02.L",
+    "LeftIndexDistal": "DEF-f_index.03.L",
+    "LeftMiddleProximal": "DEF-f_middle.01.L",
+    "LeftMiddleIntermediate": "DEF-f_middle.02.L",
+    "LeftMiddleDistal": "DEF-f_middle.03.L",
+    "LeftRingProximal": "DEF-f_ring.01.L",
+    "LeftRingIntermediate": "DEF-f_ring.02.L",
+    "LeftRingDistal": "DEF-f_ring.03.L",
+    "LeftLittleProximal": "DEF-f_pinky.01.L",
+    "LeftLittleIntermediate": "DEF-f_pinky.02.L",
+    "LeftLittleDistal": "DEF-f_pinky.03.L",
+    "RightShoulder": "DEF-shoulder.R",
+    "RightUpperArm": "DEF-upper_arm.R",
+    "RightLowerArm": "DEF-forearm.R",
+    "RightHand": "DEF-hand.R",
+    "RightUpperLeg": "DEF-thigh.R",
+    "RightLowerLeg": "DEF-shin.R",
+    "RightFoot": "DEF-foot.R",
+    "RightToes": "DEF-toe.R",
+    "RightThumbMetacarpal": "DEF-thumb.01.R",
+    "RightThumbProximal": "DEF-thumb.02.R",
+    "RightThumbDistal": "DEF-thumb.03.R",
+    "RightIndexProximal": "DEF-f_index.01.R",
+    "RightIndexIntermediate": "DEF-f_index.02.R",
+    "RightIndexDistal": "DEF-f_index.03.R",
+    "RightMiddleProximal": "DEF-f_middle.01.R",
+    "RightMiddleIntermediate": "DEF-f_middle.02.R",
+    "RightMiddleDistal": "DEF-f_middle.03.R",
+    "RightRingProximal": "DEF-f_ring.01.R",
+    "RightRingIntermediate": "DEF-f_ring.02.R",
+    "RightRingDistal": "DEF-f_ring.03.R",
+    "RightLittleProximal": "DEF-f_pinky.01.R",
+    "RightLittleIntermediate": "DEF-f_pinky.02.R",
+    "RightLittleDistal": "DEF-f_pinky.03.R"
+  },
+  "entries": [
+    {
+      "profile_bone": "Root",
+      "source_node_name": "root",
+      "node_index": 52,
+      "parent_node_index": 54
+    },
+    {
+      "profile_bone": "Hips",
+      "source_node_name": "DEF-hips",
+      "node_index": 51,
+      "parent_node_index": 52
+    },
+    {
+      "profile_bone": "Spine",
+      "source_node_name": "DEF-spine.001",
+      "node_index": 42,
+      "parent_node_index": 51
+    },
+    {
+      "profile_bone": "Chest",
+      "source_node_name": "DEF-spine.002",
+      "node_index": 41,
+      "parent_node_index": 42
+    },
+    {
+      "profile_bone": "UpperChest",
+      "source_node_name": "DEF-spine.003",
+      "node_index": 40,
+      "parent_node_index": 41
+    },
+    {
+      "profile_bone": "Neck",
+      "source_node_name": "DEF-neck",
+      "node_index": 1,
+      "parent_node_index": 40
+    },
+    {
+      "profile_bone": "Head",
+      "source_node_name": "DEF-head",
+      "node_index": 0,
+      "parent_node_index": 1
+    },
+    {
+      "profile_bone": "LeftShoulder",
+      "source_node_name": "DEF-shoulder.L",
+      "node_index": 20,
+      "parent_node_index": 40
+    },
+    {
+      "profile_bone": "LeftUpperArm",
+      "source_node_name": "DEF-upper_arm.L",
+      "node_index": 19,
+      "parent_node_index": 20
+    },
+    {
+      "profile_bone": "LeftLowerArm",
+      "source_node_name": "DEF-forearm.L",
+      "node_index": 18,
+      "parent_node_index": 19
+    },
+    {
+      "profile_bone": "LeftHand",
+      "source_node_name": "DEF-hand.L",
+      "node_index": 17,
+      "parent_node_index": 18
+    },
+    {
+      "profile_bone": "LeftUpperLeg",
+      "source_node_name": "DEF-thigh.L",
+      "node_index": 46,
+      "parent_node_index": 51
+    },
+    {
+      "profile_bone": "LeftLowerLeg",
+      "source_node_name": "DEF-shin.L",
+      "node_index": 45,
+      "parent_node_index": 46
+    },
+    {
+      "profile_bone": "LeftFoot",
+      "source_node_name": "DEF-foot.L",
+      "node_index": 44,
+      "parent_node_index": 45
+    },
+    {
+      "profile_bone": "LeftToes",
+      "source_node_name": "DEF-toe.L",
+      "node_index": 43,
+      "parent_node_index": 44
+    },
+    {
+      "profile_bone": "LeftThumbMetacarpal",
+      "source_node_name": "DEF-thumb.01.L",
+      "node_index": 16,
+      "parent_node_index": 17
+    },
+    {
+      "profile_bone": "LeftThumbProximal",
+      "source_node_name": "DEF-thumb.02.L",
+      "node_index": 15,
+      "parent_node_index": 16
+    },
+    {
+      "profile_bone": "LeftThumbDistal",
+      "source_node_name": "DEF-thumb.03.L",
+      "node_index": 14,
+      "parent_node_index": 15
+    },
+    {
+      "profile_bone": "LeftIndexProximal",
+      "source_node_name": "DEF-f_index.01.L",
+      "node_index": 4,
+      "parent_node_index": 17
+    },
+    {
+      "profile_bone": "LeftIndexIntermediate",
+      "source_node_name": "DEF-f_index.02.L",
+      "node_index": 3,
+      "parent_node_index": 4
+    },
+    {
+      "profile_bone": "LeftIndexDistal",
+      "source_node_name": "DEF-f_index.03.L",
+      "node_index": 2,
+      "parent_node_index": 3
+    },
+    {
+      "profile_bone": "LeftMiddleProximal",
+      "source_node_name": "DEF-f_middle.01.L",
+      "node_index": 7,
+      "parent_node_index": 17
+    },
+    {
+      "profile_bone": "LeftMiddleIntermediate",
+      "source_node_name": "DEF-f_middle.02.L",
+      "node_index": 6,
+      "parent_node_index": 7
+    },
+    {
+      "profile_bone": "LeftMiddleDistal",
+      "source_node_name": "DEF-f_middle.03.L",
+      "node_index": 5,
+      "parent_node_index": 6
+    },
+    {
+      "profile_bone": "LeftRingProximal",
+      "source_node_name": "DEF-f_ring.01.L",
+      "node_index": 13,
+      "parent_node_index": 17
+    },
+    {
+      "profile_bone": "LeftRingIntermediate",
+      "source_node_name": "DEF-f_ring.02.L",
+      "node_index": 12,
+      "parent_node_index": 13
+    },
+    {
+      "profile_bone": "LeftRingDistal",
+      "source_node_name": "DEF-f_ring.03.L",
+      "node_index": 11,
+      "parent_node_index": 12
+    },
+    {
+      "profile_bone": "LeftLittleProximal",
+      "source_node_name": "DEF-f_pinky.01.L",
+      "node_index": 10,
+      "parent_node_index": 17
+    },
+    {
+      "profile_bone": "LeftLittleIntermediate",
+      "source_node_name": "DEF-f_pinky.02.L",
+      "node_index": 9,
+      "parent_node_index": 10
+    },
+    {
+      "profile_bone": "LeftLittleDistal",
+      "source_node_name": "DEF-f_pinky.03.L",
+      "node_index": 8,
+      "parent_node_index": 9
+    },
+    {
+      "profile_bone": "RightShoulder",
+      "source_node_name": "DEF-shoulder.R",
+      "node_index": 39,
+      "parent_node_index": 40
+    },
+    {
+      "profile_bone": "RightUpperArm",
+      "source_node_name": "DEF-upper_arm.R",
+      "node_index": 38,
+      "parent_node_index": 39
+    },
+    {
+      "profile_bone": "RightLowerArm",
+      "source_node_name": "DEF-forearm.R",
+      "node_index": 37,
+      "parent_node_index": 38
+    },
+    {
+      "profile_bone": "RightHand",
+      "source_node_name": "DEF-hand.R",
+      "node_index": 36,
+      "parent_node_index": 37
+    },
+    {
+      "profile_bone": "RightUpperLeg",
+      "source_node_name": "DEF-thigh.R",
+      "node_index": 50,
+      "parent_node_index": 51
+    },
+    {
+      "profile_bone": "RightLowerLeg",
+      "source_node_name": "DEF-shin.R",
+      "node_index": 49,
+      "parent_node_index": 50
+    },
+    {
+      "profile_bone": "RightFoot",
+      "source_node_name": "DEF-foot.R",
+      "node_index": 48,
+      "parent_node_index": 49
+    },
+    {
+      "profile_bone": "RightToes",
+      "source_node_name": "DEF-toe.R",
+      "node_index": 47,
+      "parent_node_index": 48
+    },
+    {
+      "profile_bone": "RightThumbMetacarpal",
+      "source_node_name": "DEF-thumb.01.R",
+      "node_index": 35,
+      "parent_node_index": 36
+    },
+    {
+      "profile_bone": "RightThumbProximal",
+      "source_node_name": "DEF-thumb.02.R",
+      "node_index": 34,
+      "parent_node_index": 35
+    },
+    {
+      "profile_bone": "RightThumbDistal",
+      "source_node_name": "DEF-thumb.03.R",
+      "node_index": 33,
+      "parent_node_index": 34
+    },
+    {
+      "profile_bone": "RightIndexProximal",
+      "source_node_name": "DEF-f_index.01.R",
+      "node_index": 23,
+      "parent_node_index": 36
+    },
+    {
+      "profile_bone": "RightIndexIntermediate",
+      "source_node_name": "DEF-f_index.02.R",
+      "node_index": 22,
+      "parent_node_index": 23
+    },
+    {
+      "profile_bone": "RightIndexDistal",
+      "source_node_name": "DEF-f_index.03.R",
+      "node_index": 21,
+      "parent_node_index": 22
+    },
+    {
+      "profile_bone": "RightMiddleProximal",
+      "source_node_name": "DEF-f_middle.01.R",
+      "node_index": 26,
+      "parent_node_index": 36
+    },
+    {
+      "profile_bone": "RightMiddleIntermediate",
+      "source_node_name": "DEF-f_middle.02.R",
+      "node_index": 25,
+      "parent_node_index": 26
+    },
+    {
+      "profile_bone": "RightMiddleDistal",
+      "source_node_name": "DEF-f_middle.03.R",
+      "node_index": 24,
+      "parent_node_index": 25
+    },
+    {
+      "profile_bone": "RightRingProximal",
+      "source_node_name": "DEF-f_ring.01.R",
+      "node_index": 32,
+      "parent_node_index": 36
+    },
+    {
+      "profile_bone": "RightRingIntermediate",
+      "source_node_name": "DEF-f_ring.02.R",
+      "node_index": 31,
+      "parent_node_index": 32
+    },
+    {
+      "profile_bone": "RightRingDistal",
+      "source_node_name": "DEF-f_ring.03.R",
+      "node_index": 30,
+      "parent_node_index": 31
+    },
+    {
+      "profile_bone": "RightLittleProximal",
+      "source_node_name": "DEF-f_pinky.01.R",
+      "node_index": 29,
+      "parent_node_index": 36
+    },
+    {
+      "profile_bone": "RightLittleIntermediate",
+      "source_node_name": "DEF-f_pinky.02.R",
+      "node_index": 28,
+      "parent_node_index": 29
+    },
+    {
+      "profile_bone": "RightLittleDistal",
+      "source_node_name": "DEF-f_pinky.03.R",
+      "node_index": 27,
+      "parent_node_index": 28
+    }
+  ],
+  "missing_profile_bones": [
+    "LeftEye",
+    "RightEye",
+    "Jaw"
+  ],
+  "animation_count": 46,
+  "clip_names": [
+    "A_TPose",
+    "Crouch_Fwd_Loop",
+    "Crouch_Idle_Loop",
+    "Dance_Loop",
+    "Death01",
+    "Driving_Loop",
+    "Fixing_Kneeling",
+    "Hit_Chest",
+    "Hit_Head",
+    "Idle_Loop",
+    "Idle_Talking_Loop",
+    "Idle_Torch_Loop",
+    "Interact",
+    "Jog_Fwd_Loop",
+    "Jump_Land",
+    "Jump_Loop",
+    "Jump_Start",
+    "PickUp_Table",
+    "Pistol_Aim_Down",
+    "Pistol_Aim_Neutral",
+    "Pistol_Aim_Up",
+    "Pistol_Idle_Loop",
+    "Pistol_Reload",
+    "Pistol_Shoot",
+    "Punch_Cross",
+    "Punch_Enter",
+    "Punch_Jab",
+    "Push_Loop",
+    "Roll",
+    "Roll_RM",
+    "Sitting_Enter",
+    "Sitting_Exit",
+    "Sitting_Idle_Loop",
+    "Sitting_Talking_Loop",
+    "Spell_Simple_Enter",
+    "Spell_Simple_Exit",
+    "Spell_Simple_Idle_Loop",
+    "Spell_Simple_Shoot",
+    "Sprint_Loop",
+    "Swim_Fwd_Loop",
+    "Swim_Idle_Loop",
+    "Sword_Attack",
+    "Sword_Attack_RM",
+    "Sword_Idle",
+    "Walk_Formal_Loop",
+    "Walk_Loop"
+  ],
+  "demonstration_clips": [
+    "Idle_Loop",
+    "Walk_Loop",
+    "Jog_Fwd_Loop",
+    "Sprint_Loop",
+    "Dance_Loop"
+  ],
+  "embedded_json_matches_saved_json": true,
+  "all_skin_joints_mapped": true,
+  "godot_import_tested": false,
+  "cautions": [
+    "These are source glTF names. Confirm importer-visible names before filling BoneMap.",
+    "Root maps to the real root joint (node 52), not the Rig scene object (node 54).",
+    "This JSON is an audit/reference map, not a native Godot BoneMap resource."
+  ]
+}

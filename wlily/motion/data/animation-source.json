@@ -1,0 +1,262 @@
+{
+  "creator": "Quaternius",
+  "contributor_credit_from_creator_page": "Gonzalo Furnier",
+  "title": "Universal Animation Library \u2014 Standard",
+  "asset_store_version_label": "Standard-1.0",
+  "source_page": "https://store.godotengine.org/asset/quaternius/universal-animation-library/",
+  "creator_page": "https://quaternius.com/packs/universalanimationlibrary.html",
+  "itch_page": "https://quaternius.itch.io/universal-animation-library",
+  "license": "CC0 1.0 Universal",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "captured_at": "2026-12-09T19:32:09.436613+00:00",
+  "zip_receipt": {
+    "source": "https://store.godotengine.org/asset/quaternius/universal-animation-library/download/44/",
+    "final_url_without_ephemeral_query": "https://fra1.digitaloceanspaces.com/asset-store-prod/assets/64/Universal_Animation_LibraryStandard.zip",
+    "content_type": "application/x-zip-compressed",
+    "bytes": 14541205,
+    "sha256": "18ff1a7215f4852b320203e8aaf02a1578b5c8eef9027fbaedfcedc7b85a3ac2"
+  },
+  "source_file": "downloads/AnimationLibrary_Godot_Standard.glb",
+  "source_glb_bytes": 6671104,
+  "source_glb_sha256": "1b7bf67866360665426bb99e4c71bd619f19b408453c24e30f0c3071601eee5c",
+  "animations": [
+    {
+      "name": "A_TPose",
+      "duration": 0.16666666666666666,
+      "channels": 159
+    },
+    {
+      "name": "Crouch_Fwd_Loop",
+      "duration": 2,
+      "channels": 159
+    },
+    {
+      "name": "Crouch_Idle_Loop",
+      "duration": 2.933333333333333,
+      "channels": 159
+    },
+    {
+      "name": "Dance_Loop",
+      "duration": 1,
+      "channels": 159
+    },
+    {
+      "name": "Death01",
+      "duration": 2.4,
+      "channels": 159
+    },
+    {
+      "name": "Driving_Loop",
+      "duration": 1.6666666666666667,
+      "channels": 159
+    },
+    {
+      "name": "Fixing_Kneeling",
+      "duration": 5.2,
+      "channels": 159
+    },
+    {
+      "name": "Hit_Chest",
+      "duration": 0.3333333333333333,
+      "channels": 159
+    },
+    {
+      "name": "Hit_Head",
+      "duration": 0.43333333333333335,
+      "channels": 159
+    },
+    {
+      "name": "Idle_Loop",
+      "duration": 2.5,
+      "channels": 159
+    },
+    {
+      "name": "Idle_Talking_Loop",
+      "duration": 2.933333333333333,
+      "channels": 159
+    },
+    {
+      "name": "Idle_Torch_Loop",
+      "duration": 1.2666666666666666,
+      "channels": 159
+    },
+    {
+      "name": "Interact",
+      "duration": 2,
+      "channels": 159
+    },
+    {
+      "name": "Jog_Fwd_Loop",
+      "duration": 0.9333333333333333,
+      "channels": 159
+    },
+    {
+      "name": "Jump_Land",
+      "duration": 1.2666666666666666,
+      "channels": 159
+    },
+    {
+      "name": "Jump_Loop",
+      "duration": 2.5,
+      "channels": 159
+    },
+    {
+      "name": "Jump_Start",
+      "duration": 1.3333333333333333,
+      "channels": 159
+    },
+    {
+      "name": "PickUp_Table",
+      "duration": 0.8333333333333334,
+      "channels": 159
+    },
+    {
+      "name": "Pistol_Aim_Down",
+      "duration": 0.16666666666666666,
+      "channels": 159
+    },
+    {
+      "name": "Pistol_Aim_Neutral",
+      "duration": 0.16666666666666666,
+      "channels": 159
+    },
+    {
+      "name": "Pistol_Aim_Up",
+      "duration": 0.16666666666666666,
+      "channels": 159
+    },
+    {
+      "name": "Pistol_Idle_Loop",
+      "duration": 1.6666666666666667,
+      "channels": 159
+    },
+    {
+      "name": "Pistol_Reload",
+      "duration": 1.6666666666666667,
+      "channels": 159
+    },
+    {
+      "name": "Pistol_Shoot",
+      "duration": 0.6333333333333333,
+      "channels": 159
+    },
+    {
+      "name": "Punch_Cross",
+      "duration": 1,
+      "channels": 159
+    },
+    {
+      "name": "Punch_Enter",
+      "duration": 0.8666666666666667,
+      "channels": 159
+    },
+    {
+      "name": "Punch_Jab",
+      "duration": 0.8666666666666667,
+      "channels": 159
+    },
+    {
+      "name": "Push_Loop",
+      "duration": 2.6666666666666665,
+      "channels": 159
+    },
+    {
+      "name": "Roll",
+      "duration": 1.4666666666666666,
+      "channels": 159
+    },
+    {
+      "name": "Roll_RM",
+      "duration": 1.4666666666666666,
+      "channels": 159
+    },
+    {
+      "name": "Sitting_Enter",
+      "duration": 1.3,
+      "channels": 159
+    },
+    {
+      "name": "Sitting_Exit",
+      "duration": 1.0333333333333334,
+      "channels": 159
+    },
+    {
+      "name": "Sitting_Idle_Loop",
+      "duration": 1.6666666666666667,
+      "channels": 159
+    },
+    {
+      "name": "Sitting_Talking_Loop",
+      "duration": 2.933333333333333,
+      "channels": 159
+    },
+    {
+      "name": "Spell_Simple_Enter",
+      "duration": 0.5333333333333333,
+      "channels": 159
+    },
+    {
+      "name": "Spell_Simple_Exit",
+      "duration": 0.43333333333333335,
+      "channels": 159
+    },
+    {
+      "name": "Spell_Simple_Idle_Loop",
+      "duration": 2.1,
+      "channels": 159
+    },
+    {
+      "name": "Spell_Simple_Shoot",
+      "duration": 0.5,
+      "channels": 159
+    },
+    {
+      "name": "Sprint_Loop",
+      "duration": 0.6666666666666666,
+      "channels": 159
+    },
+    {
+      "name": "Swim_Fwd_Loop",
+      "duration": 1.3333333333333333,
+      "channels": 159
+    },
+    {
+      "name": "Swim_Idle_Loop",
+      "duration": 3.3333333333333335,
+      "channels": 159
+    },
+    {
+      "name": "Sword_Attack",
+      "duration": 1.5333333333333334,
+      "channels": 159
+    },
+    {
+      "name": "Sword_Attack_RM",
+      "duration": 1.5333333333333334,
+      "channels": 159
+    },
+    {
+      "name": "Sword_Idle",
+      "duration": 1.6666666666666667,
+      "channels": 159
+    },
+    {
+      "name": "Walk_Formal_Loop",
+      "duration": 1.3333333333333333,
+      "channels": 159
+    },
+    {
+      "name": "Walk_Loop",
+      "duration": 1.3333333333333333,
+      "channels": 159
+    }
+  ],
+  "selected_clips": [
+    "Idle_Loop",
+    "Walk_Loop",
+    "Jog_Fwd_Loop",
+    "Sprint_Loop",
+    "Dance_Loop"
+  ],
+  "note": "This demonstration uses the official Godot Asset Store Standard-1.0 download, not a claim to have downloaded the current itch.io edition or the full paid package. The source file has a reference-pose clip as well as motion clips. No files were imported into Godot for this demonstration."
+}

@@ -1,0 +1,205 @@
+# wlily → Godot 4.7: rig audit and animation import guide
+
+**Status: original file bytes, primary documentation and pinned importer source checked. Godot has NOT been launched, queried or edited. No project or remote device was touched.** The steps below belong to the separately authorized engine session, not work already performed.
+
+## The answer
+
+The ten characters are **already rigged and skin-weighted**. They do not need automatic rig generation or a new skeleton. They contain no locomotion/action clips, so animation needs to come from a separate library or a deliberately baked derivative.
+
+The useful distinction is **“rigged” versus “identical, fully validated humanoid targets.”**
+
+- All ten originals pass the binary skin checks: valid joint indices, finite/nonnegative weights, nonzero weight sums and sums within `0.0001` of one. This covers **51,749 skinned primitive-vertex instances** (not a deduplicated vertex count).
+- All ten contain the 17 VRM0 torso/head/arm/leg mappings audited here. Mapping indices are valid, mapped nodes are unique, and their nearest-mapped-ancestor relationships are consistent.
+- **Godot 4.7’s profile marks LeftShoulder and RightShoulder required. Six characters do not map shoulders:** d5867, DJneko, Dona, fica2.0, lgui and k. Shoulders are optional in the VRM convention, so “VRM humanoid” does not mean “every Godot-required slot is populated.” Godot documents mapping warnings as non-blocking, but poses can differ. Do not invent shoulders or map an upper-arm bone twice to remove a warning. [1][3][9]
+- **Dona needs a deliberate review:** its metadata maps `Hips→Armature`, `Spine→hips`, `Chest→spine`, `UpperChest→chest`. `Armature` is a common ancestor but is not in any skin joint list. The hierarchy is internally consistent; names alone do not prove a bad rig. The addon explicitly adds VRM humanoid/secondary nodes to an additional import-time skin, so this observation is **not evidence that the addon cannot import Dona**. Preserve this mapping until deformation and anatomical pivots are inspected. No correction has been made. [5]
+- Fingers, toes, facial bones and UpperChest vary. “Missing” in the map means *not mapped as that humanoid role*, not necessarily that there is no relevant mesh or unlabelled bone.
+- Every character has one spring-bone group. Multiple skin resources on a model are **not multiple character skeletons**: every skin table in each model uses the same source joint set. For example, Dona and i each have 15 skin tables, but each has one shared source joint graph.
+
+Full counts: [RIG-SUMMARY.md](RIG-SUMMARY.md). Machine-readable audit: [rig-report.json](data/rig-report.json). All ten target maps are in [the combined bone-map file](downloads/bone-maps.json). These JSON maps are **reference data, not native Godot BoneMap resources**.
+
+## The library actually acquired
+
+Use the acquired file, not a similarly named newer download:
+
+[AnimationLibrary_Godot_Standard.glb](downloads/AnimationLibrary_Godot_Standard.glb)
+
+- Official Godot store **Standard-1.0**, download endpoint `44`.
+- **46 embedded glTF clips, including `A_TPose`**, verified from the actual GLB JSON.
+- Demonstration selection: `Idle_Loop`, `Walk_Loop`, `Jog_Fwd_Loop`, `Sprint_Loop`, `Dance_Loop`.
+- The included `License.txt` explicitly says **CC0 1.0 Universal**.
+- This is **not** the whole advertised 120+ animation pack, and **not** the current itch v3 edition. The public Quaternius page distinguishes the free Standard subset from larger paid editions. [10]
+
+Exact source map, node indices, all clip names and the GLB SHA-256: [source-library-bone-map.json](downloads/source-library-bone-map.json). These 53 mapped source bones cover all 53 skin joints; only the profile’s Jaw and two Eye roles are absent.
+
+## Recommended route: original `.vrm` + godot-vrm + shared AnimationLibrary
+
+Use this when keeping expressions, VRM metadata, MToon handling and secondary motion matters. A plain glTF import does not interpret all of those VRM semantics.
+
+The inspected addon is V-Sekai/godot-vrm at:
+
+`e15199f980064028bfa4fbee5e70dddb82dd55c3`
+
+Upstream says Godot 4.0 or newer; **compatibility with our exact Godot 4.7 build has not been exercised**. Source inspection verifies that its VRM0 path constructs `BoneMap` + `SkeletonProfileHumanoid`, converts VRM0 thumb roles correctly, rotates the VRM0 coordinate convention, normalizes bone axes/binds, creates or retains Root, and exposes a unique `%GeneralSkeleton`. It creates `AnimationPlayer` directly under the imported model root. [4][5][6]
+
+### 1. Import one character first
+
+In the later engine session:
+
+1. Keep original ZIPs and original VRMs untouched. Work on copies in the chosen project.
+2. Install the pinned addon’s **both** directories at exactly `addons/vrm` and `addons/Godot-MToon-Shader`. Enable both plugins in **Project Settings → Plugins**. Those folder names are referenced by generated resources; do not rename them. [4]
+3. Copy a character’s original `.vrm` into the project. Start with **vampire (`qketuki-1`) or i (`i-1`)**, whose metadata includes both shoulders, before tackling Dona.
+4. Inspect the imported scene: expect a unique `GeneralSkeleton`, `AnimationPlayer`, meshes/skins, and secondary-motion support. Confirm the character’s face and all accessories remain visible. For a full-body preview, review the VRM head-hiding setting; the addon has an `IgnoreHeadHiding` mode if first-person mesh processing is unwanted. [4]
+5. Save an inherited scene for per-character setup, or instance it under an editable wrapper. **Do not replace the imported root’s VRM script** with the playback demonstration script below.
+6. Compare textures, alpha/culling and proportions with the original browser viewer. Preserve extra tail/ear/hair/accessory bones; do not trim the target to only humanoid bones.
+
+**Do not perform a second blind humanoid-remapping pass on the direct VRM route.** The addon has already done its own mapping and rest conversion. The supplied target JSON maps describe original pre-rename glTF node names; applying those original names after the addon renamed them would be wrong. Inspect the resulting normalized skeleton instead. [5][6]
+
+### 2. Import the animation file as an AnimationLibrary, not a character scene
+
+1. Copy `AnimationLibrary_Godot_Standard.glb` and its license into the project.
+2. Select the GLB in the FileSystem dock. In the Import dock set **Import As → Animation Library**. Click **Reimport**, and restart **if prompted**. The documentation explicitly says the resulting resource is an `AnimationLibrary`, not a `PackedScene`. [2]
+3. Open **Advanced…** (or double-click the GLB). Select its `Skeleton3D`.
+4. Under **Retarget → Bone Map**, create **BoneMap**, then set its **Profile → SkeletonProfileHumanoid**. Check auto-mapping against the exact source table below; correct it manually where necessary. Auto-mapping guesses from names and is not a substitute for this check. [1]
+5. Set **Bone Renamer → Rename Bones** on. Set **Unique Node** on and the skeleton name to **`GeneralSkeleton`**, matching the VRM targets.
+6. On this **animation-only source**, enable **Remove Tracks → Except Bone Transform**, **Unimportant Positions**, and **Unmapped Bones**. This removes source mannequin/material tracks and most source-length position tracks; the documented retained position roles are Root and Hips. **Do not apply this cleanup indiscriminately to target character scenes**, where it may remove accessory/expression animation. [1]
+7. Use **Rest Fixer → Overwrite Axis** to normalize bone rests, and **Normalize Position Tracks** to normalize motion against Hips height. Use **Apply Node Transform** when needed to bake the source skeleton’s node transform; inspect the preview because the docs warn about other scene objects. **Fix Silhouette** is for an A-pose or mismatched rest silhouette, not an automatic “always enable” switch. `A_TPose` being a clip does not by itself prove the skeleton’s rest pose. [1]
+8. Reimport. Confirm the five named demonstration clips are present. Check their loop settings in Advanced Import Settings; do not assume a `_Loop` suffix alone is proof of the imported loop mode.
+
+Rest normalization is essential: **matching bone names alone is not enough in Godot 4**, whose transform tracks include bone-rest transforms. [1]
+
+**A shared profile does not manufacture missing bones.** Source-side **Unmapped Bones** removes roles not mapped on the source; it does not know which bones an individual target lacks. The library has shoulders, UpperChest, toes and full fingers, while many targets do not. Tracks to absent target bones may be unresolved and their motion contributions are not automatically guaranteed to transfer to another bone. For clean target-specific playback, inspect/filter a per-target library copy, or use a retarget/baking step that deliberately combines missing parent rotations into the surviving chain. Filtering alone suppresses a track; it does not preserve its motion. This is why the later visual checks, particularly shoulders and Dona, remain necessary.
+
+### Exact Quaternius source map
+
+Column one is the **profile slot**, column two is the actual bone name in the acquired GLB. Confirm the names as exposed by the importer; these are original glTF names, not an assertion that every importer preserves every punctuation character.
+
+| Godot profile | Acquired GLB bone |
+|---|---|
+| Root | `root` (node 52, a real joint; **not** the `Rig` scene object) |
+| Hips | `DEF-hips` |
+| Spine | `DEF-spine.001` |
+| Chest | `DEF-spine.002` |
+| UpperChest | `DEF-spine.003` |
+| Neck | `DEF-neck` |
+| Head | `DEF-head` |
+| LeftShoulder / RightShoulder | `DEF-shoulder.L` / `DEF-shoulder.R` |
+| LeftUpperArm / RightUpperArm | `DEF-upper_arm.L` / `DEF-upper_arm.R` |
+| LeftLowerArm / RightLowerArm | `DEF-forearm.L` / `DEF-forearm.R` |
+| LeftHand / RightHand | `DEF-hand.L` / `DEF-hand.R` |
+| LeftUpperLeg / RightUpperLeg | `DEF-thigh.L` / `DEF-thigh.R` |
+| LeftLowerLeg / RightLowerLeg | `DEF-shin.L` / `DEF-shin.R` |
+| LeftFoot / RightFoot | `DEF-foot.L` / `DEF-foot.R` |
+| LeftToes / RightToes | `DEF-toe.L` / `DEF-toe.R` |
+
+For both sides (`.L` = Left, `.R` = Right):
+
+- Thumb **Metacarpal / Proximal / Distal** → `DEF-thumb.01` / `.02` / `.03`, plus side suffix.
+- Index **Proximal / Intermediate / Distal** → `DEF-f_index.01` / `.02` / `.03`, plus side suffix.
+- Middle → the same segments under `DEF-f_middle`.
+- Ring → the same segments under `DEF-f_ring`.
+- Little → the same segments under **`DEF-f_pinky`**.
+
+For target VRM0 maps, note the different thumb convention: VRM0 `leftThumbProximal` maps to Godot `LeftThumbMetacarpal`, and VRM0 `leftThumbIntermediate` maps to Godot `LeftThumbProximal` (likewise right). The JSON target maps already implement the pinned addon’s conversion. [5]
+
+### 3. Attach the imported library to the character’s player
+
+1. In the inherited character scene select the imported **AnimationPlayer**.
+2. In the animation panel choose **Animation → Manage Animations… → Load Library**.
+3. Select the GLB **after it has been imported as Animation Library**. A `.glb` imported as Scene is a `PackedScene` and is rejected here; Godot’s source includes that exact error and tells you to switch import mode or extract animations. [7]
+4. The library key initially comes from the filename. Rename that key to **`ual`** for the examples below. Preserve any existing VRM expression library; add this library rather than replacing everything.
+5. Alternatively, use the library’s disk/save menu to **Save As** a native AnimationLibrary `.tres` or `.res`, then load that resource. A native file is optional, not a requirement to use the library-imported GLB. Do not select an individual Animation resource where a whole AnimationLibrary is expected.
+6. Choose **`ual/Idle_Loop`** and play. Then try `ual/Walk_Loop`, `ual/Jog_Fwd_Loop`, `ual/Sprint_Loop`, `ual/Dance_Loop`. Library names are part of playback keys; the bare `Idle_Loop` works only when the animation is in the default empty-name library. [8]
+
+**Track paths and root scope:** expect normalized bone tracks such as `%GeneralSkeleton:Hips` or `%GeneralSkeleton:LeftUpperArm`. `AnimationPlayer.root_node` is the node from which track node paths resolve. With the addon-created player directly under the imported model, its default `..` is the model root and the correct owner scope for that model’s unique skeleton. If a player is moved outside the model instance, its relative root and the unique-name scope must be checked explicitly. A character remaining motionless despite a playing timeline often means unresolved track paths, not missing skin weights. Never rename `GeneralSkeleton` in only one of source and target. [1][6][8]
+
+### Optional tiny playback demonstration (NOT executed in Godot)
+
+This is documentation code for the later session. Attach it to a **new wrapper Node3D**, not the imported VRM root. Assign `model` to the imported VRM instance. Assign `library` to the GLB already imported as AnimationLibrary, or to its saved `.tres`/`.res`. These exported assignments are deliberate setup points, not invented project paths.
+
+```gdscript
+extends Node3D
+
+@export var model: Node3D
+@export var library: AnimationLibrary
+@export var clip: StringName = &"Idle_Loop"
+
+func _ready() -> void:
+    if model == null or library == null:
+        push_error("Assign the VRM instance and imported AnimationLibrary.")
+        return
+    var player := model.get_node_or_null("AnimationPlayer") as AnimationPlayer
+    var skeleton := model.get_node_or_null("%GeneralSkeleton") as Skeleton3D
+    if player == null or skeleton == null:
+        push_error("Check the imported VRM player and unique skeleton.")
+        return
+    player.root_node = NodePath("..") # Player is a direct child of model.
+    if not player.has_animation_library(&"ual"):
+        if player.add_animation_library(&"ual", library) != OK:
+            push_error("Could not add the animation library.")
+            return
+    var key := StringName("ual/" + String(clip))
+    if not player.has_animation(key):
+        push_error("Missing clip: " + String(key))
+        print(player.get_animation_list())
+        return
+    player.play(key)
+```
+
+The node names are backed by the pinned addon’s implementation. The APIs and library-qualified playback key are backed by Godot’s class docs. **This is not a claim that the script has been parsed, run, or rendered in Godot.** [6][8]
+
+## Alternative: native `.glb` scene path
+
+### Plain copy of an original VRM
+
+A VRM0 file is a GLB container with a VRM extension. A **copy** with a `.glb` extension can use Godot’s standard glTF importer without the VRM0 addon path. Keep the original unchanged; renaming is not conversion and does not magically create animations.
+
+On this path the standard glTF mesh, skin, morph targets, textures and supported glTF materials remain usable, but you lose automatic interpretation of VRM humanoid metadata, expression presets, spring physics, first-person flags and VRM-specific material semantics. Use the matching `bone-maps/<model-id>.json` to create the target BoneMap manually. Then normalize target bone names/rests and unique `GeneralSkeleton` like the animation source. Leave target accessory bones intact.
+
+The original files use `KHR_materials_unlit`. Preserve their textured/unshaded appearance, alpha, culling and vertex colors rather than substituting a lit gray material. The VRM addon explicitly handles that extension and subsequently handles VRM materials, including MToon; direct VRM and a plain unlit fallback can therefore differ visually. Compare rather than promising pixel-identical results. [5]
+
+### Per-character derivative with five already baked clips
+
+The motion workbench supplies ten derived GLBs, each with the five clips already targeted to its own bones. Import a derivative as **Scene**, not Animation Library, for a simple self-contained preview. Play the clips from that imported scene’s AnimationPlayer. Do not add another retarget pass merely because the file contains humanoid bones: the tracks have already been baked for that target.
+
+That is a convenience alternative, not proof of native Godot import compatibility, nor a replacement for the VRM features above. Browser playback or successful GLB parsing does not verify Godot rendering, material behavior, springs or playback. The published retarget manifest records the ten derivatives and fifty browser-tested model/clip combinations. None has been imported into Godot in this session. Costume intersections, especially heq’s sharp hip folds and k’s gloves, remain visible; fingers retain their original local poses.
+
+## What to verify in the separately authorized Godot session
+
+1. Start with vampire or i, one scene, one copy of the library, no character controller.
+2. Confirm the import has textures/alpha/accessories and no import/script errors.
+3. Inspect mapped bones, rest pose, common `GeneralSkeleton` name and resolvable track paths.
+4. Exercise all five clips; inspect wrists, elbows, knees, feet, head and clothing through a full loop. Check loop boundaries, body height and stride. Root-motion extraction/controller movement is separate work; simply playing a clip does not implement a moving character controller.
+5. Repeat for all ten. Count ten actual rendered checks, not one successful import extrapolated to ten.
+6. Review six shoulder-less targets for lost shoulder contribution; review optional toes/fingers and mismatched UpperChest independently. Review Dona without silently altering its source map.
+7. On the direct VRM path, separately test expression blends and spring/accessory motion. A generic humanoid library will not author tail/ear/hair actions; secondary simulation is a different system.
+8. Keep the acceptance result labelled **Godot-tested** only after real engine output and rendered evidence exist.
+
+**Do not use `.vrma` as a supposed shortcut here:** at the pinned revision, `VRMC_vrm_animation.gd` is a four-line stub ending in `pass`, its registration is commented out, and the README lists humanoid AnimationLibrary import/export via VRMA as future work. [4][11]
+
+## Evidence and reproducibility
+
+The [rig report](data/rig-report.json), [target/source maps](downloads/bone-maps.json), [retarget manifest](data/retarget-manifest.json), and [animation-source receipt](data/animation-source.json) keep measured findings separate from the engine checks still to do. Raw source captures and reproducible auditing/baking scripts are retained on SPL; no Godot process was used for this demonstration.
+
+### Primary references
+
+[1] [Godot 4.7 stable: Retargeting 3D Skeletons](https://docs.godotengine.org/en/stable/tutorials/assets_pipeline/retargeting_3d_skeletons.html) — BoneMap, cleanup, unique skeleton, rest/position normalization, mapping warnings.
+
+[2] [Godot 4.7 stable: Import configuration → Using animation libraries](https://docs.godotengine.org/en/stable/tutorials/assets_pipeline/importing_3d_scenes/import_configuration.html#using-animation-libraries) — AnimationLibrary versus PackedScene; Reimport/restart when prompted.
+
+[3] [Godot 4.7 source: SkeletonProfileHumanoid](https://github.com/godotengine/godot/blob/4.7-stable/scene/resources/skeleton_profile.cpp#L476-L857), particularly [LeftShoulder required](https://github.com/godotengine/godot/blob/4.7-stable/scene/resources/skeleton_profile.cpp#L559-L564), and [profile class reference](https://docs.godotengine.org/en/stable/classes/class_skeletonprofilehumanoid.html).
+
+[4] [godot-vrm pinned README](https://github.com/V-Sekai/godot-vrm/blob/e15199f980064028bfa4fbee5e70dddb82dd55c3/README.md) and [actual VRM importer](https://github.com/V-Sekai/godot-vrm/blob/e15199f980064028bfa4fbee5e70dddb82dd55c3/addons/vrm/import_vrm.gd#L14-L50).
+
+[5] [VRM0 mapping and import implementation](https://github.com/V-Sekai/godot-vrm/blob/e15199f980064028bfa4fbee5e70dddb82dd55c3/addons/vrm/vrm_extension.gd#L893-L971); [thumb mapping](https://github.com/V-Sekai/godot-vrm/blob/e15199f980064028bfa4fbee5e70dddb82dd55c3/addons/vrm/vrm_constants.gd#L62-L69); [unlit processing](https://github.com/V-Sekai/godot-vrm/blob/e15199f980064028bfa4fbee5e70dddb82dd55c3/addons/vrm/vrm_extension.gd#L62-L69) followed by [VRM material conversion](https://github.com/V-Sekai/godot-vrm/blob/e15199f980064028bfa4fbee5e70dddb82dd55c3/addons/vrm/vrm_extension.gd#L264-L295).
+
+[6] [Retarget implementation: Root, GeneralSkeleton, rest axes, skin binds, motion scale](https://github.com/V-Sekai/godot-vrm/blob/e15199f980064028bfa4fbee5e70dddb82dd55c3/addons/vrm/vrm_utils.gd#L159-L353), and [actual AnimationPlayer name/location](https://github.com/V-Sekai/godot-vrm/blob/e15199f980064028bfa4fbee5e70dddb82dd55c3/addons/vrm/vrm_extension.gd#L947-L960).
+
+[7] Godot 4.7 editor source: [Manage Animations menu](https://github.com/godotengine/godot/blob/4.7-stable/editor/animation/animation_player_editor_plugin.cpp#L2142), [Load Library and PackedScene rejection](https://github.com/godotengine/godot/blob/4.7-stable/editor/animation/animation_library_editor.cpp#L359-L414), [Load Library button](https://github.com/godotengine/godot/blob/4.7-stable/editor/animation/animation_library_editor.cpp#L993-L995).
+
+[8] [AnimationPlayer](https://docs.godotengine.org/en/stable/classes/class_animationplayer.html), [AnimationMixer.root_node](https://docs.godotengine.org/en/stable/classes/class_animationmixer.html#class-animationmixer-property-root-node), [AnimationMixer.add_animation_library](https://docs.godotengine.org/en/stable/classes/class_animationmixer.html#class-animationmixer-method-add-animation-library), [BoneMap](https://docs.godotengine.org/en/stable/classes/class_bonemap.html).
+
+[9] [VRM humanoid overview](https://vrm.dev/en/univrm/humanoid/humanoid_overview/) — core chains, optional shoulders/fingers/toes, humanoid selection independent of skin joints.
+
+[10] [Quaternius official pack page](https://quaternius.com/packs/universalanimationlibrary.html); [acquired official Standard download](https://store.godotengine.org/asset/quaternius/universal-animation-library/download/44/); [included CC0 licence](downloads/Quaternius-LICENSE.txt) and [source receipt](data/animation-source.json).
+
+[11] [Pinned VRMA stub](https://github.com/V-Sekai/godot-vrm/blob/e15199f980064028bfa4fbee5e70dddb82dd55c3/addons/vrm/1.0/VRMC_vrm_animation.gd) and [commented registration](https://github.com/V-Sekai/godot-vrm/blob/e15199f980064028bfa4fbee5e70dddb82dd55c3/addons/vrm/plugin.gd#L202-L210).

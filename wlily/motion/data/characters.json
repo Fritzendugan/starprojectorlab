@@ -1,0 +1,172 @@
+{
+  "characters": [
+    {
+      "id": "0000ik",
+      "display_name": "d5867",
+      "preview": "../previews/0000ik.webp",
+      "original": "../models/0000ik-1.vrm",
+      "source_member": "0000ik/c75k.vrm",
+      "original_sha256": "dc9ae35ff883c1741e1a81d4cd4ab20e3c706011505e6833a28e50c1d137843b",
+      "model": {
+        "id": "0000ik-motion",
+        "file": "models/0000ik.glb",
+        "source_member": "0000ik/c75k.vrm"
+      },
+      "missing_godot_required": [
+        "LeftShoulder",
+        "RightShoulder"
+      ],
+      "visual_caveat": "Small cuff/torso overlaps during locomotion; otherwise coherent at inspected poses."
+    },
+    {
+      "id": "akuma",
+      "display_name": "akumA",
+      "preview": "../previews/akuma.webp",
+      "original": "../models/akuma-1.vrm",
+      "source_member": "AKUMA/untitled16.vrm",
+      "original_sha256": "06e70a4bd86a2440365eec9d2ba7135e261817cbcb99c1cf1a8b526313b84db1",
+      "model": {
+        "id": "akuma-motion",
+        "file": "models/akuma.glb",
+        "source_member": "AKUMA/untitled16.vrm"
+      },
+      "missing_godot_required": [],
+      "visual_caveat": "Bulky sleeves and trousers intersect; strong frontal foreshortening hides elbows in dance. Crown, tail and sleeve skins remain attached."
+    },
+    {
+      "id": "djkst",
+      "display_name": "DJneko",
+      "preview": "../previews/djkst.webp",
+      "original": "../models/djkst-1.vrm",
+      "source_member": "djkst/8390317278012149156.vrm",
+      "original_sha256": "2511496a76fc89b27bee47b237964272aa7f649efbf51984ce3cc5da426b6494",
+      "model": {
+        "id": "djkst-motion",
+        "file": "models/djkst.glb",
+        "source_member": "djkst/8390317278012149156.vrm"
+      },
+      "missing_godot_required": [
+        "LeftShoulder",
+        "RightShoulder"
+      ],
+      "visual_caveat": "Raised thighs can intersect skirt hem; no cloth simulation."
+    },
+    {
+      "id": "dona",
+      "display_name": "ドーナツ3dモデル",
+      "preview": "../previews/dona.webp",
+      "original": "../models/dona-1.vrm",
+      "source_member": "dona/untitledneo15.vrm",
+      "original_sha256": "323143ea79fdbd637966f8ee7583af291be4aca16de0f7dfe7fca3ceff3e6a98",
+      "model": {
+        "id": "dona-motion",
+        "file": "models/dona.glb",
+        "source_member": "dona/untitledneo15.vrm"
+      },
+      "missing_godot_required": [
+        "LeftShoulder",
+        "RightShoulder"
+      ],
+      "visual_caveat": "Embedded unusual Armature hips mapping retained exactly; coherent skinned poses. Sleeves/cuffs overlap dress; twin-tails and halo remain rigidly inherited."
+    },
+    {
+      "id": "fica2.0",
+      "display_name": "fica2.0",
+      "preview": "../previews/fica2.0.webp",
+      "original": "../models/fica2.0-1.vrm",
+      "source_member": "fica2.0/untitled52.vrm",
+      "original_sha256": "a1d45e5ca1a62692cf44c5aa998c878c0e92d8e3c16d6a8bdd541f88eee06bdf",
+      "model": {
+        "id": "fica2.0-motion",
+        "file": "models/fica2.0.glb",
+        "source_member": "fica2.0/untitled52.vrm"
+      },
+      "missing_godot_required": [
+        "LeftShoulder",
+        "RightShoulder"
+      ],
+      "visual_caveat": "Long hair/ribbons and straps intersect moving limbs. Boots have a tight lower margin in some poses."
+    },
+    {
+      "id": "i",
+      "display_name": "i",
+      "preview": "../previews/i.webp",
+      "original": "../models/i-1.vrm",
+      "source_member": "i/3530808603248004466.vrm",
+      "original_sha256": "fd7b58afca173360e53e37f9e2832fe9f05844c51d5f3755ea4aa8536efea4e2",
+      "model": {
+        "id": "i-motion",
+        "file": "models/i.glb",
+        "source_member": "i/3530808603248004466.vrm"
+      },
+      "missing_godot_required": [],
+      "visual_caveat": "Shirt hem intersects hands/raised thigh; boots have a tight lower margin. Six consecutive walk frames show coherent limb motion; no contact guarantee."
+    },
+    {
+      "id": "ivuy",
+      "display_name": "lgui",
+      "preview": "../previews/ivuy.webp",
+      "original": "../models/ivuy-1.vrm",
+      "source_member": "ivuy/untitled17.vrm",
+      "original_sha256": "c6f8a53eab48ac90797e717f4d16e3ce58931a8f0e73615a8ca1d65c7477cc86",
+      "model": {
+        "id": "ivuy-motion",
+        "file": "models/ivuy.glb",
+        "source_member": "ivuy/untitled17.vrm"
+      },
+      "missing_godot_required": [
+        "LeftShoulder",
+        "RightShoulder"
+      ],
+      "visual_caveat": "Forearm/hand visibly passes through fixed hip satchel; original accessory weights not edited."
+    },
+    {
+      "id": "k",
+      "display_name": "k",
+      "preview": "../previews/k.webp",
+      "original": "../models/k-1.vrm",
+      "source_member": "k/untitledWEI18.vrm",
+      "original_sha256": "a1d4dd3e5502342346d9c0fc7035e8d8929f7d9a287facb4b27d052f8476547b",
+      "model": {
+        "id": "k-motion",
+        "file": "models/k.glb",
+        "source_member": "k/untitledWEI18.vrm"
+      },
+      "missing_godot_required": [
+        "LeftShoulder",
+        "RightShoulder"
+      ],
+      "visual_caveat": "Oversized gloves substantially overlap hips, jacket and each other in some clips; no collision correction."
+    },
+    {
+      "id": "kugt",
+      "display_name": "heq",
+      "preview": "../previews/kugt.webp",
+      "original": "../models/kugt-1.vrm",
+      "source_member": "kugt/6360518324843167767.vrm",
+      "original_sha256": "086d71ad06042465ddff5613b3a02194433524a3106e9ed73835cdb85178bf82",
+      "model": {
+        "id": "kugt-motion",
+        "file": "models/kugt.glb",
+        "source_member": "kugt/6360518324843167767.vrm"
+      },
+      "missing_godot_required": [],
+      "visual_caveat": "Most pronounced preserved-weight limitation: arms/paws intersect flared hip geometry, and shorts form angular folds during raised-leg poses. Skeleton remains coherent; not production-clean clothing deformation."
+    },
+    {
+      "id": "qketuki",
+      "display_name": "vampire",
+      "preview": "../previews/qketuki.webp",
+      "original": "../models/qketuki-1.vrm",
+      "source_member": "Qketuki/4849239824089679146.vrm",
+      "original_sha256": "8c187ba4f42f319214516424397a092abb9346eb7a7e43d5ea7e366227ca345e",
+      "model": {
+        "id": "qketuki-motion",
+        "file": "models/qketuki.glb",
+        "source_member": "Qketuki/4849239824089679146.vrm"
+      },
+      "missing_godot_required": [],
+      "visual_caveat": "Raised thigh penetrates gown in jog/sprint; IV tube/wrist contact is loose and can overlap. No tube or gown simulation."
+    }
+  ]
+}

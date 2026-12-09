@@ -1,0 +1,2817 @@
+{
+  "schema_version": 1,
+  "source": {
+    "file": "downloads/AnimationLibrary_Godot_Standard.glb",
+    "sha256": "1b7bf67866360665426bb99e4c71bd619f19b408453c24e30f0c3071601eee5c",
+    "animation_count": 46,
+    "reference_clip": "A_TPose",
+    "reference_time": 0,
+    "license": "CC0-1.0",
+    "receipt": {
+      "source": "https://store.godotengine.org/asset/quaternius/universal-animation-library/download/44/",
+      "final_url_without_ephemeral_query": "https://fra1.digitaloceanspaces.com/asset-store-prod/assets/64/Universal_Animation_LibraryStandard.zip",
+      "content_type": "application/x-zip-compressed",
+      "bytes": 14541205,
+      "sha256": "18ff1a7215f4852b320203e8aaf02a1578b5c8eef9027fbaedfcedc7b85a3ac2"
+    },
+    "facing": {
+      "left": [
+        1,
+        0,
+        0
+      ],
+      "forward": [
+        0,
+        0,
+        1
+      ]
+    }
+  },
+  "sample_fps": 30,
+  "clip_names": [
+    "Idle_Loop",
+    "Walk_Loop",
+    "Jog_Fwd_Loop",
+    "Sprint_Loop",
+    "Dance_Loop"
+  ],
+  "method": "targetWorld = facingAlign * sourceAnimatedWorld * inverse(sourceTPoseWorld) * inverse(facingAlign) * targetRestWorld; local = inverse(animatedParentWorld) * targetWorld",
+  "caveats": [
+    "Derived in-place glTF animation, not original creator animation.",
+    "Horizontal hips motion is locked to original rest position; source vertical displacement is scaled by leg-length ratio.",
+    "No foot IK, ground-contact correction, spring-bone physics, collisions, or procedural MToon effects. Foot sliding and accessory/body intersections can occur.",
+    "Fingers, eyes, jaw, tail and other non-humanoid extras retain original local transforms and inherit parent motion; no finger animation was baked.",
+    "Target nodes and humanoid assignments are used exactly as embedded, including Dona hips=Armature.",
+    "Source is the downloaded older Standard-1.0 store release containing 46 clips; not a claim to the latest itch release."
+  ],
+  "models": [
+    {
+      "id": "0000ik-1",
+      "derived_id": "0000ik-motion",
+      "archive_id": "0000ik",
+      "file": "models/0000ik.glb",
+      "original_file": "models/0000ik-1.vrm",
+      "original_sha256": "dc9ae35ff883c1741e1a81d4cd4ab20e3c706011505e6833a28e50c1d137843b",
+      "output_sha256": "5bf6805c730537a88cc327b299273deb55529444dbec6aaaaa862886db6c23d9",
+      "bytes": 654664,
+      "sample_fps": 30,
+      "clip_names": [
+        "Idle_Loop",
+        "Walk_Loop",
+        "Jog_Fwd_Loop",
+        "Sprint_Loop",
+        "Dance_Loop"
+      ],
+      "mapping": [
+        {
+          "semantic": "hips",
+          "target": 1,
+          "source": 51,
+          "target_name": "hips",
+          "source_name": "DEF-hips"
+        },
+        {
+          "semantic": "leftUpperLeg",
+          "target": 59,
+          "source": 46,
+          "target_name": "upper_leg.L",
+          "source_name": "DEF-thigh.L"
+        },
+        {
+          "semantic": "rightUpperLeg",
+          "target": 63,
+          "source": 50,
+          "target_name": "upper_leg.R",
+          "source_name": "DEF-thigh.R"
+        },
+        {
+          "semantic": "leftLowerLeg",
+          "target": 60,
+          "source": 45,
+          "target_name": "lower_leg.L",
+          "source_name": "DEF-shin.L"
+        },
+        {
+          "semantic": "rightLowerLeg",
+          "target": 64,
+          "source": 49,
+          "target_name": "lower_leg.R",
+          "source_name": "DEF-shin.R"
+        },
+        {
+          "semantic": "leftFoot",
+          "target": 61,
+          "source": 44,
+          "target_name": "foot.L",
+          "source_name": "DEF-foot.L"
+        },
+        {
+          "semantic": "rightFoot",
+          "target": 65,
+          "source": 48,
+          "target_name": "foot.R",
+          "source_name": "DEF-foot.R"
+        },
+        {
+          "semantic": "spine",
+          "target": 4,
+          "source": 42,
+          "target_name": "spine",
+          "source_name": "DEF-spine.001"
+        },
+        {
+          "semantic": "chest",
+          "target": 5,
+          "source": 41,
+          "target_name": "chest",
+          "source_name": "DEF-spine.002"
+        },
+        {
+          "semantic": "neck",
+          "target": 6,
+          "source": 1,
+          "target_name": "neck",
+          "source_name": "DEF-neck"
+        },
+        {
+          "semantic": "head",
+          "target": 7,
+          "source": 0,
+          "target_name": "head",
+          "source_name": "DEF-head"
+        },
+        {
+          "semantic": "leftUpperArm",
+          "target": 13,
+          "source": 19,
+          "target_name": "upper_arm.L",
+          "source_name": "DEF-upper_arm.L"
+        },
+        {
+          "semantic": "rightUpperArm",
+          "target": 36,
+          "source": 38,
+          "target_name": "upper_arm.R",
+          "source_name": "DEF-upper_arm.R"
+        },
+        {
+          "semantic": "leftLowerArm",
+          "target": 14,
+          "source": 18,
+          "target_name": "lower_arm.L",
+          "source_name": "DEF-forearm.L"
+        },
+        {
+          "semantic": "rightLowerArm",
+          "target": 37,
+          "source": 37,
+          "target_name": "lower_arm.R",
+          "source_name": "DEF-forearm.R"
+        },
+        {
+          "semantic": "leftHand",
+          "target": 15,
+          "source": 17,
+          "target_name": "hand.L",
+          "source_name": "DEF-hand.L"
+        },
+        {
+          "semantic": "rightHand",
+          "target": 38,
+          "source": 36,
+          "target_name": "hand.R",
+          "source_name": "DEF-hand.R"
+        }
+      ],
+      "unmapped_humanoid_slots": [
+        "leftThumbProximal",
+        "leftThumbIntermediate",
+        "leftThumbDistal",
+        "leftIndexProximal",
+        "leftIndexIntermediate",
+        "leftIndexDistal",
+        "leftMiddleProximal",
+        "leftMiddleIntermediate",
+        "leftMiddleDistal",
+        "leftRingProximal",
+        "leftRingIntermediate",
+        "leftRingDistal",
+        "leftLittleProximal",
+        "leftLittleIntermediate",
+        "leftLittleDistal",
+        "rightThumbProximal",
+        "rightThumbIntermediate",
+        "rightThumbDistal",
+        "rightIndexProximal",
+        "rightIndexIntermediate",
+        "rightIndexDistal",
+        "rightMiddleProximal",
+        "rightMiddleIntermediate",
+        "rightMiddleDistal",
+        "rightRingProximal",
+        "rightRingIntermediate",
+        "rightRingDistal",
+        "rightLittleProximal",
+        "rightLittleIntermediate",
+        "rightLittleDistal"
+      ],
+      "facing": {
+        "source": {
+          "left": [
+            1,
+            0,
+            0
+          ],
+          "forward": [
+            0,
+            0,
+            1
+          ]
+        },
+        "target": {
+          "left": [
+            -1,
+            0,
+            0
+          ],
+          "forward": [
+            0,
+            0,
+            -1
+          ]
+        },
+        "alignment_quaternion": [
+          0,
+          1,
+          0,
+          0
+        ]
+      },
+      "vertical_scale": 0.7126296941668188,
+      "reference_identity_max_error": 0,
+      "original_binary_prefix_bytes": 544876,
+      "preservation_verified": true,
+      "clips": [
+        {
+          "name": "Idle_Loop",
+          "duration": 2.5,
+          "samples": 76,
+          "tracks": 18,
+          "max_quaternion_norm_error": 2.220446049250313e-16,
+          "max_adjacent_rotation_radians": 0.012051628644701612,
+          "max_loop_seam_radians": 0.0068399543197038785,
+          "max_local_translation_drift_nonhips": 0,
+          "max_rotation_change_radians": 0.15089790915764836
+        },
+        {
+          "name": "Walk_Loop",
+          "duration": 1.3333333730697632,
+          "samples": 41,
+          "tracks": 18,
+          "max_quaternion_norm_error": 2.220446049250313e-16,
+          "max_adjacent_rotation_radians": 0.2776075657554789,
+          "max_loop_seam_radians": 2.9802322387695312e-08,
+          "max_local_translation_drift_nonhips": 0,
+          "max_rotation_change_radians": 1.2927582906468267
+        },
+        {
+          "name": "Jog_Fwd_Loop",
+          "duration": 0.9333333373069763,
+          "samples": 29,
+          "tracks": 18,
+          "max_quaternion_norm_error": 2.220446049250313e-16,
+          "max_adjacent_rotation_radians": 1.06347396398486,
+          "max_loop_seam_radians": 0.011353338723133238,
+          "max_local_translation_drift_nonhips": 0,
+          "max_rotation_change_radians": 2.2529237036960543
+        },
+        {
+          "name": "Sprint_Loop",
+          "duration": 0.6666666865348816,
+          "samples": 21,
+          "tracks": 18,
+          "max_quaternion_norm_error": 2.220446049250313e-16,
+          "max_adjacent_rotation_radians": 1.1845917953361593,
+          "max_loop_seam_radians": 0.011353151280900066,
+          "max_local_translation_drift_nonhips": 0,
+          "max_rotation_change_radians": 2.2694942721789872
+        },
+        {
+          "name": "Dance_Loop",
+          "duration": 1,
+          "samples": 31,
+          "tracks": 18,
+          "max_quaternion_norm_error": 2.220446049250313e-16,
+          "max_adjacent_rotation_radians": 0.18473554836433298,
+          "max_loop_seam_radians": 0,
+          "max_local_translation_drift_nonhips": 0,
+          "max_rotation_change_radians": 0.8920311757226773
+        }
+      ],
+      "visual_status": "reviewed-with-caveats",
+      "caveats": [
+        "Derived in-place glTF animation, not original creator animation.",
+        "Horizontal hips motion is locked to original rest position; source vertical displacement is scaled by leg-length ratio.",
+        "No foot IK, ground-contact correction, spring-bone physics, collisions, or procedural MToon effects. Foot sliding and accessory/body intersections can occur.",
+        "Fingers, eyes, jaw, tail and other non-humanoid extras retain original local transforms and inherit parent motion; no finger animation was baked.",
+        "Target nodes and humanoid assignments are used exactly as embedded, including Dona hips=Armature.",
+        "Source is the downloaded older Standard-1.0 store release containing 46 clips; not a claim to the latest itch release."
+      ],
+      "visual_caveats": [
+        "Small cuff/torso overlaps during locomotion; otherwise coherent at inspected poses."
+      ],
+      "browser_verified": true
+    },
+    {
+      "id": "akuma-1",
+      "derived_id": "akuma-motion",
+      "archive_id": "akuma",
+      "file": "models/akuma.glb",
+      "original_file": "models/akuma-1.vrm",
+      "original_sha256": "06e70a4bd86a2440365eec9d2ba7135e261817cbcb99c1cf1a8b526313b84db1",
+      "output_sha256": "47ea836186095aac7b9b9eb4c9e84d13378b2842c7477a2506189f4c5d94ff71",
+      "bytes": 804216,
+      "sample_fps": 30,
+      "clip_names": [
+        "Idle_Loop",
+        "Walk_Loop",
+        "Jog_Fwd_Loop",
+        "Sprint_Loop",
+        "Dance_Loop"
+      ],
+      "mapping": [
+        {
+          "semantic": "hips",
+          "target": 0,
+          "source": 51,
+          "target_name": "hips",
+          "source_name": "DEF-hips"
+        },
+        {
+          "semantic": "spine",
+          "target": 1,
+          "source": 42,
+          "target_name": "spine",
+          "source_name": "DEF-spine.001"
+        },
+        {
+          "semantic": "chest",
+          "target": 2,
+          "source": 41,
+          "target_name": "chest",
+          "source_name": "DEF-spine.002"
+        },
+        {
+          "semantic": "neck",
+          "target": 9,
+          "source": 1,
+          "target_name": "neck",
+          "source_name": "DEF-neck"
+        },
+        {
+          "semantic": "head",
+          "target": 10,
+          "source": 0,
+          "target_name": "head",
+          "source_name": "DEF-head"
+        },
+        {
+          "semantic": "leftUpperLeg",
+          "target": 65,
+          "source": 46,
+          "target_name": "upper_leg.L",
+          "source_name": "DEF-thigh.L"
+        },
+        {
+          "semantic": "leftLowerLeg",
+          "target": 66,
+          "source": 45,
+          "target_name": "lower_leg.L",
+          "source_name": "DEF-shin.L"
+        },
+        {
+          "semantic": "leftFoot",
+          "target": 67,
+          "source": 44,
+          "target_name": "foot.L",
+          "source_name": "DEF-foot.L"
+        },
+        {
+          "semantic": "leftToes",
+          "target": 68,
+          "source": 43,
+          "target_name": "toes.L",
+          "source_name": "DEF-toe.L"
+        },
+        {
+          "semantic": "rightUpperLeg",
+          "target": 70,
+          "source": 50,
+          "target_name": "upper_leg.R",
+          "source_name": "DEF-thigh.R"
+        },
+        {
+          "semantic": "rightLowerLeg",
+          "target": 71,
+          "source": 49,
+          "target_name": "lower_leg.R",
+          "source_name": "DEF-shin.R"
+        },
+        {
+          "semantic": "rightFoot",
+          "target": 72,
+          "source": 48,
+          "target_name": "foot.R",
+          "source_name": "DEF-foot.R"
+        },
+        {
+          "semantic": "rightToes",
+          "target": 73,
+          "source": 47,
+          "target_name": "toes.R",
+          "source_name": "DEF-toe.R"
+        },
+        {
+          "semantic": "leftShoulder",
+          "target": 17,
+          "source": 20,
+          "target_name": "shoulder.L",
+          "source_name": "DEF-shoulder.L"
+        },
+        {
+          "semantic": "leftUpperArm",
+          "target": 18,
+          "source": 19,
+          "target_name": "upper_arm.L",
+          "source_name": "DEF-upper_arm.L"
+        },
+        {
+          "semantic": "leftLowerArm",
+          "target": 19,
+          "source": 18,
+          "target_name": "lower_arm.L",
+          "source_name": "DEF-forearm.L"
+        },
+        {
+          "semantic": "leftHand",
+          "target": 20,
+          "source": 17,
+          "target_name": "hand.L",
+          "source_name": "DEF-hand.L"
+        },
+        {
+          "semantic": "rightShoulder",
+          "target": 41,
+          "source": 39,
+          "target_name": "shoulder.R",
+          "source_name": "DEF-shoulder.R"
+        },
+        {
+          "semantic": "rightUpperArm",
+          "target": 42,
+          "source": 38,
+          "target_name": "upper_arm.R",
+          "source_name": "DEF-upper_arm.R"
+        },
+        {
+          "semantic": "rightLowerArm",
+          "target": 43,
+          "source": 37,
+          "target_name": "lower_arm.R",
+          "source_name": "DEF-forearm.R"
+        },
+        {
+          "semantic": "rightHand",
+          "target": 44,
+          "source": 36,
+          "target_name": "hand.R",
+          "source_name": "DEF-hand.R"
+        }
+      ],
+      "unmapped_humanoid_slots": [
+        "leftEye",
+        "rightEye",
+        "leftThumbProximal",
+        "leftIndexProximal",
+        "leftLittleProximal",
+        "rightThumbProximal",
+        "rightIndexProximal",
+        "rightLittleProximal"
+      ],
+      "facing": {
+        "source": {
+          "left": [
+            1,
+            0,
+            0
+          ],
+          "forward": [
+            0,
+            0,
+            1
+          ]
+        },
+        "target": {
+          "left": [
+            -0.9999999999999962,
+            0,
+            8.74228251167951e-08
+          ],
+          "forward": [
+            -8.74228251167951e-08,
+            0,
+            -0.9999999999999962
+          ]
+        },
+        "alignment_quaternion": [
+          0,
+          -0.9999999999999991,
+          0,
+          4.31781777663045e-08
+        ]
+      },
+      "vertical_scale": 1.1335494041653216,
+      "reference_identity_max_error": 0,
+      "original_binary_prefix_bytes": 677036,
+      "preservation_verified": true,
+      "clips": [
+        {
+          "name": "Idle_Loop",
+          "duration": 2.5,
+          "samples": 76,
+          "tracks": 22,
+          "max_quaternion_norm_error": 2.220446049250313e-16,
+          "max_adjacent_rotation_radians": 0.012051628644701612,
+          "max_loop_seam_radians": 0.0068399543195740275,
+          "max_local_translation_drift_nonhips": 0,
+          "max_rotation_change_radians": 0.1508979091576454
+        },
+        {
+          "name": "Walk_Loop",
+          "duration": 1.3333333730697632,
+          "samples": 41,
+          "tracks": 22,
+          "max_quaternion_norm_error": 2.220446049250313e-16,
+          "max_adjacent_rotation_radians": 0.2776075657554773,
+          "max_loop_seam_radians": 2.9802322387695312e-08,
+          "max_local_translation_drift_nonhips": 0,
+          "max_rotation_change_radians": 1.2927582906468273
+        },
+        {
+          "name": "Jog_Fwd_Loop",
+          "duration": 0.9333333373069763,
+          "samples": 29,
+          "tracks": 22,
+          "max_quaternion_norm_error": 2.220446049250313e-16,
+          "max_adjacent_rotation_radians": 1.06347396398486,
+          "max_loop_seam_radians": 0.011353338723015891,
+          "max_local_translation_drift_nonhips": 0,
+          "max_rotation_change_radians": 2.2529237036960543
+        },
+        {
+          "name": "Sprint_Loop",
+          "duration": 0.6666666865348816,
+          "samples": 21,
+          "tracks": 22,
+          "max_quaternion_norm_error": 2.220446049250313e-16,
+          "max_adjacent_rotation_radians": 1.1845917953361598,
+          "max_loop_seam_radians": 0.011353151280821835,
+          "max_local_translation_drift_nonhips": 0,
+          "max_rotation_change_radians": 2.2694942721789872
+        },
+        {
+          "name": "Dance_Loop",
+          "duration": 1,
+          "samples": 31,
+          "tracks": 22,
+          "max_quaternion_norm_error": 2.220446049250313e-16,
+          "max_adjacent_rotation_radians": 0.18473554836432815,
+          "max_loop_seam_radians": 2.9802322387695312e-08,
+          "max_local_translation_drift_nonhips": 0,
+          "max_rotation_change_radians": 0.8920311757226773
+        }
+      ],
+      "visual_status": "reviewed-with-caveats",
+      "caveats": [
+        "Derived in-place glTF animation, not original creator animation.",
+        "Horizontal hips motion is locked to original rest position; source vertical displacement is scaled by leg-length ratio.",
+        "No foot IK, ground-contact correction, spring-bone physics, collisions, or procedural MToon effects. Foot sliding and accessory/body intersections can occur.",
+        "Fingers, eyes, jaw, tail and other non-humanoid extras retain original local transforms and inherit parent motion; no finger animation was baked.",
+        "Target nodes and humanoid assignments are used exactly as embedded, including Dona hips=Armature.",
+        "Source is the downloaded older Standard-1.0 store release containing 46 clips; not a claim to the latest itch release."
+      ],
+      "visual_caveats": [
+        "Bulky sleeves and trousers intersect; strong frontal foreshortening hides elbows in dance. Crown, tail and sleeve skins remain attached."
+      ],
+      "browser_verified": true
+    },
+    {
+      "id": "djkst-1",
+      "derived_id": "djkst-motion",
+      "archive_id": "djkst",
+      "file": "models/djkst.glb",
+      "original_file": "models/djkst-1.vrm",
+      "original_sha256": "2511496a76fc89b27bee47b237964272aa7f649efbf51984ce3cc5da426b6494",
+      "output_sha256": "20c58595fbc09373a173bd4c8203e5010429f58e084c8f9079e8c80ae5fbcb33",
+      "bytes": 2240140,
+      "sample_fps": 30,
+      "clip_names": [
+        "Idle_Loop",
+        "Walk_Loop",
+        "Jog_Fwd_Loop",
+        "Sprint_Loop",
+        "Dance_Loop"
+      ],
+      "mapping": [
+        {
+          "semantic": "hips",
+          "target": 1,
+          "source": 51,
+          "target_name": "hips",
+          "source_name": "DEF-hips"
+        },
+        {
+          "semantic": "leftUpperLeg",
+          "target": 8,
+          "source": 46,
+          "target_name": "leftUpperLeg",
+          "source_name": "DEF-thigh.L"
+        },
+        {
+          "semantic": "rightUpperLeg",
+          "target": 21,
+          "source": 50,
+          "target_name": "rightUpperLeg",
+          "source_name": "DEF-thigh.R"
+        },
+        {
+          "semantic": "leftLowerLeg",
+          "target": 9,
+          "source": 45,
+          "target_name": "leftLowerLeg",
+          "source_name": "DEF-shin.L"
+        },
+        {
+          "semantic": "rightLowerLeg",
+          "target": 22,
+          "source": 49,
+          "target_name": "rightLowerLeg",
+          "source_name": "DEF-shin.R"
+        },
+        {
+          "semantic": "leftFoot",
+          "target": 10,
+          "source": 44,
+          "target_name": "leftFoot",
+          "source_name": "DEF-foot.L"
+        },
+        {
+          "semantic": "rightFoot",
+          "target": 23,
+          "source": 48,
+          "target_name": "rightFoot",
+          "source_name": "DEF-foot.R"
+        },
+        {
+          "semantic": "spine",
+          "target": 34,
+          "source": 42,
+          "target_name": "spine",
+          "source_name": "DEF-spine.001"
+        },
+        {
+          "semantic": "chest",
+          "target": 35,
+          "source": 41,
+          "target_name": "chest",
+          "source_name": "DEF-spine.002"
+        },
+        {
+          "semantic": "neck",
+          "target": 49,
+          "source": 1,
+          "target_name": "neck",
+          "source_name": "DEF-neck"
+        },
+        {
+          "semantic": "head",
+          "target": 50,
+          "source": 0,
+          "target_name": "head",
+          "source_name": "DEF-head"
+        },
+        {
+          "semantic": "leftUpperArm",
+          "target": 40,
+          "source": 19,
+          "target_name": "leftUpperArm",
+          "source_name": "DEF-upper_arm.L"
+        },
+        {
+          "semantic": "rightUpperArm",
+          "target": 144,
+          "source": 38,
+          "target_name": "rightUpperArm",
+          "source_name": "DEF-upper_arm.R"
+        },
+        {
+          "semantic": "leftLowerArm",
+          "target": 41,
+          "source": 18,
+          "target_name": "leftLowerArm",
+          "source_name": "DEF-forearm.L"
+        },
+        {
+          "semantic": "rightLowerArm",
+          "target": 145,
+          "source": 37,
+          "target_name": "rightLowerArm",
+          "source_name": "DEF-forearm.R"
+        },
+        {
+          "semantic": "leftHand",
+          "target": 42,
+          "source": 17,
+          "target_name": "leftHand",
+          "source_name": "DEF-hand.L"
+        },
+        {
+          "semantic": "rightHand",
+          "target": 146,
+          "source": 36,
+          "target_name": "rightHand",
+          "source_name": "DEF-hand.R"
+        }
+      ],
+      "unmapped_humanoid_slots": [
+        "leftIndexProximal",
+        "leftMiddleProximal",
+        "leftLittleProximal",
+        "rightIndexProximal",
+        "rightMiddleProximal",
+        "rightLittleProximal"
+      ],
+      "facing": {
+        "source": {
+          "left": [
+            1,
+            0,
+            0
+          ],
+          "forward": [
+            0,
+            0,
+            1
+          ]
+        },
+        "target": {
+          "left": [
+            -1,
+            0,
+            0
+          ],
+          "forward": [
+            0,
+            0,
+            -1
+          ]
+        },
+        "alignment_quaternion": [
+          0,
+          1,
+          0,
+          0
+        ]
+      },
+      "vertical_scale": 0.6633427022123367,
+      "reference_identity_max_error": 0,
+      "original_binary_prefix_bytes": 2091968,
+      "preservation_verified": true,
+      "clips": [
+        {
+          "name": "Idle_Loop",
+          "duration": 2.5,
+          "samples": 76,
+          "tracks": 18,
+          "max_quaternion_norm_error": 2.220446049250313e-16,
+          "max_adjacent_rotation_radians": 0.012051628644701612,
+          "max_loop_seam_radians": 0.0068399543197038785,
+          "max_local_translation_drift_nonhips": 0,
+          "max_rotation_change_radians": 0.15089790915764836
+        },
+        {
+          "name": "Walk_Loop",
+          "duration": 1.3333333730697632,
+          "samples": 41,
+          "tracks": 18,
+          "max_quaternion_norm_error": 2.220446049250313e-16,
+          "max_adjacent_rotation_radians": 0.2776075657554789,
+          "max_loop_seam_radians": 2.9802322387695312e-08,
+          "max_local_translation_drift_nonhips": 0,
+          "max_rotation_change_radians": 1.2927582906468267
+        },
+        {
+          "name": "Jog_Fwd_Loop",
+          "duration": 0.9333333373069763,
+          "samples": 29,
+          "tracks": 18,
+          "max_quaternion_norm_error": 2.220446049250313e-16,
+          "max_adjacent_rotation_radians": 1.06347396398486,
+          "max_loop_seam_radians": 0.011353338723133238,
+          "max_local_translation_drift_nonhips": 0,
+          "max_rotation_change_radians": 2.2529237036960543
+        },
+        {
+          "name": "Sprint_Loop",
+          "duration": 0.6666666865348816,
+          "samples": 21,
+          "tracks": 18,
+          "max_quaternion_norm_error": 2.220446049250313e-16,
+          "max_adjacent_rotation_radians": 1.1845917953361593,
+          "max_loop_seam_radians": 0.011353151280900066,
+          "max_local_translation_drift_nonhips": 0,
+          "max_rotation_change_radians": 2.2694942721789872
+        },
+        {
+          "name": "Dance_Loop",
+          "duration": 1,
+          "samples": 31,
+          "tracks": 18,
+          "max_quaternion_norm_error": 2.220446049250313e-16,
+          "max_adjacent_rotation_radians": 0.18473554836433298,
+          "max_loop_seam_radians": 0,
+          "max_local_translation_drift_nonhips": 0,
+          "max_rotation_change_radians": 0.8920311757226773
+        }
+      ],
+      "visual_status": "reviewed-with-caveats",
+      "caveats": [
+        "Derived in-place glTF animation, not original creator animation.",
+        "Horizontal hips motion is locked to original rest position; source vertical displacement is scaled by leg-length ratio.",
+        "No foot IK, ground-contact correction, spring-bone physics, collisions, or procedural MToon effects. Foot sliding and accessory/body intersections can occur.",
+        "Fingers, eyes, jaw, tail and other non-humanoid extras retain original local transforms and inherit parent motion; no finger animation was baked.",
+        "Target nodes and humanoid assignments are used exactly as embedded, including Dona hips=Armature.",
+        "Source is the downloaded older Standard-1.0 store release containing 46 clips; not a claim to the latest itch release."
+      ],
+      "visual_caveats": [
+        "Raised thighs can intersect skirt hem; no cloth simulation."
+      ],
+      "browser_verified": true
+    },
+    {
+      "id": "dona-1",
+      "derived_id": "dona-motion",
+      "archive_id": "dona",
+      "file": "models/dona.glb",
+      "original_file": "models/dona-1.vrm",
+      "original_sha256": "323143ea79fdbd637966f8ee7583af291be4aca16de0f7dfe7fca3ceff3e6a98",
+      "output_sha256": "79bcfdf1fe69e850f1ceeea48aff7ea03da3f54432f2cb845236581b1a8ba9b4",
+      "bytes": 1379880,
+      "sample_fps": 30,
+      "clip_names": [
+        "Idle_Loop",
+        "Walk_Loop",
+        "Jog_Fwd_Loop",
+        "Sprint_Loop",
+        "Dance_Loop"
+      ],
+      "mapping": [
+        {
+          "semantic": "hips",
+          "target": 0,
+          "source": 51,
+          "target_name": "Armature",
+          "source_name": "DEF-hips"
+        },
+        {
+          "semantic": "leftUpperLeg",
+          "target": 109,
+          "source": 46,
+          "target_name": "leftUpperLeg",
+          "source_name": "DEF-thigh.L"
+        },
+        {
+          "semantic": "rightUpperLeg",
+          "target": 113,
+          "source": 50,
+          "target_name": "rightUpperLeg",
+          "source_name": "DEF-thigh.R"
+        },
+        {
+          "semantic": "leftLowerLeg",
+          "target": 110,
+          "source": 45,
+          "target_name": "leftLowerLeg",
+          "source_name": "DEF-shin.L"
+        },
+        {
+          "semantic": "rightLowerLeg",
+          "target": 114,
+          "source": 49,
+          "target_name": "rightLowerLeg",
+          "source_name": "DEF-shin.R"
+        },
+        {
+          "semantic": "leftFoot",
+          "target": 111,
+          "source": 44,
+          "target_name": "leftFoot",
+          "source_name": "DEF-foot.L"
+        },
+        {
+          "semantic": "rightFoot",
+          "target": 115,
+          "source": 48,
+          "target_name": "rightFoot",
+          "source_name": "DEF-foot.R"
+        },
+        {
+          "semantic": "spine",
+          "target": 1,
+          "source": 42,
+          "target_name": "hips",
+          "source_name": "DEF-spine.001"
+        },
+        {
+          "semantic": "chest",
+          "target": 6,
+          "source": 41,
+          "target_name": "spine",
+          "source_name": "DEF-spine.002"
+        },
+        {
+          "semantic": "neck",
+          "target": 20,
+          "source": 1,
+          "target_name": "neck",
+          "source_name": "DEF-neck"
+        },
+        {
+          "semantic": "head",
+          "target": 21,
+          "source": 0,
+          "target_name": "head",
+          "source_name": "DEF-head"
+        },
+        {
+          "semantic": "leftUpperArm",
+          "target": 8,
+          "source": 19,
+          "target_name": "leftUpperArm",
+          "source_name": "DEF-upper_arm.L"
+        },
+        {
+          "semantic": "rightUpperArm",
+          "target": 97,
+          "source": 38,
+          "target_name": "rightUpperArm",
+          "source_name": "DEF-upper_arm.R"
+        },
+        {
+          "semantic": "leftLowerArm",
+          "target": 9,
+          "source": 18,
+          "target_name": "leftLowerArm",
+          "source_name": "DEF-forearm.L"
+        },
+        {
+          "semantic": "rightLowerArm",
+          "target": 98,
+          "source": 37,
+          "target_name": "rightLowerArm",
+          "source_name": "DEF-forearm.R"
+        },
+        {
+          "semantic": "leftHand",
+          "target": 10,
+          "source": 17,
+          "target_name": "leftHand",
+          "source_name": "DEF-hand.L"
+        },
+        {
+          "semantic": "rightHand",
+          "target": 99,
+          "source": 36,
+          "target_name": "rightHand",
+          "source_name": "DEF-hand.R"
+        },
+        {
+          "semantic": "upperChest",
+          "target": 7,
+          "source": 40,
+          "target_name": "chest",
+          "source_name": "DEF-spine.003"
+        }
+      ],
+      "unmapped_humanoid_slots": [
+        "leftIndexProximal",
+        "leftIndexIntermediate",
+        "leftRingProximal",
+        "leftRingIntermediate",
+        "leftLittleProximal",
+        "leftLittleIntermediate",
+        "rightIndexProximal",
+        "rightIndexIntermediate",
+        "rightRingProximal",
+        "rightRingIntermediate",
+        "rightLittleProximal",
+        "rightLittleIntermediate"
+      ],
+      "facing": {
+        "source": {
+          "left": [
+            1,
+            0,
+            0
+          ],
+          "forward": [
+            0,
+            0,
+            1
+          ]
+        },
+        "target": {
+          "left": [
+            -1,
+            0,
+            0
+          ],
+          "forward": [
+            0,
+            0,
+            -1
+          ]
+        },
+        "alignment_quaternion": [
+          0,
+          1,
+          0,
+          0
+        ]
+      },
+      "vertical_scale": 0.70704224216385,
+      "reference_identity_max_error": 0,
+      "original_binary_prefix_bytes": 1240536,
+      "preservation_verified": true,
+      "clips": [
+        {
+          "name": "Idle_Loop",
+          "duration": 2.5,
+          "samples": 76,
+          "tracks": 19,
+          "max_quaternion_norm_error": 2.220446049250313e-16,
+          "max_adjacent_rotation_radians": 0.012051628644701612,
+          "max_loop_seam_radians": 0.0068399543197038785,
+          "max_local_translation_drift_nonhips": 0,
+          "max_rotation_change_radians": 0.15089790915764836
+        },
+        {
+          "name": "Walk_Loop",
+          "duration": 1.3333333730697632,
+          "samples": 41,
+          "tracks": 19,
+          "max_quaternion_norm_error": 2.220446049250313e-16,
+          "max_adjacent_rotation_radians": 0.2776075657554789,
+          "max_loop_seam_radians": 2.9802322387695312e-08,
+          "max_local_translation_drift_nonhips": 0,
+          "max_rotation_change_radians": 1.2927582906468267
+        },
+        {
+          "name": "Jog_Fwd_Loop",
+          "duration": 0.9333333373069763,
+          "samples": 29,
+          "tracks": 19,
+          "max_quaternion_norm_error": 2.220446049250313e-16,
+          "max_adjacent_rotation_radians": 1.06347396398486,
+          "max_loop_seam_radians": 0.011353338723055008,
+          "max_local_translation_drift_nonhips": 0,
+          "max_rotation_change_radians": 2.2529237036960543
+        },
+        {
+          "name": "Sprint_Loop",
+          "duration": 0.6666666865348816,
+          "samples": 21,
+          "tracks": 19,
+          "max_quaternion_norm_error": 2.220446049250313e-16,
+          "max_adjacent_rotation_radians": 1.1845917953361593,
+          "max_loop_seam_radians": 0.011353151280821835,
+          "max_local_translation_drift_nonhips": 0,
+          "max_rotation_change_radians": 2.2694942721789872
+        },
+        {
+          "name": "Dance_Loop",
+          "duration": 1,
+          "samples": 31,
+          "tracks": 19,
+          "max_quaternion_norm_error": 2.220446049250313e-16,
+          "max_adjacent_rotation_radians": 0.18473554836433298,
+          "max_loop_seam_radians": 4.2146848510894035e-08,
+          "max_local_translation_drift_nonhips": 0,
+          "max_rotation_change_radians": 0.8920311757226773
+        }
+      ],
+      "visual_status": "reviewed-with-caveats",
+      "caveats": [
+        "Derived in-place glTF animation, not original creator animation.",
+        "Horizontal hips motion is locked to original rest position; source vertical displacement is scaled by leg-length ratio.",
+        "No foot IK, ground-contact correction, spring-bone physics, collisions, or procedural MToon effects. Foot sliding and accessory/body intersections can occur.",
+        "Fingers, eyes, jaw, tail and other non-humanoid extras retain original local transforms and inherit parent motion; no finger animation was baked.",
+        "Target nodes and humanoid assignments are used exactly as embedded, including Dona hips=Armature.",
+        "Source is the downloaded older Standard-1.0 store release containing 46 clips; not a claim to the latest itch release."
+      ],
+      "visual_caveats": [
+        "Embedded unusual Armature hips mapping retained exactly; coherent skinned poses. Sleeves/cuffs overlap dress; twin-tails and halo remain rigidly inherited."
+      ],
+      "browser_verified": true
+    },
+    {
+      "id": "fica2.0-1",
+      "derived_id": "fica2.0-motion",
+      "archive_id": "fica2.0",
+      "file": "models/fica2.0.glb",
+      "original_file": "models/fica2.0-1.vrm",
+      "original_sha256": "a1d45e5ca1a62692cf44c5aa998c878c0e92d8e3c16d6a8bdd541f88eee06bdf",
+      "output_sha256": "b54e6318970f0368f63eac5c000a03482eb3496aa16a2445b66bfb4612fbb8be",
+      "bytes": 837508,
+      "sample_fps": 30,
+      "clip_names": [
+        "Idle_Loop",
+        "Walk_Loop",
+        "Jog_Fwd_Loop",
+        "Sprint_Loop",
+        "Dance_Loop"
+      ],
+      "mapping": [
+        {
+          "semantic": "hips",
+          "target": 1,
+          "source": 51,
+          "target_name": "hips",
+          "source_name": "DEF-hips"
+        },
+        {
+          "semantic": "leftUpperLeg",
+          "target": 74,
+          "source": 46,
+          "target_name": "upper_leg.L",
+          "source_name": "DEF-thigh.L"
+        },
+        {
+          "semantic": "rightUpperLeg",
+          "target": 78,
+          "source": 50,
+          "target_name": "upper_leg.R",
+          "source_name": "DEF-thigh.R"
+        },
+        {
+          "semantic": "leftLowerLeg",
+          "target": 75,
+          "source": 45,
+          "target_name": "lower_leg.L",
+          "source_name": "DEF-shin.L"
+        },
+        {
+          "semantic": "rightLowerLeg",
+          "target": 79,
+          "source": 49,
+          "target_name": "lower_leg.R",
+          "source_name": "DEF-shin.R"
+        },
+        {
+          "semantic": "leftFoot",
+          "target": 76,
+          "source": 44,
+          "target_name": "foot.L",
+          "source_name": "DEF-foot.L"
+        },
+        {
+          "semantic": "rightFoot",
+          "target": 80,
+          "source": 48,
+          "target_name": "foot.R",
+          "source_name": "DEF-foot.R"
+        },
+        {
+          "semantic": "spine",
+          "target": 2,
+          "source": 42,
+          "target_name": "spine",
+          "source_name": "DEF-spine.001"
+        },
+        {
+          "semantic": "chest",
+          "target": 3,
+          "source": 41,
+          "target_name": "chest",
+          "source_name": "DEF-spine.002"
+        },
+        {
+          "semantic": "neck",
+          "target": 6,
+          "source": 1,
+          "target_name": "neck",
+          "source_name": "DEF-neck"
+        },
+        {
+          "semantic": "head",
+          "target": 7,
+          "source": 0,
+          "target_name": "head",
+          "source_name": "DEF-head"
+        },
+        {
+          "semantic": "leftUpperArm",
+          "target": 24,
+          "source": 19,
+          "target_name": "upper_arm.L",
+          "source_name": "DEF-upper_arm.L"
+        },
+        {
+          "semantic": "rightUpperArm",
+          "target": 49,
+          "source": 38,
+          "target_name": "upper_arm.R",
+          "source_name": "DEF-upper_arm.R"
+        },
+        {
+          "semantic": "leftLowerArm",
+          "target": 25,
+          "source": 18,
+          "target_name": "lower_arm.L",
+          "source_name": "DEF-forearm.L"
+        },
+        {
+          "semantic": "rightLowerArm",
+          "target": 50,
+          "source": 37,
+          "target_name": "lower_arm.R",
+          "source_name": "DEF-forearm.R"
+        },
+        {
+          "semantic": "leftHand",
+          "target": 26,
+          "source": 17,
+          "target_name": "hand.L",
+          "source_name": "DEF-hand.L"
+        },
+        {
+          "semantic": "rightHand",
+          "target": 51,
+          "source": 36,
+          "target_name": "hand.R",
+          "source_name": "DEF-hand.R"
+        }
+      ],
+      "unmapped_humanoid_slots": [
+        "leftThumbProximal",
+        "leftThumbIntermediate",
+        "leftThumbDistal",
+        "leftIndexProximal",
+        "leftIndexIntermediate",
+        "leftIndexDistal",
+        "leftMiddleProximal",
+        "leftMiddleIntermediate",
+        "leftMiddleDistal",
+        "leftRingProximal",
+        "leftRingIntermediate",
+        "leftRingDistal",
+        "leftLittleProximal",
+        "leftLittleIntermediate",
+        "leftLittleDistal",
+        "rightThumbProximal",
+        "rightThumbIntermediate",
+        "rightThumbDistal",
+        "rightIndexProximal",
+        "rightIndexIntermediate",
+        "rightIndexDistal",
+        "rightMiddleProximal",
+        "rightMiddleIntermediate",
+        "rightMiddleDistal",
+        "rightRingProximal",
+        "rightRingIntermediate",
+        "rightRingDistal",
+        "rightLittleProximal",
+        "rightLittleIntermediate",
+        "rightLittleDistal"
+      ],
+      "facing": {
+        "source": {
+          "left": [
+            1,
+            0,
+            0
+          ],
+          "forward": [
+            0,
+            0,
+            1
+          ]
+        },
+        "target": {
+          "left": [
+            -1,
+            0,
+            0
+          ],
+          "forward": [
+            0,
+            0,
+            -1
+          ]
+        },
+        "alignment_quaternion": [
+          0,
+          1,
+          0,
+          0
+        ]
+      },
+      "vertical_scale": 0.7954699105668314,
+      "reference_identity_max_error": 0,
+      "original_binary_prefix_bytes": 723680,
+      "preservation_verified": true,
+      "clips": [
+        {
+          "name": "Idle_Loop",
+          "duration": 2.5,
+          "samples": 76,
+          "tracks": 18,
+          "max_quaternion_norm_error": 2.220446049250313e-16,
+          "max_adjacent_rotation_radians": 0.012051628644701612,
+          "max_loop_seam_radians": 0.0068399543197038785,
+          "max_local_translation_drift_nonhips": 0,
+          "max_rotation_change_radians": 0.15089790915764836
+        },
+        {
+          "name": "Walk_Loop",
+          "duration": 1.3333333730697632,
+          "samples": 41,
+          "tracks": 18,
+          "max_quaternion_norm_error": 2.220446049250313e-16,
+          "max_adjacent_rotation_radians": 0.2776075657554789,
+          "max_loop_seam_radians": 2.9802322387695312e-08,
+          "max_local_translation_drift_nonhips": 0,
+          "max_rotation_change_radians": 1.2927582906468267
+        },
+        {
+          "name": "Jog_Fwd_Loop",
+          "duration": 0.9333333373069763,
+          "samples": 29,
+          "tracks": 18,
+          "max_quaternion_norm_error": 2.220446049250313e-16,
+          "max_adjacent_rotation_radians": 1.06347396398486,
+          "max_loop_seam_radians": 0.011353338723133238,
+          "max_local_translation_drift_nonhips": 0,
+          "max_rotation_change_radians": 2.2529237036960543
+        },
+        {
+          "name": "Sprint_Loop",
+          "duration": 0.6666666865348816,
+          "samples": 21,
+          "tracks": 18,
+          "max_quaternion_norm_error": 2.220446049250313e-16,
+          "max_adjacent_rotation_radians": 1.1845917953361593,
+          "max_loop_seam_radians": 0.011353151280900066,
+          "max_local_translation_drift_nonhips": 0,
+          "max_rotation_change_radians": 2.2694942721789872
+        },
+        {
+          "name": "Dance_Loop",
+          "duration": 1,
+          "samples": 31,
+          "tracks": 18,
+          "max_quaternion_norm_error": 2.220446049250313e-16,
+          "max_adjacent_rotation_radians": 0.18473554836433298,
+          "max_loop_seam_radians": 0,
+          "max_local_translation_drift_nonhips": 0,
+          "max_rotation_change_radians": 0.8920311757226773
+        }
+      ],
+      "visual_status": "reviewed-with-caveats",
+      "caveats": [
+        "Derived in-place glTF animation, not original creator animation.",
+        "Horizontal hips motion is locked to original rest position; source vertical displacement is scaled by leg-length ratio.",
+        "No foot IK, ground-contact correction, spring-bone physics, collisions, or procedural MToon effects. Foot sliding and accessory/body intersections can occur.",
+        "Fingers, eyes, jaw, tail and other non-humanoid extras retain original local transforms and inherit parent motion; no finger animation was baked.",
+        "Target nodes and humanoid assignments are used exactly as embedded, including Dona hips=Armature.",
+        "Source is the downloaded older Standard-1.0 store release containing 46 clips; not a claim to the latest itch release."
+      ],
+      "visual_caveats": [
+        "Long hair/ribbons and straps intersect moving limbs. Boots have a tight lower margin in some poses."
+      ],
+      "browser_verified": true
+    },
+    {
+      "id": "i-1",
+      "derived_id": "i-motion",
+      "archive_id": "i",
+      "file": "models/i.glb",
+      "original_file": "models/i-1.vrm",
+      "original_sha256": "fd7b58afca173360e53e37f9e2832fe9f05844c51d5f3755ea4aa8536efea4e2",
+      "output_sha256": "1b4a47208eb10a45a3ae23fc37b22d218081338a4f0fec1dbdf82eba6cb448d0",
+      "bytes": 2139504,
+      "sample_fps": 30,
+      "clip_names": [
+        "Idle_Loop",
+        "Walk_Loop",
+        "Jog_Fwd_Loop",
+        "Sprint_Loop",
+        "Dance_Loop"
+      ],
+      "mapping": [
+        {
+          "semantic": "hips",
+          "target": 1,
+          "source": 51,
+          "target_name": "hips",
+          "source_name": "DEF-hips"
+        },
+        {
+          "semantic": "leftUpperLeg",
+          "target": 64,
+          "source": 46,
+          "target_name": "upper_leg.L",
+          "source_name": "DEF-thigh.L"
+        },
+        {
+          "semantic": "rightUpperLeg",
+          "target": 69,
+          "source": 50,
+          "target_name": "upper_leg.R",
+          "source_name": "DEF-thigh.R"
+        },
+        {
+          "semantic": "leftLowerLeg",
+          "target": 65,
+          "source": 45,
+          "target_name": "lower_leg.L",
+          "source_name": "DEF-shin.L"
+        },
+        {
+          "semantic": "rightLowerLeg",
+          "target": 70,
+          "source": 49,
+          "target_name": "lower_leg.R",
+          "source_name": "DEF-shin.R"
+        },
+        {
+          "semantic": "leftFoot",
+          "target": 66,
+          "source": 44,
+          "target_name": "foot.L",
+          "source_name": "DEF-foot.L"
+        },
+        {
+          "semantic": "rightFoot",
+          "target": 71,
+          "source": 48,
+          "target_name": "foot.R",
+          "source_name": "DEF-foot.R"
+        },
+        {
+          "semantic": "spine",
+          "target": 2,
+          "source": 42,
+          "target_name": "spine",
+          "source_name": "DEF-spine.001"
+        },
+        {
+          "semantic": "chest",
+          "target": 3,
+          "source": 41,
+          "target_name": "chest",
+          "source_name": "DEF-spine.002"
+        },
+        {
+          "semantic": "neck",
+          "target": 8,
+          "source": 1,
+          "target_name": "neck",
+          "source_name": "DEF-neck"
+        },
+        {
+          "semantic": "head",
+          "target": 9,
+          "source": 0,
+          "target_name": "head",
+          "source_name": "DEF-head"
+        },
+        {
+          "semantic": "leftShoulder",
+          "target": 22,
+          "source": 20,
+          "target_name": "shoulder.L",
+          "source_name": "DEF-shoulder.L"
+        },
+        {
+          "semantic": "rightShoulder",
+          "target": 42,
+          "source": 39,
+          "target_name": "shoulder.R",
+          "source_name": "DEF-shoulder.R"
+        },
+        {
+          "semantic": "leftUpperArm",
+          "target": 23,
+          "source": 19,
+          "target_name": "upper_arm.L",
+          "source_name": "DEF-upper_arm.L"
+        },
+        {
+          "semantic": "rightUpperArm",
+          "target": 43,
+          "source": 38,
+          "target_name": "upper_arm.R",
+          "source_name": "DEF-upper_arm.R"
+        },
+        {
+          "semantic": "leftLowerArm",
+          "target": 24,
+          "source": 18,
+          "target_name": "lower_arm.L",
+          "source_name": "DEF-forearm.L"
+        },
+        {
+          "semantic": "rightLowerArm",
+          "target": 44,
+          "source": 37,
+          "target_name": "lower_arm.R",
+          "source_name": "DEF-forearm.R"
+        },
+        {
+          "semantic": "leftHand",
+          "target": 25,
+          "source": 17,
+          "target_name": "hand.L",
+          "source_name": "DEF-hand.L"
+        },
+        {
+          "semantic": "rightHand",
+          "target": 45,
+          "source": 36,
+          "target_name": "hand.R",
+          "source_name": "DEF-hand.R"
+        },
+        {
+          "semantic": "leftToes",
+          "target": 67,
+          "source": 43,
+          "target_name": "toes.L",
+          "source_name": "DEF-toe.L"
+        },
+        {
+          "semantic": "rightToes",
+          "target": 72,
+          "source": 47,
+          "target_name": "toes.R",
+          "source_name": "DEF-toe.R"
+        }
+      ],
+      "unmapped_humanoid_slots": [
+        "leftThumbProximal",
+        "leftThumbIntermediate",
+        "leftThumbDistal",
+        "leftIndexProximal",
+        "leftIndexIntermediate",
+        "leftIndexDistal",
+        "leftMiddleProximal",
+        "leftMiddleIntermediate",
+        "leftMiddleDistal",
+        "leftLittleProximal",
+        "leftLittleIntermediate",
+        "leftLittleDistal",
+        "rightThumbProximal",
+        "rightThumbIntermediate",
+        "rightThumbDistal",
+        "rightIndexProximal",
+        "rightIndexIntermediate",
+        "rightIndexDistal",
+        "rightMiddleProximal",
+        "rightMiddleIntermediate",
+        "rightMiddleDistal",
+        "rightLittleProximal",
+        "rightLittleIntermediate",
+        "rightLittleDistal"
+      ],
+      "facing": {
+        "source": {
+          "left": [
+            1,
+            0,
+            0
+          ],
+          "forward": [
+            0,
+            0,
+            1
+          ]
+        },
+        "target": {
+          "left": [
+            -1,
+            0,
+            0
+          ],
+          "forward": [
+            0,
+            0,
+            -1
+          ]
+        },
+        "alignment_quaternion": [
+          0,
+          1,
+          0,
+          0
+        ]
+      },
+      "vertical_scale": 1.0234331114561852,
+      "reference_identity_max_error": 0,
+      "original_binary_prefix_bytes": 1986124,
+      "preservation_verified": true,
+      "clips": [
+        {
+          "name": "Idle_Loop",
+          "duration": 2.5,
+          "samples": 76,
+          "tracks": 22,
+          "max_quaternion_norm_error": 2.220446049250313e-16,
+          "max_adjacent_rotation_radians": 0.012051628644701612,
+          "max_loop_seam_radians": 0.0068399543197038785,
+          "max_local_translation_drift_nonhips": 0,
+          "max_rotation_change_radians": 0.15089790915764836
+        },
+        {
+          "name": "Walk_Loop",
+          "duration": 1.3333333730697632,
+          "samples": 41,
+          "tracks": 22,
+          "max_quaternion_norm_error": 2.220446049250313e-16,
+          "max_adjacent_rotation_radians": 0.2776075657554789,
+          "max_loop_seam_radians": 2.9802322387695312e-08,
+          "max_local_translation_drift_nonhips": 0,
+          "max_rotation_change_radians": 1.2927582906468267
+        },
+        {
+          "name": "Jog_Fwd_Loop",
+          "duration": 0.9333333373069763,
+          "samples": 29,
+          "tracks": 22,
+          "max_quaternion_norm_error": 2.220446049250313e-16,
+          "max_adjacent_rotation_radians": 1.06347396398486,
+          "max_loop_seam_radians": 0.011353338723055008,
+          "max_local_translation_drift_nonhips": 0,
+          "max_rotation_change_radians": 2.2529237036960543
+        },
+        {
+          "name": "Sprint_Loop",
+          "duration": 0.6666666865348816,
+          "samples": 21,
+          "tracks": 22,
+          "max_quaternion_norm_error": 2.220446049250313e-16,
+          "max_adjacent_rotation_radians": 1.1845917953361593,
+          "max_loop_seam_radians": 0.011353151280821835,
+          "max_local_translation_drift_nonhips": 0,
+          "max_rotation_change_radians": 2.2694942721789872
+        },
+        {
+          "name": "Dance_Loop",
+          "duration": 1,
+          "samples": 31,
+          "tracks": 22,
+          "max_quaternion_norm_error": 2.220446049250313e-16,
+          "max_adjacent_rotation_radians": 0.18473554836433298,
+          "max_loop_seam_radians": 2.9802322387695312e-08,
+          "max_local_translation_drift_nonhips": 0,
+          "max_rotation_change_radians": 0.8920311757226773
+        }
+      ],
+      "visual_status": "reviewed-with-caveats",
+      "caveats": [
+        "Derived in-place glTF animation, not original creator animation.",
+        "Horizontal hips motion is locked to original rest position; source vertical displacement is scaled by leg-length ratio.",
+        "No foot IK, ground-contact correction, spring-bone physics, collisions, or procedural MToon effects. Foot sliding and accessory/body intersections can occur.",
+        "Fingers, eyes, jaw, tail and other non-humanoid extras retain original local transforms and inherit parent motion; no finger animation was baked.",
+        "Target nodes and humanoid assignments are used exactly as embedded, including Dona hips=Armature.",
+        "Source is the downloaded older Standard-1.0 store release containing 46 clips; not a claim to the latest itch release."
+      ],
+      "visual_caveats": [
+        "Shirt hem intersects hands/raised thigh; boots have a tight lower margin. Six consecutive walk frames show coherent limb motion; no contact guarantee."
+      ],
+      "browser_verified": true
+    },
+    {
+      "id": "ivuy-1",
+      "derived_id": "ivuy-motion",
+      "archive_id": "ivuy",
+      "file": "models/ivuy.glb",
+      "original_file": "models/ivuy-1.vrm",
+      "original_sha256": "c6f8a53eab48ac90797e717f4d16e3ce58931a8f0e73615a8ca1d65c7477cc86",
+      "output_sha256": "77fdb589936c41a78c6308cbd6bcb53bc3d441510c7cdcfab3d158ea8c73f610",
+      "bytes": 1018132,
+      "sample_fps": 30,
+      "clip_names": [
+        "Idle_Loop",
+        "Walk_Loop",
+        "Jog_Fwd_Loop",
+        "Sprint_Loop",
+        "Dance_Loop"
+      ],
+      "mapping": [
+        {
+          "semantic": "hips",
+          "target": 1,
+          "source": 51,
+          "target_name": "hips",
+          "source_name": "DEF-hips"
+        },
+        {
+          "semantic": "leftUpperLeg",
+          "target": 43,
+          "source": 46,
+          "target_name": "upper_leg.L",
+          "source_name": "DEF-thigh.L"
+        },
+        {
+          "semantic": "rightUpperLeg",
+          "target": 47,
+          "source": 50,
+          "target_name": "upper_leg.R",
+          "source_name": "DEF-thigh.R"
+        },
+        {
+          "semantic": "leftLowerLeg",
+          "target": 44,
+          "source": 45,
+          "target_name": "lower_leg.L",
+          "source_name": "DEF-shin.L"
+        },
+        {
+          "semantic": "rightLowerLeg",
+          "target": 48,
+          "source": 49,
+          "target_name": "lower_leg.R",
+          "source_name": "DEF-shin.R"
+        },
+        {
+          "semantic": "leftFoot",
+          "target": 45,
+          "source": 44,
+          "target_name": "foot.L",
+          "source_name": "DEF-foot.L"
+        },
+        {
+          "semantic": "rightFoot",
+          "target": 49,
+          "source": 48,
+          "target_name": "foot.R",
+          "source_name": "DEF-foot.R"
+        },
+        {
+          "semantic": "spine",
+          "target": 2,
+          "source": 42,
+          "target_name": "spine",
+          "source_name": "DEF-spine.001"
+        },
+        {
+          "semantic": "chest",
+          "target": 3,
+          "source": 41,
+          "target_name": "chest",
+          "source_name": "DEF-spine.002"
+        },
+        {
+          "semantic": "neck",
+          "target": 4,
+          "source": 1,
+          "target_name": "neck",
+          "source_name": "DEF-neck"
+        },
+        {
+          "semantic": "head",
+          "target": 5,
+          "source": 0,
+          "target_name": "head",
+          "source_name": "DEF-head"
+        },
+        {
+          "semantic": "leftUpperArm",
+          "target": 25,
+          "source": 19,
+          "target_name": "upper_arm.L",
+          "source_name": "DEF-upper_arm.L"
+        },
+        {
+          "semantic": "rightUpperArm",
+          "target": 34,
+          "source": 38,
+          "target_name": "upper_arm.R",
+          "source_name": "DEF-upper_arm.R"
+        },
+        {
+          "semantic": "leftLowerArm",
+          "target": 26,
+          "source": 18,
+          "target_name": "lower_arm.L",
+          "source_name": "DEF-forearm.L"
+        },
+        {
+          "semantic": "rightLowerArm",
+          "target": 35,
+          "source": 37,
+          "target_name": "lower_arm.R",
+          "source_name": "DEF-forearm.R"
+        },
+        {
+          "semantic": "leftHand",
+          "target": 27,
+          "source": 17,
+          "target_name": "hand.L",
+          "source_name": "DEF-hand.L"
+        },
+        {
+          "semantic": "rightHand",
+          "target": 36,
+          "source": 36,
+          "target_name": "hand.R",
+          "source_name": "DEF-hand.R"
+        }
+      ],
+      "unmapped_humanoid_slots": [
+        "leftThumbProximal",
+        "leftIndexProximal",
+        "leftLittleProximal",
+        "rightThumbProximal",
+        "rightIndexProximal",
+        "rightLittleProximal"
+      ],
+      "facing": {
+        "source": {
+          "left": [
+            1,
+            0,
+            0
+          ],
+          "forward": [
+            0,
+            0,
+            1
+          ]
+        },
+        "target": {
+          "left": [
+            -0.9999999999999999,
+            0,
+            0
+          ],
+          "forward": [
+            0,
+            0,
+            -1
+          ]
+        },
+        "alignment_quaternion": [
+          0,
+          1,
+          0,
+          0
+        ]
+      },
+      "vertical_scale": 0.5969680042284774,
+      "reference_identity_max_error": 0,
+      "original_binary_prefix_bytes": 912156,
+      "preservation_verified": true,
+      "clips": [
+        {
+          "name": "Idle_Loop",
+          "duration": 2.5,
+          "samples": 76,
+          "tracks": 18,
+          "max_quaternion_norm_error": 2.220446049250313e-16,
+          "max_adjacent_rotation_radians": 0.012051628644701612,
+          "max_loop_seam_radians": 0.0068399543197038785,
+          "max_local_translation_drift_nonhips": 0,
+          "max_rotation_change_radians": 0.15089790915764836
+        },
+        {
+          "name": "Walk_Loop",
+          "duration": 1.3333333730697632,
+          "samples": 41,
+          "tracks": 18,
+          "max_quaternion_norm_error": 2.220446049250313e-16,
+          "max_adjacent_rotation_radians": 0.2776075657554789,
+          "max_loop_seam_radians": 2.9802322387695312e-08,
+          "max_local_translation_drift_nonhips": 0,
+          "max_rotation_change_radians": 1.2927582906468267
+        },
+        {
+          "name": "Jog_Fwd_Loop",
+          "duration": 0.9333333373069763,
+          "samples": 29,
+          "tracks": 18,
+          "max_quaternion_norm_error": 2.220446049250313e-16,
+          "max_adjacent_rotation_radians": 1.06347396398486,
+          "max_loop_seam_radians": 0.011353338723133238,
+          "max_local_translation_drift_nonhips": 0,
+          "max_rotation_change_radians": 2.2529237036960543
+        },
+        {
+          "name": "Sprint_Loop",
+          "duration": 0.6666666865348816,
+          "samples": 21,
+          "tracks": 18,
+          "max_quaternion_norm_error": 2.220446049250313e-16,
+          "max_adjacent_rotation_radians": 1.1845917953361593,
+          "max_loop_seam_radians": 0.011353151280900066,
+          "max_local_translation_drift_nonhips": 0,
+          "max_rotation_change_radians": 2.2694942721789872
+        },
+        {
+          "name": "Dance_Loop",
+          "duration": 1,
+          "samples": 31,
+          "tracks": 18,
+          "max_quaternion_norm_error": 2.220446049250313e-16,
+          "max_adjacent_rotation_radians": 0.18473554836433298,
+          "max_loop_seam_radians": 0,
+          "max_local_translation_drift_nonhips": 0,
+          "max_rotation_change_radians": 0.8920311757226773
+        }
+      ],
+      "visual_status": "reviewed-with-caveats",
+      "caveats": [
+        "Derived in-place glTF animation, not original creator animation.",
+        "Horizontal hips motion is locked to original rest position; source vertical displacement is scaled by leg-length ratio.",
+        "No foot IK, ground-contact correction, spring-bone physics, collisions, or procedural MToon effects. Foot sliding and accessory/body intersections can occur.",
+        "Fingers, eyes, jaw, tail and other non-humanoid extras retain original local transforms and inherit parent motion; no finger animation was baked.",
+        "Target nodes and humanoid assignments are used exactly as embedded, including Dona hips=Armature.",
+        "Source is the downloaded older Standard-1.0 store release containing 46 clips; not a claim to the latest itch release."
+      ],
+      "visual_caveats": [
+        "Forearm/hand visibly passes through fixed hip satchel; original accessory weights not edited."
+      ],
+      "browser_verified": true
+    },
+    {
+      "id": "k-1",
+      "derived_id": "k-motion",
+      "archive_id": "k",
+      "file": "models/k.glb",
+      "original_file": "models/k-1.vrm",
+      "original_sha256": "a1d4dd3e5502342346d9c0fc7035e8d8929f7d9a287facb4b27d052f8476547b",
+      "output_sha256": "773378a6375934afd248c147843056a56a1773dd14a3b2e09f8c32a91ba87c0f",
+      "bytes": 498308,
+      "sample_fps": 30,
+      "clip_names": [
+        "Idle_Loop",
+        "Walk_Loop",
+        "Jog_Fwd_Loop",
+        "Sprint_Loop",
+        "Dance_Loop"
+      ],
+      "mapping": [
+        {
+          "semantic": "hips",
+          "target": 1,
+          "source": 51,
+          "target_name": "hips",
+          "source_name": "DEF-hips"
+        },
+        {
+          "semantic": "leftUpperLeg",
+          "target": 75,
+          "source": 46,
+          "target_name": "upper_leg.L",
+          "source_name": "DEF-thigh.L"
+        },
+        {
+          "semantic": "rightUpperLeg",
+          "target": 80,
+          "source": 50,
+          "target_name": "upper_leg.R",
+          "source_name": "DEF-thigh.R"
+        },
+        {
+          "semantic": "leftLowerLeg",
+          "target": 76,
+          "source": 45,
+          "target_name": "lower_leg.L",
+          "source_name": "DEF-shin.L"
+        },
+        {
+          "semantic": "rightLowerLeg",
+          "target": 81,
+          "source": 49,
+          "target_name": "lower_leg.R",
+          "source_name": "DEF-shin.R"
+        },
+        {
+          "semantic": "spine",
+          "target": 2,
+          "source": 42,
+          "target_name": "spine",
+          "source_name": "DEF-spine.001"
+        },
+        {
+          "semantic": "chest",
+          "target": 3,
+          "source": 41,
+          "target_name": "chest",
+          "source_name": "DEF-spine.002"
+        },
+        {
+          "semantic": "neck",
+          "target": 8,
+          "source": 1,
+          "target_name": "neck",
+          "source_name": "DEF-neck"
+        },
+        {
+          "semantic": "head",
+          "target": 9,
+          "source": 0,
+          "target_name": "head",
+          "source_name": "DEF-head"
+        },
+        {
+          "semantic": "leftUpperArm",
+          "target": 28,
+          "source": 19,
+          "target_name": "upper_arm.L",
+          "source_name": "DEF-upper_arm.L"
+        },
+        {
+          "semantic": "rightUpperArm",
+          "target": 52,
+          "source": 38,
+          "target_name": "upper_arm.R",
+          "source_name": "DEF-upper_arm.R"
+        },
+        {
+          "semantic": "leftLowerArm",
+          "target": 29,
+          "source": 18,
+          "target_name": "lower_arm.L",
+          "source_name": "DEF-forearm.L"
+        },
+        {
+          "semantic": "rightLowerArm",
+          "target": 53,
+          "source": 37,
+          "target_name": "lower_arm.R",
+          "source_name": "DEF-forearm.R"
+        },
+        {
+          "semantic": "leftHand",
+          "target": 30,
+          "source": 17,
+          "target_name": "hand.L",
+          "source_name": "DEF-hand.L"
+        },
+        {
+          "semantic": "rightHand",
+          "target": 54,
+          "source": 36,
+          "target_name": "hand.R",
+          "source_name": "DEF-hand.R"
+        },
+        {
+          "semantic": "leftFoot",
+          "target": 77,
+          "source": 44,
+          "target_name": "foot.L",
+          "source_name": "DEF-foot.L"
+        },
+        {
+          "semantic": "rightFoot",
+          "target": 82,
+          "source": 48,
+          "target_name": "foot.R",
+          "source_name": "DEF-foot.R"
+        }
+      ],
+      "unmapped_humanoid_slots": [],
+      "facing": {
+        "source": {
+          "left": [
+            1,
+            0,
+            0
+          ],
+          "forward": [
+            0,
+            0,
+            1
+          ]
+        },
+        "target": {
+          "left": [
+            -1,
+            0,
+            0
+          ],
+          "forward": [
+            0,
+            0,
+            -1
+          ]
+        },
+        "alignment_quaternion": [
+          0,
+          1,
+          0,
+          0
+        ]
+      },
+      "vertical_scale": 0.559391745618554,
+      "reference_identity_max_error": 0,
+      "original_binary_prefix_bytes": 388088,
+      "preservation_verified": true,
+      "clips": [
+        {
+          "name": "Idle_Loop",
+          "duration": 2.5,
+          "samples": 76,
+          "tracks": 18,
+          "max_quaternion_norm_error": 2.220446049250313e-16,
+          "max_adjacent_rotation_radians": 0.012051628644701612,
+          "max_loop_seam_radians": 0.0068399543197038785,
+          "max_local_translation_drift_nonhips": 0,
+          "max_rotation_change_radians": 0.15089790915764836
+        },
+        {
+          "name": "Walk_Loop",
+          "duration": 1.3333333730697632,
+          "samples": 41,
+          "tracks": 18,
+          "max_quaternion_norm_error": 2.220446049250313e-16,
+          "max_adjacent_rotation_radians": 0.2776075657554789,
+          "max_loop_seam_radians": 2.9802322387695312e-08,
+          "max_local_translation_drift_nonhips": 0,
+          "max_rotation_change_radians": 1.2927582906468267
+        },
+        {
+          "name": "Jog_Fwd_Loop",
+          "duration": 0.9333333373069763,
+          "samples": 29,
+          "tracks": 18,
+          "max_quaternion_norm_error": 2.220446049250313e-16,
+          "max_adjacent_rotation_radians": 1.06347396398486,
+          "max_loop_seam_radians": 0.011353338723133238,
+          "max_local_translation_drift_nonhips": 0,
+          "max_rotation_change_radians": 2.2529237036960543
+        },
+        {
+          "name": "Sprint_Loop",
+          "duration": 0.6666666865348816,
+          "samples": 21,
+          "tracks": 18,
+          "max_quaternion_norm_error": 2.220446049250313e-16,
+          "max_adjacent_rotation_radians": 1.1845917953361593,
+          "max_loop_seam_radians": 0.011353151280900066,
+          "max_local_translation_drift_nonhips": 0,
+          "max_rotation_change_radians": 2.2694942721789872
+        },
+        {
+          "name": "Dance_Loop",
+          "duration": 1,
+          "samples": 31,
+          "tracks": 18,
+          "max_quaternion_norm_error": 2.220446049250313e-16,
+          "max_adjacent_rotation_radians": 0.18473554836433298,
+          "max_loop_seam_radians": 0,
+          "max_local_translation_drift_nonhips": 0,
+          "max_rotation_change_radians": 0.8920311757226773
+        }
+      ],
+      "visual_status": "reviewed-with-caveats",
+      "caveats": [
+        "Derived in-place glTF animation, not original creator animation.",
+        "Horizontal hips motion is locked to original rest position; source vertical displacement is scaled by leg-length ratio.",
+        "No foot IK, ground-contact correction, spring-bone physics, collisions, or procedural MToon effects. Foot sliding and accessory/body intersections can occur.",
+        "Fingers, eyes, jaw, tail and other non-humanoid extras retain original local transforms and inherit parent motion; no finger animation was baked.",
+        "Target nodes and humanoid assignments are used exactly as embedded, including Dona hips=Armature.",
+        "Source is the downloaded older Standard-1.0 store release containing 46 clips; not a claim to the latest itch release."
+      ],
+      "visual_caveats": [
+        "Oversized gloves substantially overlap hips, jacket and each other in some clips; no collision correction."
+      ],
+      "browser_verified": true
+    },
+    {
+      "id": "kugt-1",
+      "derived_id": "kugt-motion",
+      "archive_id": "kugt",
+      "file": "models/kugt.glb",
+      "original_file": "models/kugt-1.vrm",
+      "original_sha256": "086d71ad06042465ddff5613b3a02194433524a3106e9ed73835cdb85178bf82",
+      "output_sha256": "ce03236b9feefb008c650c22f5af3c50c57cdcb8b5e664ef108b2aa20656bc56",
+      "bytes": 1165952,
+      "sample_fps": 30,
+      "clip_names": [
+        "Idle_Loop",
+        "Walk_Loop",
+        "Jog_Fwd_Loop",
+        "Sprint_Loop",
+        "Dance_Loop"
+      ],
+      "mapping": [
+        {
+          "semantic": "hips",
+          "target": 1,
+          "source": 51,
+          "target_name": "hips",
+          "source_name": "DEF-hips"
+        },
+        {
+          "semantic": "leftUpperLeg",
+          "target": 36,
+          "source": 46,
+          "target_name": "upper_leg.L",
+          "source_name": "DEF-thigh.L"
+        },
+        {
+          "semantic": "rightUpperLeg",
+          "target": 41,
+          "source": 50,
+          "target_name": "upper_leg.R",
+          "source_name": "DEF-thigh.R"
+        },
+        {
+          "semantic": "leftLowerLeg",
+          "target": 37,
+          "source": 45,
+          "target_name": "lower_leg.L",
+          "source_name": "DEF-shin.L"
+        },
+        {
+          "semantic": "rightLowerLeg",
+          "target": 42,
+          "source": 49,
+          "target_name": "lower_leg.R",
+          "source_name": "DEF-shin.R"
+        },
+        {
+          "semantic": "leftFoot",
+          "target": 38,
+          "source": 44,
+          "target_name": "foot.L",
+          "source_name": "DEF-foot.L"
+        },
+        {
+          "semantic": "rightFoot",
+          "target": 43,
+          "source": 48,
+          "target_name": "foot.R",
+          "source_name": "DEF-foot.R"
+        },
+        {
+          "semantic": "spine",
+          "target": 6,
+          "source": 42,
+          "target_name": "spine",
+          "source_name": "DEF-spine.001"
+        },
+        {
+          "semantic": "neck",
+          "target": 8,
+          "source": 1,
+          "target_name": "neck",
+          "source_name": "DEF-neck"
+        },
+        {
+          "semantic": "head",
+          "target": 9,
+          "source": 0,
+          "target_name": "head",
+          "source_name": "DEF-head"
+        },
+        {
+          "semantic": "leftShoulder",
+          "target": 20,
+          "source": 20,
+          "target_name": "shoulder.L",
+          "source_name": "DEF-shoulder.L"
+        },
+        {
+          "semantic": "rightShoulder",
+          "target": 28,
+          "source": 39,
+          "target_name": "shoulder.R",
+          "source_name": "DEF-shoulder.R"
+        },
+        {
+          "semantic": "leftUpperArm",
+          "target": 21,
+          "source": 19,
+          "target_name": "upper_arm.L",
+          "source_name": "DEF-upper_arm.L"
+        },
+        {
+          "semantic": "rightUpperArm",
+          "target": 29,
+          "source": 38,
+          "target_name": "upper_arm.R",
+          "source_name": "DEF-upper_arm.R"
+        },
+        {
+          "semantic": "leftLowerArm",
+          "target": 22,
+          "source": 18,
+          "target_name": "lower_arm.L",
+          "source_name": "DEF-forearm.L"
+        },
+        {
+          "semantic": "rightLowerArm",
+          "target": 30,
+          "source": 37,
+          "target_name": "lower_arm.R",
+          "source_name": "DEF-forearm.R"
+        },
+        {
+          "semantic": "leftHand",
+          "target": 23,
+          "source": 17,
+          "target_name": "hand.L",
+          "source_name": "DEF-hand.L"
+        },
+        {
+          "semantic": "rightHand",
+          "target": 31,
+          "source": 36,
+          "target_name": "hand.R",
+          "source_name": "DEF-hand.R"
+        },
+        {
+          "semantic": "chest",
+          "target": 7,
+          "source": 41,
+          "target_name": "chest",
+          "source_name": "DEF-spine.002"
+        }
+      ],
+      "unmapped_humanoid_slots": [
+        "leftIndexProximal",
+        "leftLittleProximal",
+        "rightIndexProximal",
+        "rightLittleProximal"
+      ],
+      "facing": {
+        "source": {
+          "left": [
+            1,
+            0,
+            0
+          ],
+          "forward": [
+            0,
+            0,
+            1
+          ]
+        },
+        "target": {
+          "left": [
+            -1,
+            0,
+            0
+          ],
+          "forward": [
+            0,
+            0,
+            -1
+          ]
+        },
+        "alignment_quaternion": [
+          0,
+          1,
+          0,
+          0
+        ]
+      },
+      "vertical_scale": 0.7285321629103788,
+      "reference_identity_max_error": 0,
+      "original_binary_prefix_bytes": 1048112,
+      "preservation_verified": true,
+      "clips": [
+        {
+          "name": "Idle_Loop",
+          "duration": 2.5,
+          "samples": 76,
+          "tracks": 20,
+          "max_quaternion_norm_error": 2.220446049250313e-16,
+          "max_adjacent_rotation_radians": 0.012051628644701612,
+          "max_loop_seam_radians": 0.0068399543197038785,
+          "max_local_translation_drift_nonhips": 0,
+          "max_rotation_change_radians": 0.15089790915764836
+        },
+        {
+          "name": "Walk_Loop",
+          "duration": 1.3333333730697632,
+          "samples": 41,
+          "tracks": 20,
+          "max_quaternion_norm_error": 2.220446049250313e-16,
+          "max_adjacent_rotation_radians": 0.2776075657554789,
+          "max_loop_seam_radians": 2.9802322387695312e-08,
+          "max_local_translation_drift_nonhips": 0,
+          "max_rotation_change_radians": 1.2927582906468267
+        },
+        {
+          "name": "Jog_Fwd_Loop",
+          "duration": 0.9333333373069763,
+          "samples": 29,
+          "tracks": 20,
+          "max_quaternion_norm_error": 2.220446049250313e-16,
+          "max_adjacent_rotation_radians": 1.06347396398486,
+          "max_loop_seam_radians": 0.011353338723055008,
+          "max_local_translation_drift_nonhips": 0,
+          "max_rotation_change_radians": 2.2529237036960543
+        },
+        {
+          "name": "Sprint_Loop",
+          "duration": 0.6666666865348816,
+          "samples": 21,
+          "tracks": 20,
+          "max_quaternion_norm_error": 2.220446049250313e-16,
+          "max_adjacent_rotation_radians": 1.1845917953361593,
+          "max_loop_seam_radians": 0.011353151280821835,
+          "max_local_translation_drift_nonhips": 0,
+          "max_rotation_change_radians": 2.2694942721789872
+        },
+        {
+          "name": "Dance_Loop",
+          "duration": 1,
+          "samples": 31,
+          "tracks": 20,
+          "max_quaternion_norm_error": 2.220446049250313e-16,
+          "max_adjacent_rotation_radians": 0.18473554836433298,
+          "max_loop_seam_radians": 0,
+          "max_local_translation_drift_nonhips": 0,
+          "max_rotation_change_radians": 0.8920311757226773
+        }
+      ],
+      "visual_status": "reviewed-with-caveats",
+      "caveats": [
+        "Derived in-place glTF animation, not original creator animation.",
+        "Horizontal hips motion is locked to original rest position; source vertical displacement is scaled by leg-length ratio.",
+        "No foot IK, ground-contact correction, spring-bone physics, collisions, or procedural MToon effects. Foot sliding and accessory/body intersections can occur.",
+        "Fingers, eyes, jaw, tail and other non-humanoid extras retain original local transforms and inherit parent motion; no finger animation was baked.",
+        "Target nodes and humanoid assignments are used exactly as embedded, including Dona hips=Armature.",
+        "Source is the downloaded older Standard-1.0 store release containing 46 clips; not a claim to the latest itch release."
+      ],
+      "visual_caveats": [
+        "Most pronounced preserved-weight limitation: arms/paws intersect flared hip geometry, and shorts form angular folds during raised-leg poses. Skeleton remains coherent; not production-clean clothing deformation."
+      ],
+      "browser_verified": true
+    },
+    {
+      "id": "qketuki-1",
+      "derived_id": "qketuki-motion",
+      "archive_id": "qketuki",
+      "file": "models/qketuki.glb",
+      "original_file": "models/qketuki-1.vrm",
+      "original_sha256": "8c187ba4f42f319214516424397a092abb9346eb7a7e43d5ea7e366227ca345e",
+      "output_sha256": "db7f0e8c3630b089f920bf236a2d5e753a00600b7ee344e90d58dd63d1ed178a",
+      "bytes": 2242264,
+      "sample_fps": 30,
+      "clip_names": [
+        "Idle_Loop",
+        "Walk_Loop",
+        "Jog_Fwd_Loop",
+        "Sprint_Loop",
+        "Dance_Loop"
+      ],
+      "mapping": [
+        {
+          "semantic": "hips",
+          "target": 1,
+          "source": 51,
+          "target_name": "hips",
+          "source_name": "DEF-hips"
+        },
+        {
+          "semantic": "leftUpperLeg",
+          "target": 80,
+          "source": 46,
+          "target_name": "upper_leg.L",
+          "source_name": "DEF-thigh.L"
+        },
+        {
+          "semantic": "rightUpperLeg",
+          "target": 85,
+          "source": 50,
+          "target_name": "upper_leg.R",
+          "source_name": "DEF-thigh.R"
+        },
+        {
+          "semantic": "leftLowerLeg",
+          "target": 81,
+          "source": 45,
+          "target_name": "lower_leg.L",
+          "source_name": "DEF-shin.L"
+        },
+        {
+          "semantic": "rightLowerLeg",
+          "target": 86,
+          "source": 49,
+          "target_name": "lower_leg.R",
+          "source_name": "DEF-shin.R"
+        },
+        {
+          "semantic": "leftFoot",
+          "target": 82,
+          "source": 44,
+          "target_name": "foot.L",
+          "source_name": "DEF-foot.L"
+        },
+        {
+          "semantic": "rightFoot",
+          "target": 87,
+          "source": 48,
+          "target_name": "foot.R",
+          "source_name": "DEF-foot.R"
+        },
+        {
+          "semantic": "spine",
+          "target": 2,
+          "source": 42,
+          "target_name": "spine",
+          "source_name": "DEF-spine.001"
+        },
+        {
+          "semantic": "neck",
+          "target": 8,
+          "source": 1,
+          "target_name": "neck",
+          "source_name": "DEF-neck"
+        },
+        {
+          "semantic": "head",
+          "target": 9,
+          "source": 0,
+          "target_name": "head",
+          "source_name": "DEF-head"
+        },
+        {
+          "semantic": "leftShoulder",
+          "target": 32,
+          "source": 20,
+          "target_name": "shoulder.L",
+          "source_name": "DEF-shoulder.L"
+        },
+        {
+          "semantic": "rightShoulder",
+          "target": 56,
+          "source": 39,
+          "target_name": "shoulder.R",
+          "source_name": "DEF-shoulder.R"
+        },
+        {
+          "semantic": "leftUpperArm",
+          "target": 33,
+          "source": 19,
+          "target_name": "upper_arm.L",
+          "source_name": "DEF-upper_arm.L"
+        },
+        {
+          "semantic": "rightUpperArm",
+          "target": 57,
+          "source": 38,
+          "target_name": "upper_arm.R",
+          "source_name": "DEF-upper_arm.R"
+        },
+        {
+          "semantic": "leftLowerArm",
+          "target": 34,
+          "source": 18,
+          "target_name": "lower_arm.L",
+          "source_name": "DEF-forearm.L"
+        },
+        {
+          "semantic": "rightLowerArm",
+          "target": 58,
+          "source": 37,
+          "target_name": "lower_arm.R",
+          "source_name": "DEF-forearm.R"
+        },
+        {
+          "semantic": "leftHand",
+          "target": 35,
+          "source": 17,
+          "target_name": "hand.L",
+          "source_name": "DEF-hand.L"
+        },
+        {
+          "semantic": "rightHand",
+          "target": 59,
+          "source": 36,
+          "target_name": "hand.R",
+          "source_name": "DEF-hand.R"
+        },
+        {
+          "semantic": "chest",
+          "target": 3,
+          "source": 41,
+          "target_name": "chest",
+          "source_name": "DEF-spine.002"
+        }
+      ],
+      "unmapped_humanoid_slots": [
+        "leftThumbProximal",
+        "leftThumbIntermediate",
+        "leftThumbDistal",
+        "leftIndexProximal",
+        "leftIndexIntermediate",
+        "leftIndexDistal",
+        "leftMiddleProximal",
+        "leftMiddleIntermediate",
+        "leftMiddleDistal",
+        "leftRingProximal",
+        "leftRingIntermediate",
+        "leftRingDistal",
+        "leftLittleProximal",
+        "leftLittleIntermediate",
+        "leftLittleDistal",
+        "rightThumbProximal",
+        "rightThumbIntermediate",
+        "rightThumbDistal",
+        "rightIndexProximal",
+        "rightIndexIntermediate",
+        "rightIndexDistal",
+        "rightMiddleProximal",
+        "rightMiddleIntermediate",
+        "rightMiddleDistal",
+        "rightRingProximal",
+        "rightRingIntermediate",
+        "rightRingDistal",
+        "rightLittleProximal",
+        "rightLittleIntermediate",
+        "rightLittleDistal"
+      ],
+      "facing": {
+        "source": {
+          "left": [
+            1,
+            0,
+            0
+          ],
+          "forward": [
+            0,
+            0,
+            1
+          ]
+        },
+        "target": {
+          "left": [
+            -1,
+            0,
+            0
+          ],
+          "forward": [
+            0,
+            0,
+            -1
+          ]
+        },
+        "alignment_quaternion": [
+          0,
+          1,
+          0,
+          0
+        ]
+      },
+      "vertical_scale": 0.9203897034673837,
+      "reference_identity_max_error": 0,
+      "original_binary_prefix_bytes": 2110668,
+      "preservation_verified": true,
+      "clips": [
+        {
+          "name": "Idle_Loop",
+          "duration": 2.5,
+          "samples": 76,
+          "tracks": 20,
+          "max_quaternion_norm_error": 2.220446049250313e-16,
+          "max_adjacent_rotation_radians": 0.012051628644701612,
+          "max_loop_seam_radians": 0.0068399543197038785,
+          "max_local_translation_drift_nonhips": 0,
+          "max_rotation_change_radians": 0.15089790915764836
+        },
+        {
+          "name": "Walk_Loop",
+          "duration": 1.3333333730697632,
+          "samples": 41,
+          "tracks": 20,
+          "max_quaternion_norm_error": 2.220446049250313e-16,
+          "max_adjacent_rotation_radians": 0.2776075657554789,
+          "max_loop_seam_radians": 2.9802322387695312e-08,
+          "max_local_translation_drift_nonhips": 0,
+          "max_rotation_change_radians": 1.2927582906468267
+        },
+        {
+          "name": "Jog_Fwd_Loop",
+          "duration": 0.9333333373069763,
+          "samples": 29,
+          "tracks": 20,
+          "max_quaternion_norm_error": 2.220446049250313e-16,
+          "max_adjacent_rotation_radians": 1.06347396398486,
+          "max_loop_seam_radians": 0.011353338723055008,
+          "max_local_translation_drift_nonhips": 0,
+          "max_rotation_change_radians": 2.2529237036960543
+        },
+        {
+          "name": "Sprint_Loop",
+          "duration": 0.6666666865348816,
+          "samples": 21,
+          "tracks": 20,
+          "max_quaternion_norm_error": 2.220446049250313e-16,
+          "max_adjacent_rotation_radians": 1.1845917953361593,
+          "max_loop_seam_radians": 0.011353151280821835,
+          "max_local_translation_drift_nonhips": 0,
+          "max_rotation_change_radians": 2.2694942721789872
+        },
+        {
+          "name": "Dance_Loop",
+          "duration": 1,
+          "samples": 31,
+          "tracks": 20,
+          "max_quaternion_norm_error": 2.220446049250313e-16,
+          "max_adjacent_rotation_radians": 0.18473554836433298,
+          "max_loop_seam_radians": 0,
+          "max_local_translation_drift_nonhips": 0,
+          "max_rotation_change_radians": 0.8920311757226773
+        }
+      ],
+      "visual_status": "reviewed-with-caveats",
+      "caveats": [
+        "Derived in-place glTF animation, not original creator animation.",
+        "Horizontal hips motion is locked to original rest position; source vertical displacement is scaled by leg-length ratio.",
+        "No foot IK, ground-contact correction, spring-bone physics, collisions, or procedural MToon effects. Foot sliding and accessory/body intersections can occur.",
+        "Fingers, eyes, jaw, tail and other non-humanoid extras retain original local transforms and inherit parent motion; no finger animation was baked.",
+        "Target nodes and humanoid assignments are used exactly as embedded, including Dona hips=Armature.",
+        "Source is the downloaded older Standard-1.0 store release containing 46 clips; not a claim to the latest itch release."
+      ],
+      "visual_caveats": [
+        "Raised thigh penetrates gown in jog/sprint; IV tube/wrist contact is loose and can overlap. No tube or gown simulation."
+      ],
+      "browser_verified": true
+    }
+  ],
+  "verification": {
+    "numerical": {
+      "passed": true,
+      "models": 10,
+      "model_clip_combinations": 50,
+      "quaternion_keys": 36234,
+      "max_stored_float32_quaternion_norm_error": 4.110911233645709e-08,
+      "max_hips_horizontal_drift": 1.075057987076633e-09,
+      "all_original_hashes_match": true,
+      "all_original_binary_prefixes_match": true,
+      "original_graph_and_mesh_resources_identical": true,
+      "nonhips_translations_and_all_scales_unchanged": true,
+      "interpolation_synthetic_branches": [
+        "LINEAR",
+        "STEP",
+        "CUBICSPLINE"
+      ]
+    },
+    "browser_report": "qa/browser-results.json",
+    "visual_review": "visual-review.json",
+    "browser": "owned headless Chromium with Mesa software GL",
+    "godot_tested": false,
+    "fatstacks_touched": false
+  },
+  "visual_review": {
+    "status": "reviewed-with-caveats",
+    "scope": "Inspected actual browser-rendered original plus five clip poses at 35% duration for every model (two 30-panel contact sheets); two-phase full-size dance comparisons for Dona, akuma and qketuki; six consecutive 30 fps walk frames for i. Browser automation rendered both 35% and 65% phases for all 50 combinations.",
+    "observations": "No exploded skeletons, detached limbs, obvious severe arm twists or frame-edge cropping in the inspected poses. Materials retain the textured unlit appearance. Consecutive walk frames are coherent without abrupt flips.",
+    "not_claimed": [
+      "Perfect ground contact or foot locking",
+      "Collision-free skinning",
+      "Cloth or accessory physics",
+      "Every frame of every clip manually reviewed",
+      "Godot or FATSTACKS execution"
+    ],
+    "per_model": {
+      "0000ik-1": "Small cuff/torso overlaps during locomotion; otherwise coherent at inspected poses.",
+      "akuma-1": "Bulky sleeves and trousers intersect; strong frontal foreshortening hides elbows in dance. Crown, tail and sleeve skins remain attached.",
+      "djkst-1": "Raised thighs can intersect skirt hem; no cloth simulation.",
+      "dona-1": "Embedded unusual Armature hips mapping retained exactly; coherent skinned poses. Sleeves/cuffs overlap dress; twin-tails and halo remain rigidly inherited.",
+      "fica2.0-1": "Long hair/ribbons and straps intersect moving limbs. Boots have a tight lower margin in some poses.",
+      "i-1": "Shirt hem intersects hands/raised thigh; boots have a tight lower margin. Six consecutive walk frames show coherent limb motion; no contact guarantee.",
+      "ivuy-1": "Forearm/hand visibly passes through fixed hip satchel; original accessory weights not edited.",
+      "k-1": "Oversized gloves substantially overlap hips, jacket and each other in some clips; no collision correction.",
+      "kugt-1": "Most pronounced preserved-weight limitation: arms/paws intersect flared hip geometry, and shorts form angular folds during raised-leg poses. Skeleton remains coherent; not production-clean clothing deformation.",
+      "qketuki-1": "Raised thigh penetrates gown in jog/sprint; IV tube/wrist contact is loose and can overlap. No tube or gown simulation."
+    },
+    "evidence": [
+      "qa/contact-1.jpg",
+      "qa/contact-2.jpg",
+      "qa/dona-dance-phases.jpg",
+      "qa/akuma-dance-phases.jpg",
+      "qa/qketuki-dance-phases.jpg",
+      "qa/walk-consecutive.jpg",
+      "qa/browser-results.json",
+      "qa/numerical-results.json"
+    ]
+  }
+}
