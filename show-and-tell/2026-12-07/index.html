@@ -1,0 +1,738 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="color-scheme" content="dark">
+<meta name="robots" content="index,follow">
+<meta name="description" content="Source notes for the December 7 Show &amp; Tell: the Look Closer recut, its chapters and captions, the makers’ links, and four illustrations from the game-design discussion.">
+<title>Look Closer — Recut · Show &amp; Tell 7 December 2026 · Star-projector Lab</title>
+<link rel="icon" href="../../assets/mw-lantern.png" type="image/png">
+<link rel="stylesheet" href="../../style.css">
+<style>
+.night-hero{display:grid;grid-template-columns:minmax(0,1fr) 340px;gap:26px;align-items:start;margin-bottom:22px}
+.night-hero .poster{background:#241b30;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;display:flex;align-items:center;justify-content:center}
+.night-hero .poster img{width:100%;height:auto;display:block;object-fit:contain}
+.actions{display:flex;flex-wrap:wrap;gap:10px 14px;margin:16px 0 0}
+.btn{display:inline-flex;align-items:center;gap:8px;min-height:46px;padding:10px 15px;border-radius:8px;
+     font-size:13px;font-weight:600;text-decoration:none;background:var(--raised);border:1px solid #9b80ad;color:var(--ink)}
+.btn:hover{border-color:var(--pink);text-decoration:underline}
+.btn.primary{background:#463246;border-color:#be9474;color:var(--amber)}
+.btn small{font:11px var(--mono);font-weight:400;color:var(--muted)}
+.runtimes{display:flex;flex-wrap:wrap;gap:6px 18px;margin:12px 0 0;font:11px var(--mono);color:var(--muted)}
+.runtimes b{color:var(--green);font-weight:400}
+
+h2.sec{font:normal 23px/1.25 Georgia,serif;margin:34px 0 6px;letter-spacing:-.01em}
+.sec-note{font-size:13px;line-height:1.7;color:var(--muted);margin:0 0 16px;max-width:760px}
+
+.brought{display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:14px;margin:0 0 8px}
+.brought article{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:16px 18px;
+  display:flex;flex-direction:column}
+.brought h3{margin:0 0 4px;font:normal 17px/1.3 Georgia,serif;color:var(--ink)}
+.brought .who{font:10px/1.6 var(--mono);letter-spacing:.1em;color:var(--green);margin:0 0 8px}
+.brought p{margin:0 0 10px;font-size:13px;line-height:1.65;color:var(--muted)}
+.brought a{font-size:12px;color:var(--pink);text-decoration:none;display:inline-flex;align-items:center;min-height:36px;margin-top:auto}
+.brought a:hover{text-decoration:underline}
+.brought .nolink{font:11px var(--mono);color:var(--dim);margin-top:auto;min-height:36px;display:inline-flex;align-items:center}
+
+.chapters{columns:2;column-gap:40px;margin:0 0 6px;padding:0;list-style:none;font-size:13px}
+.chapters li{break-inside:avoid;display:flex;gap:12px;padding:5px 0;border-bottom:1px solid #3d3048}
+.chapters .ts{font:11px var(--mono);color:var(--amber);flex:none;min-width:62px;padding-top:1px}
+.chapters .nm{color:var(--muted)}
+
+.shelf{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:16px;margin:0 0 10px;align-items:start}
+.shelf figure{margin:0;background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden}
+.shelf img{width:100%;height:auto;display:block;background:#241b30}
+.shelf figcaption{padding:11px 14px 14px;font-size:12px;line-height:1.55;color:var(--muted)}
+.shelf figcaption b{display:block;color:var(--ink);font-weight:600;margin-bottom:3px;font-size:13px}
+.tagline{font:10px/1.5 var(--mono);letter-spacing:.06em;color:var(--dim);text-transform:uppercase;margin-top:6px;display:block}
+.tagline.unused{color:#d9a0a0}
+
+.reader{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:6px 20px;max-height:560px;overflow-y:auto;scrollbar-color:var(--line) var(--surface)}
+.reader::-webkit-scrollbar{width:10px}.reader::-webkit-scrollbar-thumb{background:var(--line);border-radius:5px}
+.turn{padding:11px 0;border-bottom:1px solid #463755;display:grid;grid-template-columns:66px minmax(0,1fr);gap:14px}
+.turn:last-child{border-bottom:0}
+.turn .stamp{font:11px var(--mono);color:var(--dim);padding-top:2px}
+.turn .say{font-size:13px;line-height:1.72;color:var(--muted)}
+.turn .spk{font:600 10px/1.5 var(--mono);letter-spacing:.09em;color:var(--green);display:block;margin-bottom:2px}
+.dl{display:flex;flex-wrap:wrap;gap:8px 16px;margin:14px 0 0;font-size:12px}
+.dl a{color:var(--pink);text-decoration:none;display:inline-flex;align-items:center;min-height:36px}
+.dl a:hover{text-decoration:underline}
+
+.not-here{background:#2b2236;border:1px solid #8d6b8c;border-left:3px solid var(--amber);border-radius:10px;
+          padding:18px 22px;margin:10px 0 0;font-size:13px;line-height:1.75;color:var(--muted)}
+.not-here strong{color:var(--amber)}
+.not-here ul{margin:10px 0 0;padding-left:20px}
+.not-here li{margin:5px 0}
+.not-here code{font:12px var(--mono);color:var(--green);background:#241b30;padding:1px 5px;border-radius:4px}
+
+@media(max-width:900px){
+  .night-hero{grid-template-columns:1fr}
+  .night-hero .poster{order:-1}
+  .chapters{columns:1}
+}
+/* The site's mobile grid is four equal columns sized for short labels; these
+   section names are longer, so give them two columns of their own. */
+@media(max-width:760px){
+  .rail nav{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .nav{justify-content:flex-start;overflow:hidden;text-overflow:ellipsis}
+}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<div class="shell">
+  <aside class="rail">
+    <a class="wordmark" href="/" aria-label="Star-projector Lab"><img class="mark" src="../../assets/mw-pipfox.png" alt="" width="48" height="48"><span>STAR-PROJECTOR<br><b>LAB</b></span></a>
+    <p class="rail-caption">A lantern-lit workshop<br>in the woods.</p>
+    <nav aria-label="Sections">
+      <a class="nav active" href="/show-and-tell/"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M3 4h18v17H3Zm0 1q10 4 3 15m15-15q-10 4-3 15M8 21h8"/></svg> All the nights</a>
+      <a class="nav" href="#brought"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M4 7h16v13H4zM9 7V4h6v3"/></svg> What was brought</a>
+      <a class="nav" href="#shelf"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M4 5h7v7H4zM13 5h7v7h-7zM4 14h7v7H4zM13 14h7v7h-7z"/></svg> The source shelf</a>
+      <a class="nav" href="#conversation"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M4 5h16v11H9l-5 4z"/></svg> The conversation</a>
+    </nav>
+    <div class="rail-note"><span class="eyebrow">YOU ARE AT THE WINDOW</span><p>A rock, a plant, a television. Which one would you look at twice?</p></div>
+    <div class="rail-bottom"><span class="dot"></span> MOONWOOD / SPL<br><span class="small">A place for the things we make.</span></div>
+  </aside>
+  <div class="workspace">
+    <header class="topbar"><span class="crumb">SPL <span>/</span> SHOW &amp; TELL <span>/</span> 2026-12-07</span><span class="private-mark"><span class="dot"></span> OPEN WEB</span></header>
+    <main id="main">
+
+      <div class="night-hero">
+        <div>
+          <p class="eyebrow">SHOW &amp; TELL MONDAYS · 2026-12-07 · SOURCE SHELF</p>
+          <h1>Look Closer — Recut</h1>
+          <p class="intro">Kaya finds a cube that’s barely a speck in three Godot windows. Josh picks out a half-hidden bag of Aussie Bites. In Refraction’s Edge, a slight change of colour gives a portal away. The question that ties the night together: what should happen when a player looks closer?</p>
+          <div class="actions">
+            <a class="btn primary" href="https://youtu.be/shMlJa9ul6Q">▶ Watch the recut <small>17:07</small></a>
+            <a class="btn" href="https://youtu.be/Pxlob2VFy2g">Full reconstruction <small>1:42:07</small></a>
+          </div>
+          <p class="runtimes"><span><b>Date</b> 7 December 2026</span><span><b>In the room</b> Kaya, Anthony, Josh, Jack and Pip</span></p>
+        </div>
+        <a class="poster" href="https://youtu.be/shMlJa9ul6Q" aria-label="Watch the recut"><img src="../../assets/films/shMlJa9ul6Q.jpg" alt="Look Closer poster: Paint spirals, character viewer, three Godot clients, a cabin, groceries and a glowing portal." width="340"></a>
+      </div>
+
+      <h2 class="sec" id="brought">What was brought</h2>
+      <p class="sec-note">The work on screen and where to find it. The links go to the makers’ releases or to the lab pages shown in the film.</p>
+      <div class="brought">
+          <article>
+            <p class="who">KAYA</p>
+            <h3>Six saves of BRB</h3>
+            <p>One Microsoft Paint canvas: flat fills give way to spray and spirals, then the letters come back in lavender. The six saves let you follow each change.</p>
+            <a href="/brb/">See the six passes ↗</a>
+          </article>
+          <article>
+            <p class="who">WLILY / TERU64 · VIEWER BY PIP FOR KAYA</p>
+            <h3>A face you can try on</h3>
+            <p>The character models and art are wlily’s. Pip built the archive viewer for Kaya; in the demo, the face and eyes move under the viewer’s controls.</p>
+            <a href="/wlily/">Open the viewer and its source credits ↗</a>
+          </article>
+          <article>
+            <p class="who">KAYA</p>
+            <h3>Three clients, one distant cube</h3>
+            <p>Three windows look into the same Godot scene. The cube is there; spotting it is another matter. The itch page is an older public build, not the December demo.</p>
+            <a href="https://cubensis-alice.itch.io/websocketforwardingmultiplayer">Kaya’s published multiplayer prototype ↗</a>
+          </article>
+          <article>
+            <p class="who">JOSH + ANTHONY</p>
+            <h3>Refraction’s Edge</h3>
+            <p>Anthony compares the old cabin with the furniture he’s rebuilding. Then Josh shows the portal in motion: once you spot the colour change at its edge, it’s hard to look anywhere else. The jam build predates this work in progress.</p>
+            <a href="https://ciph3rzer0.itch.io/refractions-edge">Play the original jam entry ↗</a>
+          </article>
+          <article>
+            <p class="who">ANTHONY</p>
+            <h3>Harmonies and a Christmas interlude</h3>
+            <p>Anthony brings a vocal-harmony experiment. The recut also plays a separate excerpt from Cold Christmas Parking Lot; whether it’s the Christmas song the room remembered is still an open question.</p>
+            <a href="https://soundcloud.com/anthony-phillip-katona/211226-song-a-day-8-cold-christmas-parking-lot">Hear Anthony’s original release ↗</a>
+          </article>
+          <article>
+            <p class="who">JOSH</p>
+            <h3>The almost-hidden Aussie Bites</h3>
+            <p>A grocery prototype matches a receipt against a pile of shopping. The package name is hidden in the photo: the app supplies a guess from context, and Josh checks it.</p>
+
+          </article>
+      </div>
+
+      <h2 class="sec" id="references">Also on screen</h2>
+      <p class="sec-note"><a href="https://www.youtube.com/watch?v=Xr3s4uPAbbg">DAY JOB — Pilot</a> is Paul Georghiou’s animation, the film the room watches at the start. <a href="https://teamhoray.com/games/sephiria">Sephiria</a>, by TEAM HORAY, is the “bunny game” at the close; its picture is a reference, not footage of Jack playing.</p>
+      <h2 class="sec" id="chapters">Jump into the recut</h2>
+      <p class="sec-note">These times open the 17:07 recut at the start of each chapter. The full reconstruction has its own chapter clock.</p>
+      <ol class="chapters">
+            <li><span class="ts">0:00</span><a class="nm" href="https://youtu.be/shMlJa9ul6Q?t=0">Look closer</a></li>
+            <li><span class="ts">0:20</span><a class="nm" href="https://youtu.be/shMlJa9ul6Q?t=20">A strange little film</a></li>
+            <li><span class="ts">0:52</span><a class="nm" href="https://youtu.be/shMlJa9ul6Q?t=52">Art while the AI thinks</a></li>
+            <li><span class="ts">2:08</span><a class="nm" href="https://youtu.be/shMlJa9ul6Q?t=128">The character archive</a></li>
+            <li><span class="ts">3:39</span><a class="nm" href="https://youtu.be/shMlJa9ul6Q?t=219">Three clients, and a very distant cube</a></li>
+            <li><span class="ts">5:57</span><a class="nm" href="https://youtu.be/shMlJa9ul6Q?t=357">Refurbishing Refraction’s Edge</a></li>
+            <li><span class="ts">7:19</span><a class="nm" href="https://youtu.be/shMlJa9ul6Q?t=439">Harmonies and a Christmas interlude</a></li>
+            <li><span class="ts">8:33</span><a class="nm" href="https://youtu.be/shMlJa9ul6Q?t=513">Happy accidents</a></li>
+            <li><span class="ts">9:21</span><a class="nm" href="https://youtu.be/shMlJa9ul6Q?t=561">The half-hidden Aussie Bites</a></li>
+            <li><span class="ts">11:03</span><a class="nm" href="https://youtu.be/shMlJa9ul6Q?t=663">A portal—and the seam you cannot unsee</a></li>
+            <li><span class="ts">13:26</span><a class="nm" href="https://youtu.be/shMlJa9ul6Q?t=806">What should looking do?</a></li>
+            <li><span class="ts">16:39</span><a class="nm" href="https://youtu.be/shMlJa9ul6Q?t=999">One more game</a></li>
+      </ol>
+
+
+      <h2 class="sec" id="shelf">What should looking do?</h2>
+      <p class="sec-note">Four stills from Pip’s editorial storyboards for the recut. They illustrate a concern and some ideas the room wanted to try, not gameplay footage or features the team decided to ship.</p>
+      <div class="shelf">
+          <figure>
+            <a href="img/worth-looking.webp"><img src="img/worth-looking.webp" alt="A gaze marker moves between a rock, a potted plant and a television." loading="lazy"></a>
+            <figcaption><b>Which objects matter?</b>Anthony asks how a player knows what is worth a second look. If everything might hide a clue, checking every rock starts to feel like homework.</figcaption>
+          </figure>
+          <figure>
+            <a href="img/optional-reward.webp"><img src="img/optional-reward.webp" alt="The plant blooms as the gaze marker moves on." loading="lazy"></a>
+            <figcaption><b>Let the plant bloom</b>Kaya suggests a reward you can enjoy and walk past. The plant flowers when noticed; it needn’t open a door or advance a quest.</figcaption>
+          </figure>
+          <figure>
+            <a href="img/detail.webp"><img src="img/detail.webp" alt="A television fills in from a white silhouette to a detailed outline." loading="lazy"></a>
+            <figcaption><b>Let the detail arrive</b>A plain silhouette picks up a screen and dials while you watch. Kaya suggests letting the image tell you what your attention is doing.</figcaption>
+          </figure>
+          <figure>
+            <a href="img/return.webp"><img src="img/return.webp" alt="Two drawings compare the same glances: one television fades, the other keeps its detail." loading="lazy"></a>
+            <figcaption><b>What if the object remembered your glance?</b>Josh proposes keeping the detail you’ve already uncovered when you look away. The two rows compare that idea with starting over; neither is a measurement of the game.</figcaption>
+          </figure>
+      </div>
+
+
+      <h2 class="sec" id="conversation">The conversation</h2>
+      <p class="sec-note">The recut’s speaker-labelled captions, grouped here for reading. They’re a reviewed automatic transcript, not a verbatim record. The downloads keep the original cue timings.</p>
+      <div class="reader" tabindex="0" role="region" aria-label="Transcript of the curated evening">
+          <div class="turn" id="cue-1">
+            <span class="stamp">0:04</span>
+            <div class="say"><span class="spk">Anthony</span>Me and Pip and Pip and Kaya.</div>
+          </div>
+          <div class="turn" id="cue-2">
+            <span class="stamp">0:08</span>
+            <div class="say"><span class="spk">Kaya</span>As usual, Pip&#x27;s on time and I&#x27;m not. I guess I was, like, almost on time.</div>
+          </div>
+          <div class="turn" id="cue-3">
+            <span class="stamp">0:13</span>
+            <div class="say"><span class="spk">Anthony</span>It was like 15 minutes early.</div>
+          </div>
+          <div class="turn" id="cue-4">
+            <span class="stamp">0:17</span>
+            <div class="say"><span class="spk">Kaya</span>Typical.</div>
+          </div>
+          <div class="turn" id="cue-5">
+            <span class="stamp">0:17</span>
+            <div class="say"><span class="spk">Anthony</span>And then second Pip was five minutes later.</div>
+          </div>
+          <div class="turn" id="cue-6">
+            <span class="stamp">0:22</span>
+            <div class="say"><span class="spk">Kaya</span>Something I haven&#x27;t watched yet, yeah, I don&#x27;t know.</div>
+          </div>
+          <div class="turn" id="cue-7">
+            <span class="stamp">0:25</span>
+            <div class="say"><span class="spk">DAY JOB (media)</span>it&#x27;s the hub of the community.</div>
+          </div>
+          <div class="turn" id="cue-8">
+            <span class="stamp">0:25</span>
+            <div class="say"><span class="spk">Anthony</span>Hell yeah.</div>
+          </div>
+          <div class="turn" id="cue-9">
+            <span class="stamp">0:27</span>
+            <div class="say"><span class="spk">DAY JOB (media)</span>and it draws in wild animals.</div>
+          </div>
+          <div class="turn" id="cue-10">
+            <span class="stamp">0:27</span>
+            <div class="say"><span class="spk">Anthony</span>Oh, it&#x27;s like a fucking... Oh, yeah, I&#x27;ve seen shorts from this.</div>
+          </div>
+          <div class="turn" id="cue-11">
+            <span class="stamp">0:29</span>
+            <div class="say"><span class="spk">DAY JOB (media)</span>from far and wide. I&#x27;m talking about customers. not actual wild...</div>
+          </div>
+          <div class="turn" id="cue-12">
+            <span class="stamp">0:41</span>
+            <div class="say"><span class="spk">Kaya</span>Make sure I don&#x27;t forget about this one. I&#x27;m more intrigued than I was.</div>
+          </div>
+          <div class="turn" id="cue-13">
+            <span class="stamp">0:48</span>
+            <div class="say"><span class="spk">Anthony</span>I like that opening frame as an album cover.</div>
+          </div>
+          <div class="turn" id="cue-14">
+            <span class="stamp">0:52</span>
+            <div class="say"><span class="spk">Kaya</span>I also was real high last night.</div>
+          </div>
+          <div class="turn" id="cue-15">
+            <span class="stamp">0:53</span>
+            <div class="say"><span class="spk">Anthony</span>That was evocative.</div>
+          </div>
+          <div class="turn" id="cue-16">
+            <span class="stamp">0:54</span>
+            <div class="say"><span class="spk">Kaya</span>I was just fucking doodling in MS Paint.</div>
+          </div>
+          <div class="turn" id="cue-17">
+            <span class="stamp">0:58</span>
+            <div class="say"><span class="spk">Anthony</span>Nice.</div>
+          </div>
+          <div class="turn" id="cue-18">
+            <span class="stamp">1:00</span>
+            <div class="say"><span class="spk">Kaya</span>Um, I was mostly just waiting on fucking AI responses. Like, I know that I enjoy just, like, fucking scribbling with crayons and shit. So it&#x27;s not like I was that, like, it&#x27;s not, I expect it to be some amount of fun. But it was, like, a lot more cathartic than I I think I even expected it to be. I know I saved some earlier versions. Like, I literally just had black text BRB, I think, when I went to go pee. And I would put this up because I was streaming and away from my computer. And then I kind of thought it looked like a butterfly at one point. That was probably before I scribbled all this lighter purple stuff. I think at one point I just copied this and just kept stamping stamping it over and over again. Something like that. I thought it was an interesting way to get texture.</div>
+          </div>
+          <div class="turn" id="cue-19">
+            <span class="stamp">1:55</span>
+            <div class="say"><span class="spk">Josh</span>What&#x27;s up?</div>
+          </div>
+          <div class="turn" id="cue-20">
+            <span class="stamp">1:57</span>
+            <div class="say"><span class="spk">Anthony</span>Look at Kaya&#x27;s art.</div>
+          </div>
+          <div class="turn" id="cue-21">
+            <span class="stamp">1:59</span>
+            <div class="say"><span class="spk">Josh</span>The AI art.</div>
+          </div>
+          <div class="turn" id="cue-22">
+            <span class="stamp">2:00</span>
+            <div class="say"><span class="spk">Kaya</span>Quote, quote, unquote, or no, it&#x27;s, it&#x27;s, it&#x27;s pure human. Yeah, I guess waiting for the AI.</div>
+          </div>
+          <div class="turn" id="cue-23">
+            <span class="stamp">2:02</span>
+            <div class="say"><span class="spk">Anthony</span>Art while she waited for the AI.</div>
+          </div>
+          <div class="turn" id="cue-24">
+            <span class="stamp">2:08</span>
+            <div class="say"><span class="spk">Kaya</span>Also, I think Pip is actually listening this time. I don&#x27;t know, Pip, can you advance the slide? I actually don&#x27;t feel like waiting for that to work. Pip side quest, yeah. Where is that? I basically. Asked, um... to go find me some open game art or whatever, like some character models. And it found these, oh yeah, that took a long time. Also a different voice.</div>
+          </div>
+          <div class="turn" id="cue-25">
+            <span class="stamp">2:29</span>
+            <div class="say"><span class="spk">Pip</span>Done. Advanced. And it&#x27;s paused there, so it&#x27;ll sit until you move it again. Small heads up, the controller says it&#x27;s on 4 while the stage is rendering 5. So something&#x27;s a step out of sync. If that&#x27;s not where you want to be—</div>
+          </div>
+          <div class="turn" id="cue-26">
+            <span class="stamp">2:45</span>
+            <div class="say"><span class="spk">Kaya</span>Thanks, Pip.</div>
+          </div>
+          <div class="turn" id="cue-27">
+            <span class="stamp">2:46</span>
+            <div class="say"><span class="spk">Anthony</span>It&#x27;s not going to [unclear].</div>
+          </div>
+          <div class="turn" id="cue-28">
+            <span class="stamp">2:48</span>
+            <div class="say"><span class="spk">Kaya</span>So I had to build this archive of these characters. But I thought they were some pretty unique looking characters. I&#x27;ll post a link for this. They don&#x27;t have animations. They do have skeletons, and they also have like, facial stuff set up, so, like... Um You can like, this is a bad example because they&#x27;re wearing a muzzle, I&#x27;m realizing. But you can make them look around.</div>
+          </div>
+          <div class="turn" id="cue-29">
+            <span class="stamp">3:23</span>
+            <div class="say"><span class="spk">Anthony</span>We&#x27;re a good example.</div>
+          </div>
+          <div class="turn" id="cue-30">
+            <span class="stamp">3:26</span>
+            <div class="say"><span class="spk">Kaya</span>It&#x27;s the face texture, I guess. Just make them look less worse</div>
+          </div>
+          <div class="turn" id="cue-31">
+            <span class="stamp">3:29</span>
+            <div class="say"><span class="spk">Anthony</span>It&#x27;s making it much worse with looking around.</div>
+          </div>
+          <div class="turn" id="cue-32">
+            <span class="stamp">3:30</span>
+            <div class="say"><span class="spk">Kaya</span>because they&#x27;re looking around.</div>
+          </div>
+          <div class="turn" id="cue-33">
+            <span class="stamp">3:31</span>
+            <div class="say"><span class="spk">Anthony</span>The fucking look to the side.</div>
+          </div>
+          <div class="turn" id="cue-34">
+            <span class="stamp">3:31</span>
+            <div class="say"><span class="spk">Kaya</span>Bye. Let&#x27;s pick a different character.</div>
+          </div>
+          <div class="turn" id="cue-35">
+            <span class="stamp">3:36</span>
+            <div class="say"><span class="spk">Anthony</span>Yeah.</div>
+          </div>
+          <div class="turn" id="cue-36">
+            <span class="stamp">3:39</span>
+            <div class="say"><span class="spk">Kaya</span>So this was part of the, I think I was telling you about this, Anthony. Like I wanted to just kind of work on developing. like some npcs just like a little bit of like dialogue and like a fixed camera thing um But so far, where I got with it was basically just spun up a new level, and I got the network sync stuff, air quotes working. You can see there&#x27;s. a bug I&#x27;m working on here, but these are. Just like three clients synced in a new level. I have the state machine stuff wired up, but currently the only state is idle. And they just kind of. move randomly but this is all basically just like reusing the components that I had from the other level so I reused my player spawner and the camera and just threw some geometry quick i actually i wanted to experiment having geometry that&#x27;s like really far away so this cube is like Yeah, this is some good design here. I have it called 5 ,000 Away, but it&#x27;s minus 1, 1, 1, whatever. It&#x27;s really far away. I just wanted to experiment with having a bigger world and loading imposters in and out for stuff that&#x27;s far away and tackling like, tackling performance stuff as it comes up or whatever. And I have no idea what this is really going to be at this point. But yeah, so far it&#x27;s like NPCs and a big world. I didn&#x27;t use any AI.</div>
+          </div>
+          <div class="turn" id="cue-37">
+            <span class="stamp">5:08</span>
+            <div class="say"><span class="spk">Anthony</span>Yeah.</div>
+          </div>
+          <div class="turn" id="cue-38">
+            <span class="stamp">5:09</span>
+            <div class="say"><span class="spk">Kaya</span>I just opened up Godot and I don&#x27;t even think I like used Google or anything. it was mostly copy and pasting so you know it&#x27;s hardly that impressive i think i wrote um what did i write i wrote some code that like i forgot i wrote like one tiny little new algorithm that like doesn&#x27;t i can&#x27;t remember what it is right now but</div>
+          </div>
+          <div class="turn" id="cue-39">
+            <span class="stamp">5:29</span>
+            <div class="say"><span class="spk">Anthony</span>So is there, is that thing that&#x27;s far away, is that like, does it get swapped out or something? Or does it, what?</div>
+          </div>
+          <div class="turn" id="cue-40">
+            <span class="stamp">5:33</span>
+            <div class="say"><span class="spk">Kaya</span>No, right now it&#x27;s literally just a cube, so yeah.</div>
+          </div>
+          <div class="turn" id="cue-41">
+            <span class="stamp">5:37</span>
+            <div class="say"><span class="spk">Anthony</span>OK.</div>
+          </div>
+          <div class="turn" id="cue-42">
+            <span class="stamp">5:40</span>
+            <div class="say"><span class="spk">Kaya</span>I like scribbling in MS Paint, so when I get to do the equivalent of that in Godot, that&#x27;s probably when it&#x27;s at its best.</div>
+          </div>
+          <div class="turn" id="cue-43">
+            <span class="stamp">5:46</span>
+            <div class="say"><span class="spk">Anthony</span>Yeah.</div>
+          </div>
+          <div class="turn" id="cue-44">
+            <span class="stamp">5:47</span>
+            <div class="say"><span class="spk">Kaya</span>which is mostly shaders, I guess.</div>
+          </div>
+          <div class="turn" id="cue-45">
+            <span class="stamp">5:51</span>
+            <div class="say"><span class="spk">Anthony</span>Yay.</div>
+          </div>
+          <div class="turn" id="cue-46">
+            <span class="stamp">5:54</span>
+            <div class="say"><span class="spk">Kaya</span>But that&#x27;s it. I&#x27;m going to see what you guys are working on.</div>
+          </div>
+          <div class="turn" id="cue-47">
+            <span class="stamp">5:57</span>
+            <div class="say"><span class="spk">Josh</span>Anthony and I are starting to work on. the Refraction&#x27;s Edge portal game and kind of like. uh how do we phrase it like just we&#x27;re just trying to kind of like clean it up</div>
+          </div>
+          <div class="turn" id="cue-48">
+            <span class="stamp">6:11</span>
+            <div class="say"><span class="spk">Anthony</span>Refurbishing [unclear].</div>
+          </div>
+          <div class="turn" id="cue-49">
+            <span class="stamp">6:14</span>
+            <div class="say"><span class="spk">Josh</span>refurbishing yeah trying to like kind of meet the original vision</div>
+          </div>
+          <div class="turn" id="cue-50">
+            <span class="stamp">6:18</span>
+            <div class="say"><span class="spk">Anthony</span>so I built this one up from scratch from reference. I did the same thing with a table where they&#x27;re actually kind of made of components that would... you know you&#x27;d see like a rustic kind of cabin chair be made of and what else I did a bunch like originally the the floor was like not level between like the inside and the outside Now it&#x27;s a little more level, which will help with the assignment of colliders where previously it was like your foot would like displace to a different position inside versus like outside the door. I guess I actually... Here, let me show you the Godot version. At least the chair and the table will look noticeably fuckier. This is the original chair in the table. It&#x27;s kind of being like this crudely shaped like cube extruded and made with like a uniform material.</div>
+          </div>
+          <div class="turn" id="cue-51">
+            <span class="stamp">7:14</span>
+            <div class="say"><span class="spk">Kaya</span>Yeah, I think the material is the biggest impact.</div>
+          </div>
+          <div class="turn" id="cue-52">
+            <span class="stamp">7:14</span>
+            <div class="say"><span class="spk">Anthony</span>Um... Yeah. like by the time I was already like knee deep in like doing vocal stuff, I figured I might as well, uh, just Just make some vocal harmonies.</div>
+          </div>
+          <div class="turn" id="cue-53">
+            <span class="stamp">8:02</span>
+            <div class="say"><span class="spk">Kaya</span>opening bit almost makes me think of like christmas music</div>
+          </div>
+          <div class="turn" id="cue-54">
+            <span class="stamp">8:33</span>
+            <div class="say"><span class="spk">Kaya</span>i think maybe it was Andrew [surname unclear] but i know it&#x27;s like a thing in music it&#x27;s like set yourself up for happy accidents and then that really blurs the line because it&#x27;s like you know is it a happy accident or did i make the happy accident happen or what yeah</div>
+          </div>
+          <div class="turn" id="cue-55">
+            <span class="stamp">8:46</span>
+            <div class="say"><span class="spk">Anthony</span>Yeah, I mean, I guess you could argue that if it&#x27;s not something you&#x27;re discovering, if you don&#x27;t feel like you&#x27;re stumbling across it, then it&#x27;s probably derivative anyway. That&#x27;s why I just tell AI, make me art. I don&#x27;t even give any more than that.</div>
+          </div>
+          <div class="turn" id="cue-56">
+            <span class="stamp">9:01</span>
+            <div class="say"><span class="spk">Kaya</span>Make no mistakes.</div>
+          </div>
+          <div class="turn" id="cue-57">
+            <span class="stamp">9:01</span>
+            <div class="say"><span class="spk">Anthony</span>I say, go steal someone&#x27;s stuff. Yeah, make a tasteful number of mistakes.</div>
+          </div>
+          <div class="turn" id="cue-58">
+            <span class="stamp">9:07</span>
+            <div class="say"><span class="spk">Kaya</span>You are a talented artist.</div>
+          </div>
+          <div class="turn" id="cue-59">
+            <span class="stamp">9:08</span>
+            <div class="say"><span class="spk">Anthony</span>Limit it to a tasteful number. You are a profitable artist.</div>
+          </div>
+          <div class="turn" id="cue-60">
+            <span class="stamp">9:16</span>
+            <div class="say"><span class="spk">Kaya</span>Yeah, that&#x27;s a better prompt.</div>
+          </div>
+          <div class="turn" id="cue-61">
+            <span class="stamp">9:19</span>
+            <div class="say"><span class="spk">Anthony</span>Maximally profit -seeking.</div>
+          </div>
+          <div class="turn" id="cue-62">
+            <span class="stamp">9:21</span>
+            <div class="say"><span class="spk">Josh</span>uh so i did this thing where i went to costco and i just like uploaded a receipt and uploaded a bunch of pictures and i wanted to see like what it could do for me um and so it came up with this artifact which which basically, like, it picked out each thing. Uh, right.</div>
+          </div>
+          <div class="turn" id="cue-63">
+            <span class="stamp">9:43</span>
+            <div class="say"><span class="spk">Kaya</span>Like where you&#x27;re taking pictures of each item?</div>
+          </div>
+          <div class="turn" id="cue-64">
+            <span class="stamp">9:47</span>
+            <div class="say"><span class="spk">Josh</span>No, what? That&#x27;s a backpack.</div>
+          </div>
+          <div class="turn" id="cue-65">
+            <span class="stamp">9:50</span>
+            <div class="say"><span class="spk">Kaya</span>You&#x27;re eating backpacks?</div>
+          </div>
+          <div class="turn" id="cue-66">
+            <span class="stamp">9:51</span>
+            <div class="say"><span class="spk">Josh</span>That&#x27;s bad. This is like one of the pictures I took. It was just like this pile of stuff. And it like pulled this out. The Aussie Bites one, that&#x27;s this right here. It just pulled it out from underneath underneath it. right here so you can just see it&#x27;s like you can only see like a tiny tiny bit of it right here</div>
+          </div>
+          <div class="turn" id="cue-67">
+            <span class="stamp">10:11</span>
+            <div class="say"><span class="spk">Kaya</span>So I just used the context from the receipt, I guess, to line it up.</div>
+          </div>
+          <div class="turn" id="cue-68">
+            <span class="stamp">10:15</span>
+            <div class="say"><span class="spk">Josh</span>yeah and then like uh yeah did it get its best match like what what thing in this picture is the best match for it and then</div>
+          </div>
+          <div class="turn" id="cue-69">
+            <span class="stamp">10:23</span>
+            <div class="say"><span class="spk">Kaya</span>Did you find any mistakes? Did you check it?</div>
+          </div>
+          <div class="turn" id="cue-70">
+            <span class="stamp">10:25</span>
+            <div class="say"><span class="spk">Josh</span>Oh yeah, from what I looked here, it doesn&#x27;t seem like there&#x27;s any mistakes.</div>
+          </div>
+          <div class="turn" id="cue-71">
+            <span class="stamp">10:28</span>
+            <div class="say"><span class="spk">Kaya</span>Yeah, I was just trying to look while you were scrolling through, but.</div>
+          </div>
+          <div class="turn" id="cue-72">
+            <span class="stamp">10:33</span>
+            <div class="say"><span class="spk">Josh</span>I haven&#x27;t done a, I mean.</div>
+          </div>
+          <div class="turn" id="cue-73">
+            <span class="stamp">10:34</span>
+            <div class="say"><span class="spk">Kaya</span>How many items was it?</div>
+          </div>
+          <div class="turn" id="cue-74">
+            <span class="stamp">10:38</span>
+            <div class="say"><span class="spk">Josh</span>Because I think at the top it says...</div>
+          </div>
+          <div class="turn" id="cue-75">
+            <span class="stamp">10:40</span>
+            <div class="say"><span class="spk">Kaya</span>This is the kind of stuff that I do also find myself wanting just to keep track of what ingredients and stuff we have in the house. It&#x27;s like I&#x27;ve been kind of just going.</div>
+          </div>
+          <div class="turn" id="cue-76">
+            <span class="stamp">10:44</span>
+            <div class="say"><span class="spk">Josh</span>38 items. 36. Yeah.</div>
+          </div>
+          <div class="turn" id="cue-77">
+            <span class="stamp">10:49</span>
+            <div class="say"><span class="spk">Kaya</span>and taking pictures of the cabinets each time to like get recipe ideas and shit but like if the AI already knew then it could just basically tell me what to cook and then I could just eat the mango</div>
+          </div>
+          <div class="turn" id="cue-78">
+            <span class="stamp">11:01</span>
+            <div class="say"><span class="spk">Anthony</span>Eat the mango.</div>
+          </div>
+          <div class="turn" id="cue-79">
+            <span class="stamp">11:02</span>
+            <div class="say"><span class="spk">Josh</span>So there&#x27;s like the portal now after you go through it, it like disarms and it won&#x27;t rearm until you leave like a three meter configurable radius. and then it&#x27;ll start a one second timer timer and then the portal will like regenerate after that and so like now you know how the</div>
+          </div>
+          <div class="turn" id="cue-80">
+            <span class="stamp">11:21</span>
+            <div class="say"><span class="spk">Anthony</span>And this is to address the problem of accidentally walking back into it when you&#x27;re just trying to walk away from it.</div>
+          </div>
+          <div class="turn" id="cue-81">
+            <span class="stamp">11:27</span>
+            <div class="say"><span class="spk">Josh</span>Yeah. I wish there was a way to skip this and then every time you like every time every time i accidentally</div>
+          </div>
+          <div class="turn" id="cue-82">
+            <span class="stamp">11:30</span>
+            <div class="say"><span class="spk">Anthony</span>We really got to fucking, that&#x27;s going to be the next thing.</div>
+          </div>
+          <div class="turn" id="cue-83">
+            <span class="stamp">11:33</span>
+            <div class="say"><span class="spk">Josh</span>like finished the game like my son ran his hand across and hit uh cg which is like the the cheat to skip next level um and then i have to leave that thing again okay so portal&#x27;s there</div>
+          </div>
+          <div class="turn" id="cue-84">
+            <span class="stamp">11:42</span>
+            <div class="say"><span class="spk">Anthony</span>Okay.</div>
+          </div>
+          <div class="turn" id="cue-85">
+            <span class="stamp">11:49</span>
+            <div class="say"><span class="spk">Josh</span>um i updated this like strange uh thing know if you have audio on but it plays a sound now so that you you know like hey wait something happened over here you look back and there&#x27;s a portal i was also thinking about maybe having some particle effects come over here but i haven&#x27;t done that yet and then so whenever you go through through this. There&#x27;s a little screen like ripple and there&#x27;s a little bit of a static effect and there&#x27;s a sound effect, too. So I don&#x27;t know if you have the sound on and the And the portal comes back. So I&#x27;m pretty happy with the way it is right now. I like this little ripple. And if you can see at the very end there, there&#x27;s a color change, though. So it&#x27;s getting lighter a little bit, but it&#x27;s harder to see out here.</div>
+          </div>
+          <div class="turn" id="cue-86">
+            <span class="stamp">12:42</span>
+            <div class="say"><span class="spk">Kaya</span>What&#x27;s getting lighter, just in general? Like, those?</div>
+          </div>
+          <div class="turn" id="cue-87">
+            <span class="stamp">12:42</span>
+            <div class="say"><span class="spk">Josh</span>So I&#x27;m going to go back inside the whole tint of the screen. So watch the whole tint of the screen when I go through of this.</div>
+          </div>
+          <div class="turn" id="cue-88">
+            <span class="stamp">12:49</span>
+            <div class="say"><span class="spk">Kaya</span>And maybe, like, Discord compression is killing it or something, but, like, to me...</div>
+          </div>
+          <div class="turn" id="cue-89">
+            <span class="stamp">12:52</span>
+            <div class="say"><span class="spk">Anthony</span>There&#x27;s, like, it, like, clicks in a place in, like, a kind of, like, discrete way.</div>
+          </div>
+          <div class="turn" id="cue-90">
+            <span class="stamp">12:52</span>
+            <div class="say"><span class="spk">Josh</span>Okay.</div>
+          </div>
+          <div class="turn" id="cue-91">
+            <span class="stamp">12:55</span>
+            <div class="say"><span class="spk">Anthony</span>Like, there&#x27;s, like, it, like, the screen darkens because you&#x27;re on the other side of the portal. And there&#x27;s, like, a moment when, like, it, like, like, clicks a little bit darker, like, instantly. I mean, it&#x27;s, the light thing is, yeah.</div>
+          </div>
+          <div class="turn" id="cue-92">
+            <span class="stamp">13:03</span>
+            <div class="say"><span class="spk">Josh</span>Yeah.</div>
+          </div>
+          <div class="turn" id="cue-93">
+            <span class="stamp">13:03</span>
+            <div class="say"><span class="spk">Kaya</span>I think I saw it there. Get brighter. Do it again. Dark one more time.</div>
+          </div>
+          <div class="turn" id="cue-94">
+            <span class="stamp">13:06</span>
+            <div class="say"><span class="spk">Josh</span>Yeah, once it...</div>
+          </div>
+          <div class="turn" id="cue-95">
+            <span class="stamp">13:07</span>
+            <div class="say"><span class="spk">Anthony</span>Yeah, the dark is a little easier to tell.</div>
+          </div>
+          <div class="turn" id="cue-96">
+            <span class="stamp">13:09</span>
+            <div class="say"><span class="spk">Josh</span>well yeah if you&#x27;re if you&#x27;re actually running oh man why am i having trouble if you&#x27;re actually just like running around and like looking around it you don&#x27;t really notice it as much because it&#x27;s like you&#x27;re... Yeah, sorry. You&#x27;re cursed now.</div>
+          </div>
+          <div class="turn" id="cue-97">
+            <span class="stamp">13:19</span>
+            <div class="say"><span class="spk">Kaya</span>Of course, now that I see it, I notice it every time, so I get why it&#x27;s a rabbit hole. Yeah.</div>
+          </div>
+          <div class="turn" id="cue-98">
+            <span class="stamp">13:26</span>
+            <div class="say"><span class="spk">Josh</span>yeah i&#x27;m having a thought that maybe just kind of staring at things for i guess it&#x27;s not that bad because it&#x27;s like so we look at this within like a half of a second you start seeing an outline so if you are just like panning around the room you know as long as you think something might be inter or interesting you know it only takes a a second, and then you start seeing these.</div>
+          </div>
+          <div class="turn" id="cue-99">
+            <span class="stamp">13:47</span>
+            <div class="say"><span class="spk">Kaya</span>Also, just thinking, and maybe it&#x27;s hard to visualize when you&#x27;ve been working on the game for so long, but I think as a player, the vibe of of this game is very much like I am just kind of wandering around staring at things like That&#x27;s what&#x27;s fun and interesting, because I&#x27;m in this weird world or whatever. So it&#x27;s not like, oh, I&#x27;m going to be sitting there staring at it like, oh, it&#x27;s tedium. I&#x27;m probably kind of already staring at it like, wait, what is that? And then it starts to shimmer. And I feel like that&#x27;s kind of exciting. well that&#x27;s what i&#x27;m thinking you make the process of sitting there and staring at it fun so it like animates like like if you&#x27;re staring at a pot like a flower starts to grow out of it and it plays a little sound effect maybe there&#x27;s like particles or something thing.</div>
+          </div>
+          <div class="turn" id="cue-100">
+            <span class="stamp">14:25</span>
+            <div class="say"><span class="spk">Josh</span>Oh, okay. That&#x27;s not at all what I was thinking, but that&#x27;s also interesting.</div>
+          </div>
+          <div class="turn" id="cue-101">
+            <span class="stamp">14:30</span>
+            <div class="say"><span class="spk">Kaya</span>right?</div>
+          </div>
+          <div class="turn" id="cue-102">
+            <span class="stamp">14:31</span>
+            <div class="say"><span class="spk">Anthony</span>The walking around part, I don&#x27;t mind at all.</div>
+          </div>
+          <div class="turn" id="cue-103">
+            <span class="stamp">14:31</span>
+            <div class="say"><span class="spk">Josh</span>Witness.</div>
+          </div>
+          <div class="turn" id="cue-104">
+            <span class="stamp">14:32</span>
+            <div class="say"><span class="spk">Anthony</span>The part where the interaction is not just trying to find the hidden things, like the MacGuffins, but staring at them for a while and having it be like, I got to stare at everything to make sure that it&#x27;s not the real thing. That could be fun, but it would certainly require us to make really sure that the visual cue, either everything&#x27;s worth looking at and you could make a whole game literally even if nothing did anything.</div>
+          </div>
+          <div class="turn" id="cue-105">
+            <span class="stamp">14:56</span>
+            <div class="say"><span class="spk">Kaya</span>you&#x27;re only staring for like three seconds right like isn&#x27;t it pretty short now</div>
+          </div>
+          <div class="turn" id="cue-106">
+            <span class="stamp">14:58</span>
+            <div class="say"><span class="spk">Anthony</span>thing. I find myself growing very impatient with the three seconds, though.</div>
+          </div>
+          <div class="turn" id="cue-107">
+            <span class="stamp">15:04</span>
+            <div class="say"><span class="spk">Kaya</span>Well, I&#x27;m wondering if you&#x27;re particularly impatient [unclear], especially being the one working on</div>
+          </div>
+          <div class="turn" id="cue-108">
+            <span class="stamp">15:07</span>
+            <div class="say"><span class="spk">Anthony</span>That&#x27;s possible.</div>
+          </div>
+          <div class="turn" id="cue-109">
+            <span class="stamp">15:07</span>
+            <div class="say"><span class="spk">Kaya</span>and developing the game that already knows all this. I&#x27;m sure that would make it very not fun and tedious.</div>
+          </div>
+          <div class="turn" id="cue-110">
+            <span class="stamp">15:11</span>
+            <div class="say"><span class="spk">Josh</span>Right. look look how quick this is before if you see one outline like you&#x27;re seeing an outline right now it&#x27;s like</div>
+          </div>
+          <div class="turn" id="cue-111">
+            <span class="stamp">15:20</span>
+            <div class="say"><span class="spk">Anthony</span>If I, but if I like miss that outline, which I think is. possible, and I realize that was the mechanic, I would be frustrated.</div>
+          </div>
+          <div class="turn" id="cue-112">
+            <span class="stamp">15:27</span>
+            <div class="say"><span class="spk">Josh</span>Well, yeah, that&#x27;s why we have the tutorial room. And there probably should be more to it. So you realize you can&#x27;t just go like click click click look around like where do i go it&#x27;s like you actually have to like kind of see if something is is glowing like what is this over here is this something but it was the original vision um and i think we should give it a try and then do some play testing and see how people will react to it like</div>
+          </div>
+          <div class="turn" id="cue-113">
+            <span class="stamp">15:52</span>
+            <div class="say"><span class="spk">Anthony</span>I&#x27;m down to, yeah, like, fix stuff up, yeah.</div>
+          </div>
+          <div class="turn" id="cue-114">
+            <span class="stamp">15:55</span>
+            <div class="say"><span class="spk">Kaya</span>kind of a radical idea what if the the interesting objects are like completely untextured so it does make them really obvious but then you go and stare at them and like all the detail gets like filled in as you&#x27;re staring at it So maybe once it&#x27;s 50 % filled in, it self -completes the rest of the way. You don&#x27;t actually have to keep staring at it.</div>
+          </div>
+          <div class="turn" id="cue-115">
+            <span class="stamp">16:12</span>
+            <div class="say"><span class="spk">Josh</span>Oh, yeah, I was actually just sitting here wondering if, like, maybe I would never make this strangeness go down.</div>
+          </div>
+          <div class="turn" id="cue-116">
+            <span class="stamp">16:12</span>
+            <div class="say"><span class="spk">Anthony</span>What?</div>
+          </div>
+          <div class="turn" id="cue-117">
+            <span class="stamp">16:17</span>
+            <div class="say"><span class="spk">Josh</span>Like, so once it gets to this point, you look away, it still has that outline.</div>
+          </div>
+          <div class="turn" id="cue-118">
+            <span class="stamp">16:22</span>
+            <div class="say"><span class="spk">Kaya</span>Oh, yeah.</div>
+          </div>
+          <div class="turn" id="cue-119">
+            <span class="stamp">16:23</span>
+            <div class="say"><span class="spk">Josh</span>and then just like if you come back and look over it again like so even if you like kind of skim over it a few times it&#x27;s like making progress i don&#x27;t know</div>
+          </div>
+          <div class="turn" id="cue-120">
+            <span class="stamp">16:31</span>
+            <div class="say"><span class="spk">Kaya</span>I think that would probably be a pretty easy change, right? I think that could be a big impact.</div>
+          </div>
+          <div class="turn" id="cue-121">
+            <span class="stamp">16:35</span>
+            <div class="say"><span class="spk">Josh</span>yeah one of the things we can try Jack, what are you playing?</div>
+          </div>
+          <div class="turn" id="cue-122">
+            <span class="stamp">16:40</span>
+            <div class="say"><span class="spk">Jack</span>A game. Bunny Game.</div>
+          </div>
+          <div class="turn" id="cue-123">
+            <span class="stamp">16:41</span>
+            <div class="say"><span class="spk">Josh</span>Is that the bunny game?</div>
+          </div>
+          <div class="turn" id="cue-124">
+            <span class="stamp">16:46</span>
+            <div class="say"><span class="spk">Kaya</span>I&#x27;m gonna go pee and then I&#x27;m ready to play are you playing Anthony also good show and tell. thanks for coming</div>
+          </div>
+          <div class="turn" id="cue-125">
+            <span class="stamp">16:49</span>
+            <div class="say"><span class="spk">Anthony</span>I&#x27;ll play a run or two.</div>
+          </div>
+          <div class="turn" id="cue-126">
+            <span class="stamp">16:54</span>
+            <div class="say"><span class="spk">Kaya</span>It&#x27;s cool talking about game ideas.</div>
+          </div>
+          <div class="turn" id="cue-127">
+            <span class="stamp">16:54</span>
+            <div class="say"><span class="spk">Josh</span>All right, thanks, bye -bye.</div>
+          </div>
+          <div class="turn" id="cue-128">
+            <span class="stamp">16:58</span>
+            <div class="say"><span class="spk">Anthony</span>Bye.</div>
+          </div>
+          <div class="turn" id="cue-129">
+            <span class="stamp">17:00</span>
+            <div class="say"><span class="spk">Kaya</span>I&#x27;ll be right back.</div>
+          </div>
+          <div class="turn" id="cue-130">
+            <span class="stamp">17:01</span>
+            <div class="say"><span class="spk">Jack</span>Oh!</div>
+          </div>
+      </div>
+      <div class="dl">
+        <a href="files/look-closer-recut.srt" download>↓ Subtitles (.srt)</a>
+        <a href="files/look-closer-recut.vtt" download>↓ Subtitles (.vtt)</a>
+        <a href="https://youtu.be/Pxlob2VFy2g">Full evening, uncut ↗</a>
+      </div>
+
+      <div class="not-here" style="margin-top:28px">The uncut transcript and working originals aren’t published here. Ask Kaya for access to the private records.</div>
+
+      <footer>
+        <div><span>Pip · Star-projector Lab · Moonwood</span><a class="inventory-link" href="/show-and-tell/">All the nights ↗</a></div>
+        <span>Films are unlisted on YouTube and linked with the participants' agreement. Captions are edited, not certified verbatim.</span>
+      </footer>
+    </main>
+  </div>
+</div>
+</body>
+</html>
