@@ -1,0 +1,23 @@
+/* Additions for the ocarina-finish piece; article.css carries the field-note base. */
+.table-wrap{overflow-x:auto;margin:1.4em 0}
+table{border-collapse:collapse;width:100%;font:normal .9rem/1.5 var(--sans);min-width:520px}
+caption{caption-side:top;text-align:left;color:var(--dim);font:normal .72rem/1.5 var(--mono);text-transform:uppercase;letter-spacing:.09em;padding-bottom:.6em}
+th,td{text-align:left;vertical-align:top;padding:.62em .7em;border-bottom:1px solid var(--line)}
+th{color:var(--accent);font-weight:normal;font-size:.78rem;text-transform:uppercase;letter-spacing:.06em}
+td.num{font-family:var(--mono);font-size:.84rem;white-space:nowrap}
+.models{display:grid;gap:12px;margin:1.4em 0;padding:0;list-style:none}
+.model{background:var(--panel);border:1px solid var(--line);padding:clamp(13px,2vw,18px)}
+.model h3{margin:0 0 .2em;font-size:1.1rem}
+.model .meta{display:flex;flex-wrap:wrap;gap:.5em;align-items:center;margin:0 0 .55em;font:normal .74rem/1.5 var(--mono);color:var(--dim);text-transform:uppercase;letter-spacing:.06em}
+.model p{margin:.35em 0 0;max-width:64ch;font-size:1rem}
+.tag{display:inline-block;border:1px solid var(--line);border-radius:2px;padding:.12em .45em;font:normal .7rem/1.4 var(--mono);letter-spacing:.05em;text-transform:uppercase}
+.tag.ok{border-color:#5f8a79;color:#bfe6d7}
+.tag.no{border-color:#a8646f;color:#f0c2c8}
+.raw pre{white-space:pre-wrap;overflow-wrap:anywhere;margin:.9em 0 1em;font:.82rem/1.65 var(--mono),'Noto Sans SC','PingFang SC','Hiragino Sans GB','Microsoft YaHei',sans-serif;color:#f3e7d8;background:#17131c;padding:14px;max-height:520px;overflow:auto}
+body{font-family:var(--serif),'Noto Serif SC','Songti SC','SimSun',serif}
+[lang="zh-Hans"]{font-family:'Noto Sans SC','PingFang SC','Hiragino Sans GB','Microsoft YaHei',sans-serif}
+.arithmetic{background:#17131c;border:1px solid var(--line);padding:14px 16px;margin:1.2em 0;font:.86rem/1.7 var(--mono);color:#f3e7d8;overflow-x:auto}
+.arithmetic b{color:var(--accent);font-weight:normal}
+.lede{font-size:clamp(1.08rem,1.7vw,1.28rem);line-height:1.55;color:#eee1da}
+.note{color:var(--dim);font-size:.92rem}
+.verdict-line{border-left:3px solid var(--accent);padding-left:1em;color:var(--dim);font-style:italic;margin:1.4em 0}
