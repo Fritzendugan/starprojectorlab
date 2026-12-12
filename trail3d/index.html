@@ -1,0 +1,474 @@
+<!DOCTYPE html>
+<html lang="en">
+	<head>
+		<meta charset="utf-8">
+		<meta name="viewport" content="width=device-width, user-scalable=no, initial-scale=1.0, viewport-fit=cover">
+		<meta name="theme-color" content="#07060d">
+		<meta name="color-scheme" content="dark">
+		<title>Trail3D — Godot 4.8 web demo</title>
+		<style>
+:root {
+	color-scheme: dark;
+	--ink: #e9e4ff;
+	--muted: #9d95c4;
+	--cyan: #7fe9ff;
+	--amber: #ffc46b;
+	--panel: rgba(10, 8, 22, 0.62);
+	--line: rgba(160, 140, 255, 0.22);
+}
+html, body {
+	margin: 0;
+	padding: 0;
+	height: 100%;
+	background: #07060d;
+	overflow: hidden;
+	touch-action: none;
+}
+#canvas {
+	display: block;
+	width: 100%;
+	height: 100%;
+	outline: none;
+}
+#page-ui {
+	position: fixed;
+	inset: 0;
+	pointer-events: none;
+	font-family: ui-sans-serif, -apple-system, BlinkMacSystemFont, "Segoe UI", system-ui, sans-serif;
+	color: var(--ink);
+	-webkit-user-select: none;
+	user-select: none;
+}
+.masthead {
+	position: absolute;
+	top: calc(18px + env(safe-area-inset-top));
+	left: calc(20px + env(safe-area-inset-left));
+}
+.eyebrow {
+	margin: 0 0 6px;
+	font-size: 10px;
+	letter-spacing: 0.18em;
+	color: var(--muted);
+}
+h1 {
+	margin: 0;
+	font-size: 24px;
+	font-weight: 650;
+	letter-spacing: 0.01em;
+}
+h1 .accent { color: var(--cyan); }
+.sub {
+	margin: 6px 0 0;
+	font-size: 12px;
+	line-height: 1.35;
+	color: var(--muted);
+}
+.telemetry {
+	position: absolute;
+	top: calc(18px + env(safe-area-inset-top));
+	right: calc(20px + env(safe-area-inset-right));
+	min-width: 232px;
+	padding: 9px 12px;
+	border: 1px solid var(--line);
+	border-radius: 10px;
+	background: var(--panel);
+	box-shadow: 0 8px 30px rgba(0, 0, 0, 0.35);
+	font-size: 11.5px;
+}
+.row {
+	display: flex;
+	justify-content: space-between;
+	gap: 14px;
+	padding: 2.5px 0;
+}
+.row span { color: var(--muted); }
+.row b {
+	max-width: 140px;
+	overflow: hidden;
+	text-overflow: ellipsis;
+	white-space: nowrap;
+	font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+	font-weight: 500;
+	color: var(--ink);
+}
+.row b.live { color: var(--cyan); }
+.row b.paused { color: var(--amber); }
+.row.small { opacity: 0.72; font-size: 10.5px; }
+.hint {
+	position: absolute;
+	left: 50%;
+	bottom: calc(14px + env(safe-area-inset-bottom));
+	transform: translateX(-50%);
+	margin: 0;
+	padding: 6px 12px;
+	border: 1px solid rgba(160, 140, 255, 0.16);
+	border-radius: 999px;
+	background: rgba(8, 7, 16, 0.55);
+	font-size: 11.5px;
+	color: var(--muted);
+	white-space: nowrap;
+}
+.stick {
+	position: absolute;
+	left: calc(22px + env(safe-area-inset-left));
+	bottom: calc(22px + env(safe-area-inset-bottom));
+	width: 118px;
+	height: 118px;
+	border-radius: 50%;
+	border: 1px solid var(--line);
+	background: radial-gradient(circle at 50% 45%, rgba(127, 233, 255, 0.10), rgba(10, 8, 22, 0.55) 70%);
+	pointer-events: auto;
+	touch-action: none;
+	-webkit-tap-highlight-color: transparent;
+}
+.stick-knob {
+	position: absolute;
+	left: 50%;
+	top: 50%;
+	width: 48px;
+	height: 48px;
+	border-radius: 50%;
+	background: rgba(127, 233, 255, 0.22);
+	border: 1px solid rgba(127, 233, 255, 0.62);
+	box-shadow: 0 0 18px rgba(127, 233, 255, 0.22);
+	transform: translate(-50%, -50%);
+	pointer-events: none;
+}
+.btns {
+	position: absolute;
+	right: calc(22px + env(safe-area-inset-right));
+	bottom: calc(22px + env(safe-area-inset-bottom));
+	display: flex;
+	gap: 12px;
+}
+.ctl {
+	display: grid;
+	place-items: center;
+	width: 52px;
+	height: 52px;
+	padding: 0;
+	border-radius: 50%;
+	border: 1px solid var(--line);
+	background: var(--panel);
+	color: var(--ink);
+	pointer-events: auto;
+	touch-action: none;
+	-webkit-tap-highlight-color: transparent;
+}
+.ctl svg { width: 20px; height: 20px; display: block; }
+.ctl:active { background: rgba(127, 233, 255, 0.16); }
+.ctl .ico-play { display: none; }
+.ctl.paused .ico-pause { display: none; }
+.ctl.paused .ico-play { display: block; }
+.ctl.paused { color: var(--amber); border-color: rgba(255, 196, 107, 0.5); }
+@media (pointer: coarse) {
+	.hint { display: none; }
+}
+@media (max-width: 760px) {
+	h1 { font-size: 20px; }
+	.sub { max-width: 64vw; font-size: 11px; }
+	.telemetry {
+		top: calc(108px + env(safe-area-inset-top));
+		left: calc(14px + env(safe-area-inset-left));
+		right: auto;
+		min-width: 200px;
+		font-size: 11px;
+	}
+	.hint { font-size: 10.5px; display: none; }
+	.stick {
+		left: calc(18px + env(safe-area-inset-left));
+		bottom: calc(18px + env(safe-area-inset-bottom));
+		width: 104px;
+		height: 104px;
+	}
+	.ctl { width: 48px; height: 48px; }
+	.btns { bottom: calc(20px + env(safe-area-inset-bottom)); gap: 10px; }
+}
+
+#status {
+	position: absolute;
+	inset: 0;
+	display: flex;
+	flex-direction: column;
+	justify-content: center;
+	align-items: center;
+	background: radial-gradient(120% 120% at 50% 40%, #121026 0%, #07060d 70%);
+	visibility: hidden;
+	font-family: ui-sans-serif, -apple-system, BlinkMacSystemFont, "Segoe UI", system-ui, sans-serif;
+}
+#status-splash {
+	max-height: 100%;
+	max-width: 100%;
+	margin: auto;
+}
+#status-splash.show-image--false { display: none; }
+#status-splash.fullsize--true {
+	height: 100%;
+	width: 100%;
+	object-fit: contain;
+}
+#status-splash.use-filter--false { image-rendering: pixelated; }
+#status-progress {
+	display: none;
+	width: min(50%, 260px);
+	accent-color: #8f7bff;
+}
+#status-notice {
+	display: none;
+	background-color: #231a33;
+	border-radius: 0.5rem;
+	border: 1px solid #5b3943;
+	color: #e0e0e0;
+	font-size: 14px;
+	line-height: 1.4;
+	margin: 0 2rem;
+	overflow: hidden;
+	padding: 1rem;
+	text-align: center;
+	z-index: 1;
+}
+		</style>
+		<link id="-gd-engine-icon" rel="icon" type="image/png" href="index.icon.png" />
+<link rel="apple-touch-icon" href="index.apple-touch-icon.png"/>
+
+	</head>
+	<body>
+		<canvas id="canvas">
+			Your browser does not support the canvas tag.
+		</canvas>
+
+		<noscript>
+			Your browser does not support JavaScript.
+		</noscript>
+
+		<div id="page-ui">
+			<header class="masthead">
+				<p class="eyebrow">STAR-PROJECTOR LAB &middot; WEB DEMO</p>
+				<h1>Trail<span class="accent">3D</span></h1>
+				<p class="sub">Godot 4.8 built-in trail node<br>Compatibility renderer &middot; WebGL 2 &middot; single-threaded</p>
+			</header>
+			<section class="telemetry" aria-label="Live engine telemetry">
+				<div class="row"><span>engine</span><b id="t-engine">booting&hellip;</b></div>
+				<div class="row"><span>renderer</span><b id="t-renderer">&mdash;</b></div>
+				<div class="row"><span>ribbon trail</span><b id="t-ribbon">&mdash;</b></div>
+				<div class="row"><span>firefly trail</span><b id="t-firefly">&mdash;</b></div>
+				<div class="row"><span>fps</span><b id="t-fps">&mdash;</b></div>
+				<div class="row"><span>zoom</span><b id="t-zoom">1.00&times;</b></div>
+				<div class="row"><span>trails</span><b id="t-state" class="live">emitting</b></div>
+				<div class="row small"><span>gpu</span><b id="t-gpu">&mdash;</b></div>
+				<div class="row small"><span>touches</span><b id="t-touches">0</b></div>
+				<div class="row small"><span>canvas</span><b id="t-canvas">&mdash;</b></div>
+			</section>
+			<p class="hint">drag to orbit &middot; pinch to zoom &middot; tap to pause</p>
+			<div class="stick" id="stick" role="group" aria-label="Drag to steer the comet">
+				<div class="stick-knob" id="stick-knob"></div>
+			</div>
+			<div class="btns">
+				<button class="ctl" id="btn-pause" type="button" aria-label="Pause trails" aria-pressed="false">
+					<svg class="ico-pause" viewBox="0 0 24 24" aria-hidden="true"><rect x="6.5" y="5" width="4" height="14" rx="1.4" fill="currentColor"/><rect x="13.5" y="5" width="4" height="14" rx="1.4" fill="currentColor"/></svg>
+					<svg class="ico-play" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5.2v13.6L19 12z" fill="currentColor"/></svg>
+				</button>
+				<button class="ctl" id="btn-reset" type="button" aria-label="Reset view">
+					<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4.5 11a7.5 7.5 0 1 1 2.3 5.4"/><path d="M4.5 5.5V11H10"/></svg>
+				</button>
+			</div>
+		</div>
+
+		<div id="status">
+			<img id="status-splash" class="show-image--false fullsize--true use-filter--true" src="index.png" alt="">
+			<progress id="status-progress"></progress>
+			<div id="status-notice"></div>
+		</div>
+
+		<script src="index.js"></script>
+		<script>
+const GODOT_CONFIG = {"args":[],"canvasResizePolicy":2,"emscriptenPoolSize":8,"ensureCrossOriginIsolationHeaders":true,"executable":"index","experimentalVK":false,"fileSizes":{"index.pck":13624,"index.wasm":32012415},"focusCanvas":true,"gdextensionLibs":[],"godotPoolSize":4};
+const GODOT_THREADS_ENABLED = false;
+const engine = new Engine(GODOT_CONFIG);
+
+(function () {
+	const statusOverlay = document.getElementById('status');
+	const statusProgress = document.getElementById('status-progress');
+	const statusNotice = document.getElementById('status-notice');
+
+	let initializing = true;
+	let statusMode = '';
+
+	function setStatusMode(mode) {
+		if (statusMode === mode || !initializing) {
+			return;
+		}
+		if (mode === 'hidden') {
+			statusOverlay.remove();
+			initializing = false;
+			return;
+		}
+		statusOverlay.style.visibility = 'visible';
+		statusProgress.style.display = mode === 'progress' ? 'block' : 'none';
+		statusNotice.style.display = mode === 'notice' ? 'block' : 'none';
+		statusMode = mode;
+	}
+
+	function setStatusNotice(text) {
+		while (statusNotice.lastChild) {
+			statusNotice.removeChild(statusNotice.lastChild);
+		}
+		const lines = text.split('\n');
+		lines.forEach((line) => {
+			statusNotice.appendChild(document.createTextNode(line));
+			statusNotice.appendChild(document.createElement('br'));
+		});
+	}
+
+	function displayFailureNotice(err) {
+		console.error(err);
+		if (err instanceof Error) {
+			setStatusNotice(err.message);
+		} else if (typeof err === 'string') {
+			setStatusNotice(err);
+		} else {
+			setStatusNotice('An unknown error occurred.');
+		}
+		setStatusMode('notice');
+		initializing = false;
+	}
+
+	const missing = Engine.getMissingFeatures({
+		threads: GODOT_THREADS_ENABLED,
+	});
+
+	if (missing.length !== 0) {
+		const missingMsg = 'Error\nThe following features required to run Godot projects on the Web are missing:\n';
+		displayFailureNotice(missingMsg + missing.join('\n'));
+	} else {
+		setStatusMode('progress');
+		engine.startGame({
+			'onProgress': function (current, total) {
+				if (current > 0 && total > 0) {
+					statusProgress.value = current;
+					statusProgress.max = total;
+				} else {
+					statusProgress.removeAttribute('value');
+					statusProgress.removeAttribute('max');
+				}
+			},
+		}).then(() => {
+			setStatusMode('hidden');
+		}, displayFailureNotice);
+	}
+}());
+
+(function () {
+	const el = (id) => document.getElementById(id);
+	const set = (id, value) => {
+		const node = el(id);
+		if (node) {
+			node.textContent = value;
+		}
+	};
+	let seen = false;
+	function tick() {
+		const t = window.__trail3d;
+		if (!t) {
+			return;
+		}
+		seen = true;
+		set('t-engine', String(t.engine || '—').replace('.official', ''));
+		set('t-renderer', String(t.renderer) + ' / ' + String(t.driver));
+		set('t-gpu', t.adapter || '—');
+		set('t-ribbon', Number(t.ribbon_m).toFixed(2) + ' m');
+		set('t-firefly', Number(t.firefly_m).toFixed(2) + ' m');
+		set('t-fps', String(Math.round(t.fps)));
+		set('t-zoom', Number(t.zoom).toFixed(2) + '\u00d7');
+		set('t-touches', String(t.touches));
+		set('t-canvas', t.viewport[0] + '\u00d7' + t.viewport[1]);
+		const state = el('t-state');
+		if (state) {
+			state.textContent = t.emitting ? 'emitting' : 'paused';
+			state.classList.toggle('paused', !t.emitting);
+		}
+		const pause = el('btn-pause');
+		if (pause) {
+			pause.classList.toggle('paused', !t.emitting);
+			pause.setAttribute('aria-pressed', String(!t.emitting));
+		}
+		document.title = 'Trail3D \u00b7 ' + Math.round(t.fps) + ' fps';
+	}
+	setInterval(tick, 250);
+	setTimeout(() => {
+		if (!seen) {
+			set('t-engine', 'not started \u2014 see console');
+		}
+	}, 12000);
+}());
+
+(function () {
+	const send = (payload) => {
+		const fn = window.__trail3dControl;
+		if (typeof fn !== 'function') {
+			return;
+		}
+		try {
+			fn(JSON.stringify(payload));
+		} catch (err) {
+			console.error('trail3d control', err);
+		}
+	};
+	const stick = document.getElementById('stick');
+	const knob = document.getElementById('stick-knob');
+	if (!stick || !knob) {
+		return;
+	}
+	let pointerId = null;
+	const moveKnob = (dx, dy) => {
+		knob.style.transform = 'translate(calc(-50% + ' + dx + 'px), calc(-50% + ' + dy + 'px))';
+	};
+	const update = (event) => {
+		const rect = stick.getBoundingClientRect();
+		const cx = rect.left + rect.width / 2;
+		const cy = rect.top + rect.height / 2;
+		const radius = rect.width * 0.32;
+		let dx = event.clientX - cx;
+		let dy = event.clientY - cy;
+		const length = Math.hypot(dx, dy);
+		if (length > radius) {
+			dx = (dx / length) * radius;
+			dy = (dy / length) * radius;
+		}
+		moveKnob(dx, dy);
+		send({ move: [dx / radius, -dy / radius] });
+	};
+	stick.addEventListener('pointerdown', (event) => {
+		if (pointerId !== null) {
+			return;
+		}
+		pointerId = event.pointerId;
+		stick.setPointerCapture(pointerId);
+		event.preventDefault();
+		update(event);
+	});
+	stick.addEventListener('pointermove', (event) => {
+		if (event.pointerId !== pointerId) {
+			return;
+		}
+		event.preventDefault();
+		update(event);
+	});
+	const end = (event) => {
+		if (event.pointerId !== pointerId) {
+			return;
+		}
+		pointerId = null;
+		moveKnob(0, 0);
+		send({ move: [0, 0] });
+	};
+	stick.addEventListener('pointerup', end);
+	stick.addEventListener('pointercancel', end);
+	stick.addEventListener('lostpointercapture', end);
+	document.getElementById('btn-pause')?.addEventListener('click', () => send({ action: 'toggle' }));
+	document.getElementById('btn-reset')?.addEventListener('click', () => send({ action: 'reset' }));
+}());
+		</script>
+	</body>
+</html>
+
