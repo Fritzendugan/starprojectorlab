@@ -1,0 +1,563 @@
+{
+  "checked_date": "2026-12-11",
+  "target": "qketuki-1 / vampire",
+  "engine": "4.7.2-stable (official)",
+  "method": "Native AnimationPlayer pose/binding checks at 20% and 65% of each clip; Idle/Walk/Dance native still captures reviewed separately. Not a gameplay/controller or spring-physics acceptance test.",
+  "skeleton_bones": 90,
+  "unique_skeleton_resolves": true,
+  "clip_count": 46,
+  "clips": [
+    {
+      "name": "A_TPose",
+      "duration": 0.16666667163372,
+      "tracks": 53,
+      "changed_bones_at_samples": 0,
+      "unresolved_node_paths": [],
+      "unmapped_optional_target_bones": [
+        "UpperChest",
+        "LeftToes",
+        "RightToes"
+      ]
+    },
+    {
+      "name": "Crouch_Fwd",
+      "duration": 2.0,
+      "tracks": 53,
+      "changed_bones_at_samples": 13,
+      "unresolved_node_paths": [],
+      "unmapped_optional_target_bones": [
+        "UpperChest",
+        "LeftToes",
+        "RightToes"
+      ]
+    },
+    {
+      "name": "Crouch_Idle",
+      "duration": 2.93333339691162,
+      "tracks": 53,
+      "changed_bones_at_samples": 42,
+      "unresolved_node_paths": [],
+      "unmapped_optional_target_bones": [
+        "UpperChest",
+        "LeftToes",
+        "RightToes"
+      ]
+    },
+    {
+      "name": "Dance",
+      "duration": 1.0,
+      "tracks": 53,
+      "changed_bones_at_samples": 18,
+      "unresolved_node_paths": [],
+      "unmapped_optional_target_bones": [
+        "UpperChest",
+        "LeftToes",
+        "RightToes"
+      ]
+    },
+    {
+      "name": "Death01",
+      "duration": 2.40000009536743,
+      "tracks": 53,
+      "changed_bones_at_samples": 48,
+      "unresolved_node_paths": [],
+      "unmapped_optional_target_bones": [
+        "UpperChest",
+        "LeftToes",
+        "RightToes"
+      ]
+    },
+    {
+      "name": "Driving",
+      "duration": 1.66666662693024,
+      "tracks": 53,
+      "changed_bones_at_samples": 7,
+      "unresolved_node_paths": [],
+      "unmapped_optional_target_bones": [
+        "UpperChest",
+        "LeftToes",
+        "RightToes"
+      ]
+    },
+    {
+      "name": "Fixing_Kneeling",
+      "duration": 5.19999980926514,
+      "tracks": 53,
+      "changed_bones_at_samples": 43,
+      "unresolved_node_paths": [],
+      "unmapped_optional_target_bones": [
+        "UpperChest",
+        "LeftToes",
+        "RightToes"
+      ]
+    },
+    {
+      "name": "Hit_Chest",
+      "duration": 0.333333343267441,
+      "tracks": 53,
+      "changed_bones_at_samples": 44,
+      "unresolved_node_paths": [],
+      "unmapped_optional_target_bones": [
+        "UpperChest",
+        "LeftToes",
+        "RightToes"
+      ]
+    },
+    {
+      "name": "Hit_Head",
+      "duration": 0.433333337306976,
+      "tracks": 53,
+      "changed_bones_at_samples": 44,
+      "unresolved_node_paths": [],
+      "unmapped_optional_target_bones": [
+        "UpperChest",
+        "LeftToes",
+        "RightToes"
+      ]
+    },
+    {
+      "name": "Idle",
+      "duration": 2.5,
+      "tracks": 53,
+      "changed_bones_at_samples": 15,
+      "unresolved_node_paths": [],
+      "unmapped_optional_target_bones": [
+        "UpperChest",
+        "LeftToes",
+        "RightToes"
+      ]
+    },
+    {
+      "name": "Idle_Talking",
+      "duration": 2.93333339691162,
+      "tracks": 53,
+      "changed_bones_at_samples": 32,
+      "unresolved_node_paths": [],
+      "unmapped_optional_target_bones": [
+        "UpperChest",
+        "LeftToes",
+        "RightToes"
+      ]
+    },
+    {
+      "name": "Idle_Torch",
+      "duration": 1.26666665077209,
+      "tracks": 53,
+      "changed_bones_at_samples": 17,
+      "unresolved_node_paths": [],
+      "unmapped_optional_target_bones": [
+        "UpperChest",
+        "LeftToes",
+        "RightToes"
+      ]
+    },
+    {
+      "name": "Interact",
+      "duration": 2.0,
+      "tracks": 53,
+      "changed_bones_at_samples": 18,
+      "unresolved_node_paths": [],
+      "unmapped_optional_target_bones": [
+        "UpperChest",
+        "LeftToes",
+        "RightToes"
+      ]
+    },
+    {
+      "name": "Jog_Fwd",
+      "duration": 0.933333337306976,
+      "tracks": 53,
+      "changed_bones_at_samples": 15,
+      "unresolved_node_paths": [],
+      "unmapped_optional_target_bones": [
+        "UpperChest",
+        "LeftToes",
+        "RightToes"
+      ]
+    },
+    {
+      "name": "Jump",
+      "duration": 2.5,
+      "tracks": 53,
+      "changed_bones_at_samples": 15,
+      "unresolved_node_paths": [],
+      "unmapped_optional_target_bones": [
+        "UpperChest",
+        "LeftToes",
+        "RightToes"
+      ]
+    },
+    {
+      "name": "Jump_Land",
+      "duration": 1.26666665077209,
+      "tracks": 53,
+      "changed_bones_at_samples": 33,
+      "unresolved_node_paths": [],
+      "unmapped_optional_target_bones": [
+        "UpperChest",
+        "LeftToes",
+        "RightToes"
+      ]
+    },
+    {
+      "name": "Jump_Start",
+      "duration": 1.33333337306976,
+      "tracks": 53,
+      "changed_bones_at_samples": 46,
+      "unresolved_node_paths": [],
+      "unmapped_optional_target_bones": [
+        "UpperChest",
+        "LeftToes",
+        "RightToes"
+      ]
+    },
+    {
+      "name": "PickUp_Table",
+      "duration": 0.833333313465118,
+      "tracks": 53,
+      "changed_bones_at_samples": 28,
+      "unresolved_node_paths": [],
+      "unmapped_optional_target_bones": [
+        "UpperChest",
+        "LeftToes",
+        "RightToes"
+      ]
+    },
+    {
+      "name": "Pistol_Aim_Down",
+      "duration": 0.16666667163372,
+      "tracks": 53,
+      "changed_bones_at_samples": 0,
+      "unresolved_node_paths": [],
+      "unmapped_optional_target_bones": [
+        "UpperChest",
+        "LeftToes",
+        "RightToes"
+      ]
+    },
+    {
+      "name": "Pistol_Aim_Neutral",
+      "duration": 0.16666667163372,
+      "tracks": 53,
+      "changed_bones_at_samples": 0,
+      "unresolved_node_paths": [],
+      "unmapped_optional_target_bones": [
+        "UpperChest",
+        "LeftToes",
+        "RightToes"
+      ]
+    },
+    {
+      "name": "Pistol_Aim_Up",
+      "duration": 0.16666667163372,
+      "tracks": 53,
+      "changed_bones_at_samples": 0,
+      "unresolved_node_paths": [],
+      "unmapped_optional_target_bones": [
+        "UpperChest",
+        "LeftToes",
+        "RightToes"
+      ]
+    },
+    {
+      "name": "Pistol_Idle",
+      "duration": 1.66666662693024,
+      "tracks": 53,
+      "changed_bones_at_samples": 9,
+      "unresolved_node_paths": [],
+      "unmapped_optional_target_bones": [
+        "UpperChest",
+        "LeftToes",
+        "RightToes"
+      ]
+    },
+    {
+      "name": "Pistol_Reload",
+      "duration": 1.66666662693024,
+      "tracks": 53,
+      "changed_bones_at_samples": 32,
+      "unresolved_node_paths": [],
+      "unmapped_optional_target_bones": [
+        "UpperChest",
+        "LeftToes",
+        "RightToes"
+      ]
+    },
+    {
+      "name": "Pistol_Shoot",
+      "duration": 0.633333325386047,
+      "tracks": 53,
+      "changed_bones_at_samples": 8,
+      "unresolved_node_paths": [],
+      "unmapped_optional_target_bones": [
+        "UpperChest",
+        "LeftToes",
+        "RightToes"
+      ]
+    },
+    {
+      "name": "Punch_Cross",
+      "duration": 1.0,
+      "tracks": 53,
+      "changed_bones_at_samples": 16,
+      "unresolved_node_paths": [],
+      "unmapped_optional_target_bones": [
+        "UpperChest",
+        "LeftToes",
+        "RightToes"
+      ]
+    },
+    {
+      "name": "Punch_Enter",
+      "duration": 0.866666674613953,
+      "tracks": 53,
+      "changed_bones_at_samples": 17,
+      "unresolved_node_paths": [],
+      "unmapped_optional_target_bones": [
+        "UpperChest",
+        "LeftToes",
+        "RightToes"
+      ]
+    },
+    {
+      "name": "Punch_Jab",
+      "duration": 0.866666674613953,
+      "tracks": 53,
+      "changed_bones_at_samples": 15,
+      "unresolved_node_paths": [],
+      "unmapped_optional_target_bones": [
+        "UpperChest",
+        "LeftToes",
+        "RightToes"
+      ]
+    },
+    {
+      "name": "Push",
+      "duration": 2.66666674613953,
+      "tracks": 53,
+      "changed_bones_at_samples": 14,
+      "unresolved_node_paths": [],
+      "unmapped_optional_target_bones": [
+        "UpperChest",
+        "LeftToes",
+        "RightToes"
+      ]
+    },
+    {
+      "name": "Roll",
+      "duration": 1.46666669845581,
+      "tracks": 53,
+      "changed_bones_at_samples": 46,
+      "unresolved_node_paths": [],
+      "unmapped_optional_target_bones": [
+        "UpperChest",
+        "LeftToes",
+        "RightToes"
+      ]
+    },
+    {
+      "name": "Roll_RM",
+      "duration": 1.46666669845581,
+      "tracks": 53,
+      "changed_bones_at_samples": 47,
+      "unresolved_node_paths": [],
+      "unmapped_optional_target_bones": [
+        "UpperChest",
+        "LeftToes",
+        "RightToes"
+      ]
+    },
+    {
+      "name": "Sitting_Enter",
+      "duration": 1.29999995231628,
+      "tracks": 53,
+      "changed_bones_at_samples": 44,
+      "unresolved_node_paths": [],
+      "unmapped_optional_target_bones": [
+        "UpperChest",
+        "LeftToes",
+        "RightToes"
+      ]
+    },
+    {
+      "name": "Sitting_Exit",
+      "duration": 1.03333330154419,
+      "tracks": 53,
+      "changed_bones_at_samples": 46,
+      "unresolved_node_paths": [],
+      "unmapped_optional_target_bones": [
+        "UpperChest",
+        "LeftToes",
+        "RightToes"
+      ]
+    },
+    {
+      "name": "Sitting_Idle",
+      "duration": 1.66666662693024,
+      "tracks": 53,
+      "changed_bones_at_samples": 24,
+      "unresolved_node_paths": [],
+      "unmapped_optional_target_bones": [
+        "UpperChest",
+        "LeftToes",
+        "RightToes"
+      ]
+    },
+    {
+      "name": "Sitting_Talking",
+      "duration": 2.93333339691162,
+      "tracks": 53,
+      "changed_bones_at_samples": 32,
+      "unresolved_node_paths": [],
+      "unmapped_optional_target_bones": [
+        "UpperChest",
+        "LeftToes",
+        "RightToes"
+      ]
+    },
+    {
+      "name": "Spell_Simple_Enter",
+      "duration": 0.533333361148834,
+      "tracks": 53,
+      "changed_bones_at_samples": 46,
+      "unresolved_node_paths": [],
+      "unmapped_optional_target_bones": [
+        "UpperChest",
+        "LeftToes",
+        "RightToes"
+      ]
+    },
+    {
+      "name": "Spell_Simple_Exit",
+      "duration": 0.433333337306976,
+      "tracks": 53,
+      "changed_bones_at_samples": 46,
+      "unresolved_node_paths": [],
+      "unmapped_optional_target_bones": [
+        "UpperChest",
+        "LeftToes",
+        "RightToes"
+      ]
+    },
+    {
+      "name": "Spell_Simple_Idle",
+      "duration": 2.09999990463257,
+      "tracks": 53,
+      "changed_bones_at_samples": 16,
+      "unresolved_node_paths": [],
+      "unmapped_optional_target_bones": [
+        "UpperChest",
+        "LeftToes",
+        "RightToes"
+      ]
+    },
+    {
+      "name": "Spell_Simple_Shoot",
+      "duration": 0.5,
+      "tracks": 53,
+      "changed_bones_at_samples": 38,
+      "unresolved_node_paths": [],
+      "unmapped_optional_target_bones": [
+        "UpperChest",
+        "LeftToes",
+        "RightToes"
+      ]
+    },
+    {
+      "name": "Sprint",
+      "duration": 0.666666686534882,
+      "tracks": 53,
+      "changed_bones_at_samples": 16,
+      "unresolved_node_paths": [],
+      "unmapped_optional_target_bones": [
+        "UpperChest",
+        "LeftToes",
+        "RightToes"
+      ]
+    },
+    {
+      "name": "Swim_Fwd",
+      "duration": 1.33333337306976,
+      "tracks": 53,
+      "changed_bones_at_samples": 18,
+      "unresolved_node_paths": [],
+      "unmapped_optional_target_bones": [
+        "UpperChest",
+        "LeftToes",
+        "RightToes"
+      ]
+    },
+    {
+      "name": "Swim_Idle",
+      "duration": 3.33333325386047,
+      "tracks": 53,
+      "changed_bones_at_samples": 42,
+      "unresolved_node_paths": [],
+      "unmapped_optional_target_bones": [
+        "UpperChest",
+        "LeftToes",
+        "RightToes"
+      ]
+    },
+    {
+      "name": "Sword_Attack",
+      "duration": 1.53333330154419,
+      "tracks": 53,
+      "changed_bones_at_samples": 17,
+      "unresolved_node_paths": [],
+      "unmapped_optional_target_bones": [
+        "UpperChest",
+        "LeftToes",
+        "RightToes"
+      ]
+    },
+    {
+      "name": "Sword_Attack_RM",
+      "duration": 1.53333330154419,
+      "tracks": 53,
+      "changed_bones_at_samples": 18,
+      "unresolved_node_paths": [],
+      "unmapped_optional_target_bones": [
+        "UpperChest",
+        "LeftToes",
+        "RightToes"
+      ]
+    },
+    {
+      "name": "Sword_Idle",
+      "duration": 1.66666662693024,
+      "tracks": 53,
+      "changed_bones_at_samples": 29,
+      "unresolved_node_paths": [],
+      "unmapped_optional_target_bones": [
+        "UpperChest",
+        "LeftToes",
+        "RightToes"
+      ]
+    },
+    {
+      "name": "Walk",
+      "duration": 1.33333337306976,
+      "tracks": 53,
+      "changed_bones_at_samples": 18,
+      "unresolved_node_paths": [],
+      "unmapped_optional_target_bones": [
+        "UpperChest",
+        "LeftToes",
+        "RightToes"
+      ]
+    },
+    {
+      "name": "Walk_Formal",
+      "duration": 1.33333337306976,
+      "tracks": 53,
+      "changed_bones_at_samples": 16,
+      "unresolved_node_paths": [],
+      "unmapped_optional_target_bones": [
+        "UpperChest",
+        "LeftToes",
+        "RightToes"
+      ]
+    }
+  ]
+}

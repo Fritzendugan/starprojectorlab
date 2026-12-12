@@ -1,6 +1,6 @@
 # wlily → Godot 4.7: rig audit and animation import guide
 
-**Status: original file bytes, primary documentation and pinned importer source checked. Godot has NOT been launched, queried or edited. No project or remote device was touched.** The steps below belong to the separately authorized engine session, not work already performed.
+**Updated 2026-12-11: the original-VRM/shared-library route has now been exercised in Godot 4.7.2 with vampire (`qketuki-1`).** All 46 clips import with 53 tracks each; native pose samples and rendered Idle/Walk/Dance checks were performed. This does not certify every avatar, the baked derivatives, spring physics, or a gameplay controller. [Native check receipt](data/godot-native-check.json).
 
 ## The answer
 
@@ -39,11 +39,11 @@ The inspected addon is V-Sekai/godot-vrm at:
 
 `e15199f980064028bfa4fbee5e70dddb82dd55c3`
 
-Upstream says Godot 4.0 or newer; **compatibility with our exact Godot 4.7 build has not been exercised**. Source inspection verifies that its VRM0 path constructs `BoneMap` + `SkeletonProfileHumanoid`, converts VRM0 thumb roles correctly, rotates the VRM0 coordinate convention, normalizes bone axes/binds, creates or retains Root, and exposes a unique `%GeneralSkeleton`. It creates `AnimationPlayer` directly under the imported model root. [4][5][6]
+Upstream says Godot 4.0 or newer; **the vampire/shared-library route has been exercised with Godot 4.7.2**. Source inspection verifies that its VRM0 path constructs `BoneMap` + `SkeletonProfileHumanoid`, converts VRM0 thumb roles correctly, rotates the VRM0 coordinate convention, normalizes bone axes/binds, creates or retains Root, and exposes a unique `%GeneralSkeleton`. It creates `AnimationPlayer` directly under the imported model root. [4][5][6]
 
 ### 1. Import one character first
 
-In the later engine session:
+In your Godot project:
 
 1. Keep original ZIPs and original VRMs untouched. Work on copies in the chosen project.
 2. Install the pinned addon’s **both** directories at exactly `addons/vrm` and `addons/Godot-MToon-Shader`. Enable both plugins in **Project Settings → Plugins**. Those folder names are referenced by generated resources; do not rename them. [4]
@@ -61,9 +61,9 @@ In the later engine session:
 3. Open **Advanced…** (or double-click the GLB). Select its `Skeleton3D`.
 4. Under **Retarget → Bone Map**, assign the supplied `Quaternius_Humanoid.bonemap.tres` (all 53 source bones mapped; Jaw and eyes stay empty). Alternatively create **BoneMap** and set its **Profile → SkeletonProfileHumanoid**, then check auto-mapping against the exact source table below and correct it manually where necessary. Auto-mapping guesses from names and is not a substitute for this check. [1]
 5. Set **Bone Renamer → Rename Bones** on. Set **Unique Node** on and the skeleton name to **`GeneralSkeleton`**, matching the VRM targets.
-6. On this **animation-only source**, enable **Remove Tracks → Except Bone Transform**, **Unimportant Positions**, and **Unmapped Bones**. This removes source mannequin/material tracks and most source-length position tracks; the documented retained position roles are Root and Hips. **Do not apply this cleanup indiscriminately to target character scenes**, where it may remove accessory/expression animation. [1]
+6. For this source on **Godot 4.7.2**, set **Remove Tracks → Except Bone Transform OFF**, **Unimportant Positions OFF**, and **Unmapped Bones → None**. The tested combination of enabled removal options produced track-index errors and removed body rotations, leaving only two position tracks. Disabling this pass preserved the expected 53 tracks. This is a version-specific tested workaround, not a universal recommendation to keep every source track. Never apply cleanup indiscriminately to target accessory/expression animation. [12]
 7. Use **Rest Fixer → Retarget Method → Overwrite Axis** (Godot 4.7’s label for it) to normalize bone rests, and **Normalize Position Tracks** to normalize motion against Hips height. Use **Apply Node Transform** when needed to bake the source skeleton’s node transform; inspect the preview because the docs warn about other scene objects. **Fix Silhouette** is for an A-pose or mismatched rest silhouette, not an automatic “always enable” switch. `A_TPose` being a clip does not by itself prove the skeleton’s rest pose. [1]
-8. Reimport. Confirm the five named demonstration clips are present. Check their loop settings in Advanced Import Settings; do not assume a `_Loop` suffix alone is proof of the imported loop mode.
+8. Reimport. With this import’s name-suffix processing, Godot exposes `Idle`, `Walk`, `Jog_Fwd`, `Sprint`, and `Dance` rather than the raw `_Loop` names. Confirm the actual names and loop modes in Godot. A green BoneMap in the open dialog is not enough: the `.glb.import` must reference it, and the generated tracks should use `%GeneralSkeleton:Hips`, not `DEF-hips`.
 
 Rest normalization is essential: **matching bone names alone is not enough in Godot 4**, whose transform tracks include bone-rest transforms. [1]
 
@@ -108,7 +108,7 @@ For target VRM0 maps, note the different thumb convention: VRM0 `leftThumbProxim
 3. Select the GLB **after it has been imported as Animation Library**. A `.glb` imported as Scene is a `PackedScene` and is rejected here; Godot’s source includes that exact error and tells you to switch import mode or extract animations. [7]
 4. The library key initially comes from the filename. Rename that key to **`ual`** for the examples below. Preserve any existing VRM expression library; add this library rather than replacing everything.
 5. Alternatively, use the library’s disk/save menu to **Save As** a native AnimationLibrary `.tres` or `.res`, then load that resource. A native file is optional, not a requirement to use the library-imported GLB. Do not select an individual Animation resource where a whole AnimationLibrary is expected.
-6. Choose **`ual/Idle_Loop`** and play. Then try `ual/Walk_Loop`, `ual/Jog_Fwd_Loop`, `ual/Sprint_Loop`, `ual/Dance_Loop`. Library names are part of playback keys; the bare `Idle_Loop` works only when the animation is in the default empty-name library. [8]
+6. Choose **`ual/Idle`** and play. Then try `ual/Walk`, `ual/Jog_Fwd`, `ual/Sprint`, and `ual/Dance`. Library names are part of playback keys; the bare `Idle` works only when the animation is in the default empty-name library. These are the normalized source-library names; the browser derivatives retain their own raw `_Loop` names. [8]
 
 **Track paths and root scope:** expect normalized bone tracks such as `%GeneralSkeleton:Hips` or `%GeneralSkeleton:LeftUpperArm`. `AnimationPlayer.root_node` is the node from which track node paths resolve. With the addon-created player directly under the imported model, its default `..` is the model root and the correct owner scope for that model’s unique skeleton. If a player is moved outside the model instance, its relative root and the unique-name scope must be checked explicitly. A character remaining motionless despite a playing timeline often means unresolved track paths, not missing skin weights. Never rename `GeneralSkeleton` in only one of source and target. [1][6][8]
 
@@ -121,7 +121,7 @@ extends Node3D
 
 @export var model: Node3D
 @export var library: AnimationLibrary
-@export var clip: StringName = &"Idle_Loop"
+@export var clip: StringName = &"Idle"
 
 func _ready() -> void:
     if model == null or library == null:
@@ -163,7 +163,13 @@ The motion workbench supplies ten derived GLBs, each with the five clips already
 
 That is a convenience alternative, not proof of native Godot import compatibility, nor a replacement for the VRM features above. Browser playback or successful GLB parsing does not verify Godot rendering, material behavior, springs or playback. The published retarget manifest records the ten derivatives and fifty browser-tested model/clip combinations. None has been imported into Godot in this session. Costume intersections, especially heq’s sharp hip folds and k’s gloves, remain visible; fingers retain their original local poses.
 
-## What to verify in the separately authorized Godot session
+## Native result and remaining Godot checks
+
+On 2026-12-11, Godot 4.7.2 loaded the installed original vampire VRM and the corrected shared library: 46 clips, 53 tracks per clip, zero unresolved node paths. Forty-two clips changed bone poses between the sampled times; `A_TPose` and the three pistol-aim clips held their poses at those samples. The model lacks optional UpperChest and both Toes mappings, so those three tracks do not bind. Native Idle/Walk/Dance captures showed changing limbs without obvious main-body detachment or extreme stretching. These are pose/binding checks and still captures, not a full controller, loop-polish or spring-physics acceptance test.
+
+A sibling `AnimationPlayer` was also checked with its root pointing at the model instance: `%GeneralSkeleton` resolves there. The player does not have to be moved merely because it is outside the imported subtree.
+
+Remaining checks for a production roster:
 
 1. Start with vampire or i, one scene, one copy of the library, no character controller.
 2. Confirm the import has textures/alpha/accessories and no import/script errors.
@@ -178,7 +184,9 @@ That is a convenience alternative, not proof of native Godot import compatibilit
 
 ## Evidence and reproducibility
 
-The [rig report](data/rig-report.json), [target/source maps](downloads/bone-maps.json), [retarget manifest](data/retarget-manifest.json), and [animation-source receipt](data/animation-source.json) keep measured findings separate from the engine checks still to do. Raw source captures and reproducible auditing/baking scripts are retained on SPL; no Godot process was used for this demonstration.
+The [rig report](data/rig-report.json), [target/source maps](downloads/bone-maps.json), [retarget manifest](data/retarget-manifest.json), and [animation-source receipt](data/animation-source.json) keep measured findings separate from the engine checks still to do. Raw source captures and reproducible auditing/baking scripts are retained on SPL. The browser bake was produced outside Godot; the later native check is separately recorded in [godot-native-check.json](data/godot-native-check.json).
+
+[12] [Godot 4.7.2 skeleton track organizer source](https://github.com/godotengine/godot/blob/4.7.2-stable/editor/import/3d/post_import_plugin_skeleton_track_organizer.cpp#L83-L143): the inspected fall-through and duplicate removals match the observed track loss.
 
 ### Primary references
 
