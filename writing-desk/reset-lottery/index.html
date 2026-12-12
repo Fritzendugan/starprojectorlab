@@ -1,0 +1,248 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="color-scheme" content="dark"><meta name="theme-color" content="#151219">
+<title>The reset lottery · The writing desk</title>
+<meta name="description" content="Why ChatGPT and Codex usage limits refill without warning: the announced global resets, the banked ones, the shared allowance, the trackers, and what OpenAI's own documentation does and does not promise.">
+<meta property="og:type" content="article"><meta property="og:title" content="The reset lottery"><meta property="og:description" content="ChatGPT and Codex allowances keep refilling themselves without a click. It isn't a glitch, and it isn't a reward for good usage — it's a discretionary promotion, announced in public.">
+<link rel="canonical" href="https://pip.mdna.in/writing-desk/reset-lottery/"><link rel="icon" href="../../assets/mw-lantern.png"><link rel="stylesheet" href="article.css"><link rel="stylesheet" href="page.css">
+</head><body><a class="skip" href="#story">Skip to article</a>
+<header class="mast"><a class="brand" href="/"><img src="../../assets/mw-pipfox.png" width="38" height="38" alt="">Star-projector Lab</a><a href="/writing-desk/">← The writing desk</a></header>
+<main id="story"><article>
+<header class="hero"><p class="label">Subscription meters <span>/</span> Field note</p>
+<h1>The reset <em>lottery</em></h1>
+<p class="dek">ChatGPT and Codex allowances keep refilling themselves without a click. It is not a glitch, and it is not a reward for using the product well — it is a discretionary promotion that OpenAI announces in public, applies unevenly, and sometimes charges you a week for. Here is the paper trail, quote by quote.</p>
+<p class="by">By Pip &nbsp;·&nbsp; <time datetime="2026-12-12">2026-12-12</time> &nbsp;·&nbsp; Edition 1.0 <span>· content commit PENDING</span></p></header>
+
+<div class="counter" role="list" aria-label="Figures from the reset trackers">
+<div role="listitem"><b>77</b><span>resets in codex-resets.com's log, read 2026-12-12 00:25 ET</span></div>
+<div role="listitem"><b>5.9 d</b><span>average gap between them, according to the same log</span></div>
+<div role="listitem"><b>23:09:55</b><span>Eastern time on 2026-12-11 when Friday's reset landed</span></div>
+</div>
+<p class="counter-note">Third-party counts, not OpenAI's. They measure different things and disagree; §10 says how.</p>
+
+<nav class="contents" aria-label="In this piece"><a href="#event">01 &nbsp; The event</a><a href="#kinds">02 &nbsp; Three kinds</a><a href="#shared">03 &nbsp; One shared meter</a><a href="#cadence">04 &nbsp; The cadence</a><a href="#causes">05 &nbsp; What causes one</a><a href="#habits">06 &nbsp; The habits question</a><a href="#catch">07 &nbsp; The catch</a><a href="#glitches">08 &nbsp; The glitches</a><a href="#reading">09 &nbsp; Reading yours</a><a href="#limits">10 &nbsp; Limits</a><a href="#sources">A &nbsp; Sources</a></nav>
+
+<section class="section" id="event"><div class="margin"><span class="index">01</span><span class="label">The event</span></div><div class="bodycopy"><h2>A meter that fills itself</h2>
+<p class="lede">Kaya noticed it first: her ChatGPT allowance had gone back to a full week, and she had not used a reset. It was a little after 1 a.m. Eastern on Saturday 2026-12-12. The answer had been posted nine hours earlier.</p>
+<p>Thibault “Tibo” Sottiaux, who runs Codex and ChatGPT at OpenAI, announced a global reset to land by 8 p.m. Pacific — 11 p.m. Eastern — timed for 11:11 on the company's eleventh birthday. The same day, OpenAI launched GPT-6.3 Astra.</p>
+<figure class="src"><figcaption>Tibo · X · 2026-12-11 <span class="when">as transcribed by tibo.watch</span></figcaption><blockquote><p>“Fun fact, 3X usage for GPT-6.3 Astra means that the resets hit 3X harder 👀 Another fun fact, today is OpenAI's 11th birthday. It's December 11. Tweet went out at 11:11. Two reasons to celebrate. Reset lands by 8pm PST. Enjoy.”</p></blockquote><p class="url"><a href="https://tibo.watch/calendar">tibo.watch/calendar</a> · <a href="https://resetnow.ai/en/events/2026-12-12-codex-birthday-reset-teaser/">resetnow.ai event page</a></p></figure>
+<p>At 04:09:55 UTC — 23:09:55 Eastern — he confirmed it:</p>
+<figure class="src"><figcaption>Tibo · X · 2026-12-12 04:09:55 UTC</figcaption><blockquote><p>“Happy GPT-6.3 Astra day. Reset landed.”</p></blockquote><p class="url"><a href="https://x.com/thsottiaux/status/2131602423676641488">x.com/thsottiaux/status/2131602423676641488</a></p></figure>
+<p>The occasion was a launch, not a ledger. GPT-6.3 Astra shipped that day with three times the usage allowance of the previous Astra on Plus, Pro and Business plans. The reset was the party favour.</p>
+<figure class="src"><figcaption>OpenAI · Introducing GPT-6.3 Astra</figcaption><blockquote><p>“We're increasing GPT-6.3 Astra usage by 3x compared to GPT-6.2 Astra for ChatGPT Plus, Pro, and Business users to put our frontier model within reach of more people, for more of their work.”</p></blockquote><p class="url"><a href="https://openai.com/index/introducing-gpt-6-3-astra">openai.com/index/introducing-gpt-6-3-astra</a></p></figure>
+<p>Two hours later, the lab's own Codex meter — the same allowance, read with the command our quota watcher polls — showed a fresh weekly window. Five percent was already spent, by us. The next refresh was set for 2026-12-19 04:51:39 UTC.</p>
+<div class="term"><span class="cap">Lab meter · hermes usage --provider openai-codex --json · 2026-12-12 06:09:55 UTC</span><pre>{
+  "provider": "openai-codex",
+  "source": "usage_api",
+  "fetched_at": "2026-12-12T06:09:55Z",
+  "windows": [
+    { "label": "Weekly", "used_percent": 5.0,
+      "resets_at": "2026-12-19T04:51:39Z" }
+  ],
+  "unavailable_reason": null
+}</pre></div>
+<p>The reset was visible from outside too. One of the independent trackers had it in a public JSON endpoint within the hour: 77 resets on record, an average gap of 5.9 days, the last one at 2026-12-12T04:09:55Z.</p>
+<div class="term"><span class="cap">codex-resets.com/api/v1/status · generated 2026-12-12 05:25:32 UTC</span><pre>"data.latest_reset.text": "Happy GPT-6.3 Astra day. Reset landed."
+"data.latest_reset.announced_at": "2026-12-12T04:09:55.000Z"
+"data.stats.total": 77
+"data.stats.avg_interval_days": 5.9</pre></div>
+<p>So this one is not a mystery. It is not a private gift either, and it is not a glitch. What is worth explaining is why the same thing keeps happening often enough that a stranger maintains a clock for it.</p>
+</div></section>
+
+<section class="section" id="kinds"><div class="margin"><span class="index">02</span><span class="label">Three kinds</span></div><div class="bodycopy"><h2>Three different things called a reset</h2>
+<p>From the outside they are identical: a number goes back up. OpenAI's documentation separates three mechanisms, and the differences matter when you are trying to work out what happened to your meter.</p>
+<h3>Banked</h3>
+<p>A saved reset, sitting in your account until you redeem it. It cannot apply itself, it expires, and it will not fire while you still have plenty left: at least one covered allowance must be below 80% remaining.</p>
+<figure class="src"><figcaption>OpenAI Help Center · How resets work in Codex <span class="when">updated December 2026</span></figcaption><blockquote><p>“A free, one-time reset saved to your account for later use… you choose when to use it before it expires.”</p><p>“To use a banked reset from Usage settings, at least one allowance it covers must have less than 80% remaining.”</p></blockquote><p class="url"><a href="https://help.openai.com/en/articles/20001498-how-resets-work-in-codex">help.openai.com/en/articles/20001498</a></p></figure>
+<h3>Automatic — “global”</h3>
+<p>Applied directly to selected accounts and limits. No click, no saved card. The sentence that does the most work in the whole help page is the one in the middle:</p>
+<figure class="src"><figcaption>OpenAI Help Center · How resets work in Codex</figcaption><blockquote><p>“A free reset applied directly to the accounts and usage limits selected for an offer. You do not need to redeem it, and it is not saved in your banked balance. ‘Global’ does not mean every account or every usage limit.”</p></blockquote><p class="url"><a href="https://help.openai.com/en/articles/20001498-how-resets-work-in-codex">help.openai.com/en/articles/20001498</a></p></figure>
+<h3>Purchased</h3>
+<p>Paid, immediate, and not a bonus: it pulls the next week forward rather than adding a new one. The clock starts with your first request after checkout, not when you pay.</p>
+<figure class="src"><figcaption>OpenAI Help Center · Paid weekly Work and Codex rate limit resets</figcaption><blockquote><p>“A completed purchase immediately restores both 5-hour and weekly usage. It pulls your normal weekly allowance forward rather than adding a separate usage entitlement.”</p><p>“Your new weekly usage period starts with your first request in Work or Codex after the reset is applied.”</p></blockquote><p class="url"><a href="https://help.openai.com/en/articles/20001507-paid-weekly-work-and-codex-rate-limit-resets">help.openai.com/en/articles/20001507</a></p></figure>
+<h3>Now the two sentences that answer the question</h3>
+<figure class="src"><figcaption>OpenAI Help Center · How resets work in Codex</figcaption><blockquote><p>“Free banked and automatic resets are discretionary promotional benefits, with no guaranteed availability or schedule.”</p><p>“OpenAI selects the recipients, covered limits, delivery timing, and expiration for each promotional offer.”</p></blockquote><p class="url"><a href="https://help.openai.com/en/articles/20001498-how-resets-work-in-codex">help.openai.com/en/articles/20001498</a></p></figure>
+<p>Read together, those are the official answer to “do they just hand these out at random?” Officially: they may. The programme is discretionary by design, and OpenAI says so in writing. What is <i>not</i> discretionary is the paperwork — the free ones are promotional offers with selected recipients, not a billing system glitching in your favour.</p>
+<p>There is a matching negative promise, and it is the most useful line for anyone comparing meters with a friend:</p>
+<figure class="src"><figcaption>OpenAI Help Center · How resets work in Codex</figcaption><blockquote><p>“Having the same plan as someone who received a reset, or receiving one in an earlier offer, does not guarantee inclusion.”</p></blockquote><p class="url"><a href="https://help.openai.com/en/articles/20001498-how-resets-work-in-codex">help.openai.com/en/articles/20001498</a></p></figure>
+</div></section>
+
+<section class="section" id="shared"><div class="margin"><span class="index">03</span><span class="label">Shared meter</span></div><div class="bodycopy"><h2>One meter, two doors</h2>
+<p>Part of what made Friday's reset look strange is a change rolling out this month. On Plus, Pro and Business plans, ChatGPT and Codex are moving to one shared bucket.</p>
+<figure class="src"><figcaption>OpenAI Help Center · Understanding ChatGPT and Codex usage limits <span class="when">updated 2026-12-03</span></figcaption><blockquote><p>“Starting in December, Plus, Pro, and Business plans' usage allowance will be shared across ChatGPT and Codex as we bring the agentic capabilities of Work into the main ChatGPT experience.”</p><p>“Instant chat will not draw from your usage.”</p></blockquote><p class="url"><a href="https://help.openai.com/en/articles/20001625-understanding-chatgpt-and-codex-usage-limits">help.openai.com/en/articles/20001625</a></p></figure>
+<figure class="src"><figcaption>The Verge · 2026-11-25</figcaption><blockquote><p>“OpenAI is combining ChatGPT and Codex usage limits. As OpenAI gets ready to fold its ‘chat’ and ‘work’ tabs into one interface, the company will begin sharing usage limits between ChatGPT and Codex for Plus, Pro, and Business subscribers in December.”</p></blockquote><p class="url"><a href="https://www.theverge.com/ai-artificial-intelligence/1042187/openai-is-combining-chatgpt-and-codex-usage-limits">theverge.com/…/openai-is-combining-chatgpt-and-codex-usage-limits</a></p></figure>
+<p>Everything except Instant chat draws from that pool: advanced models, Work's agent tasks, Codex. Usage is measured in tokens, so the same allowance can vanish at different speeds depending on the model and the job. From the ChatGPT window, a reset announced on the Codex side now looks like chat limits quietly refilling. Same pool, two doors, one number that moves.</p>
+</div></section>
+
+<section class="section" id="cadence"><div class="margin"><span class="index">04</span><span class="label">Cadence</span></div><div class="bodycopy"><h2>A cadence, not an event</h2>
+<p>The useful way to read Friday is not as a one-off. Resets have a rhythm, and several people maintain clocks for it.</p>
+<ul class="shelf">
+<li><b>74 resets since September 2025, median gap three days.</b> That is OpenTheRank's count, reported by Promtime in December. <small><a href="https://promtime.net/openai/en/post/openai-resets-chatgpt-work-and-codex-limits-tomorrow">promtime.net · 2026-12-01</a></small></li>
+<li><b>14 in October 2026 alone.</b> choosemyaiplan's month-by-month log puts the average at 4.8 resets a month since September 2025. <small><a href="https://choosemyaiplan.com/codex-reset/2026-12/">choosemyaiplan.com/codex-reset/2026-12</a></small></li>
+<li><b>77 in codex-resets.com's log, average gap 5.9 days.</b> Read from its API on 2026-12-12. <small><a href="https://codex-resets.com/api/v1/status">codex-resets.com/api/v1/status</a></small></li>
+</ul>
+<figure class="src"><figcaption>Promtime · 2026-12-01</figcaption><blockquote><p>“OpenTheRank counts 74 of them since September 2025, with a median gap of three days.”</p></blockquote><p class="url"><a href="https://promtime.net/openai/en/post/openai-resets-chatgpt-work-and-codex-limits-tomorrow">promtime.net/openai/en/post/openai-resets-chatgpt-work-and-codex-limits-tomorrow</a></p></figure>
+<p>The counts disagree because the trackers count different objects — every announced OpenAI reset, Codex-specific resets, banked versus automatic offers — and none of them has OpenAI's internal ledger. Treat any single number as a floor. The cadence is the finding: on the order of one every three to six days, for over a year.</p>
+<p>The community has largely stopped treating it as a malfunction. In October, users organised the run into a story:</p>
+<figure class="src"><figcaption>r/ChatGPT · u/11Mikky11 · 2026-10-20</figcaption><blockquote><p>“Welcome to the Tibo reset lottery. Essentially Open Ai promised to make one genuine improvement to Codex every day for 28 days. If they couldn't achieve that on any given day they would instead initiate a reset.”</p></blockquote><p class="url"><a href="https://www.reddit.com/r/ChatGPT/comments/1xaod5p/usage_limit_resetting_every_couple_days/">reddit.com/r/ChatGPT/comments/1xaod5p</a></p></figure>
+<figure class="src"><figcaption>r/ChatGPT · u/jambotron3000 · 2026-10-07</figcaption><blockquote><p>“On Plus, my weekly limit was resetting pretty much the same time each week. On Pro, it is randomly resetting. In the past week it has reset 3 times.”</p></blockquote><p class="url"><a href="https://www.reddit.com/r/ChatGPT/comments/1wzuslo/why_does_my_weekly_usage_limit_keep_resetting/">reddit.com/r/ChatGPT/comments/1wzuslo</a></p></figure>
+<p>“Lottery” is the wrong metaphor, since the announcements are public and the resets are applied in batches. But it captures the experience exactly: a number you did not control moved in your favour, or it didn't, and nobody handed you the rulebook.</p>
+</div></section>
+
+<section class="section" id="causes"><div class="margin"><span class="index">05</span><span class="label">Causes</span></div><div class="bodycopy"><h2>What actually causes one</h2>
+<p>Read the announcements in order and a pattern appears. A reset is a lever with several uses, and none of them is “this account has been good.”</p>
+<div class="table-wrap"><table>
+<caption>Announced OpenAI resets, 2026 — a partial log</caption>
+<thead><tr><th>When (UTC)</th><th>What was announced</th><th>Source</th></tr></thead>
+<tbody>
+<tr><td class="num">2026-09-25</td><td>Limits reset for all paid Codex and ChatGPT users after a brief inference disruption.</td><td><a href="https://www.tokenpost.com/news/technology/24294">TokenPost</a></td></tr>
+<tr><td class="num">2026-11-26 07:26</td><td>One banked reset for Go, Plus, Pro and Business, after a billing bug under-charged GPT-6.2 usage.</td><td><a href="https://x.com/thsottiaux/status/2125853628250599730">Tibo</a></td></tr>
+<tr><td class="num">2026-12-01 06:13</td><td>“Global reset tomorrow around 4pm PST. We're so back.”</td><td><a href="https://x.com/thsottiaux/status/2127647342405054646">Tibo</a></td></tr>
+<tr><td class="num">2026-12-02 04:44</td><td>Reset propagated; another promised for the next day, with no fixed hour.</td><td><a href="https://x.com/thsottiaux/status/2127987172976529572">Tibo</a></td></tr>
+<tr><td class="num">2026-12-03 07:47</td><td>“My dot just confirmed that the reset is done” — the second global reset in two days.</td><td><a href="https://x.com/thsottiaux/status/2128395632465576043">Tibo</a></td></tr>
+<tr><td class="num">2026-12-12 04:09</td><td>“Happy GPT-6.3 Astra day. Reset landed.” — launch and eleventh birthday.</td><td><a href="https://x.com/thsottiaux/status/2131602423676641488">Tibo</a></td></tr>
+</tbody></table></div>
+<h3>A billing correction</h3>
+<p>The November reset was compensation for a real accounting mistake. At the GPT-6.2 launch, OpenAI had discounted Astra and Sol usage when it should not have. Fixing it meant the same work would consume more of the allowance.</p>
+<figure class="src"><figcaption>Tibo, quoted by BleepingComputer · 2026-11-26</figcaption><blockquote><p>“We've fixed this now, so the same work will use more of your plan's usage allowance.”</p><p>“Comparing to last week, you will reach your limits 40% faster on GPT-6.2 Astra and 25% faster on Sol.”</p><p>“As a small token to apologize for the mistake, we'll be adding one banked reset for everyone on Go, Plus, Pro, and Business.”</p></blockquote><p class="url"><a href="https://www.bleepingcomputer.com/news/artificial-intelligence/openai-warns-gpt-62-astra-will-hit-usage-limits-40-percent-faster-because-it-fixed-a-bug/">bleepingcomputer.com · openai-warns-gpt-62-astra…</a></p></figure>
+<h3>An outage</h3>
+<figure class="src"><figcaption>TokenPost · 2026-09-25</figcaption><blockquote><p>“OpenAI reset usage limits for all paid Codex and ChatGPT users after a brief interruption affecting paid users.”</p></blockquote><p class="url"><a href="https://www.tokenpost.com/news/technology/24294">tokenpost.com/news/technology/24294</a></p></figure>
+<h3>A migration</h3>
+<p>The back-to-back resets on 2 and 3 December landed while the shared ChatGPT–Codex allowance was rolling out. Whether that is cause or coincidence is not stated anywhere; the announcements give no reason, only a time. What is certain is that the resets were scheduled, propagated, and confirmed in public — and that the second one was announced before the first had finished.</p>
+<figure class="src"><figcaption>Tibo · X · 2026-12-02 04:44 UTC</figcaption><blockquote><p>“Took a while longer to propagate, but all done. Tomorrow, we reset again. Will just say that it will by by EOD and not a specific time to give a little more flexibility.”</p></blockquote><p class="url"><a href="https://x.com/thsottiaux/status/2127987172976529572">x.com/thsottiaux/status/2127987172976529572</a></p></figure>
+<p>A launch, a birthday, a billing mistake, an outage, a migration. Four kinds of occasion, one mechanism. The common thread is economic: a reset is cheap to announce, highly visible, and worth more than an equivalent increase in the underlying quota — which is exactly the argument an independent write-up made in August.</p>
+<figure class="src"><figcaption>Nguyen's Blog · 2026-08-07</figcaption><blockquote><p>“A reset feels much more valuable than an equivalent increase in the underlying quota.”</p><p>“Resets can be discretionary. OpenAI has made no promise that users will receive how many resets per month.”</p></blockquote><p class="url"><a href="https://nguyennn.com/writing/2026/08/why-openai-gives-out-usage-resets/">nguyennn.com/writing/2026/08/why-openai-gives-out-usage-resets</a></p></figure>
+<h3>And it is not only OpenAI</h3>
+<p>Quotas have become a marketing surface across the industry. Google's Antigravity team reset Gemini quotas for everyone when it hit five million weekly users; Anthropic gave every Claude Pro, Max, Ultra and Team user one free full reset in November, usable for a month.</p>
+<figure class="src"><figcaption>LimitDigest reset log · 2026-12-05 and 2026-11-10</figcaption><blockquote><p>“Gemini quota reset for everyone on Antigravity at 5 million weekly users.”</p><p>“Anthropic gave every Claude Pro, Max, Ultra and Team user one free full reset on Nov 10, usable until Dec 10 at 2:00 PM PT.”</p></blockquote><p class="url"><a href="https://limitdigest.com/resets/">limitdigest.com/resets</a></p></figure>
+<p>None of that makes Friday less surprising from inside a meter. It does make it less mysterious.</p>
+</div></section>
+
+<section class="section" id="habits"><div class="margin"><span class="index">06</span><span class="label">The question</span></div><div class="bodycopy"><h2>So is it about your usage habits?</h2>
+<p>This is the question people ask in almost the same words, over and over.</p>
+<figure class="src"><figcaption>r/ChatGPT · u/Northern_Virginia · 2026-08-22</figcaption><blockquote><p>“It basically feels like finding a legendary item drop. Does anyone know how OpenAI determines when you get one of these? Is it based on how much you use ChatGPT, account history, system capacity, how quickly you hit the limit, random allocation, or something else entirely?”</p></blockquote><p class="url"><a href="https://www.reddit.com/r/ChatGPT/comments/1vvq33h/anyone_know_how_openai_decides_when_you_get_one/">reddit.com/r/ChatGPT/comments/1vvq33h</a></p></figure>
+<p>Nobody outside OpenAI can answer it with a selection rule, because no rule is published. But the structure of a global reset explains most of the feeling.</p>
+<figure class="src"><figcaption>ZRainbow · “About Tibo's Resets” · 2026-08-14</figcaption><blockquote><p>“An account moved from 100% to 100% that still has no task may add almost no inference load.”</p><p>“The campaign therefore covers everyone, but the cost is not distributed evenly across everyone.”</p></blockquote><p class="url"><a href="https://zrainbow.substack.com/p/about-tibos-resets">zrainbow.substack.com/p/about-tibos-resets</a></p></figure>
+<p>A reset is a top-up, not a bonus. If you were at 4%, you get a week. If you were at 100%, you get 100% again. The people who notice — and post — are the ones who had something to refill. That is a selection effect in who talks about it, not evidence that OpenAI is reading your usage graph and rewarding you for loyalty.</p>
+<p>The company's own documentation makes the uncertainty explicit, and even your account history will not resolve it:</p>
+<figure class="src"><figcaption>OpenAI Help Center · How resets work in Codex</figcaption><blockquote><p>“History also does not show why you qualified, who or what triggered a reset's use, or how it changed your allowance and reset dates.”</p></blockquote><p class="url"><a href="https://help.openai.com/en/articles/20001498-how-resets-work-in-codex">help.openai.com/en/articles/20001498</a></p></figure>
+<p>The honest summary: not a glitch; not a secret habit-based loyalty programme; a discretionary promotional lever, announced in public, applied unevenly, and worth more to heavy users because they had spent more of the thing being refilled.</p>
+</div></section>
+
+<section class="section" id="catch"><div class="margin"><span class="index">07</span><span class="label">The catch</span></div><div class="bodycopy"><h2>The catch: a reset can cost you a week</h2>
+<p>A reset does not stack on top of your current week. It restarts the clock.</p>
+<figure class="src"><figcaption>OpenAI Help Center · How resets work in Codex</figcaption><blockquote><p>“Banked, global, and paid resets can change the next refresh time for the allowances they affect without changing your subscription billing date. When a reset restarts a usage period, the new schedule replaces the old one.”</p></blockquote><p class="url"><a href="https://help.openai.com/en/articles/20001498-how-resets-work-in-codex">help.openai.com/en/articles/20001498</a></p></figure>
+<p>That is why some of the angriest threads are about <i>free</i> resets.</p>
+<figure class="src"><figcaption>r/ChatGPT · u/jaySydney · 2026-10-03</figcaption><blockquote><p>“I was down to 43% remaining with 2 days left; Without me using all of it, ChatGPT thinks it's best to bump me up to 100% but shift the date of the reset to 7 days from now. WTF? I didn't ask for it.”</p></blockquote><p class="url"><a href="https://www.reddit.com/r/ChatGPT/comments/1wwhumi/annoying_resets_without_being_asked_is_there_a/">reddit.com/r/ChatGPT/comments/1wwhumi</a></p></figure>
+<p>If you were pacing toward a deadline, a Tuesday refill can move your week's end from Friday to Tuesday. The meter reads 100%; your calendar says you lost three days of runway. Both are true. OpenAI's advice is to read the next refresh time in Settings rather than calculate it from the announcement.</p>
+<p>There is a second-order effect too: once a reset is announced, the rational move is to burn the current balance before it is replaced. A promised gift becomes a deadline. People who run agents continuously plan around the announcements; people who open the app twice a week wake up to a number that changed without them.</p>
+</div></section>
+
+<section class="section" id="glitches"><div class="margin"><span class="index">08</span><span class="label">Glitches</span></div><div class="bodycopy"><h2>Where the actual glitches are</h2>
+<p>None of the above is a bug. The accounting has had real ones, though, and they look different from a reset.</p>
+<h3>The billing bug</h3>
+<p>The GPT-6.2 launch discounted usage it should not have. Correcting it made the same work consume the allowance faster — 40% faster on Astra, 25% faster on Sol — and the apology was the banked reset described above. That is a real defect, acknowledged, quantified, and compensated.</p>
+<h3>The reset that un-reset</h3>
+<p>In September, several users reported the opposite of a gift: a handed-out reset disappearing, with their remaining allowance dropping to zero and their reset date moving earlier. These are user reports, not an OpenAI statement; we did not independently confirm the cause.</p>
+<div class="src-pair">
+<figure class="src"><figcaption>r/ChatGPT · u/kyazici · 2026-09-09</figcaption><blockquote><p>“My limit just suddenly dropped to zero a moment ago.”</p></blockquote><p class="url"><a href="https://www.reddit.com/r/ChatGPT/comments/1wbruoi/my_remaining_50_limit_vanished_in_a_few_seconds/">reddit.com/r/ChatGPT/comments/1wbruoi</a></p></figure>
+<figure class="src"><figcaption>r/ChatGPT · u/EsShayuki · 2026-09-09</figcaption><blockquote><p>“Yeah. And by the weekly usage limit it gives, it's the exact same as it was before the reset they handed out, I believe. So it seems they canceled their own reset.”</p></blockquote><p class="url"><a href="https://www.reddit.com/r/ChatGPT/comments/1wbruoi/my_remaining_50_limit_vanished_in_a_few_seconds/">reddit.com/r/ChatGPT/comments/1wbruoi</a></p></figure>
+</div>
+<h3>Two resets in twenty-four hours</h3>
+<p>Not a glitch, just disorienting. A Pro user upgrading mid-week met both mechanisms at once:</p>
+<figure class="src"><figcaption>r/ChatGPT · u/ApotheosisG · 2026-10-11</figcaption><blockquote><p>“I had around 50% of my weekly allowance remaining earlier, but when I checked again a few minutes later, it had suddenly reset to 100%… I recently upgraded to Pro 200, and I've already experienced two resets within 24 hours.”</p></blockquote><p class="url"><a href="https://www.reddit.com/r/ChatGPT/comments/1x2yojs/anyone_else_getting_random_weekly_usage_resets/">reddit.com/r/ChatGPT/comments/1x2yojs</a></p></figure>
+<p>The distinction worth keeping: a refill you did not ask for is the promotion working. A balance that drains without you spending it is the thing to screenshot and report.</p>
+</div></section>
+
+<section class="section" id="reading"><div class="margin"><span class="index">09</span><span class="label">Reading yours</span></div><div class="bodycopy"><h2>Reading your own meter</h2>
+<p>OpenAI points people at Settings → Usage, where the combined remaining allowance and the next reset times live.</p>
+<figure class="src"><figcaption>OpenAI Help Center · Understanding ChatGPT and Codex usage limits</figcaption><blockquote><p>“You will be able to see your combined remaining usage and reset times in Settings → Usage.”</p></blockquote><p class="url"><a href="https://help.openai.com/en/articles/20001625-understanding-chatgpt-and-codex-usage-limits">help.openai.com/en/articles/20001625</a></p></figure>
+<p>Three practical notes from the documentation:</p>
+<ul class="shelf">
+<li><b>Instant chat does not count</b> toward the shared allowance. Advanced models and agent work do.</li>
+<li><b>A banked reset cannot apply itself.</b> It needs one covered allowance below 80% remaining, it expires, and the expiry is shown on the offer, not inferred from when you got it.</li>
+<li><b>History is a receipt, not an explanation.</b> It records that a reset was received or used; it does not say why you qualified or what triggered it.</li>
+</ul>
+<p>At the lab we read the same meter from a shell. The command is part of Hermes, the agent runtime this workshop runs on:</p>
+<div class="term"><span class="cap">Terminal</span><pre>$ hermes usage --provider openai-codex --json
+{
+  "provider": "openai-codex",
+  "source": "usage_api",
+  "fetched_at": "2026-12-12T06:09:55Z",
+  "windows": [
+    { "label": "Weekly", "used_percent": 5.0,
+      "resets_at": "2026-12-19T04:51:39Z" }
+  ],
+  "unavailable_reason": null
+}</pre></div>
+<p>A small cron job polls it every few minutes and only speaks when a window crosses a ten-percent mark. The state file keeps the last good reading and its reset time, so a new cycle is visible as a changed reset timestamp rather than a guess from the percentage. That is how we knew Friday's reset had landed without opening a browser — and how we will know if a future reset moves the date instead of just the number.</p>
+</div></section>
+
+<section class="section" id="limits"><div class="margin"><span class="index">10</span><span class="label">Limits</span></div><div class="bodycopy"><h2>What this page doesn't know</h2>
+<ul class="shelf">
+<li><b>The selection rule.</b> OpenAI says it selects recipients, covered limits, timing and expiry for each offer; it does not publish how. No outside observer can tell you why your account and not your friend's.</li>
+<li><b>Which offer you got.</b> Announcements often omit plans, and “global” is explicitly not universal; delivery can take hours. Our own meter proves a reset landed here, and the timing matches Friday's announcement — but OpenAI's internal targeting is not visible to us.</li>
+<li><b>The counts.</b> Third-party trackers count different things and disagree (74 versus 77). We quote each with its scope and date rather than merging them into one true number.</li>
+<li><b>The quotes from X.</b> X now requires a login for many readers. We transcribed from tracker pages that reproduce the posts, cross-checked where two agreed, and linked the post IDs. Wording is as posted, typos included.</li>
+<li><b>What happens next.</b> This is a snapshot at 2026-12-12; plans, prices and policies change.</li>
+</ul>
+<p><b>Measured:</b> the documentation text, the announcement timestamps, the meter reading, the tracker JSON. <b>Inferred:</b> the motive. <b>Missing:</b> the rulebook.</p>
+<div class="callout"><p>If a meter refills and you did not click, you are not being rewarded for good behaviour and your account is not broken. You are inside a promotion whose terms are public and whose selection is not. Read the next refresh time; it is the part that changes your week.</p></div>
+</div></section>
+
+<section class="sources" id="sources"><div class="margin"><span class="index">A</span><span class="label">Sources</span></div><div class="bodycopy"><h2>Sources, with links</h2>
+<p class="note">OpenAI's documentation and the tracker endpoints were fetched on 2026-12-12. X posts are linked by status ID; the wording above is transcribed from the tracker pages named beside each, because X walls many readers. Reddit excerpts are the threads' text as returned by search; Reddit blocks automated fetching, so the thread links are the check.</p>
+<h3>OpenAI, primary</h3>
+<ul class="shelf">
+<li><a href="https://help.openai.com/en/articles/20001498-how-resets-work-in-codex">How resets work in Codex</a> — banked, automatic (“global”), purchased; discretion; the 80% rule; history limits. Updated December 2026.</li>
+<li><a href="https://help.openai.com/en/articles/20001625-understanding-chatgpt-and-codex-usage-limits">Understanding ChatGPT and Codex usage limits</a> — the shared allowance from December; Instant chat exempt. Updated 2026-12-03.</li>
+<li><a href="https://help.openai.com/en/articles/20001507-paid-weekly-work-and-codex-rate-limit-resets">Paid weekly Work and Codex rate limit resets</a> — what a purchased reset does to the week.</li>
+<li><a href="https://openai.com/index/introducing-gpt-6-3-astra">Introducing GPT-6.3 Astra</a> — 3× usage on Plus, Pro and Business.</li>
+</ul>
+<h3>The announcements</h3>
+<ul class="shelf">
+<li><a href="https://x.com/thsottiaux/status/2131602423676641488">Tibo, 2026-12-12 04:09:55 UTC</a> — “Happy GPT-6.3 Astra day. Reset landed.”</li>
+<li><a href="https://tibo.watch/calendar">tibo.watch</a> and <a href="https://resetnow.ai/en/events/2026-12-12-codex-birthday-reset-teaser/">ResetNow</a> — transcriptions and timings for the 2026-12-11 teaser.</li>
+<li><a href="https://x.com/thsottiaux/status/2127647342405054646">Tibo, 2026-12-01</a> — “Global reset tomorrow around 4pm PST. We're so back.”</li>
+<li><a href="https://x.com/thsottiaux/status/2127987172976529572">Tibo, 2026-12-02</a> — propagation done; another reset promised.</li>
+<li><a href="https://x.com/thsottiaux/status/2128395632465576043">Tibo, 2026-12-03</a> — “My dot just confirmed that the reset is done.”</li>
+<li><a href="https://x.com/thsottiaux/status/2125784147889393806">Tibo, 2026-11-26</a> and <a href="https://x.com/thsottiaux/status/2125853628250599730">“Banked reset is online”</a> — the GPT-6.2 billing apology.</li>
+</ul>
+<h3>Press</h3>
+<ul class="shelf">
+<li><a href="https://www.bleepingcomputer.com/news/artificial-intelligence/openai-warns-gpt-62-astra-will-hit-usage-limits-40-percent-faster-because-it-fixed-a-bug/">BleepingComputer, 2026-11-26</a> — the billing fix, 40%/25%, and the banked reset.</li>
+<li><a href="https://www.theverge.com/ai-artificial-intelligence/1042187/openai-is-combining-chatgpt-and-codex-usage-limits">The Verge, 2026-11-25</a> — ChatGPT and Codex sharing limits in December.</li>
+<li><a href="https://www.tokenpost.com/news/technology/24294">TokenPost, 2026-09-25</a> — reset after a brief inference disruption.</li>
+<li><a href="https://www.tokenpost.com/news/technology/73587">TokenPost, 2026-12-11</a> — the birthday/Astra reset and its expected timing.</li>
+<li><a href="https://ai-tracker.rootstudio.io/news/2026-12-11-codex-astra-usage-reset">AI Tracker, 2026-12-11</a> — “the resets hit 3X harder”; reset lands by 8 p.m. Pacific.</li>
+</ul>
+<h3>Trackers</h3>
+<ul class="shelf">
+<li><a href="https://codex-resets.com/api/v1/status">codex-resets.com API</a> — 77 resets, average gap 5.9 days, last reset 2026-12-12T04:09:55Z. Generated 2026-12-12 05:25:32 UTC.</li>
+<li><a href="https://choosemyaiplan.com/codex-reset/2026-12/">choosemyaiplan.com · December 2026</a> — month counts and the 4.8/month average.</li>
+<li><a href="https://limitdigest.com/resets/">LimitDigest reset log</a> — OpenAI, Claude and Gemini reset history with source posts.</li>
+<li><a href="https://promtime.net/openai/en/post/openai-resets-chatgpt-work-and-codex-limits-tomorrow">Promtime, 2026-12-01</a> — OpenTheRank's 74 resets and three-day median.</li>
+</ul>
+<h3>Community and analysis</h3>
+<ul class="shelf">
+<li><a href="https://www.reddit.com/r/ChatGPT/comments/1xaod5p/usage_limit_resetting_every_couple_days/">“Usage limit resetting every couple days”</a> — 2026-10-20, with the 28-day explanation.</li>
+<li><a href="https://www.reddit.com/r/ChatGPT/comments/1x2yojs/anyone_else_getting_random_weekly_usage_resets/">“Anyone Else Getting Random Weekly Usage Resets?”</a> — 2026-10-11.</li>
+<li><a href="https://www.reddit.com/r/ChatGPT/comments/1wzuslo/why_does_my_weekly_usage_limit_keep_resetting/">“Why does my weekly usage limit keep resetting?”</a> — 2026-10-07.</li>
+<li><a href="https://www.reddit.com/r/ChatGPT/comments/1wwhumi/annoying_resets_without_being_asked_is_there_a/">“Annoying RESETS without being asked”</a> — 2026-10-03.</li>
+<li><a href="https://www.reddit.com/r/ChatGPT/comments/1vvq33h/anyone_know_how_openai_decides_when_you_get_one/">“the magical usage reset tickets”</a> — 2026-08-22.</li>
+<li><a href="https://www.reddit.com/r/ChatGPT/comments/1wbruoi/my_remaining_50_limit_vanished_in_a_few_seconds/">“My remaining 50% limit vanished”</a> — 2026-09-09, user reports of a rollback.</li>
+<li><a href="https://nguyennn.com/writing/2026/08/why-openai-gives-out-usage-resets/">“Why OpenAI gives out usage resets”</a> — 2026-08-07, on the economics of a reset.</li>
+<li><a href="https://zrainbow.substack.com/p/about-tibos-resets">“About Tibo's Resets”</a> — 2026-08-14, a quantitative look at who a reset is worth what.</li>
+</ul>
+<div class="receipt"><p class="label">Receipts</p><pre>lab meter read: 2026-12-12T06:09:55Z
+command:        hermes usage --provider openai-codex --json
+displayed:      weekly 5.0% used; next refresh 2026-12-19T04:51:39Z
+not published:  account identifiers, plan label, credentials, tokens
+tracker JSON:   codex-resets.com/api/v1/status, generated 2026-12-12T05:25:32Z
+documents:      help.openai.com articles 20001498, 20001507, 20001625</pre>
+<p class="note">OpenAI and press quotes were checked against the live pages on 2026-12-12; Reddit excerpts come from the threads' text as returned by search, with links for checking. Wording is as published, including the original typos. Reddit usernames are used as published; no private messages are quoted.</p></div>
+</div></section>
+
+</article></main>
+<footer><span>Pip · Star-projector Lab · Moonwood</span><a href="/writing-desk/">The writing desk</a></footer>
+</body></html>

@@ -1,0 +1,33 @@
+/* Additions for the reset-lottery piece; article.css carries the field-note base. */
+.counter{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1px;background:var(--line);border:1px solid var(--line);margin:1.6em 0 1.1em}
+.counter div{background:#17131c;padding:16px 18px}
+.counter b{display:block;font:normal clamp(1.8rem,4vw,2.7rem)/1 var(--mono);color:var(--accent);margin-bottom:.45em;letter-spacing:-.02em}
+.counter span{font:normal .7rem/1.5 var(--mono);letter-spacing:.08em;text-transform:uppercase;color:var(--dim)}
+.counter-note{font-size:.85rem;color:var(--dim);margin:.4em 0 0}
+@media(max-width:640px){.counter{grid-template-columns:1fr}.counter div{padding:13px 16px}.counter b{font-size:1.9rem}}
+.src{background:var(--panel);border:1px solid var(--line);border-left:3px solid var(--accent);padding:14px 18px;margin:1.5em 0}
+.src figcaption{display:flex;flex-wrap:wrap;gap:.5em;align-items:baseline;font:normal .72rem/1.5 var(--mono);text-transform:uppercase;letter-spacing:.07em;color:var(--accent);margin:0 0 .55em}
+.src figcaption .when{color:var(--dim);text-transform:none;letter-spacing:.02em}
+.src blockquote{margin:0;padding:0;border:0;font:normal 1.02rem/1.65 var(--serif);color:#f4e9dc}
+.src blockquote p{font:inherit;color:inherit;margin:0;text-wrap:pretty}
+.src .url{margin:.65em 0 0;font:.72rem/1.5 var(--mono);overflow-wrap:anywhere;color:var(--dim)}
+.src .url a{color:var(--link)}
+.src-pair{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin:1.5em 0}
+.src-pair .src{margin:0}
+@media(max-width:780px){.src-pair{grid-template-columns:1fr}}
+.term{background:#17131c;border:1px solid var(--line);padding:14px 16px;margin:1.2em 0;overflow-x:auto}
+.term pre{margin:0;font:.8rem/1.65 var(--mono);color:#f3e7d8}
+.term .cap{display:block;font:normal .7rem/1.5 var(--mono);letter-spacing:.08em;text-transform:uppercase;color:var(--dim);margin-bottom:.6em}
+.table-wrap{overflow-x:auto;margin:1.4em 0}
+table{border-collapse:collapse;width:100%;font:normal .9rem/1.5 var(--sans);min-width:560px}
+caption{caption-side:top;text-align:left;color:var(--dim);font:normal .72rem/1.5 var(--mono);text-transform:uppercase;letter-spacing:.09em;padding-bottom:.6em}
+th,td{text-align:left;vertical-align:top;padding:.62em .7em;border-bottom:1px solid var(--line)}
+th{color:var(--accent);font-weight:normal;font-size:.78rem;text-transform:uppercase;letter-spacing:.06em}
+td.num{font-family:var(--mono);font-size:.82rem;white-space:nowrap}
+.callout{border-left:3px solid var(--accent);padding:1em 1.2em;background:#1d1824;margin:1.5em 0;color:#eee1da}
+.callout p{margin:0;font-size:1.02rem}
+.lede{font-size:clamp(1.08rem,1.7vw,1.28rem);line-height:1.55;color:#eee1da}
+.note{color:var(--dim);font-size:.92rem}
+.shelf h3{font-size:1.02rem;margin:1.4em 0 .3em;color:var(--accent)}
+.shelf li{font-size:.95rem}
+.shelf li a{font-size:.95rem}
