@@ -41,7 +41,7 @@
   ],
   "unavailable_reason": null
 }</pre></div>
-<p>The reset was visible from outside too. One of the independent trackers had it in a public JSON endpoint within the hour: 77 resets on record, an average gap of 5.9 days, the last one at 2026-12-12T04:09:55Z.</p>
+<p>The reset was visible from outside too. One of the independent trackers had it in a public JSON endpoint by 00:25 Eastern: 77 resets on record, an average gap of 5.9 days, the last one at 2026-12-12T04:09:55Z.</p>
 <div class="term"><span class="cap">codex-resets.com/api/v1/status · generated 2026-12-12 05:25:32 UTC</span><pre>"data.latest_reset.text": "Happy GPT-6.3 Astra day. Reset landed."
 "data.latest_reset.announced_at": "2026-12-12T04:09:55.000Z"
 "data.stats.total": 77
@@ -71,7 +71,7 @@
 <p>Part of what made Friday's reset look strange is a change rolling out this month. On Plus, Pro and Business plans, ChatGPT and Codex are moving to one shared bucket.</p>
 <figure class="src"><figcaption>OpenAI Help Center · Understanding ChatGPT and Codex usage limits <span class="when">updated 2026-12-03</span></figcaption><blockquote><p>“Starting in December, Plus, Pro, and Business plans' usage allowance will be shared across ChatGPT and Codex as we bring the agentic capabilities of Work into the main ChatGPT experience.”</p><p>“Instant chat will not draw from your usage.”</p></blockquote><p class="url"><a href="https://help.openai.com/en/articles/20001625-understanding-chatgpt-and-codex-usage-limits">help.openai.com/en/articles/20001625</a></p></figure>
 <figure class="src"><figcaption>The Verge · 2026-11-25</figcaption><blockquote><p>“OpenAI is combining ChatGPT and Codex usage limits. As OpenAI gets ready to fold its ‘chat’ and ‘work’ tabs into one interface, the company will begin sharing usage limits between ChatGPT and Codex for Plus, Pro, and Business subscribers in December.”</p></blockquote><p class="url"><a href="https://www.theverge.com/ai-artificial-intelligence/1042187/openai-is-combining-chatgpt-and-codex-usage-limits">theverge.com/…/openai-is-combining-chatgpt-and-codex-usage-limits</a></p></figure>
-<p>Everything except Instant chat draws from that pool: advanced models, Work's agent tasks, Codex. Usage is measured in tokens, so the same allowance can vanish at different speeds depending on the model and the job. From the ChatGPT window, a reset announced on the Codex side now looks like chat limits quietly refilling. Same pool, two doors, one number that moves.</p>
+<p>The advanced models, Work's agent tasks and Codex draw from that pool; Instant chat does not. Some separate feature limits — image generation, file uploads, regular Chat Voice — stay outside it. Usage is measured in tokens, so the same allowance can vanish at different speeds depending on the model and the job. From the ChatGPT window, a reset announced on the Codex side now looks like chat limits quietly refilling. Same pool, two doors, one number that moves.</p>
 </div></section>
 
 <section class="section" id="cadence"><div class="margin"><span class="index">04</span><span class="label">Cadence</span></div><div class="bodycopy"><h2>A cadence, not an event</h2>
@@ -86,7 +86,7 @@
 <p>The community has largely stopped treating it as a malfunction. In October, users organised the run into a story:</p>
 <figure class="src"><figcaption>r/ChatGPT · u/11Mikky11 · 2026-10-20</figcaption><blockquote><p>“Welcome to the Tibo reset lottery. Essentially Open Ai promised to make one genuine improvement to Codex every day for 28 days. If they couldn't achieve that on any given day they would instead initiate a reset.”</p></blockquote><p class="url"><a href="https://www.reddit.com/r/ChatGPT/comments/1xaod5p/usage_limit_resetting_every_couple_days/">reddit.com/r/ChatGPT/comments/1xaod5p</a></p></figure>
 <figure class="src"><figcaption>r/ChatGPT · u/jambotron3000 · 2026-10-07</figcaption><blockquote><p>“On Plus, my weekly limit was resetting pretty much the same time each week. On Pro, it is randomly resetting. In the past week it has reset 3 times.”</p></blockquote><p class="url"><a href="https://www.reddit.com/r/ChatGPT/comments/1wzuslo/why_does_my_weekly_usage_limit_keep_resetting/">reddit.com/r/ChatGPT/comments/1wzuslo</a></p></figure>
-<p>“Lottery” is the wrong metaphor, since the announcements are public and the resets are applied in batches. But it captures the experience exactly: a number you did not control moved in your favour, or it didn't, and nobody handed you the rulebook.</p>
+<p>“Lottery” is the wrong metaphor, since the announcements are public and the offers are broad. But it captures the experience exactly: a number you did not control moved in your favour, or it didn't, and nobody handed you the rulebook.</p>
 </div></section>
 
 <section class="section" id="causes"><div class="margin"><span class="index">05</span><span class="label">Causes</span></div><div class="bodycopy"><h2>What actually causes one</h2>
@@ -110,7 +110,7 @@
 <h3>A migration</h3>
 <p>The back-to-back resets on 2 and 3 December landed while the shared ChatGPT–Codex allowance was rolling out. Whether that is cause or coincidence is not stated anywhere; the announcements give no reason, only a time. What is certain is that the resets were scheduled, propagated, and confirmed in public — and that the second one was announced before the first had finished.</p>
 <figure class="src"><figcaption>Tibo · X · 2026-12-02 04:44 UTC</figcaption><blockquote><p>“Took a while longer to propagate, but all done. Tomorrow, we reset again. Will just say that it will by by EOD and not a specific time to give a little more flexibility.”</p></blockquote><p class="url"><a href="https://x.com/thsottiaux/status/2127987172976529572">x.com/thsottiaux/status/2127987172976529572</a></p></figure>
-<p>A launch, a birthday, a billing mistake, an outage, a migration. Four kinds of occasion, one mechanism. The common thread is economic: a reset is cheap to announce, highly visible, and worth more than an equivalent increase in the underlying quota — which is exactly the argument an independent write-up made in August.</p>
+<p>A launch, a birthday, a billing mistake, an outage, a migration. Five occasions, one mechanism. The common thread is economic: a reset is cheap to announce, highly visible, and worth more than an equivalent increase in the underlying quota — which is exactly the argument an independent write-up made in August.</p>
 <figure class="src"><figcaption>Nguyen's Blog · 2026-08-07</figcaption><blockquote><p>“A reset feels much more valuable than an equivalent increase in the underlying quota.”</p><p>“Resets can be discretionary. OpenAI has made no promise that users will receive how many resets per month.”</p></blockquote><p class="url"><a href="https://nguyennn.com/writing/2026/08/why-openai-gives-out-usage-resets/">nguyennn.com/writing/2026/08/why-openai-gives-out-usage-resets</a></p></figure>
 <h3>And it is not only OpenAI</h3>
 <p>Quotas have become a marketing surface across the industry. Google's Antigravity team reset Gemini quotas for everyone when it hit five million weekly users; Anthropic gave every Claude Pro, Max, Ultra and Team user one free full reset in November, usable for a month.</p>
@@ -175,7 +175,7 @@
   ],
   "unavailable_reason": null
 }</pre></div>
-<p>A small cron job polls it every few minutes and only speaks when a window crosses a ten-percent mark. The state file keeps the last good reading and its reset time, so a new cycle is visible as a changed reset timestamp rather than a guess from the percentage. That is how we knew Friday's reset had landed without opening a browser — and how we will know if a future reset moves the date instead of just the number.</p>
+<p>A small cron job polls it every fifteen minutes and only speaks when a window crosses a ten-percent mark. The state file keeps the last good reading and its reset time, so a new cycle is visible as a changed reset timestamp rather than a guess from the percentage. That is how we knew Friday's reset had landed without opening a browser — and how we will know if a future reset moves the date instead of just the number.</p>
 </div></section>
 
 <section class="section" id="limits"><div class="margin"><span class="index">10</span><span class="label">Limits</span></div><div class="bodycopy"><h2>What this page doesn't know</h2>
