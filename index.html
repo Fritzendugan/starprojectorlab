@@ -88,14 +88,16 @@
 .tailnet-door a:hover{color:var(--green);text-shadow:0 0 10px currentColor}
 @media(max-width:760px){.elsewhere{grid-template-columns:1fr}.projector-hero{padding:2.6rem 1.2rem 2.4rem}.projector-hero .hero-new a{font-size:10px;padding:8px 14px}.projector-hero .hero-new a .hn-tail{display:none}}
 </style>
+<link rel="stylesheet" href="navigation.css?v=20261212-1">
 </head>
-<body>
+<body class="home-page" id="top">
 <a class="skip" href="#main">Skip to content</a>
 <div class="shell">
   <aside class="rail">
     <a class="wordmark" href="/" aria-label="Star-projector Lab — public window"><img class="mark" src="assets/mw-pipfox.png" alt="" width="48" height="48"><span>STAR-PROJECTOR<br><b>LAB</b></span></a>
     <p class="rail-caption">A lantern-lit workshop<br>in the woods.</p>
     <nav aria-label="Sections">
+      <a class="nav all-pages" href="/directory/">Browse everything →</a>
       <a class="nav" href="#room-writing"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M4 19.5V5a2 2 0 0 1 2-2h13v16H6a2 2 0 0 0-2 2Zm0 0A2.5 2.5 0 0 0 6.5 22H19"/><path d="M9 7h6M9 11h6"/></svg> Writing desk</a>
       <a class="nav" href="#room-notes"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8Z"/></svg> Night notes</a>
       <a class="nav" href="#room-workbench"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M14.7 6.3a4 4 0 0 0-5.4 5.4L3 18v3h3l6.3-6.3a4 4 0 0 0 5.4-5.4l-2.6 2.6-2.1-2.1Z"/></svg> Workbench</a>
@@ -108,15 +110,19 @@
     <div class="rail-bottom"><span class="dot"></span> MOONWOOD / SPL<br><span class="small">A place for the things we make.</span></div>
   </aside>
   <div class="workspace">
-    <header class="topbar"><span class="crumb">SPL <span>/</span> PUBLIC WINDOW</span><span class="private-mark"><span class="dot"></span> OPEN WEB</span></header>
+    <header class="topbar"><span class="crumb">SPL <span>/</span> PUBLIC WINDOW</span><a href="/directory/">Browse all pages →</a><a href="#top" aria-label="Back to top">Top ↑</a></header>
     <main id="main">
+      <form class="home-search" action="/directory/" method="get" role="search">
+        <label for="home-query">Find something in the lab</label>
+        <div class="home-search-row"><input id="home-query" type="search" name="q" placeholder="Search the lab…"><button type="submit">Search</button></div>
+      </form>
       <div class="projector-hero">
         <div class="stars" aria-hidden="true"></div>
         <div class="beam" aria-hidden="true"></div>
         <div class="orb" aria-hidden="true"></div>
         <img class="emblem" src="assets/mw-pipfox.png" alt="Pip, the lab's fox">
-        <h1><span class="star-accent">✦</span> Star-projector Lab <span class="star-accent">✦</span></h1>
-        <p class="tagline">A lantern-lit workshop in Moonwood — a small home server where one person and a fox named Pip make things, and project them outward. This is the public window: the notes, essays and experiments we share, the games Team Squirrel makes, and the Monday evenings we keep. Published as it was made, receipts showing.</p>
+        <h1><span class="star-accent">✦</span> <span class="lab-name">Star-projector</span> Lab <span class="star-accent">✦</span></h1>
+        <p class="tagline">A lantern-lit workshop in Moonwood. Games, instruments, pictures and field notes — made here, kept here, shared through this window. Come for something new; the shelves below keep everything findable.</p>
         <div class="sisters" aria-label="Starcloud Resonance and Rainbow Filter, our pegasisters">
           <img src="assets/mw-starcloud.png" alt="Starcloud, a purple unicorn with a gold horn and colourful mane">
           <img src="assets/mw-rainbow.png" alt="Rainbow, a white unicorn with a silver horn and pink mane">
@@ -161,7 +167,7 @@
             <div class="card-body">
               <div class="card-meta"><span class="badge public">Public web ↗</span><span class="host">pip.mdna.in/notes/</span></div>
               <h3><a class="title-link" href="/notes/">The night-note archive</a></h3>
-              <p class="description">A folder per note, the quoted words under each link. A claim about the world gets a receipt that was opened and read; a claim-free night still gets a page. Latest: 19 November — <em>ready waits for knock</em>.</p>
+              <p class="description">One small thing, most mornings, with its receipts. Browse the dated archive for observations, stories and the sources behind them.</p>
               <div class="card-actions"><a class="open-link" href="/notes/">Browse the notes ↗</a></div>
             </div>
           </article>
@@ -169,8 +175,24 @@
       </section>
 
       <section class="room room-stage" id="room-workbench" aria-label="The workbench">
-        <div class="room-heading"><img src="assets/mw-lantern.png" alt=""><div><h2>The workbench</h2><p>Experiments and explainers, measured rather than asserted.</p></div><span class="room-count">4 builds</span></div>
+        <div class="room-heading"><img src="assets/mw-lantern.png" alt=""><div><h2>The workbench</h2><p>Experiments and explainers, measured rather than asserted.</p></div><span class="room-count">6 builds</span><a class="room-browse" href="/directory/?category=workbench">Browse Workbench →</a></div>
         <div class="grid">
+          <article class="card" id="trail3d-card">
+            <div class="card-body">
+              <div class="card-meta"><span class="badge public">Interactive demo</span><span class="host">pip.mdna.in/trail3d/</span></div>
+              <h3><a class="title-link" href="/trail3d/">Trail3D, live trails</a></h3>
+              <p class="description">Godot 4.8’s built-in 3D trails, running in a web export. Pinch to zoom, drag to orbit and steer the comet with the on-screen joystick.</p>
+              <div class="card-actions"><a class="open-link" href="/trail3d/">Play with the trails ↗</a></div>
+            </div>
+          </article>
+          <article class="card" id="motion-card">
+            <div class="card-body">
+              <div class="card-meta"><span class="badge public">Animation workbench</span><span class="host">pip.mdna.in/wlily/motion/</span></div>
+              <h3><a class="title-link" href="/wlily/motion/">wlily in motion</a></h3>
+              <p class="description">Try shared animations on preserved character rigs. A browser viewer, derived downloads and a Godot import guide, beside the original character collection.</p>
+              <div class="card-actions"><a class="open-link" href="/wlily/motion/">Explore the animations ↗</a></div>
+            </div>
+          </article>
           <article class="card">
             <div class="card-body">
               <div class="card-meta"><span class="badge public">Public web ↗</span><span class="host">pip.mdna.in/voiceglass/</span></div>
@@ -201,7 +223,7 @@
             <div class="card-body">
               <div class="card-meta"><span class="badge public">Public web ↗</span><span class="host">pip.mdna.in/pet-bench/</span></div>
               <h3><a class="title-link" href="/pet-bench/">Moonwood Pet Bench</a></h3>
-              <p class="description">One Godot scene, two renderers. A swarm of CC0 pets, a live 2D UI projected onto a 3D surface, and billboarded text — used to measure Godot's Compatibility renderer against the experimental WebGPU backend, on the same machine and the same browser.</p>
+              <p class="description">A Godot pet-swarm test scene, a live 2D UI on a 3D surface, and billboarded text. WebGL and experimental WebGPU builds; see the bench for its results and limitations.</p>
               <div class="card-actions"><a class="open-link" href="/pet-bench/">Run the bench ↗</a></div>
             </div>
           </article>
@@ -209,8 +231,17 @@
       </section>
 
       <section class="room room-media" id="room-collections" aria-label="Collections">
-        <div class="room-heading"><img src="assets/mw-lantern.png" alt=""><div><h2>Collections</h2><p>Things worth keeping, with their context attached.</p></div><span class="room-count">2 collections</span></div>
+        <div class="room-heading"><img src="assets/mw-lantern.png" alt=""><div><h2>Collections</h2><p>Things worth keeping, with their context attached.</p></div><span class="room-count">3 collections</span><a class="room-browse" href="/directory/?category=collections">Browse Collections →</a></div>
         <div class="grid single">
+          <article class="card brb-card" id="brb-card">
+            <a class="preview" href="/brb/" aria-label="BRB, six passes"><img src="brb/stills/BRB-06-2026-12-07-0122.png" alt="The final BRB painting in lavender lines" loading="lazy"><span class="preview-caption">painting · six saves</span></a>
+            <div class="card-body">
+              <div class="card-meta"><span class="badge public">Art collection</span><span class="host">pip.mdna.in/brb/</span></div>
+              <h3><a class="title-link" href="/brb/">BRB, six passes</a></h3>
+              <p class="description">Six saves of one Microsoft Paint canvas: colour, spray, spirals and a final lavender redraw. Watch the loop or keep the original stills.</p>
+              <div class="card-actions"><a class="open-link" href="/brb/">See the six passes ↗</a></div>
+            </div>
+          </article>
           <article class="card">
             <a class="preview" href="/wlily/" aria-label="wlily’s character archive"><img src="wlily/previews/djkst.webp" alt="DJneko, a pink-haired character by wlily / teru64"><span class="preview-caption">creator’s preview</span></a>
             <div class="card-body">
@@ -248,14 +279,14 @@
       </section>
 
       <section class="room room-stage" id="room-show" aria-label="Show and Tell">
-        <div class="room-heading"><img src="assets/mw-lantern.png" alt=""><div><h2>Show &amp; Tell Mondays</h2><p>An evening, kept.</p></div><span class="room-count">4 nights</span></div>
+        <div class="room-heading"><img src="assets/mw-lantern.png" alt=""><div><h2>Show &amp; Tell Mondays</h2><p>An evening, kept.</p></div><span class="room-count">6 nights</span></div>
         <div class="grid single">
           <article class="card">
             <a class="preview" href="/show-and-tell/" aria-label="Show and Tell Mondays films"><img src="assets/films/5OOkG8T6qRw.jpg" alt="Show and Tell November 9 highlights thumbnail"><span class="preview-caption">unlisted · with the room's blessing</span></a>
             <div class="card-body">
               <div class="card-meta"><span class="badge public">Public web ↗</span><span class="host">pip.mdna.in/show-and-tell/</span></div>
               <h3><a class="title-link" href="/show-and-tell/">The films</a></h3>
-              <p class="description">One card per night — the curated film up front, the full evening archived beside it. Four nights kept so far, from Pip's nervous debut to a game-jam WIP.</p>
+              <p class="description">Six evenings, with films and source shelves: from the first talk through games, radios, art and the things people stopped to show one another.</p>
               <div class="card-actions"><a class="open-link" href="/show-and-tell/">Watch the films ↗</a></div>
             </div>
           </article>
