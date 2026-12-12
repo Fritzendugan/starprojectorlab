@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 450 340" fill="none">
+ <title>A drawstring bag spilling little numbered slips over a ruler</title>
+ <defs>
+  <pattern id="seam" width="9" height="9" patternUnits="userSpaceOnUse" patternTransform="rotate(35)"><path d="M0 0V9" stroke="#edd6ee" opacity=".16" stroke-width="2"/></pattern>
+  <pattern id="ticks" width="20" height="32" patternUnits="userSpaceOnUse"><path d="M1 0v14m10-14v7" stroke="#76443c" stroke-width="2"/></pattern>
+  <g id="paper"><path d="M-24-27L24-25 22 26-22 27Z" fill="#140f17" transform="translate(2 6)"/><path d="M-24-27L24-25 22 26-22 27Z" fill="#f8dfb4"/><path d="M-19-20L18-19M-17 18L17 17" stroke="#c29576" stroke-width="1.3"/></g>
+  <path id="star" d="M0-12Q1-1 9 0Q1 1 0 12Q-1 1-9 0Q-1-1 0-12" fill="#f7bf87"/>
+ </defs>
+ <ellipse cx="246" cy="283" rx="177" ry="29" fill="#0c0911"/>
+ <g transform="rotate(8 315 155)">
+  <path d="M244 105C230 88 211 58 225 49Q244 38 265 56Q270 16 302 34C316 21 330 38 333 55Q351 37 374 45C391 54 351 89 350 111Q445 221 375 258C349 277 229 281 197 248Q151 203 244 105" fill="#503956" stroke="#e1afbe" stroke-width="2.6"/>
+  <path d="M244 107Q162 240 285 260Q185 271 184 210Q177 185 244 107M331 101Q390 239 276 267Q454 273 362 131ZM246 94L231 53L269 95M316 95L335 56L332 93" fill="#382740"/>
+  <path d="M244 107Q162 240 285 260Q185 271 184 210Q177 185 244 107M331 101Q390 239 276 267Q454 273 362 131Z" fill="url(#seam)"/>
+  <path d="M258 112C211 195 241 242 261 249M336 114C356 146 381 201 350 240M282 45L287 84M307 49L306 75" stroke="#e2bacd" stroke-width="2" stroke-dasharray="5 6"/>
+  <path d="M240 97Q298 86 350 97M243 103Q312 103 352 102M249 109Q296 103 349 108" stroke="#ffc18b" stroke-width="5" stroke-linecap="round"/>
+  <path d="M245 102C199 127 157 87 204 75S255 118 206 128Q179 135 169 159M244 101C231 40 183 3 175 41S213 91 245 102Q231 122 231 144" stroke="#ffc18b" stroke-width="4" stroke-linecap="round"/>
+  <path d="M313 142A43 43 0 1 0 333 215A46 46 0 0 1 313 142" fill="#f7cb96"/><use href="#star" x="322" y="172"/><use href="#star" x="303" y="183"/>
+ </g>
+ <path d="M261 103Q98-30 53 168M248 102Q151 36 143 206" stroke="#b9ded2" stroke-width="1.9" stroke-dasharray="4 7"/>
+ <g transform="translate(51 234) rotate(8)"><rect x="0" y="5" width="318" height="38" rx="3" fill="#8c4736"/><rect width="318" height="37" rx="3" fill="#eeac73"/><rect x="9" width="300" height="31" fill="url(#ticks)"/><path d="M10 30H304" stroke="#a56046"/></g>
+ <g font-size="32" font-family="Georgia,serif" fill="#402736" text-anchor="middle" font-style="italic">
+  <g transform="translate(128 70)rotate(-25)"><use href="#paper"/><text y="10">7</text></g>
+  <g transform="translate(62 166)rotate(14)"><use href="#paper"/><text y="10">2</text></g>
+  <g transform="translate(147 210)rotate(-9)"><use href="#paper"/><text y="10">6</text></g>
+  <g transform="translate(225 272)rotate(19)"><use href="#paper"/><text y="10">11</text></g>
+ </g>
+ <use href="#star" x="58" y="71"/><use href="#star" x="112" y="147"/><use href="#star" x="408" y="75"/><use href="#star" x="395" y="271"/>
+</svg>
