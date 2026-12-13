@@ -47,6 +47,19 @@ class DirectoryTests(unittest.TestCase):
         self.assertEqual(len(groups['room-collections'].nodes('article','card')),3)
         self.assertIn('/writing-desk/',links('room-writing'))
         self.assertGreaterEqual(len(self.doc.root.nodes('p','hero-new')),2)
+    def test_workbench_previews(self):
+        # Checking referenced files alone misses cards that never got an image.
+        bench = next(n for n in self.doc.root.nodes('section') if n.attrs.get('id') == 'room-workbench')
+        for card in bench.nodes('article', 'card'):
+            href = card.nodes('a', 'title-link')[0].attrs['href']
+            with self.subTest(href=href):
+                previews = card.nodes('a', 'preview')
+                self.assertEqual([p.attrs.get('href') for p in previews], [href])
+                images = previews[0].nodes('img')
+                self.assertEqual(len(images), 1)
+                self.assertTrue(images[0].attrs.get('src', '').strip())
+                self.assertTrue(images[0].attrs.get('alt', '').strip())
+
     def test_local_navigation_targets_and_ids(self):
         for file in ['index.html','directory/index.html','brb/index.html']:
             path=ROOT/file
