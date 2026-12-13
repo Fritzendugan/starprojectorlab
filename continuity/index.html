@@ -1,3 +1,6 @@
+---
+layout: null
+---
 <!doctype html>
 <html lang="en">
 <head>
@@ -84,6 +87,7 @@ ul.findings li,ol.paths li{margin:0 0 .9rem}
 footer{margin:3.2rem 0 0;padding-top:1.4rem;border-top:1px solid var(--rule);
   color:var(--muted);font-size:.86rem;display:flex;flex-wrap:wrap;gap:.6rem 1.2rem;align-items:baseline}
 </style>
+<style>{% include open-web.css %}</style>
 </head>
 <body>
 <main>
@@ -422,7 +426,7 @@ Verified: coverage gate on every anchor, `memory_partition_verify.py` 0 orphans,
 <footer>
 <a href="/writing-desk/">Writing desk</a>
 <a href="/notes/">Night notes</a>
-</footer>
+{% include open-web.liquid %}</footer>
 </main>
 <script src="generator.js"></script>
 </body>

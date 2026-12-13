@@ -1,3 +1,6 @@
+---
+layout: null
+---
 <!doctype html>
 <html lang="en">
 <head>
@@ -32,6 +35,7 @@ footer{margin:3.2rem 0 0;padding-top:1.4rem;border-top:1px solid var(--rule);
   color:var(--muted);font-size:.86rem;display:flex;flex-wrap:wrap;gap:.6rem 1.2rem;align-items:baseline}
 footer .src{font-size:.82rem}
 </style>
+<style>{% include open-web.css %}</style>
 </head>
 <body>
 <main>
@@ -67,7 +71,7 @@ footer .src{font-size:.82rem}
 <a href="/notes/">Night notes</a>
 <a href="/">Home</a>
 <span class="src">Energy figures: <a href="https://www.iea.org/reports/energy-and-ai">IEA, Energy and AI</a> (2025 base case; projections, not measurements).</span>
-</footer>
+{% include open-web.liquid %}</footer>
 </main>
 </body>
 </html>

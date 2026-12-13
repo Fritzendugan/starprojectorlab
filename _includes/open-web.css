@@ -1,0 +1,37 @@
+/* One unobtrusive link, independent of each piece's editorial dateline. */
+a.spl-build:any-link {
+  display:inline-flex; align-items:center; gap:6px; flex:none; vertical-align:middle;
+  width:max-content; min-height:36px; padding:0; white-space:nowrap; pointer-events:auto;
+  font:500 11px/1.2 'SFMono-Regular',Consolas,'Liberation Mono',monospace;
+  color:#d1bce4; letter-spacing:.055em; text-decoration:none; text-transform:none;
+  border:0; border-radius:4px; background:none;
+}
+a.spl-build::before {content:''; width:6px; height:6px; border-radius:50%; background:currentColor}
+a.spl-build b {font:inherit; letter-spacing:.025em; color:#f0c5a4}
+a.spl-build span {font:inherit; color:inherit; letter-spacing:0; margin:0}
+a.spl-build:is(:hover,:focus-visible) {color:#fff0fa}
+a.spl-build:is(:hover,:focus-visible) b {color:inherit; text-decoration:underline; text-underline-offset:3px}
+a.spl-build:focus-visible {outline:2px solid currentColor; outline-offset:3px}
+.topbar:has(> .spl-build) {gap:12px; height:auto; min-height:52px; flex-wrap:wrap}
+.topbar > a.spl-build:any-link {min-height:44px; margin-left:auto}
+.topbar:has(> .spl-build) .crumb {line-height:1.6}
+footer:has(> .spl-build) {flex-wrap:wrap; align-items:center}
+footer > .spl-build {margin-inline-start:auto}
+footer > .spl-build:first-child {margin-inline-start:0}
+.spl-imprint {display:flex; align-items:center; justify-content:flex-end; margin-top:8px}
+.about-inn a.spl-build:any-link, .about-inn a.spl-build b {color:#493455}
+.masthead a.spl-build:any-link {min-height:28px}
+.spl-canvas {position:fixed; bottom:env(safe-area-inset-bottom,0); right:env(safe-area-inset-right,0); z-index:1}
+.spl-canvas a.spl-build:any-link {background:#171120e6; padding:0 10px; border-radius:8px 0 0}
+@media(max-width:680px) {
+  .topbar:has(> .spl-build) {gap:0 10px; min-height:44px}
+  .topbar:has(> .spl-build) .crumb span {margin:0 4px}
+  :is(.directory-page,.home-page) .topbar:has(> .spl-build) .crumb {display:none}
+  .home-page .topbar a:not(.spl-build) {font-size:11px}
+}
+@media(max-width:420px) {
+  .home-page .topbar .browse-long {display:none}
+  .topbar:has(> .spl-build) {padding-inline:14px}
+  .topbar:has(> .spl-build) .crumb {flex:1; min-width:0; padding-block:5px}
+  .topbar > a.spl-build:any-link {font-size:10px; gap:4px}
+}

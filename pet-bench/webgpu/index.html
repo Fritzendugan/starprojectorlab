@@ -1,3 +1,6 @@
+---
+layout: null
+---
 <!DOCTYPE html>
 <html lang="en">
 	<head>
@@ -93,11 +96,13 @@ body {
 		<link id="-gd-engine-icon" rel="icon" type="image/png" href="index.icon.png" />
 <link rel="apple-touch-icon" href="index.apple-touch-icon.png"/>
 
-	</head>
+	<style>{% include open-web.css %}</style>
+</head>
 	<body>
 		<canvas id="canvas">
 			Your browser does not support the canvas tag.
 		</canvas>
+		<div class="spl-canvas">{% include open-web.liquid %}</div>
 
 		<noscript>
 			Your browser does not support JavaScript.

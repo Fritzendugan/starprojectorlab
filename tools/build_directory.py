@@ -6,7 +6,7 @@ not advertised. Unknown sections require an explicit category instead of being
 silently published in a catch-all. No runtime framework or network request needed.
 """
 from dataclasses import dataclass, field
-from html import escape
+from html import escape as html_escape
 from html.parser import HTMLParser
 from pathlib import Path
 import argparse
@@ -151,6 +151,10 @@ def entries(root=ROOT):
     assert len({item['url'] for item in items}) == len(items)
     return items
 
+def escape(text, quote=True):
+    # Source titles and excerpts are text, never Liquid templates.
+    return html_escape(text, quote=quote).replace('{', '&#123;')
+
 def render(items):
     groups = []
     for key, name in CATEGORIES.items():
@@ -170,18 +174,22 @@ def render(items):
 <ul class="entry-list">{''.join(rendered)}</ul></section>''')
     options = ''.join(f'<option value="{k}">{escape(v)}</option>' for k,v in CATEGORIES.items())
     nav = ''.join(f'<a class="nav" href="#{k}">{escape(v)}</a>' for k,v in CATEGORIES.items())
-    return f'''<!doctype html>
+    return f'''---
+layout: null
+---
+<!doctype html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="color-scheme" content="dark"><meta name="description" content="Find a page in Star-projector Lab: instruments, art, essays, night notes, games and Show & Tell.">
 <title>Browse everything · Star-projector Lab</title><link rel="canonical" href="https://pip.mdna.in/directory/">
 <link rel="icon" href="/assets/mw-lantern.png" type="image/png"><link rel="stylesheet" href="/style.css">
-<link rel="stylesheet" href="/navigation.css?v=20261212-1"><script src="/directory/search.js?v=20261212-1" defer></script></head>
+<link rel="stylesheet" href="/navigation.css?v=20261212-1"><script src="/directory/search.js?v=20261212-1" defer></script><style>{{% include open-web.css %}}</style>
+</head>
 <body class="directory-page"><a class="skip" href="#main">Skip to directory</a>
 <div class="shell"><aside class="rail">
 <a class="wordmark" href="/"><img class="mark" src="/assets/mw-pipfox.png" alt="" width="48" height="48"><span>STAR-PROJECTOR<br><b>LAB</b></span></a>
 <p class="rail-caption">Every piece has a place.</p><nav aria-label="Directory categories">{nav}</nav>
 <a class="nav all-pages" href="/">← Public window</a></aside>
-<div class="workspace"><header class="topbar"><span class="crumb">SPL <span>/</span> DIRECTORY</span><a href="/">Back to the window</a></header>
+<div class="workspace"><header class="topbar"><span class="crumb">SPL <span>/</span> DIRECTORY</span><a href="/">Back to the window</a>{{% include open-web.liquid %}}</header>
 <main id="main" class="directory-main"><header class="directory-intro"><p class="eyebrow">THE WHOLE SHELF</p>
 <h1>Browse everything.</h1><p>Highlights rotate. These entries stay. Search by title or description, or choose a room.</p></header>
 <form id="directory-search" role="search" hidden>

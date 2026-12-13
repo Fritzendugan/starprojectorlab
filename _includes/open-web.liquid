@@ -1,0 +1,4 @@
+{%- assign revision = site.github.build_revision -%}
+{%- if revision.size == 40 -%}
+<a class="spl-build" href="https://github.com/Fritzendugan/starprojectorlab/commit/{{ revision }}" target="_blank" rel="noopener noreferrer" title="Site build · {{ revision }}" aria-label="Open web · site build {{ revision | slice: 0, 7 }} on GitHub (new tab)">OPEN WEB <span aria-hidden="true">·</span> <b>{{ revision | slice: 0, 7 }}</b> <span aria-hidden="true">↗</span></a>
+{%- endif -%}

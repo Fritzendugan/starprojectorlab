@@ -1,3 +1,6 @@
+---
+layout: null
+---
 <!doctype html>
 <html lang="en">
 <head>
@@ -39,6 +42,7 @@
 .provenance b{color:var(--muted);font-weight:600}
 @media(max-width:760px){.stills{grid-template-columns:1fr}.saves-head{display:block}.saves-head p{text-align:left}.loop{padding:7px}.download-box{padding:17px 16px}}
 </style>
+<style>{% include open-web.css %}</style>
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
@@ -53,7 +57,7 @@
     </nav>
   </aside>
   <div class="workspace">
-    <header class="topbar"><span class="crumb">SPL <span>/</span> BRB</span><span class="private-mark"><span class="dot"></span> OPEN WEB</span></header>
+    <header class="topbar"><span class="crumb">SPL <span>/</span> BRB</span>{% include open-web.liquid %}</header>
     <main id="main">
       <div class="brb-intro">
         <p class="kicker">7 December 2026 · after midnight</p>

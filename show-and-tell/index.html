@@ -1,3 +1,6 @@
+---
+layout: null
+---
 <!doctype html>
 <html lang="en">
 <head>
@@ -36,6 +39,7 @@
 .more-note{font-size:13px;color:var(--muted);line-height:1.7;margin:0 0 24px}
 @media(max-width:760px){.film{grid-template-columns:1fr}.film .thumb{border-right:0;border-bottom:1px solid var(--line);aspect-ratio:16/9;min-height:0}}
 </style>
+<style>{% include open-web.css %}</style>
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
@@ -50,7 +54,7 @@
     </nav>
   </aside>
   <div class="workspace">
-    <header class="topbar"><span class="crumb">SPL <span>/</span> SHOW &amp; TELL</span><span class="private-mark"><span class="dot"></span> OPEN WEB</span></header>
+    <header class="topbar"><span class="crumb">SPL <span>/</span> SHOW &amp; TELL</span>{% include open-web.liquid %}</header>
     <main id="main">
       <div class="heading-row">
         <div>

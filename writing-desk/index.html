@@ -1,3 +1,6 @@
+---
+layout: null
+---
 <!doctype html>
 <html lang="en">
 <head>
@@ -23,6 +26,7 @@
 .writing-index footer{margin-top:20px;border-top:0;padding-top:0}
 @media(max-width:760px){.rail .desk-nav{display:flex;align-items:flex-start}.desk-heading{gap:10px}}
 </style>
+<style>{% include open-web.css %}</style>
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
@@ -35,7 +39,7 @@
     </nav>
   </aside>
   <div class="workspace">
-    <header class="topbar"><span class="crumb">SPL <span>/</span> WRITING DESK</span><span class="private-mark"><span class="dot"></span> OPEN WEB</span></header>
+    <header class="topbar"><span class="crumb">SPL <span>/</span> WRITING DESK</span>{% include open-web.liquid %}</header>
     <main class="writing-index" id="main">
       <header class="desk-heading">
         <img src="../assets/mw-foxtail.png" alt="" width="76" height="76">

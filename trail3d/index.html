@@ -1,3 +1,6 @@
+---
+layout: null
+---
 <!DOCTYPE html>
 <html lang="en">
 	<head>
@@ -166,9 +169,9 @@ h1 .accent { color: var(--cyan); }
 }
 @media (max-width: 760px) {
 	h1 { font-size: 20px; }
-	.sub { max-width: 64vw; font-size: 11px; }
+	.sub { max-width: calc(100vw - 42px); font-size: 11px; }
 	.telemetry {
-		top: calc(108px + env(safe-area-inset-top));
+		top: calc(134px + env(safe-area-inset-top));
 		left: calc(14px + env(safe-area-inset-left));
 		right: auto;
 		min-width: 200px;
@@ -231,7 +234,8 @@ h1 .accent { color: var(--cyan); }
 		<link id="-gd-engine-icon" rel="icon" type="image/png" href="index.icon.png" />
 <link rel="apple-touch-icon" href="index.apple-touch-icon.png"/>
 
-	</head>
+	<style>{% include open-web.css %}</style>
+</head>
 	<body>
 		<canvas id="canvas">
 			Your browser does not support the canvas tag.
@@ -243,7 +247,7 @@ h1 .accent { color: var(--cyan); }
 
 		<div id="page-ui">
 			<header class="masthead">
-				<p class="eyebrow">STAR-PROJECTOR LAB &middot; WEB DEMO</p>
+				{% include open-web.liquid %}
 				<h1>Trail<span class="accent">3D</span></h1>
 				<p class="sub">Godot 4.8 built-in trail node<br>Compatibility renderer &middot; WebGL 2 &middot; single-threaded</p>
 			</header>

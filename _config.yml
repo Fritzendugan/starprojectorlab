@@ -1,0 +1,12 @@
+# Only pages with explicit front matter opt into the build stamp.
+# Keep downloadable Markdown, relative links and standalone HTML as authored.
+theme: null
+optional_front_matter:
+  enabled: false
+readme_index:
+  enabled: false
+relative_links:
+  enabled: false
+titles_from_headings:
+  enabled: false
+exclude: [CNAME, tools]

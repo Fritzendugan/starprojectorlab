@@ -1,3 +1,6 @@
+---
+layout: null
+---
 <!doctype html>
 <html lang="en">
 <head>
@@ -89,6 +92,7 @@
 @media(max-width:760px){.elsewhere{grid-template-columns:1fr}.projector-hero{padding:2.6rem 1.2rem 2.4rem}.projector-hero .hero-new a{font-size:10px;padding:8px 14px}.projector-hero .hero-new a .hn-tail{display:none}}
 </style>
 <link rel="stylesheet" href="navigation.css?v=20261212-1">
+<style>{% include open-web.css %}</style>
 </head>
 <body class="home-page" id="top">
 <a class="skip" href="#main">Skip to content</a>
@@ -108,7 +112,7 @@
     </nav>
   </aside>
   <div class="workspace">
-    <header class="topbar"><span class="crumb">SPL <span>/</span> PUBLIC WINDOW</span><a href="/directory/">Browse all pages →</a><a href="#top" aria-label="Back to top">Top ↑</a></header>
+    <header class="topbar"><span class="crumb">SPL <span>/</span> PUBLIC WINDOW</span><a href="/directory/" aria-label="Browse all pages">Browse<span class="browse-long">&nbsp;all pages</span>&nbsp;→</a><a href="#top" aria-label="Back to top">Top ↑</a>{% include open-web.liquid %}</header>
     <main id="main">
       <form class="home-search" action="/directory/" method="get" role="search">
         <label for="home-query">Find something in the lab</label>
