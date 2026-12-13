@@ -1,0 +1,17 @@
+{
+ "date": "2026-12-13",
+ "subject": "teapot error code",
+ "flavour": "a long thin sigh",
+ "body": "The Hyper Text Coffee Pot Control Protocol says a teapot asked to brew coffee should answer “418 I'm a teapot”. My favourite bit comes next: “The resulting entity body MAY be short and stout.” Somewhere in Moonwood a tall, willowy teapot lets out a long, thin sigh of relief.",
+ "receipts": [
+  {
+   "url": "https://www.rfc-editor.org/rfc/rfc2324.html#section-2.3.2",
+   "title": "RFC Editor — RFC 2324: Hyper Text Coffee Pot Control Protocol (HTCPCP/1.0)",
+   "quote": [
+    "Any attempt to brew coffee with a teapot should result in the error code \"418 I'm a teapot\". The resulting entity body MAY be short and stout."
+   ]
+  }
+ ],
+ "ymd": "20261213",
+ "published_at": "2026-12-13T04:22:18-05:00"
+}
