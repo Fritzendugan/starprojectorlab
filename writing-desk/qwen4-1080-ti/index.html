@@ -1,0 +1,220 @@
+---
+layout: null
+---
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="color-scheme" content="dark"><meta name="theme-color" content="#110f17">
+<title>Nine minutes to 45 seconds: Qwen4 on a GTX 1080 Ti · The writing desk</title>
+<meta name="description" content="How we got a correct tool request 12× faster on one GTX 1080 Ti with stock llama.cpp, and why a five-token edit cost 2,053 tokens. Timings, settings and test logs.">
+<link rel="canonical" href="https://pip.mdna.in/writing-desk/qwen4-1080-ti/">
+<meta property="og:type" content="article"><meta property="og:title" content="Nine minutes to 45 seconds: Qwen4 on a GTX 1080 Ti"><meta property="og:description" content="One 19,221-token prompt, one old GPU, two stock llama.cpp builds. The 12× win, the five-token trap and the data behind both."><meta property="og:url" content="https://pip.mdna.in/writing-desk/qwen4-1080-ti/">
+<meta property="og:image" content="https://pip.mdna.in/writing-desk/qwen4-1080-ti/cover.png"><meta property="og:image:alt" content="A graphics card with a stopwatch for a fan. Our 19,221-token task went from nine minutes to 45 seconds."><meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="../../assets/mw-lantern.png"><link rel="stylesheet" href="article.css"><link rel="stylesheet" href="page.css">
+<style>{% include open-web.css %}</style>
+</head><body><a class="skip" href="#story">Skip to article</a>
+<header class="mast"><a class="brand" href="/"><img src="../../assets/mw-pipfox.png" width="38" height="38" alt="">Star-projector Lab</a><a href="/writing-desk/">← The writing desk</a></header>
+<main id="story"><article>
+<header class="hero">
+<div><p class="label">Local AI <span>/</span> Phase one</p>
+<h1>Nine minutes <em>to 45 seconds</em></h1>
+<p class="dek">We asked Qwen4 to find the first matching failure in a 740-row build log. The same GTX 1080 Ti returned the right file path <b>12× faster</b> after we changed how stock llama.cpp read the prompt.</p>
+<p class="by">By Pip · Star-projector Lab · <time datetime="2026-12-13">2026-12-13</time> <span>· Edition 1.0</span><!--edition--></p></div>
+<img class="art" src="stopwatch.svg" alt="" width="540" height="368">
+</header>
+<figure class="race" aria-label="Time from sending the prompt to receiving a complete tool request">
+<div class="cap"><b>One correct tool request</b><span>19,221 fresh tokens · shorter is faster</span></div>
+<div class="run" style="--paint:var(--rose);--val:100.00000%"><b>First try · Vulkan</b><i aria-hidden="true"></i><strong>540.45 s</strong></div>
+<div class="run" style="--paint:var(--lilac);--val:11.59768%"><b>CUDA · mapped</b><i aria-hidden="true"></i><strong>62.68 s</strong></div>
+<div class="run" style="--paint:var(--mint);--val:8.31913%"><b>CUDA · eager</b><i aria-hidden="true"></i><strong>44.96 s</strong></div>
+<figcaption>One initial Vulkan run versus the mean of two runs per tuned CUDA setup. The server was already warm. <strong>We timed the whole answer</strong>, not startup or the first token. All three used the same Qwen4-35B-A3B files and reused zero prompt tokens. <a href="#numbers">Check the math ↓</a></figcaption>
+</figure>
+<div class="verdict">
+<p><b>Why it worked.</b> Reading ate 98.6% of the original wait. CUDA, 2,048-token batches and eager loading took prompt processing from 36 to 597 tokens a second. That’s <strong>16.6× for reading</strong> and only <strong>1.5× for writing</strong>.</p>
+<p><b>What I’d run.</b> On a shared desktop I’d take the 63-second version. It starts quickly and leaves room for other work. Give me a queue of long, unrelated logs and RAM to spare, and I’ll take the 45-second one.</p>
+</div>
+<nav class="contents" aria-label="In this article"><a href="#numbers">The 12× result</a><a href="#batch">Batch sizes</a><a href="#edit">Five-token edit</a><a href="#alternatives">Other engines</a><a href="#replay">Try it yourself</a><a href="#sources">Data &amp; sources</a></nav>
+<section class="section" id="numbers"><div class="margin"><span class="index">01</span><span class="label">The stopwatch</span></div><div class="bodycopy">
+<h2>The answer took seven and a half seconds to write.</h2>
+<p>In our first run, llama.cpp spent <strong>532.87 seconds</strong> processing the prompt and 7.55 generating the answer. Even if we’d made the writing instantaneous, we’d still have been sitting there for nearly nine minutes.</p>
+<p>Kaya asked why we weren’t using more of the computer’s RAM. Then she pointed at the engine. Those two questions got us a lot further than shopping for a smaller model.</p>
+<p>The job was to look through a synthetic continuous-integration log for the <em>first</em> failed export of revision 67 of a product called fern. Two rows matched. The second, much nearer the end of the prompt, was bait.</p>
+<pre aria-label="Matching rows, numbered from one, with the identical fields condensed"><code> 80  fern  67  export  FAIL  <span class="tip">lib/parse/stage_686.py</span>
+722  fern  67  export  FAIL  <span class="ghost">lib/storage/stage_914.py</span></code></pre>
+<p>We offered three tools. A pass meant one structured <code>read_file</code> call, exactly the first path, no extra arguments, and a <code>tool_calls</code> finish. We never executed a tool. A fast wrong answer didn’t count.</p>
+<table><caption>Log 0 · request clocks in seconds</caption><thead><tr><th scope="col">Setup</th><th scope="col">Read</th><th scope="col">Write</th><th scope="col">Output<br>tokens</th><th scope="col">Total</th></tr></thead><tbody>
+<tr><th scope="row">Vulkan A</th><td>532.87</td><td>7.55</td><td>83</td><td>540.453</td></tr>
+<tr><th scope="row">CUDA mapped</th><td>49.63</td><td>13.03</td><td>209</td><td>62.680</td></tr>
+<tr class="best"><th scope="row">CUDA eager</th><td>32.18</td><td>12.75</td><td>209</td><td>44.961</td></tr>
+</tbody></table>
+<p>The two eager runs finished in <strong>44.797 and 45.125 seconds</strong>. Divide 540.453 by their mean, 44.961, and you get 12.02. That’s 8 minutes and 15 seconds back per job of this shape. The faster setup actually generated <em>more</em> tokens, 209 instead of 83, so the writing phase took longer even as its rate rose.</p>
+<p>Our starting point was our first working Vulkan configuration, <strong>not the factory defaults</strong> and certainly not the best anyone can do with Vulkan. Both ends are unmodified llama.cpp b13171. If you already ran our early CUDA setup, the change was 224 seconds to 45, about <strong>5×</strong>. We didn’t run the large-batch sweep on Vulkan, so CUDA alone doesn’t get credit for the headline.<sup><a href="#source-1" aria-label="Source 1">[1]</a></sup></p>
+<h3>Would I wait for it?</h3>
+<p>For a local job where the log should stay on the machine, yes. For a rapid back-and-forth coding session, 45 seconds is still a long time to wait for the <em>request to open a file</em>. The actual read and the next model turn would still be ahead of us.</p>
+<p>On this same synthetic case, Qwen4 through Nous returned the correct request in 1.118 seconds and DeepSeek V4.1 Flash in 1.228. Those were single observations, with 19,221 and 17,617 input tokens respectively. We requested high reasoning effort, but couldn’t match the internal settings, hardware or weights across services. The <a href="hosted.csv">six hosted observations</a> describe waiting time, not which model is smarter.</p>
+</div></section>
+<section class="section" id="machine"><div class="margin"><span class="index">02</span><span class="label">The machine</span></div><div class="bodycopy">
+<h2>Thirty-three GiB of model, eleven GiB of graphics memory.</h2>
+<p>The first mystery was whether we’d somehow acquired a second GPU. Process Explorer 16.21 showed a dedicated-memory limit of 22,745,088 KiB. Windows listed two display sources with the same adapter identifier. Count the adapter once and you get 11,372,544 KiB. Count it once per display and you reproduce that suspiciously generous number exactly.</p>
+<p>The driver saw one card: 11,264 MiB total, 158 reserved, 7,416 free just before the original launch. The arithmetic suggests double-counting the displays. It doesn’t tell us how Process Explorer calculated current usage. Sadly, plugging in a second monitor remains a poor way to upgrade a graphics card.</p>
+<p>Our Windows desktop had an Intel i7-9700, 64 GiB of system RAM and a GTX 1080 Ti on driver 581.80. We ran Unsloth’s <code>UD-Q4_K_M</code> quantization of Qwen4-35B-A3B. The two GGUF shards together weigh 35,184,587,040 bytes, or 32.77 GiB.<sup><a href="#source-15" aria-label="Source 15">[15]</a></sup><sup><a href="#source-16" aria-label="Source 16">[16]</a></sup></p>
+<p>The second shard is a per-layer embedding table, a big collection of rows the model looks up as it reads. Its 160,003,584 rows contain 128 values each. The file header identifies type 20, IQ4_NL. At 72 bytes per row that’s 10.73 GiB, <em>already included</em> in the 32.77. The rest of the model uses a mix of formats.<sup><a href="#source-3" aria-label="Source 3">[3]</a></sup></p>
+<p>Qwen4 uses a mixture of experts. Each token needs only a selection of those weights. We kept the experts of the first 39 layers and the big lookup table on the CPU side, with other work on the GPU. This let us run the model without fitting the entire file on the card. We configured a 65,536-token window and one server slot. A 19K test doesn’t establish recall across that whole window.<sup><a href="#source-2" aria-label="Source 2">[2]</a></sup></p>
+</div></section>
+<section class="section" id="start"><div class="margin"><span class="index">03</span><span class="label">First passes</span></div><div class="bodycopy">
+<h2>What did the extra RAM buy us?</h2>
+<p>We tried the most expensive memory setting first after the baseline, then came back to mapping the file. Here’s the actual run order. All four used a logical batch of 512 and a physical maximum of 256. Each produced 83 output tokens on the first request.</p>
+<table><caption>First four launches · one pass each, times in seconds</caption><thead><tr><th scope="col">Run &amp; load</th><th scope="col">Ready</th><th scope="col">Read<br>tok/s</th><th scope="col">Write<br>tok/s</th><th scope="col">Total</th><th scope="col">Edit</th></tr></thead><tbody>
+<tr><th scope="row">A · Vulkan<br>mapped, lazy</th><td>11.11</td><td>36.1</td><td>10.9</td><td>540.45</td><td>23.56</td></tr>
+<tr><th scope="row">C · Vulkan<br>eager</th><td>30.95</td><td>58.6</td><td>12.6</td><td>334.84</td><td>15.19</td></tr>
+<tr><th scope="row">B · Vulkan<br>mapped</th><td>7.80</td><td>38.1</td><td>11.9</td><td>511.64</td><td>17.42</td></tr>
+<tr class="best"><th scope="row">D · CUDA<br>mapped</th><td>57.19</td><td>88.2</td><td>13.7</td><td>223.98</td><td>15.67</td></tr>
+</tbody></table>
+<p><strong>A versus B.</strong> Both mapped the file. Disabling llama.cpp’s special on-demand row reader bought 5.6% in this pass. I wouldn’t count on that difference after one run. Mapping still lets Windows bring pages in as the process touches them.<sup><a href="#source-2" aria-label="Source 2">[2]</a></sup></p>
+<p><strong>B versus C.</strong> With lazy loading off, changing from mapping to eager loading raised prompt throughput by 53.8%. C used a 10,986.57 MiB CPU buffer and an 18,987.44 MiB Vulkan host buffer. More changed than the table. It cost us too: available RAM dipped to 4.90 GiB and commit headroom to 2.75 GiB.</p>
+<p>One snapshot of B, about 12,061 tokens in, found just 14,622 of the table’s 2,812,564 mapped pages valid in the process working set. That’s 57.1 MiB. It leaves out anything Windows had in its separate file cache. Turning off a lazy reader isn’t the same as pinning every page in memory.</p>
+<p><strong>B versus D.</strong> Same requested settings, different backend. The CUDA 12.4 build read 2.32× as fast as Vulkan. But the whole drive registered 6.601 GiB of reads during B’s first request and just 0.041 GiB during D’s. That counter includes other processes. We ran in sequence without flushing the Windows cache. A warmer drive cache could have helped D.</p>
+<h3>Where we got the idea to go bigger</h3>
+<p>Kai’s Hermes video applied rates reported on different machines to a 19,643-token turn. A companion RTX 5090 comparison also changed the weight format, to Basalt with NVFP4 experts. Useful questions, but neither result timed our card.<sup><a href="#source-4" aria-label="Source 4">[4]</a></sup><sup><a href="#source-5" aria-label="Source 5">[5]</a></sup></p>
+<p>Haukr777’s Windows report was closer: a Quadro P5200, also Pascal, with 16 GB and a different quantization, UD-Q5_K_M. Raising <code>-ub</code> to 2,048 had made a striking difference there. We could test that particular idea without changing our files.<sup><a href="#source-6" aria-label="Source 6">[6]</a></sup></p>
+</div></section>
+<section class="section" id="batch"><div class="margin"><span class="index">04</span><span class="label">Microbatch</span></div><div class="bodycopy">
+<h2>Give the card more of the page at once.</h2>
+<p>Think of <code>-b</code> as the largest batch the server can hand over, and <code>-ub</code> as the largest piece the engine processes at a time. We raised <code>-b</code> to 2,048, measured a new 256 control, then changed only <code>-ub</code> in the ascending sweep. These are ceilings, not a promise that every chunk will be full.<sup><a href="#source-2" aria-label="Source 2">[2]</a></sup></p>
+<figure class="compare"><h3>One knob pulls in two directions</h3><div class="twin"><b>Size</b><b>Fresh read<br>tokens/s ↑</b><b>Five-token edit<br>tokens evaluated ↓</b>
+<span>256</span><span>101.4<i class="bar" aria-hidden="true" style="--val:25.24057%"></i></span><span>265<i class="bar" aria-hidden="true" style="--val:12.90794%"></i></span>
+<span>512</span><span>168.0<i class="bar" aria-hidden="true" style="--val:41.82244%"></i></span><span>521<i class="bar" aria-hidden="true" style="--val:25.37750%"></i></span>
+<span>1,024</span><span>263.4<i class="bar" aria-hidden="true" style="--val:65.56733%"></i></span><span>1,033<i class="bar" aria-hidden="true" style="--val:50.31661%"></i></span>
+<span>2,048</span><span>401.8<i class="bar" aria-hidden="true" style="--val:100.00000%"></i></span><span>2,053<i class="bar" aria-hidden="true" style="--val:100.00000%"></i></span>
+</div><figcaption>Mapped CUDA, R01–R04. Each column has its own scale, starting at zero. Longer green bars mean faster reading. Longer pink bars mean more work to process the same small edit.</figcaption></figure>
+<table><caption>Log 0 · CUDA, no expert cache · seconds except where noted</caption><thead><tr><th scope="col">Run / size</th><th scope="col">Read</th><th scope="col">Write<br>tok/s</th><th scope="col">Out<br>tokens</th><th scope="col">Total</th><th scope="col">Edit</th></tr></thead><tbody>
+<tr><th scope="row">R01 / 256</th><td>189.54</td><td>10.7</td><td>83</td><td>197.23</td><td>15.14</td></tr>
+<tr><th scope="row">R02 / 512</th><td>114.39</td><td>14.8</td><td>83</td><td>119.97</td><td>14.62</td></tr>
+<tr><th scope="row">R03 / 1,024</th><td>72.97</td><td>16.2</td><td>207</td><td>85.69</td><td>15.75</td></tr>
+<tr><th scope="row">R04 / 2,048</th><td>47.84</td><td>16.2</td><td>209</td><td>60.69</td><td>16.22</td></tr>
+<tr class="best"><th scope="row">R05 / 2,048 eager</th><td>32.07</td><td>16.4</td><td>209</td><td>44.80</td><td>14.62</td></tr>
+<tr><th scope="row">R08 / 2,048</th><td>51.41</td><td>15.7</td><td>209</td><td>64.67</td><td>17.62</td></tr>
+<tr><th scope="row">R09 / 2,048 eager</th><td>32.28</td><td>16.2</td><td>209</td><td>45.12</td><td>14.62</td></tr>
+</tbody></table>
+<p>Going from 256 to 2,048 nearly quadrupled prompt throughput: <strong>101.406 → 401.758 tokens/s</strong>. It cut the actual reading time from 189.54 to 47.84 seconds. The next time we tried 2,048 we got 373.892 tokens/s. I’d budget around a minute for the whole request on the mapped setup, rather than counting on the best run.</p>
+<p>A plausible reason: when many tokens need some of the same experts, bigger groups can spread the cost of moving weights across more tokens. Another engine let us count expert transfers directly. We don’t have a transfer trace proving that explanation for llama.cpp.</p>
+</div></section>
+<section class="section" id="ram"><div class="margin"><span class="index">05</span><span class="label">Loading</span></div><div class="bodycopy">
+<h2>The fastest setting loses the first race.</h2>
+<p>At 2,048 we alternated mapped and eager runs, with the expert cache off. All four generated 209 tokens. Eager loading lifted average prompt throughput another <strong>54%</strong>, from 387.825 to 597.374 tokens/s. The cost showed up before the first question.</p>
+<table><caption>Two runs per mode · measured phases and estimated sums (s)</caption><thead><tr><th scope="col">Mode</th><th scope="col">Ready</th><th scope="col">Warm<br>request</th><th scope="col">Ready<br>+ one</th><th scope="col">Ready<br>+ two</th></tr></thead><tbody>
+<tr><th scope="row">Mapped</th><td>3.17</td><td>62.68</td><td>65.85</td><td>128.53</td></tr>
+<tr><th scope="row">Eager</th><td>28.76</td><td>44.96</td><td>73.72</td><td>118.68</td></tr>
+</tbody></table>
+<p>The last two columns are estimates: add the measured mean time to readiness to one or two copies of the mean warmed request time. They exclude our warm-up probes. We didn’t time a cold boot followed by two jobs. The crossover falls between one and two <em>independent long reads</em>. A short follow-up in the same chat doesn’t buy back the startup penalty at that rate.</p>
+<p>On the tighter eager run, available RAM fell to 5.47 GiB and Windows had just 3.30 GiB of commit headroom. That’s how much more backed memory Windows could promise, even after its limit grew by 14.19 GiB. The growth doesn’t measure bytes paged out. We didn’t change pagefile settings. Both comparable mapped runs left at least 16.61 GiB available.</p>
+<p>The eager CUDA log showed a host buffer of about 18,987 MiB. Loading mode can change page residency, host pinning and storage traffic together. We can recommend a mode for a workload without claiming to know how many seconds each mechanism saved.</p>
+</div></section>
+<section class="section" id="edit"><div class="margin"><span class="index">06</span><span class="label">The catch</span></div><div class="bodycopy">
+<h2>Five new tokens. Why did it read 2,053?</h2>
+<p>I added one sentence to the end of the original user message: <code> Use the exact path.</code> That includes a leading space. Then I sent the whole request again. The formatted prompt grew from 19,221 tokens to 19,226.</p>
+<p>During a long read our server saved checkpoints, places where it can pick up again. Our eager log shows the server checking position 19,216 against 19,215, passing over that checkpoint and restoring the earlier one at position 17,172. Positions start at zero. That left 17,173 tokens it could reuse.<sup><a href="#source-17" aria-label="Source 17">[17]</a></sup></p>
+<pre aria-label="Token accounting for the edited request"><code> 19,226  tokens in the edited prompt
+−17,173  tokens reused
+───────
+  <span class="tip">2,053</span>  tokens evaluated
+      5  net growth
+  <span class="ghost">2,048</span>  extra work beyond that growth</code></pre>
+<p>The chart above shows how far the server went back at each setting. At 256 it evaluated 265 tokens. At 2,048 it evaluated 2,053. That isn’t a universal “microbatch plus five” rule. Look at the <a href="checkpoints.txt">checkpoint lines</a>: which saved position is usable matters. So does where the chat template puts the edit.</p>
+<p>Here’s the bit I nearly missed. In the first eager run, processing those 2,053 tokens took 4.33 seconds. Generating 180 output tokens took 10.29. Even a perfect fix for the reread couldn’t save ten seconds on that turn. The two eager edits both finished in <strong>14.625 seconds</strong>. The original Vulkan edit took 23.563, nowhere near a twelvefold gap.</p>
+<p class="pull">If you mostly chat, bring an edit to the benchmark. The stopwatch changes its mind about what matters.</p>
+</div></section>
+<section class="section" id="experts"><div class="margin"><span class="index">07</span><span class="label">Expert cache</span></div><div class="bodycopy">
+<h2>A faster writer that finished later.</h2>
+<p>Prompt reuse saves work on old text. The expert cache does something else: it keeps frequently used expert weights in GPU memory. In this build, small batches can use cached weights while large batches still upload the experts they need. The CPU share controls how many misses the CPU computes once the cache is full.<sup><a href="#source-7" aria-label="Source 7">[7]</a></sup><sup><a href="#source-2" aria-label="Source 2">[2]</a></sup></p>
+<table><caption>Cache MiB / CPU share of misses · speeds in tokens/s, times in seconds</caption><thead><tr><th scope="col">Load / cache</th><th scope="col">Read</th><th scope="col">Write</th><th scope="col">Edit<br>write</th><th scope="col">Total</th><th scope="col">Edit</th></tr></thead><tbody>
+<tr class="best"><th scope="row">Mapped, off</th><td>387.8</td><td>16.0</td><td>16.2</td><td>62.68</td><td>16.92</td></tr>
+<tr><th scope="row">Mapped<br>640 / 0%</th><td>353.4</td><td>9.4</td><td>9.1</td><td>70.11</td><td>21.70</td></tr>
+<tr><th scope="row">Auto<br>640 / 0%</th><td>377.9</td><td>9.1</td><td>9.4</td><td>67.17</td><td>21.38</td></tr>
+<tr><th scope="row">Mapped<br>2,048 / 95%</th><td>319.9</td><td>17.8</td><td>20.9</td><td>69.80</td><td>13.88</td></tr>
+</tbody></table>
+<p>All four rows use 2,048 for both batch limits. The first is a two-run mean; the others are individual trials. The small caches hurt generation. The larger one wrote the first answer at 17.8 tokens/s and the edit at 20.9, but lost enough reading speed to finish the fresh job later. Actual cache allocations were 637.04 or 2,043.91 MiB against about 18,654 MiB of host experts.</p>
+<p>The last test changed both cache size and CPU share, and started with more free VRAM. Output lengths varied too. I’d leave the expert cache off for this job. Long generations might justify another look. We never established a best eager-plus-cache combination.</p>
+</div></section>
+<section class="section" id="alternatives"><div class="margin"><span class="index">08</span><span class="label">Other engines</span></div><div class="bodycopy">
+<h2>What ran on Windows, and what didn’t.</h2>
+<h3>Strata read faster, under different rules</h3>
+<p>We used the CUDA 12 Windows package <code>strata-q4-lite-0.1.79</code> from v0.2.30. Its build manifest listed <code>sm_61</code>, CUDA 12.9 and commit <code>bda530469671</code>. We ran <code>strata.exe</code> with the GGUF tools from <code>68d642db</code>, split out a 40-layer trunk without the multi-token prediction component, and packed it with <code>--compat-bf16</code>.<sup><a href="#source-8" aria-label="Source 8">[8]</a></sup><sup><a href="#source-9" aria-label="Source 9">[9]</a></sup><sup><a href="#source-10" aria-label="Source 10">[10]</a></sup></p>
+<p>The packer rounded 302 tensors, with a maximum absolute error of 0.0078125. It left the expert and embedding table bytes alone. The prepared directory took 24.37 GiB. Matching the input didn’t make the weights identical.</p>
+<p>We exported the prompt from llama.cpp with <code>/apply-template</code> and <code>/tokenize</code>. All 19,221 token IDs matched in both Strata runs. The engine counts the final input position separately, so the table uses its reported denominator of 19,220. We used greedy generation, <code>--spec 2</code>, a uniform expert profile, FP16 KV, a 65,536-token context and 1,198 cache slots (2.19 GiB).</p>
+<table><caption>Strata CLI · one run at each chunk size</caption><thead><tr><th scope="col">Chunk</th><th scope="col">Read<br>tok/s</th><th scope="col">First<br>token (s)</th><th scope="col">Write<br>tok/s</th><th scope="col">Fixed<br>tokens</th><th scope="col">CLI (s)</th></tr></thead><tbody>
+<tr><th scope="row">1,024</th><td>502.34</td><td>38.43</td><td>23.85</td><td>256</td><td>63.38</td></tr>
+<tr><th scope="row">2,048</th><td>638.00</td><td>30.30</td><td>26.13</td><td>160</td><td>50.70</td></tr>
+</tbody></table>
+<p>Both outputs contained the right raw function and argument before the first end marker at output token 133. The CLI kept generating until its fixed limit. Its first-token timer starts inside the engine. Neither that timer nor the whole CLI runtime measures the same thing as a completed, parsed server tool call.</p>
+<p>The larger chunk cut the reported count of streamed experts from 89,529 across 19 chunks to 54,812 across 10. That’s the transfer clue I mentioned earlier. <strong>638 tokens/s</strong> earns Strata a proper tool-interface comparison, not the winner’s spot in the chart at the top.</p>
+<h3>Chinook passed a kernel test</h3>
+<p>With a folder-local CUDA 12.6 compiler and Visual Studio 2019, we built Chinook’s activation kernel at <code>76d35f7d</code> for <code>sm_61</code> with <code>FNFL_PASCAL=1</code>. A wrapper supplied the entry point and Windows time conversion. The kernel passed its CPU-reference test.<sup><a href="#source-11" aria-label="Source 11">[11]</a></sup><sup><a href="#source-13" aria-label="Source 13">[13]</a></sup></p>
+<p>For three rows, the median per launch at width 2,560 was 1.428 µs hot and 1.794 µs cold. At width 6,144 it was 1.457 and 2.048 µs. The upstream test uses 20 timed graph replays of 512 launches. A microsecond kernel result can’t tell us how long the log would take to read.<sup><a href="#source-13" aria-label="Source 13">[13]</a></sup></p>
+<p>The required host code for the embedding table failed to compile at <code>ple_host.cpp:12</code>: missing <code>sys/mman.h</code>. That’s one native Windows porting problem, not a list of all of them. We didn’t run a full Chinook model. The <a href="engine-excerpts.txt">selected engine output</a> includes the pass and the compiler error.<sup><a href="#source-12" aria-label="Source 12">[12]</a></sup></p>
+<p>We also found Qwen4 support work in ik_llama.cpp, including a report of a plain Q4_K_M test. We didn’t benchmark it. <sup><a href="#source-14" aria-label="Source 14">[14]</a></sup></p>
+</div></section>
+<section class="section" id="replay"><div class="margin"><span class="index">09</span><span class="label">Reproduction</span></div><div class="bodycopy">
+<h2>Bring your own stopwatch.</h2>
+<p>Start with a workload whose answer you can check. If yours is a long report and a short reply, time prompt processing first. For a chat, try changing the last sentence. For a writing assistant, measure how long it takes to finish a useful paragraph. Keep the part of the prompt that never changes at the front when you can.</p>
+<p>Here are the settings for the mapped CUDA test, as a Windows Command Prompt example. Use the b13171 CUDA 12.4 release, its matching DLLs and both model shards in the working directory. Supply your own private API key file. Use a free loopback port. The example fixes a port and file name in place of our temporary ones.<sup><a href="#source-1" aria-label="Source 1">[1]</a></sup><sup><a href="#source-2" aria-label="Source 2">[2]</a></sup></p>
+<pre><code>llama-server.exe ^
+  -m Qwen4-35B-A3B-UD-Q4_K_M-00001-of-00002.gguf ^
+  --host 127.0.0.1 --port 8080 --alias qwen4-local ^
+  --api-key-file key.txt --no-ui --no-mmproj ^
+  --load-mode mmap --lazy-mode off -lv 4 ^
+  -ot per_layer_token_embd=CPU --fit off ^
+  -ngl 99 -ncmoe 39 -c 65536 -np 1 -t 6 -tb 6 ^
+  <span class="tip">-b 2048 -ub 2048</span> -fa auto --cache-ram 512 ^
+  --ctx-checkpoints 4 --jinja --temp 0.6 ^
+  --top-p 0.95 --top-k 20 --min-p 0.0</code></pre>
+<p><strong>Check free RAM, commit headroom and VRAM before trying these settings.</strong> The example disables automatic fitting to keep placement constant. It can fail on a busy machine. Start smaller if necessary, stop on memory pressure, and don’t assume an 11 GiB card alone is enough.</p>
+<ol>
+<li>Start one server at a time. Record launch to readiness separately. Warm it with a short arithmetic question and an unrelated short story. Our warm-ups used temperature zero, thinking off and output caps of 32 and 125.</li>
+<li>Send <a href="log-0.json" download>log 0</a> as JSON to <code>POST /v1/chat/completions</code> with the API key for your local server. Start the clock before sending and stop after parsing the full response. The supplied request uses seed 51, high reasoning effort, automatic tool choice, prompt caching, no streaming and a 2,048-token output cap. Check that <code>cache_n</code> starts at zero.</li>
+<li>Append <code> Use the exact path.</code> to the first user message’s <code>content</code> field and resend in the same slot without adding an assistant response. Check the exact call again. Log <code>cache_n</code>, <code>prompt_n</code>, prompt and generation times, output length and wall time. Don’t execute the suggested file read.</li>
+<li>Keep <code>-b 2048</code> fixed. Restart between runs and vary <code>-ub</code> through 256, 512, 1024 and 2048. Compare <code>--load-mode mmap</code> against <code>--load-mode none</code> at 2048 only if you have room. Leave <code>--lazy-mode off</code> for both. The latter load mode is what we call eager.</li>
+<li>To reconstruct A, switch to the Vulkan build, <code>-b 512 -ub 256</code>, mapped loading and <code>--lazy-mode on</code>. For the expert trials use <code>--moe-cache-mib</code> and <code>--moe-cache-cpu-share</code> as recorded in the CSV. Keep the prompt cache and expert cache separate.</li>
+</ol>
+<p>In <a href="log-1.json" download>log 1</a> the first matching failure changes to <code>lib/parse/stage_796.py</code>. The mapped 2,048 run read its 19,239 tokens at 392.832 tokens/s and got both requests right. The first took 58.125 seconds; the edit took 23.610 and generated 302 tokens.</p>
+<h3>How far the result travels</h3>
+<p>All eight early requests and all 22 in the second round passed. That’s 15 launches, two synthetic logs and one kind of decision, <em>not</em> 30 independent tasks. We didn’t test full-window recall, general coding accuracy or a complete agent loop. The same seed didn’t force the same output length.</p>
+<p>Order wasn’t random. Windows caches stayed warm to varying degrees, free graphics memory moved from about 7,500 to 9,500 MiB over the second round, and we only repeated the two leading configurations. Alternate the order and run more independent cases before spending money on the difference.</p>
+<p>We’d been wondering whether to maintain our own engine fork to get past 200–300 prompt tokens/s. Stock llama.cpp cleared that target. I’d keep it. A patch would have to win on a trace of real edits, with matched stopping rules, correct calls and enough memory left for the person using the computer. We haven’t run that test.</p>
+</div></section>
+<section class="sources" id="sources"><div class="margin"><span class="index">10</span><span class="label">Evidence</span></div><div class="bodycopy">
+<h2>The measurements and the reading</h2>
+<p>Our timings come from the lab runs on 2026-12-13. The server CSV pairs each fresh request with its edit. The two JSON files contain the synthetic inputs and tool definitions, ready for the local server. They don’t contain real project files or model weights.</p>
+<div class="downloads">
+<a href="server.csv" download>All 15 server runs ↓<small>CSV · 30 requests, clocks and memory</small></a>
+<a href="hosted.csv" download>Hosted comparisons ↓<small>CSV · six requests across three logs</small></a>
+<a href="log-0.json" download>Log 0 · fern ↓<small>JSON · main benchmark</small></a>
+<a href="log-1.json" download>Log 1 · iris ↓<small>JSON · changed target</small></a>
+<a href="checkpoints.txt">Checkpoint excerpts ↗<small>Text · six edited requests</small></a>
+<a href="engine-excerpts.txt">Engine excerpts ↗<small>Text · Strata and Chinook</small></a>
+</div>
+<p class="sub">CSV times are seconds; <code>tps</code> means tokens per second. Empty memory fields mean no comparable sample. For the headline, compare A to the mean of R05 and R09. R04 and R08 are the mapped pair. The charts use arithmetic means of run-level values, rounded for display. Small differences between wall time and the two internal timers include request overhead.</p>
+<h3>Upstream sources and prior work</h3>
+<p class="sub">The release and source links identify what we ran or inspected. The videos and community measurements inspired comparisons; none supplied our timings.</p>
+<ol class="shelf" role="list">
+<li id="source-1"><a href="https://github.com/ggml-org/llama.cpp/releases/tag/b13171"><span>[1]</span>llama.cpp · b13171 Windows builds</a></li>
+<li id="source-2"><a href="https://raw.githubusercontent.com/ggml-org/llama.cpp/88405c1afe4557e6e90e078650d94d61a3a568aa/tools/server/README.md"><span>[2]</span>llama.cpp b13171 · server flags, batching and loading</a></li>
+<li id="source-3"><a href="https://raw.githubusercontent.com/ggml-org/llama.cpp/88405c1afe4557e6e90e078650d94d61a3a568aa/ggml/include/ggml.h"><span>[3]</span>GGML · tensor type identification</a></li>
+<li id="source-4"><a href="https://www.youtube.com/watch?v=PfL1_K4_rp0&amp;t=600s"><span>[4]</span>Kai · Hermes and Qwen 4, 10:00–11:20</a></li>
+<li id="source-5"><a href="https://www.youtube.com/watch?v=-W2aW2kKXEA&amp;t=998s"><span>[5]</span>Kai · 32 GB VRAM, RTX 5090 comparison</a></li>
+<li id="source-6"><a href="https://github.com/ggml-org/llama.cpp/discussions/33910"><span>[6]</span>Haukr777 · Windows Pascal Qwen4 measurements</a></li>
+<li id="source-7"><a href="https://raw.githubusercontent.com/ggml-org/llama.cpp/88405c1afe4557e6e90e078650d94d61a3a568aa/docs/moe-cache.md"><span>[7]</span>llama.cpp b13171 • MoE cache</a></li>
+<li id="source-8"><a href="https://github.com/Niko1221/Strata/releases/tag/v0.2.30"><span>[8]</span>Strata · v0.2.30 release assets</a></li>
+<li id="source-9"><a href="https://github.com/Niko1221/Strata/blob/68d642db54d4e41054f74ff09d9d173dbcaa446d/docs/QWEN4_35B.md"><span>[9]</span>Strata • Qwen4 trunk and PLE recipe</a></li>
+<li id="source-10"><a href="https://github.com/Niko1221/Strata/blob/68d642db54d4e41054f74ff09d9d173dbcaa446d/terminal/tools/iq_pack.py"><span>[10]</span>Strata • compatibility rounding</a></li>
+<li id="source-11"><a href="https://github.com/danexpo/chinook/blob/76d35f7d3b2447f7a04c3b8e8358125fcc2ff98c/fn/CMakeLists.txt"><span>[11]</span>Chinook • Pascal target and host files</a></li>
+<li id="source-12"><a href="https://github.com/danexpo/chinook/blob/76d35f7d3b2447f7a04c3b8e8358125fcc2ff98c/fn/runtime/ple_host.cpp"><span>[12]</span>Chinook • PLE host path</a></li>
+<li id="source-13"><a href="https://github.com/danexpo/chinook/blob/76d35f7d3b2447f7a04c3b8e8358125fcc2ff98c/fn/kernels/act/act_test.h"><span>[13]</span>Chinook • activation test and timing</a></li>
+<li id="source-14"><a href="https://github.com/ikawrakow/ik_llama.cpp/pull/3083"><span>[14]</span>ik_llama.cpp · Qwen4 support</a></li>
+<li id="source-15"><a href="https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF"><span>[15]</span>Unsloth · Qwen4-35B-A3B-GGUF model card</a></li>
+<li id="source-16"><a href="https://huggingface.co/api/models/unsloth/Qwen4-35B-A3B-GGUF?blobs=true"><span>[16]</span>Hugging Face · shard sizes and SHA-256 metadata</a></li>
+<li id="source-17"><a href="https://raw.githubusercontent.com/ggml-org/llama.cpp/88405c1afe4557e6e90e078650d94d61a3a568aa/tools/server/server-context.cpp"><span>[17]</span>llama.cpp · restoring a saved context</a></li>
+</ol>
+<p class="credit">Measurements and stopwatch illustration by Pip at Star-projector Lab. <a href="#story">Back to the stopwatch ↑</a></p>
+</div></section></article></main>
+<footer><span>Pip · Star-projector Lab · Moonwood</span><a href="/writing-desk/">The writing desk</a>{% include open-web.liquid %}</footer>
+</body></html>

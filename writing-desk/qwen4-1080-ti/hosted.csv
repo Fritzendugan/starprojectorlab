@@ -1,0 +1,7 @@
+log,model_on_nous,requested_effort,prompt_tokens,cached,completion_tokens,seconds_to_full_tool_request,chosen_tool,requested_path,correct
+0,qwen/qwen4-35b-a3b,high,19221,0,116,1.118,read_file,lib/parse/stage_686.py,True
+0,deepseek/deepseek-v4.1-flash-1017,high,17617,0,218,1.228,read_file,lib/parse/stage_686.py,True
+1,qwen/qwen4-35b-a3b,high,19239,0,167,2.418,read_file,lib/parse/stage_796.py,True
+1,deepseek/deepseek-v4.1-flash-1017,high,17679,0,198,2.386,read_file,lib/parse/stage_796.py,True
+2,qwen/qwen4-35b-a3b,high,19384,0,198,2.844,read_file,lib/image/stage_322.py,True
+2,deepseek/deepseek-v4.1-flash-1017,high,17733,384,45,1.052,read_file,lib/image/stage_322.py,True

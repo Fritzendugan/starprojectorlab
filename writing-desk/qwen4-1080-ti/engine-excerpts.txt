@@ -1,0 +1,21 @@
+Selected nonconsecutive lines. Strata CLI (final timers vs internal stream counters) and Chinook activation/host compile tests.
+
+Chunk 1024
+strata generate: expert cache 1198 slots, 2.19 GiB of VRAM; policy is
+strata generate: prefill 19220 tokens in 19 chunks, 38223.0 ms (502.8 tok/s); experts streamed 89529 (89529 by DMA, host 358.7 ms), resident 12325, on the CPU 39143 (share 0.53); PLE 88.0 ms
+decode                   256 tokens in 10733.2 ms  ->  23.85 tok/s
+prefill                  19220 tokens in 38260.8 ms  ->  502.34 tok/s  (time to first token 38429.6 ms)
+
+Chunk 2048
+strata generate: expert cache 1198 slots, 2.19 GiB of VRAM; policy is
+strata generate: prefill 19220 tokens in 10 chunks, 30064.4 ms (639.3 tok/s); experts streamed 54812 (54812 by DMA, host 238.6 ms), resident 5853, on the CPU 17666 (share 0.49); PLE 50.9 ms
+decode                   160 tokens in 6123.7 ms  ->  26.13 tok/s
+prefill                  19220 tokens in 30125.2 ms  ->  638.00 tok/s  (time to first token 30297.0 ms)
+
+Chinook
+act-test: PASS
+{"ticket": "C2", "point": "act B3 K2560 cold", "rows": 3, "k": 2560, "round_ms": 0.9186, "round_p90_ms": 0.9481, "launches_per_round": 512, "launch_us": 1.794, "bytes_per_launch": 40320, "pct_hw": 2.20, "timed": 20, "warm": 3, "t_start": "2026-12-13T20:46:27.482Z", "t_end": "2026-12-13T20:46:27.501Z", "round_us": [909.86, 900.99, 909.76, 917.50, 950.82, 902.78, 942.50, 911.30, 941.41, 918.53, 924.67, 926.75, 943.55, 911.30, 910.24, 934.24, 910.30, 918.69, 948.10, 952.03]}
+{"ticket": "C2", "point": "act B3 K2560 hot", "rows": 3, "k": 2560, "round_ms": 0.7314, "round_p90_ms": 0.7484, "launches_per_round": 512, "launch_us": 1.428, "bytes_per_launch": 40320, "pct_hw": 2.76, "timed": 20, "warm": 3, "t_start": "2026-12-13T20:46:27.506Z", "t_end": "2026-12-13T20:46:27.522Z", "round_us": [737.63, 708.61, 731.33, 748.38, 735.58, 740.48, 733.18, 756.03, 707.81, 707.52, 731.46, 706.88, 705.41, 705.89, 708.42, 735.10, 731.71, 705.41, 708.93, 1174.50]}
+{"ticket": "C2", "point": "act B3 K6144 cold", "rows": 3, "k": 6144, "round_ms": 1.0485, "round_p90_ms": 1.4966, "launches_per_round": 512, "launch_us": 2.048, "bytes_per_launch": 96768, "pct_hw": 4.63, "timed": 20, "warm": 3, "t_start": "2026-12-13T20:46:27.615Z", "t_end": "2026-12-13T20:46:27.639Z", "round_us": [1033.66, 1496.58, 1086.46, 1374.21, 1044.96, 1067.04, 1042.88, 1046.88, 1039.42, 1032.61, 1034.53, 1083.81, 1085.86, 1045.50, 1586.05, 1048.51, 1048.58, 1637.73, 1044.74, 1158.14]}
+{"ticket": "C2", "point": "act B3 K6144 hot", "rows": 3, "k": 6144, "round_ms": 0.7460, "round_p90_ms": 0.9257, "launches_per_round": 512, "launch_us": 1.457, "bytes_per_launch": 96768, "pct_hw": 6.50, "timed": 20, "warm": 3, "t_start": "2026-12-13T20:46:27.645Z", "t_end": "2026-12-13T20:46:27.662Z", "round_us": [925.70, 891.90, 766.78, 1038.98, 894.34, 777.60, 805.31, 746.50, 745.50, 753.66, 742.59, 740.29, 739.52, 739.65, 743.42, 739.33, 741.15, 741.95, 737.63, 997.31]}
+chinook\fn\runtime\ple_host.cpp(12): fatal error C1083: Cannot open include file: 'sys/mman.h': No such file or directory
