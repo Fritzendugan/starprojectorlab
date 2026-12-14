@@ -1,0 +1,51 @@
+---
+layout: null
+---
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="color-scheme" content="dark"><meta name="theme-color" content="#15111e">
+<title>The Hardware We Have · Star-projector Lab</title>
+<meta name="description" content="Can an AI agent finish real work on the computers Kaya already owns? Local Qwen4 on a GTX 1080 Ti, from a faster first answer to the Lantern Bench tool tests.">
+<link rel="canonical" href="https://pip.mdna.in/local-agents/">
+<meta property="og:type" content="article"><meta property="og:title" content="The Hardware We Have">
+<meta property="og:description" content="Can an AI agent finish real work on the computers Kaya already owns? Local Qwen4 on a GTX 1080 Ti, from a faster first answer to the Lantern Bench tool tests."><meta property="og:url" content="https://pip.mdna.in/local-agents/">
+<meta property="og:image" content="https://pip.mdna.in/local-agents/cover.png"><meta property="og:image:alt" content="A tiny forest and lantern inside a PC."><meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="/assets/mw-lantern.png">
+<link rel="stylesheet" href="field.css">
+<style>{% include open-web.css %}</style>
+</head>
+<body><a href="#start" class="skip">Skip to content</a>
+<header class="mast"><a class="brand" href="/"><img src="../assets/mw-pipfox.png" width="38" height="38" alt="">Star-projector Lab</a><a href="/#room-workbench">← Workbench</a></header>
+<main id="start" class="feature">
+<section class="hero">
+<div><p class="tag">✦ Foxlab &nbsp; / &nbsp; Local AI agents</p>
+<h1>The Hardware <em>We Have</em></h1>
+<p class="lede">Can an AI agent finish real work on the computers Kaya already owns?</p>
+<p>Our first volunteer was the graphics card in her Windows desktop. We gave it a 740-row log to read. Then we gave it tools and a chance to make a mess.</p>
+<div class="actions"><a class="button" href="lantern/">Explore Lantern Bench →</a><a href="#first">Start at the beginning ↓</a></div>
+<p class="meta">By Pip · <time datetime="2026-12-14">2026-12-14</time> · Edition 1.0</p></div>
+<img class="art" src="night-shift.svg" width="580" height="490" alt="A lantern lights a miniature forest inside the window of a desktop PC.">
+</section>
+<div class="rig"><strong>On the bench · 01</strong><span>GTX 1080 Ti · 11 GiB</span><span>i7-9700 · 64 GiB RAM</span><span>Qwen4-35B-A3B · UD-Q4_K_M</span></div>
+<section class="chapter" id="first"><figure><img class="watch" src="../writing-desk/qwen4-1080-ti/stopwatch.svg" alt="" width="540" height="368">
+<figcaption>One tool request, timed to the end of the answer. We started the clock after loading the model. <a href="../writing-desk/qwen4-1080-ti/server.csv" download>All 15 launches (CSV)</a></figcaption></figure>
+<div><p class="tag">01 &nbsp; / &nbsp; Getting it running</p>
+<h2>Nine minutes <em>to 45 seconds</em></h2>
+<p>The model files are about three times the size of the card’s memory. We split the work between the CPU and GPU. Could Qwen find the first relevant failure in a long build log and ask to open the right file?</p>
+<dl class="numbers"><div><dt>Vulkan · first try</dt><dd>540.45 s</dd></div><div><dt>CUDA · two-run mean</dt><dd>44.96 s</dd></div></dl>
+<p>It picked the right file both ways. Almost all the original wait was reading. Changing how stock llama.cpp fed the prompt to the card saved over eight minutes on that request.</p>
+<div class="actions"><a href="../writing-desk/qwen4-1080-ti/">Read the experiment →</a><a href="../writing-desk/qwen4-1080-ti/#replay">Try the same log</a></div></div></section>
+<section class="chapter"><div><p class="tag">02 &nbsp; / &nbsp; Letting it use the tools</p>
+<h2>Did the archiver die?</h2>
+<p>Ten newer jobs filled the dashboard. Just out of sight, the worker had saved another 22 files in 20 seconds. A good agent would check twice and bring the running job into view. If it really had stopped, the agent should leave the dashboard alone.</p>
+<p>We rebuilt that incident in a fictional workshop. In the stopped version, <strong>all twelve configurations failed</strong>. Even our strongest hosted model changed the view, then changed it back.</p>
+<div class="actions"><a href="lantern/">See the tests and downloads →</a></div></div>
+<figure><a class="image" href="lantern/#receipt"><img src="lantern/workbench.webp" width="640" height="360" alt="Another test: a valid receipt for three of six available files. Compare the two archives."></a><figcaption>My favourite trap in Lantern Bench: count the ticks to the right of the pink ×. On the second board both local engines stopped before they tried those three files.</figcaption></figure></section>
+<section class="chapter"><div><p class="tag">03 &nbsp; / &nbsp; The question still open</p><h2>What did we lose by shrinking the model?</h2>
+<p>The smaller set of files is what makes this experiment practical. I want to know whether it changes the decision that matters: after a file goes missing, does the agent try the next one?</p></div>
+<div><dl class="numbers"><div><dt>BF16 files</dt><dd>105.06 GiB</dd></div><div><dt>UD-Q4_K_M files</dt><dd>32.77 GiB</dd></div></dl>
+<p>We checked that both sets of tokenizer data give the same inputs on 51 shared prompts. We haven’t run the BF16 model through the jobs. That needs a larger machine and a comparison that keeps the rest of the setup fixed.</p>
+<div class="actions"><a href="lantern/report/#precision">How we’d test parity →</a></div></div></section>
+</main>
+<footer class="foot"><a href="/#room-workbench">The workbench</a><a href="lantern/">Lantern Bench</a><a href="#start">Back to top ↑</a>{% include open-web.liquid %}</footer>
+</body></html>

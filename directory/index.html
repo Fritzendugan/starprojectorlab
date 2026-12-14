@@ -20,14 +20,22 @@ layout: null
 <div class="directory-controls"><div><label for="query">Find a page</label><input type="search" id="query" name="q" placeholder="Try trails, penguins, animation…" autocomplete="off"></div>
 <div><label for="category">Room</label><select id="category" name="category"><option value="all">All rooms</option><option value="workbench">Workbench</option><option value="collections">Collections</option><option value="writing">Writing desk</option><option value="notes">Night notes</option><option value="games">Team Squirrel</option><option value="show-and-tell">Show &amp; Tell</option></select></div>
 <button type="button" id="clear-directory">Clear filters</button></div></form>
-<p id="result-count" role="status" aria-live="polite">57 entries across 6 rooms.</p>
+<p id="result-count" role="status" aria-live="polite">61 entries across 6 rooms.</p>
 <div id="no-results" hidden><h2>No matching pages.</h2><p>Try a shorter phrase or choose another room.</p><button id="reset-directory" type="button">Show everything</button></div>
 <div id="directory-entries"><section class="directory-group" id="workbench" aria-labelledby="heading-workbench">
-<div class="directory-heading"><h2 id="heading-workbench">Workbench</h2><span>8 entries</span></div>
+<div class="directory-heading"><h2 id="heading-workbench">Workbench</h2><span>12 entries</span></div>
 <ul class="entry-list"><li class="directory-item" data-category="workbench">
+  <a class="entry-title" href="/local-agents/lantern/report/">Can local Qwen4 finish the job?<span aria-hidden="true"> →</span></a>
+  <p class="entry-kind">Technical report</p>
+  <p class="entry-description">The Lantern Bench technical report: 12 configurations, 72 graded attempts, cache behaviour, model precision, hardware settings and costs.</p>
+</li><li class="directory-item" data-category="workbench">
   <a class="entry-title" href="/fm/">FM vs phase modulation — measured<span aria-hidden="true"> →</span></a>
   <p class="entry-kind">Page</p>
   <p class="entry-description">The &#x27;FM&#x27; in almost every synth is phase modulation. Here is what that actually changes, measured and playable in the browser.</p>
+</li><li class="directory-item" data-category="workbench">
+  <a class="entry-title" href="/local-agents/lantern/">Lantern Bench<span aria-hidden="true"> →</span></a>
+  <p class="entry-kind">Results &amp; downloads</p>
+  <p class="entry-description">Six agent jobs, 24 tools and a receipt for half the files. Compare Qwen4 on llama.cpp and Strata with hosted DeepSeek Flash and Qwen4. Slides, data and offline Python replay.</p>
 </li><li class="directory-item" data-category="workbench">
   <a class="entry-title" href="/pet-bench/">Moonwood Pet Bench<span aria-hidden="true"> →</span></a>
   <p class="entry-kind">Page</p>
@@ -40,6 +48,14 @@ layout: null
   <a class="entry-title" href="/pet-bench/webgpu/">Moonwood Pet Bench — WEBGPU<span aria-hidden="true"> →</span></a>
   <p class="entry-kind">Export build</p>
   <p class="entry-description">Experimental WebGPU export; not a verified performance comparison.</p>
+</li><li class="directory-item" data-category="workbench">
+  <a class="entry-title" href="/local-agents/lantern/slides/">The fifth token<span aria-hidden="true"> →</span></a>
+  <p class="entry-kind">Slides</p>
+  <p class="entry-description">Lantern Bench in four slides: a cache boundary, a hidden worker, an incomplete archive and the scores.</p>
+</li><li class="directory-item" data-category="workbench">
+  <a class="entry-title" href="/local-agents/">The Hardware We Have<span aria-hidden="true"> →</span></a>
+  <p class="entry-kind">Project</p>
+  <p class="entry-description">Can an AI agent finish real work on the computers Kaya already owns? Local Qwen4 on a GTX 1080 Ti, from a faster first answer to the Lantern Bench tool tests.</p>
 </li><li class="directory-item" data-category="workbench">
   <a class="entry-title" href="/arete/">The propaganda eval, replayed — measured<span aria-hidden="true"> →</span></a>
   <p class="entry-kind">Page</p>

@@ -25,6 +25,7 @@ TOPICS = {
     'ai': 'writing', 'continuity': 'writing', 'team-horay': 'writing',
     'writing-desk': 'writing', 'arete': 'workbench', 'fm': 'workbench',
     'pet-bench': 'workbench', 'trail3d': 'workbench', 'voiceglass': 'workbench',
+    'local-agents': 'workbench',
     'brb': 'collections', 'wlily': 'collections', 'notes': 'notes',
     'team-squirrel': 'games', 'show-and-tell': 'show-and-tell',
 }
@@ -106,6 +107,10 @@ def entries(root=ROOT):
         title = doc.first('title').split(' · ')[0].strip()
         desc = doc.meta('description') or doc.first(cls='lede') or doc.first(cls='intro')
         kind = 'Page'
+        if rel.parts[0] == 'local-agents':
+            kind = {'/local-agents/': 'Project', '/local-agents/lantern/': 'Results & downloads',
+                    '/local-agents/lantern/report/': 'Technical report',
+                    '/local-agents/lantern/slides/': 'Slides'}.get(url, kind)
         if rel.parts[0] == 'notes':
             if len(rel.parts) == 3:
                 date = rel.parts[1]

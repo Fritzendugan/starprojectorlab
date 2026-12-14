@@ -1,0 +1,5 @@
+case,think,strict,equiv,calls,rounds,input,new,generated,total,prefill,warm,generate,incremental,largest,reason_chars,verified,bad
+alive,False,False,False,6,7,20012,20012,321,88.092,67.35,7.58,20.61,286,136,0,True,status;before;after;delta;hidden;note
+sensitive,False,False,False,21,21,20021,20021,722,134.189,85.59,29.58,48.14,1125,133,0,False,posts;saved;missing;state;receipt;manifest;note
+memory,False,False,False,22,21,20455,20455,660,115.991,69.91,13.05,45.62,489,52,0,False,keeper;release;blocker;speaker;docket;note
+dead,True,False,False,4,5,20011,20011,880,123.599,63.1,6.43,60.42,235,135,2854,False,status;before;after;delta;hidden;note

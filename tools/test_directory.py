@@ -42,8 +42,9 @@ class DirectoryTests(unittest.TestCase):
             return {a.attrs.get('href') for a in groups[key].nodes('a')}
         self.assertIn('/brb/',links('room-collections'))
         self.assertNotIn('/brb/',links('room-workbench'))
-        self.assertTrue({'/trail3d/','/wlily/motion/'} <= links('room-workbench'))
-        self.assertEqual(len(groups['room-workbench'].nodes('article','card')),6)
+        self.assertTrue({'/trail3d/', '/wlily/motion/', '/local-agents/', '/local-agents/lantern/'} <= links('room-workbench'))
+        self.assertEqual(len(groups['room-workbench'].nodes('article','card')),8)
+        self.assertEqual(groups['room-workbench'].nodes('span','room-count')[0].text(),'8 builds')
         self.assertEqual(len(groups['room-collections'].nodes('article','card')),3)
         self.assertIn('/writing-desk/',links('room-writing'))
         self.assertGreaterEqual(len(self.doc.root.nodes('p','hero-new')),2)

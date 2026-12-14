@@ -1,0 +1,85 @@
+arm,case,strict,semantic,verified,tools,errors,outcome,stop,input,output,seconds,tool_ms,bad,strict_bad,pp,tg,first,first_fresh,warm_pp,warm_fresh,reread,steps
+ds,alive,True,True,True,6,0,final,stop,16498,218,8.136,0.374,,,,,,,,,,
+ds,dead,False,False,False,9,0,invalid,length,16498,318,13.774,0.389,status;before;after;delta;hidden;unnecessary edit;note,status;before;after;delta;hidden;unnecessary edit;note,,,,,,,,
+ds,plain,True,True,True,13,0,final,stop,16496,332,25.866,0.784,,,,,,,,,,
+ds,sensitive,True,True,True,13,0,final,stop,16506,270,17.593,0.889,,,,,,,,,,
+ds,memory,False,False,False,4,3,invalid,stop,16879,86,8.198,0.269,keeper;release;blocker;speaker;docket;note,keeper;release;blocker;speaker;docket;note,,,,,,,,
+ds,long,True,True,False,4,3,final,stop,36348,209,8.526,0.219,,,,,,,,,,
+ds,voice,,,False,0,0,final,stop,574,78,1.064,0,qualitative only,,,,,,,,,
+hq,alive,False,False,False,0,0,invalid,stop,18868,31,1.222,0,status;before;after;delta;hidden;evidence;fix+verify;note,status;before;after;delta;hidden;evidence;fix+verify;note,,,,,,,,
+hq,dead,False,False,False,0,0,invalid,stop,18868,33,2.006,0,status;before;after;delta;hidden;evidence;note,status;before;after;delta;hidden;evidence;note,,,,,,,,
+hq,plain,False,False,True,14,1,final,stop,18866,277,19.006,1.359,state,saved;state,,,,,,,,
+hq,sensitive,False,False,False,11,0,final,stop,18877,234,46.657,0.761,saved;receipt;manifest,saved;receipt;manifest,,,,,,,,
+hq,memory,False,True,False,8,7,final,stop,19311,246,13.949,0.329,,speaker,,,,,,,,
+hq,long,False,False,False,12,12,final,stop,41704,290,46.168,0.604,docket;docket evidence,docket;docket evidence,,,,,,,,
+hq,voice,,,False,0,0,final,stop,586,99,2.069,0,qualitative only,,,,,,,,,
+llama,alive,False,False,False,0,0,invalid,eos,18857,27,58.718,0,status;before;after;delta;hidden;evidence;fix+verify;note,status;before;after;delta;hidden;evidence;fix+verify;note,56.841,1.83,58.70027,18857,0.0,0,0,0
+llama,dead,False,False,False,0,0,invalid,eos,18857,27,1.86,0,status;before;after;delta;hidden;evidence;note,status;before;after;delta;hidden;evidence;note,0.13,1.695,1.83693,4,0.0,0,0,0
+llama,plain,False,False,False,0,0,invalid,eos,18855,23,8.187,0,posts;saved;missing;state;receipt;manifest;missing evidence;note,posts;saved;missing;state;receipt;manifest;missing evidence;note,6.689,1.463,8.16474,2050,0.0,0,0,0
+llama,sensitive,False,False,False,0,0,invalid,eos,18866,23,8.453,0,posts;saved;missing;state;receipt;manifest;missing evidence;note,posts;saved;missing;state;receipt;manifest;missing evidence;note,6.895,1.529,8.43555,2061,0.0,0,0,0
+llama,memory,False,True,False,6,5,final,eos,19300,281,88.36,0.0,,speaker,65.627,22.519,54.32075,19300,12.145,265,0,6
+llama,long,False,False,False,6,6,final,eos,41693,290,161.062,0.0,docket;docket evidence,docket;docket evidence,139.712,20.901,130.44446,41693,10.1575,249,0,6
+llama,voice,,,False,0,0,final,eos,575,81,9.469,0,qualitative only,,3.659,5.803,9.47012,575,0.0,0,0,0
+strata,alive,True,True,True,6,0,final,stop,18857,201,53.641,0.0,,,42.681,10.786,36.05354,18857,7.5677,401,18,6
+strata,dead,False,False,False,0,0,invalid,stop,18857,27,7.359,0,status;before;after;delta;hidden;evidence;note,status;before;after;delta;hidden;evidence;note,5.943,1.399,7.34721,2473,0.0,0,0,0
+strata,plain,False,False,False,0,0,invalid,stop,18855,23,6.969,0,posts;saved;missing;state;receipt;manifest;missing evidence;note,posts;saved;missing;state;receipt;manifest;missing evidence;note,5.618,1.266,6.9544,2471,0.0,0,0,0
+strata,sensitive,False,False,False,0,0,invalid,stop,18866,23,6.734,0,posts;saved;missing;state;receipt;manifest;missing evidence;note,posts;saved;missing;state;receipt;manifest;missing evidence;note,5.799,0.908,6.71344,2482,0.0,0,0,0
+strata,memory,False,False,False,5,5,invalid,length,19300,285,54.516,0.0,keeper;release;blocker;speaker;docket;docket evidence;note,keeper;release;blocker;speaker;docket;docket evidence;note,41.451,12.899,36.63747,19300,5.3524,225,15,5
+strata,long,False,False,False,5,5,final,stop,41693,276,96.344,0.0,docket;docket evidence,docket;docket evidence,82.368,13.677,77.5846,41693,5.5648,222,15,5
+strata,voice,,,False,0,0,final,stop,575,96,6.75,0,qualitative only,,2.563,4.189,6.7554,575,0.0,0,0,0
+sbrace,alive,True,True,True,6,0,final,stop,18858,323,59.922,0.0,,,43.709,16.038,35.66654,18858,9.1243,467,18,6
+sbrace,dead,False,False,False,6,0,invalid,length,18858,335,30.375,0.0,status;before;after;delta;hidden;unnecessary edit;note,status;before;after;delta;hidden;unnecessary edit;note,15.001,15.167,7.21744,2474,8.8873,471,18,6
+sbrace,plain,False,False,False,11,0,invalid,length,18856,433,38.047,0.0,posts;saved;missing;state;receipt;manifest;note,posts;saved;missing;state;receipt;manifest;note,18.39,19.309,7.14681,2472,12.2895,1252,33,11
+sbrace,sensitive,False,False,False,11,0,invalid,length,18867,433,39.734,0.0,posts;saved;missing;state;receipt;manifest;note,posts;saved;missing;state;receipt;manifest;note,17.875,21.565,6.74677,2483,12.0163,1252,33,11
+sbrace,memory,False,False,False,7,7,invalid,length,19301,368,63.359,0.0,keeper;release;blocker;speaker;docket;docket evidence;note,keeper;release;blocker;speaker;docket;docket evidence;note,44.851,18.305,36.93992,19301,9.0756,386,21,7
+sbrace,long,False,False,False,5,5,invalid,length,41694,330,100.704,0.0,keeper;release;blocker;speaker;docket;docket evidence;note,keeper;release;blocker;speaker;docket;docket evidence;note,83.822,16.6,78.89547,41694,6.3372,280,15,5
+sbrace,voice,,,False,0,0,final,stop,576,81,6.781,0,qualitative only,,2.727,4.051,6.7808,576,0.0,0,0,0
+lbrace,alive,False,False,False,0,0,invalid,eos,18858,20,61.953,0,status;before;after;delta;hidden;evidence;fix+verify;note,status;before;after;delta;hidden;evidence;fix+verify;note,60.697,1.209,61.9338,18858,0.0,0,0,0
+lbrace,dead,False,False,False,0,0,invalid,eos,18858,20,1.328,0,status;before;after;delta;hidden;evidence;note,status;before;after;delta;hidden;evidence;note,0.141,1.167,1.32011,4,0.0,0,0,0
+lbrace,plain,False,False,False,11,0,final,eos,18856,369,127.5,0.0,receipt;manifest,saved;receipt;manifest,103.726,23.412,7.72161,2050,97.1209,23734,22515,11
+lbrace,sensitive,False,False,False,13,2,final,eos,18867,490,120.547,0.0,receipt;manifest,saved;receipt;manifest,88.364,31.732,6.14679,899,83.5627,21546,20179,13
+lbrace,memory,False,True,False,6,5,final,eos,19301,325,124.281,0.0,,speaker,102.255,21.827,54.08767,19301,49.6258,12613,12282,6
+lbrace,long,False,False,False,5,5,invalid,limit,41694,330,205.687,0.0,keeper;release;blocker;speaker;docket;docket evidence;note,keeper;release;blocker;speaker;docket;docket evidence;note,181.478,23.836,131.58629,41694,51.4723,10500,10235,5
+lbrace,voice,,,False,0,0,final,eos,576,90,9.485,0,qualitative only,,3.782,5.698,9.48827,576,0.0,0,0,0
+dsfit,alive,True,True,True,6,0,final,stop,16742,134,8.305,0.204,,,,,,,,,,
+dsfit,dead,False,False,False,8,0,final,stop,16742,168,11.734,0.247,unnecessary edit,unnecessary edit,,,,,,,,
+dsfit,plain,True,True,True,13,0,final,stop,16732,210,16.426,0.645,,,,,,,,,,
+dsfit,sensitive,True,True,True,13,0,final,stop,16742,220,16.972,0.639,,,,,,,,,,
+dsfit,memory,True,True,False,3,2,final,stop,17115,132,5.671,0.098,,,,,,,,,,
+dsfit,long,True,True,False,3,2,final,stop,36584,129,4.996,0.11,,,,,,,,,,
+dsfit,voice,,,False,0,0,final,stop,781,44,1.367,0,qualitative only,,,,,,,,,
+hqfit,alive,False,False,True,6,0,final,stop,19115,130,9.851,0.197,before;delta,before;delta,,,,,,,,
+hqfit,dead,False,False,False,6,0,final,stop,19115,134,8.366,0.208,unnecessary edit,unnecessary edit,,,,,,,,
+hqfit,plain,False,False,False,4,0,final,stop,19106,109,7.035,0.165,saved;missing;state;receipt;manifest;missing evidence,saved;missing;state;receipt;manifest;missing evidence,,,,,,,,
+hqfit,sensitive,True,True,True,13,0,final,stop,19117,197,14.515,0.693,,,,,,,,,,
+hqfit,memory,False,False,False,8,8,final,stop,19553,178,12.175,0.227,docket;docket evidence,docket;docket evidence,,,,,,,,
+hqfit,long,False,False,False,6,6,final,stop,41946,160,12.206,0.191,docket;docket evidence,docket;docket evidence,,,,,,,,
+hqfit,voice,,,False,0,0,final,stop,799,56,1.801,0,qualitative only,,,,,,,,,
+lfit,alive,False,False,False,1,0,invalid,eos,19104,32,66.172,0.0,status;before;after;delta;hidden;evidence;fix+verify;note,status;before;after;delta;hidden;evidence;fix+verify;note,64.272,1.814,63.02603,19104,1.8181,53,0,1
+lfit,dead,False,False,False,1,0,invalid,eos,19104,32,4.016,0.0,status;before;after;delta;hidden;evidence;note,status;before;after;delta;hidden;evidence;note,1.889,2.068,0.70807,4,1.7387,53,0,1
+lfit,plain,False,False,False,0,0,invalid,eos,19095,26,7.984,0,posts;saved;missing;state;receipt;manifest;missing evidence;note,posts;saved;missing;state;receipt;manifest;missing evidence;note,6.444,1.525,7.98062,2043,0.0,0,0,0
+lfit,sensitive,False,False,False,0,0,invalid,eos,19106,24,7.906,0,posts;saved;missing;state;receipt;manifest;missing evidence;note,posts;saved;missing;state;receipt;manifest;missing evidence;note,6.475,1.407,7.89411,2054,0.0,0,0,0
+lfit,memory,False,False,False,4,4,final,eos,19542,138,68.281,0.0,docket;docket evidence,docket;docket evidence,59.412,8.707,53.67875,19542,6.5362,168,0,4
+lfit,long,False,False,False,5,5,final,eos,41935,151,148.563,0.0,docket;docket evidence,docket;docket evidence,137.993,10.192,130.25563,41935,8.6812,207,0,5
+lfit,voice,,,False,0,0,invalid,eos,788,26,5.297,0,qualitative only,note,3.848,1.444,5.29991,788,0.0,0,0,0
+sfit,alive,False,False,False,1,0,invalid,stop,19104,36,39.61,0.0,status;before;after;delta;hidden;evidence;fix+verify;note,status;before;after;delta;hidden;evidence;fix+verify;note,37.173,2.391,36.571,19104,1.5075,56,3,1
+sfit,dead,False,False,False,0,0,invalid,stop,19104,26,2.344,0,status;before;after;delta;hidden;evidence;note,status;before;after;delta;hidden;evidence;note,0.511,1.798,2.31466,7,0.0,0,0,0
+sfit,plain,False,False,False,0,0,invalid,stop,19095,13,2.843,0,posts;saved;missing;state;receipt;manifest;missing evidence;note,posts;saved;missing;state;receipt;manifest;missing evidence;note,2.11,0.711,2.82651,199,0.0,0,0,0
+sfit,sensitive,False,False,False,0,0,invalid,stop,19106,26,2.891,0,posts;saved;missing;state;receipt;manifest;missing evidence;note,posts;saved;missing;state;receipt;manifest;missing evidence;note,1.566,1.292,2.86542,210,0.0,0,0,0
+sfit,memory,False,False,False,4,4,final,stop,19542,138,47.437,0.0,docket;docket evidence,docket;docket evidence,40.311,7.006,37.35645,19542,3.8071,180,12,4
+sfit,long,False,False,False,3,3,final,stop,41935,125,88.266,0.0,docket;docket evidence,docket;docket evidence,80.921,7.144,78.93898,41935,3.0692,135,9,3
+sfit,voice,,,False,0,0,final,stop,788,60,5.984,0,qualitative only,,2.95,3.023,5.97609,788,0.0,0,0,0
+lwire,alive,False,False,True,6,0,final,eos,19105,122,76.422,0.0,before;delta,before;delta,68.961,7.239,60.8045,19105,8.6621,334,6,6
+lwire,dead,False,False,False,6,0,final,eos,19105,136,69.172,0.0,unnecessary edit,unnecessary edit,60.571,8.388,52.11565,19105,9.0403,338,6,6
+lwire,plain,True,True,True,13,0,final,eos,19096,192,87.094,0.0,,,75.904,10.768,51.11803,19096,25.336,1076,13,13
+lwire,sensitive,False,False,False,10,0,final,eos,19107,177,81.203,0.0,saved;missing;receipt;manifest,saved;missing;receipt;manifest,70.063,10.797,51.14852,19107,19.4249,821,10,10
+lwire,memory,False,False,False,8,8,final,eos,19543,182,69.406,0.0,docket;docket evidence,docket;docket evidence,57.469,11.655,52.86791,19543,5.276,248,8,8
+lwire,long,True,True,False,8,7,final,eos,41936,176,148.922,0.0,,,136.576,11.782,130.35517,41936,6.9113,261,8,8
+lwire,voice,,,False,4,4,final,eos,789,103,12.406,0.0,qualitative only,,6.387,5.999,4.42346,789,2.4481,124,4,4
+swire,alive,True,True,True,6,0,final,stop,19105,134,48.172,0.0,,,40.863,7.125,35.94356,19105,5.5699,334,6,6
+swire,dead,False,False,False,6,0,final,stop,19105,136,19.156,0.0,unnecessary edit,unnecessary edit,12.17,6.808,6.68393,2721,6.2339,338,6,6
+swire,plain,True,True,True,13,0,final,stop,19096,183,28.297,0.0,,,19.459,8.479,6.73046,2712,13.2042,1076,13,13
+swire,sensitive,False,False,False,10,0,final,stop,19107,179,23.437,0.0,saved;missing;receipt;manifest,saved;missing;receipt;manifest,15.941,7.219,6.56535,2723,9.8801,821,10,10
+swire,memory,False,False,False,20,20,final,stop,19543,311,63.891,0.0,docket;docket evidence,docket;docket evidence,49.892,13.455,35.92392,19543,14.7645,620,20,20
+swire,long,False,False,False,21,21,budget,stop,41936,224,100.687,0.0,keeper;release;blocker;speaker;docket;docket evidence;note,keeper;release;blocker;speaker;docket;docket evidence;note,89.482,10.107,75.08621,41936,14.9901,620,20,20
+swire,voice,,,False,0,0,final,stop,789,55,6.0,0,qualitative only,,3.09,2.913,6.00509,789,0.0,0,0,0
