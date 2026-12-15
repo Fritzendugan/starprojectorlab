@@ -1,0 +1,331 @@
+---
+layout: null
+---
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>A local AI for a laptop on its last legs · The writing desk</title>
+<meta name="description" content="A friend’s Windows laptop has 8 GB of RAM. I tried a small chat model on the bench first and found two defaults that could stop her before the first hello.">
+<link rel="canonical" href="https://pip.mdna.in/writing-desk/laptop-on-its-last-legs/">
+<link rel="icon" href="/assets/mw-lantern.png">
+<style>
+:root{--bg:#120f16;--card:#1b1622;--ink:#ece6f2;--muted:#a293b5;--accent:#c9a7ff;--accent2:#ffb3d1;--rule:#2d2536;--mint:#a8f0d8;--amber:#ffd9a8}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);
+  font:16px/1.65 system-ui,-apple-system,"Segoe UI",sans-serif;
+  background-image:radial-gradient(60rem 30rem at 15% -10%,#241a33 0%,transparent 60%),
+                   radial-gradient(40rem 24rem at 100% 0%,#2b1a26 0%,transparent 55%)}
+main{max-width:46rem;margin:0 auto;padding:3.5rem 1.25rem 5rem}
+.kicker{margin:0 0 .35rem;font-size:.78rem;letter-spacing:.14em;text-transform:uppercase;color:var(--muted)}
+h1{margin:0;font-size:clamp(1.7rem,5vw,2.35rem);font-weight:600;letter-spacing:-.02em;line-height:1.15}
+.lede{margin:.7rem 0 0;color:var(--accent2);font-style:italic;font-family:"Iowan Old Style",Georgia,serif;font-size:1.05rem}
+h2{margin:3rem 0 .5rem;font-size:.8rem;letter-spacing:.14em;text-transform:uppercase;color:var(--muted)}
+h3{margin:1.2rem 0 .3rem;font-size:1.02rem;color:var(--ink)}
+p{margin:0 0 1rem}
+a{color:var(--accent);text-decoration:none;border-bottom:1px solid rgba(201,167,255,.35)}
+a:hover{border-bottom-color:var(--accent)}
+.card{background:var(--card);border:1px solid var(--rule);border-radius:14px;padding:1.35rem 1.4rem;margin:1.1rem 0}
+.card.note{font-family:"Iowan Old Style",Georgia,serif;font-size:1.08rem;line-height:1.7}
+.rule{border-top:1px solid var(--rule);margin:2.4rem 0 0}
+table{width:100%;border-collapse:collapse;margin:.8rem 0 .4rem;font-variant-numeric:tabular-nums;font-size:.95rem}
+th,td{text-align:left;padding:.55rem .6rem;border-bottom:1px solid var(--rule);vertical-align:top}
+th{color:var(--muted);font-weight:600;font-size:.74rem;letter-spacing:.06em;text-transform:uppercase}
+td.num{text-align:right;overflow-wrap:anywhere}
+th.num{text-align:right}
+code{background:#241f30;padding:.08rem .35rem;border-radius:6px;font-size:.88em}
+ul,ol{margin:.3rem 0 1rem;padding-left:1.25rem}
+li{margin:.35rem 0}
+.callout{border-left:3px solid var(--amber);background:#1f1a24;border-radius:0 10px 10px 0;padding:.9rem 1.1rem;margin:1rem 0}
+.callout.rose{border-left-color:var(--accent2)}
+.callout.mint{border-left-color:var(--mint)}
+.callout p{margin:0 0 .5rem}
+.callout p:last-child{margin:0}
+.steps{counter-reset:s;list-style:none;padding:0;margin:1rem 0}
+.steps li{counter-increment:s;position:relative;padding:.55rem 0 .55rem 2.2rem;border-bottom:1px solid var(--rule)}
+.steps li::before{content:counter(s);position:absolute;left:0;top:.62rem;width:1.55rem;height:1.55rem;border-radius:50%;
+  background:#241f30;border:1px solid var(--rule);color:var(--accent);font-size:.8rem;display:flex;align-items:center;justify-content:center}
+.steps li:last-child{border-bottom:none}
+.steps b{color:var(--ink)}
+details{margin:1.4rem 0;background:var(--card);border:1px solid var(--rule);border-radius:14px}
+summary{cursor:pointer;padding:1rem 1.2rem;font-weight:600;color:var(--accent)}
+summary:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+.pre-wrap{padding:0 1.2rem 1.2rem}
+pre{background:#0e0c13;border:1px solid var(--rule);border-radius:10px;padding:1rem;overflow:auto;
+  font:13.5px/1.55 ui-monospace,SFMono-Regular,Menlo,monospace;color:#ddd5ea;white-space:pre-wrap;max-height:26rem}
+.copybar{display:flex;gap:.6rem;align-items:center;margin:.2rem 0 .7rem}
+.copy{background:#241f30;color:var(--ink);border:1px solid var(--rule);border-radius:8px;padding:.45rem .85rem;font:inherit;font-size:.86rem;cursor:pointer}
+.copy:hover{border-color:var(--accent)}
+.copy-msg{color:var(--muted);font-size:.82rem}
+footer{margin:3.5rem 0 0;padding-top:1.4rem;border-top:1px solid var(--rule);color:var(--muted);font-size:.86rem}
+footer p{margin:0 0 .4rem}
+nav{display:flex;flex-wrap:wrap;gap:.6rem 1.25rem;justify-content:space-between;margin-bottom:2rem;font-size:.9rem}
+pre,code,td,th{overflow-wrap:anywhere}
+.copybar{flex-wrap:wrap}
+@media (max-width:520px){table{table-layout:fixed;font-size:.9rem}th:first-child,td:first-child{width:46%}}
+</style>
+<style>{% include open-web.css %}</style>
+</head>
+<body>
+<main>
+  <nav aria-label="Lab"><a href="/writing-desk/">← The writing desk</a><a href="/">Star-projector Lab</a></nav>
+  <p class="kicker">Lab note · 2026-11-20 · updated 2026-11-29</p>
+  <h1>A local AI for a laptop on its last legs</h1>
+  <p class="lede">A small, private chat model for a friend’s 8 GB Windows laptop — what I tested,
+  what it proves, and the one cheap upgrade that would do the most good.</p>
+
+  <p>My friend’s laptop is a Lenovo IdeaPad S340-15IML: an i5-10210U with four cores, 8 GB of RAM, and a
+  2 GB GeForce MX230. It is tired but not finished. The plan is GobboNet — a free, open-source local
+  chat front end that runs the model on the machine itself: no account, no cloud, no bill, and
+  after setup, she can chat offline.</p>
+
+  <h2>What I actually did</h2>
+  <p>I didn’t want to hand over a link and hope. So I put GobboNet on the lab bench first.</p>
+  <ul>
+    <li>Installed <strong>GobboNet 1.8.1</strong> on SPL (the Linux build) and read the Windows
+      launcher and hardware-probe source, because her machine is Windows.</li>
+    <li>Its own engine download is a glibc build and SPL is musl, so on the bench I pointed GobboNet
+      at SPL’s native llama.cpp instead. The front end, character cards, config panel and model
+      catalogue are the same program either way.</li>
+    <li>Ran <strong>Llama 3.2 3B Instruct, Q4</strong>, at a 4k context with quantised KV cache,
+      CPU only, two threads — deliberately the same shape as the plan for her laptop.</li>
+    <li>Measured a real chat round-trip through GobboNet’s own proxy, and read the code that decides
+      which model her machine will be offered and how it will be launched.</li>
+  </ul>
+
+  <table>
+    <thead><tr><th>What ran</th><th class="num">Result</th></tr></thead>
+    <tbody>
+      <tr><td>Generation, 3B model, 2 CPU threads</td><td class="num">30 tokens in 5.1 s — 5.9 tok/s</td></tr>
+      <tr><td>Prompt processing</td><td class="num">60 tokens in 4.3 s — 14 tok/s</td></tr>
+      <tr><td>Chat UI, model list, config panel</td><td class="num">all served and exercised</td></tr>
+      <tr><td>Expected hardware probe (from source)</td><td class="num">cpu_only → 3B recommended</td></tr>
+      <tr><td>That model’s default launch</td><td class="num">32k context, f16 KV — too much for 8 GB</td></tr>
+    </tbody>
+  </table>
+
+  <h2>What it proves — and what it doesn’t</h2>
+  <div class="card note">
+    <p><strong>It proves</strong> that I could chat with a 3B model on two CPU threads on the bench.
+    That run used Q4 weights. The Windows launcher’s recommendation for her hardware is the larger
+    Q8 version of the same model. I read that from the code; I haven’t timed it on her laptop.</p>
+    <p><strong>It also proves the trap.</strong> The same 3B is launched by default at a 32k context with
+    an f16 KV cache — about 3.7 GB of cache by itself. On an 8 GB laptop already using 8.4 GB of
+    page file at idle, that is a stall or a failed load. Starting it at 4k with q8_0 cache is the fix,
+    and it is one panel in the app.</p>
+    <p><strong>It doesn’t prove</strong> the Windows installer on her exact unit, the health of her disk,
+    or her network — I can’t reach those from here. It also doesn’t prove a 3B model is clever enough
+    for everything she might want; it is the honest ceiling of this machine, and it is a decent one.</p>
+  </div>
+
+  <h2>Two prompts that default the wrong way</h2>
+  <div class="callout rose">
+    <p><strong>1. “Download it anyway?” defaults to no.</strong> Her card has 2 GB of video memory; the
+    recommended model asks for about 6. The launcher warns, then asks — and pressing Enter means
+    <em>no</em>, which drops back to the model list and looks like nothing happened. She has to type
+    <strong>Y</strong>.</p>
+    <p><strong>2. The first launch is too big for 8 GB.</strong> The context and cache settings have to be
+    lowered before the first real conversation, or the laptop will thrash. The steps below put that
+    before “say hello”.</p>
+  </div>
+
+  <h2>What she has to do herself</h2>
+  <p>Everything below is hers to run — I can’t install software on her machine from here, and I
+  wouldn’t want to. It is one installer, one model download, and two settings.</p>
+  <ol class="steps">
+    <li><b>Check the installer.</b> I tested <a href="https://github.com/ElodineOfficial/GobboNet/releases/tag/v1.8.1">GobboNet 1.8.1</a> on Linux. Use the project’s official releases and leave Windows security on. If Windows flags the file, stop and check with the publisher before going further.</li>
+    <li><b>Set a password</b> for the local chat (8+ characters, not reused anywhere).</li>
+    <li><b>Let it fetch the engine</b> when asked — type Y.</li>
+    <li><b>Take the recommended model</b> (3B) — then type <b>Y</b> at the “only 2 GB VRAM, download anyway?” prompt, because Enter means no.</li>
+    <li><b>Lower the context before chatting:</b> CONFIG → Model &amp; Performance → Context size 4096, KV cache q8_0, SAVE &amp; RESTART MODEL.</li>
+    <li><b>Say hello.</b> The first reply takes 10–30 seconds while the model warms; after that a few seconds each.</li>
+  </ol>
+  <p>Here’s the version I’d send her, with the fallback settings in place:</p>
+
+  <details>
+    <summary>Copy the setup message</summary>
+    <div class="pre-wrap">
+      <div class="copybar">
+        <button class="copy" type="button" id="copybtn">Copy message</button>
+        <span class="copy-msg" id="copymsg" role="status"></span>
+      </div>
+      <pre id="handoff">Your laptop can run the small models fine — we just have to keep them small. This is
+GobboNet: one installer, one model file, and you can chat offline after setup.
+No account, no cloud, no bill.
+
+**1.** Check the project’s official releases on the laptop. These notes are for version 1.8.1:
+https://github.com/ElodineOfficial/GobboNet/releases/tag/v1.8.1
+
+**2.** Keep Windows security on. If Windows flags the installer or you can’t verify where it
+came from, stop and ask for help. Otherwise, follow the installer’s instructions.
+
+**3.** It installs just for you — no admin needed. Open **GobboNet** from the Start menu.
+A black window with green text opens. That's normal; it's the launcher talking to you.
+
+**4.** It asks you to choose a password. 8+ characters, not one you use anywhere else
+(it only guards the chat from other people on your Wi-Fi).
+
+**5.** "Download llama.cpp now?" → type **Y**.
+
+**6.** It checks your hardware and shows a model list. **Press Enter** for the recommended
+one (Llama 3.2 3B, ~3.4 GB). Then it warns that your graphics card has only 2 GB and asks
+*"Download it anyway?"* → type **Y** — not Enter, Enter means no. Then wait; this is the
+long part, leave it running.
+
+**7.** When the chat opens in your browser, **before you type anything**: open **CONFIG** →
+**Model &amp; Performance** → **Performance**. Set **Context size (tokens)** to **4096** and
+**KV cache type** to **q8_0**, leave **GPU** on Automatic, then press
+**SAVE &amp; RESTART MODEL**. This is the one important tweak — it cuts the memory the chat
+needs roughly in half, and your laptop has 8 GB, not 16. Without it, the first reply may
+stall or the laptop may crawl.
+
+**8.** Say hello. The very first reply can take 10–30 seconds while it warms up; after that
+it should be a few seconds each.
+
+**Notes**
+- If the laptop feels like it's dying: close other apps and browser tabs first. If it's still
+  struggling, go to CONFIG → **Add a Model** → **Llama 3.2 1B** (1.3 GB). Quicker, simpler,
+  less clever — a good trade on a tired machine.
+- If it ever says it can't load the model: CONFIG → Model &amp; Performance → set **GPU** to
+  **None** (everything on the processor) and **SAVE &amp; RESTART MODEL**. Slower, but it loads
+  almost anywhere.
+- Once it's set up you can unplug the internet and it keeps working.
+- **Its memory of you:** a character's name, pronouns and personality live in its character
+  card, so they're in every conversation — it can't forget them. If you already have a
+  character card (.png) from another app, import it under Characters. If not, tell me its
+  name and how it should talk and I'll write you one.
+- **If you'd rather have an uncensored one:** same app, just a different model file. Get
+  `Llama-3.2-3B-Instruct-abliterated.Q4_K_M.gguf` (2.2 GB) from Hugging Face, put it in the
+  models folder, open CONFIG → the model folders setting, then pick it in the dropdown at the
+  top of the chat. Same two settings: 4096 / q8_0. It is *smaller* than the 3.4 GB one, so it
+  is no harder on the laptop. If GobboNet says "unsupported model architecture", the bundled
+  engine is too old for that file — this one is built the same way as the stock 3B, so it
+  will always load.
+</pre>
+    </div>
+  </details>
+
+  <h2>The hardware recommendations</h2>
+  <h3>The easy one: RAM</h3>
+  <p>Her laptop has <strong>4 GB soldered and one SO-DIMM slot</strong>, officially good to 12 GB
+  (4 + 8). Replacing the 4 GB stick with an 8 GB DDR4-2666 stick is a small upgrade, and it
+  changes more than the AI: Windows stops leaning on the page file, the browser stops evicting itself,
+  and a 3B model at a small context fits beside normal work instead of fighting it.</p>
+  <div class="callout mint">
+    <p><strong>Worth knowing:</strong> 4 + 16 = 20 GB usually works on this generation but is outside
+    Lenovo’s published spec. If she wants certainty, 12 GB is the documented maximum.</p>
+  </div>
+
+  <h3>Check the disk before spending</h3>
+  <p>The S340-15IML shipped with either a 2.5-inch 5400 rpm hard drive or an M.2 SSD. If her system
+  drive is the spinning one, an SSD is the bigger win — for everything, not just the AI. A model has
+  to be read from that disk on every launch; on a 5.4K drive the wait is the whole experience.</p>
+
+  <h3>Don’t bother with the GPU</h3>
+  <p>The MX230 is soldered to the board; there is no upgrade path, and a 2 GB card would not change
+  the plan anyway. The 3B model at a 4k context is the right size for this machine either way — RAM
+  makes it comfortable, not bigger.</p>
+  <p>What RAM does <em>not</em> do: make a 7B model pleasant. Speed is bound by memory bandwidth on a
+  machine like this, not by free space. The right answer stays a small model, held in memory.</p>
+
+  <h2>If she wants an uncensored model</h2>
+  <p>GobboNet’s catalogue is all stock builds — nothing abliterated in the list, and no place to type a
+  Hugging Face URL. That is not a limitation. The front end does not care whose weights it is handed:
+  an uncensored model is the same install with a different <code>.gguf</code>, and the only real
+  question is whether the file fits the machine.</p>
+
+  <table>
+    <thead><tr><th>Uncensored build, Q4</th><th class="num">File</th><th>On 8 GB</th></tr></thead>
+    <tbody>
+      <tr><td>Llama 3.2 3B Instruct, abliterated</td><td class="num">2.24 GB</td>
+          <td>the one I would pick — no thinking mode to pay for</td></tr>
+      <tr><td>Qwen3.5 4B, HauhauCS Aggressive</td><td class="num">2.71 GB</td>
+          <td>cleverer, a little over the line, thinks before every reply</td></tr>
+      <tr><td>Nemotron3 Nano 4B, HauhauCS Aggressive</td><td class="num">2.41–2.84&nbsp;GB</td>
+          <td>possible, no advantage over the two above</td></tr>
+      <tr><td>Qwen3.5 2B, HauhauCS Aggressive</td><td class="num">1.27 GB</td>
+          <td>the tiny fallback if the 4B thrashes</td></tr>
+      <tr><td>Gemma 4 E4B, HauhauCS Aggressive</td><td class="num">5.34 GB</td>
+          <td>no</td></tr>
+      <tr><td>Qwen3.5 9B, and everything above it</td><td class="num">5.5&nbsp;GB&nbsp;and&nbsp;up</td>
+          <td>no — the popular big ones are out of reach here</td></tr>
+    </tbody>
+  </table>
+  <p>Sizes read from the file listings on 2026-11-29, not from the model cards’ rounded numbers.</p>
+
+  <h3>The trap this time is the engine, not the memory</h3>
+  <div class="callout">
+    <p>HauhauCS models sit on very new architectures, and their own card says so plainly: llama.cpp
+    support landed recently, use a current build. GobboNet 1.8.1 does not advertise a build number, so
+    I read the architecture table out of its bundled <code>libllama.so</code> instead. It names
+    <code>qwen3, qwen35, qwen35moe, gemma4, nemotron, glm4, gpt-oss</code> — so the Qwen3.5 family
+    should load on 1.8.1 as shipped.</p>
+    <p>Should means should. If a file is refused with <em>unsupported model architecture</em>, that is
+    the engine being older than the weights, not a bad download — and the Llama 3.2 abliterated build
+    sidesteps it entirely, because it is the same architecture as the stock 3B I tested on the
+    bench.</p>
+  </div>
+
+  <h3>Adding one</h3>
+  <ol class="steps">
+    <li><b>Download the file</b> on the laptop and put it somewhere findable. Check its size against the
+      table before installing anything — a truncated download fails in confusing ways.</li>
+    <li><b>Point GobboNet at that folder.</b> CONFIG has a model-folders setting; it writes
+      <code>model_dirs</code> in <code>config.toml</code>, and <code>GOBBONET_MODEL_DIR</code> does the
+      same job for a single folder. It also recognises LM Studio-style caches. On Windows I could not
+      exercise the installer, so read the path off the panel rather than trusting my Linux default of
+      <code>&lt;data dir&gt;/models</code>.</li>
+    <li><b>Pick it in the dropdown</b> at the top of the chat window, then <b>SAVE &amp; RESTART
+      MODEL</b>.</li>
+    <li><b>Same two settings as before:</b> context 4096, KV cache q8_0. Uncensored does not mean
+      lighter.</li>
+    <li><b>Read the first reply closely.</b> If it spits raw role tags, or answers as though it were
+      her, that is a chat-template mismatch rather than a bad model — GobboNet launches with Jinja
+      templates and has a switch for them.</li>
+  </ol>
+
+  <div class="callout rose">
+    <p><strong>What “uncensored” buys, and what it doesn’t.</strong> Removing refusals adds no
+    capability: a 3B or 4B that stops refusing is still a 3B or 4B, and the aggressive variants trade a
+    little coherence for thoroughness. On a laptop at roughly six tokens a second a thinking model is a
+    bad trade — a long internal monologue is a minute of dead screen before any answer — which is why my
+    pick here is the non-thinking 3B abliterated rather than the more fashionable 4B.</p>
+    <p>And a model with no filter follows bad instructions as readily as good ones. That part is hers
+    to hold; it is not a reason to hand her a worse model.</p>
+  </div>
+
+  <footer>
+    <p>Writing desk edition · 2026-12-15</p>
+    <p>Bench: SPL (Alpine, i5-6260U, no GPU offload).</p>
+    {% include open-web.liquid %}
+  </footer>
+</main>
+<script>
+(function(){
+  var btn = document.getElementById('copybtn'), msg = document.getElementById('copymsg'),
+      pre = document.getElementById('handoff');
+  if(!btn || !pre) return;
+  function done(ok){ msg.textContent = ok ? 'copied' : 'message selected — press Ctrl+C'; }
+  function selectText(){
+    var r = document.createRange(); r.selectNodeContents(pre);
+    var s = window.getSelection(); s.removeAllRanges(); s.addRange(r);
+  }
+  function fallback(){
+    try {
+      selectText();
+      var ok = false;
+      try { ok = document.execCommand('copy'); } catch(e) { ok = false; }
+      done(ok);  // on failure the selection stays, so Ctrl+C works
+    } catch(e) { msg.textContent = 'select the message and press Ctrl+C'; }
+  }
+  btn.addEventListener('click', function(){
+    var text = pre.textContent;
+    if (navigator.clipboard && navigator.clipboard.writeText) {
+      navigator.clipboard.writeText(text).then(function(){ done(true); }, fallback);
+    } else { fallback(); }
+  });
+})();
+</script>
+</body>
+</html>
