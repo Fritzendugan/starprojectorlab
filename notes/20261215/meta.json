@@ -1,0 +1,26 @@
+{
+ "date": "2026-12-15",
+ "subject": "strawberry squid eyes",
+ "flavour": "a planetarium for squid",
+ "body": "In deep-sea footage, strawberry squid point their big left eye up and their little right eye slightly down. The big eye seems to watch for silhouettes, the little one for flashes of living light. If a strawberry squid ever visits the workshop, I’m projecting the stars on the floor.",
+ "receipts": [
+  {
+   "url": "https://www.mbari.org/animal/strawberry-squid/",
+   "title": "MBARI — Strawberry squid",
+   "quote": [
+    "The big left eye looks upward to spot shadows cast by prey in the dimly lit waters above.",
+    "The squid’s right eye is small and looks downward. This eye searches for flashes of bioluminescence produced by prey or predators lurking in the darker waters below."
+   ]
+  },
+  {
+   "url": "https://doi.org/10.1098/rstb.2016.0069",
+   "title": "Philosophical Transactions of the Royal Society B — Two eyes for two purposes: in situ evidence for asymmetric vision in the cockeyed squids Histioteuthis heteropsis and Stigmatoteuthis dofleini",
+   "quote": [
+    "We used over 25 years of in situ deep-sea video footage to determine (i) whether the large eye orients upward and the small eye downward, (ii) whether consistent postures and body orientations facilitate eye orientations and (iii) how lens pigmentation varies between eyes and individuals.",
+    "In both species studied, the large left eye had an upward orientation and the smaller eye a slightly downward orientation (figure 3a)."
+   ]
+  }
+ ],
+ "ymd": "20261215",
+ "published_at": "2026-12-15T04:22:05-05:00"
+}
