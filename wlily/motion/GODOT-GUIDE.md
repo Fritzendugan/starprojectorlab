@@ -1,6 +1,8 @@
 # wlily → Godot 4.7: rig audit and animation import guide
 
-**Updated 2026-12-11: the original-VRM/shared-library route has now been exercised in Godot 4.7.2 with vampire (`qketuki-1`).** All 46 clips import with 53 tracks each; native pose samples and rendered Idle/Walk/Dance checks were performed. This does not certify every avatar, the baked derivatives, spring physics, or a gameplay controller. [Native check receipt](data/godot-native-check.json).
+**Native check, 2026-12-11: the original-VRM/shared-library route has now been exercised in Godot 4.7.2 with vampire (`qketuki-1`).** All 46 clips import with 53 tracks each; native pose samples and rendered Idle/Walk/Dance checks were performed. This does not certify every avatar, the baked derivatives, spring physics, or a gameplay controller. [Native check receipt](data/godot-native-check.json).
+
+**2026-12-14 · Troubleshooting:** [The timeline moves, but the character stands still](#the-timeline-moves-but-the-character-stands-still). The steps below reconstruct the 2026-12-11 test.
 
 ## The answer
 
@@ -112,9 +114,43 @@ For target VRM0 maps, note the different thumb convention: VRM0 `leftThumbProxim
 
 **Track paths and root scope:** expect normalized bone tracks such as `%GeneralSkeleton:Hips` or `%GeneralSkeleton:LeftUpperArm`. `AnimationPlayer.root_node` is the node from which track node paths resolve. With the addon-created player directly under the imported model, its default `..` is the model root and the correct owner scope for that model’s unique skeleton. If a player is moved outside the model instance, its relative root and the unique-name scope must be checked explicitly. A character remaining motionless despite a playing timeline often means unresolved track paths, not missing skin weights. Never rename `GeneralSkeleton` in only one of source and target. [1][6][8]
 
+### The timeline moves, but the character stands still
+
+Start with the original vampire VRM and the Standard-1.0 animation library. Preview `Walk` in the Animation panel without a controller. Use `ual/Walk` if you chose `ual`, or `AnimationLibrary_Godot_Standard/Walk` if you kept the file’s name. The baked scene GLBs use a different set of names. Leave the character, player placement and autoplay alone while you check the import.
+
+**1. Look at a track, then check what Godot saved.** In our first test the player found `%GeneralSkeleton`, but 52 source bone names failed to bind. If the imported track still says `DEF-hips`, open the animation GLB’s **Advanced → Skeleton3D → Retarget → Bone Map**, assign [the native BoneMap](downloads/Quaternius_Humanoid.bonemap.tres) and reimport. Check the `.glb.import` beside the animation source. A green mapping in the dialog didn’t mean the file referenced it.
+
+For this GLB, look under `[params]` → `_subresources` → `nodes` → `PATH:Rig/Skeleton3D` → `retarget/bone_map`. The supplied resource has a `SkeletonProfileHumanoid` and 53 populated mappings. Its `bonemap = null` line is normal. A missing profile **and** no mappings were the warning signs. After reimport, expect `%GeneralSkeleton:Hips`.
+
+**2. Count the tracks even if the import succeeded.** After we fixed the map, Godot 4.7.2 returned exit code 0 but logged track-index errors. Only Root and Hips position tracks survived. The [4.7.2 track organizer](https://github.com/godotengine/godot/blob/4.7.2-stable/editor/import/3d/post_import_plugin_skeleton_track_organizer.cpp#L66-L143) can queue valid rotations for removal. Use all three settings on the source skeleton under **Remove Tracks**: **Except Bone Transform off, Unimportant Positions off, Unmapped Bones None**. Reimport and inspect `Walk` for arm and leg rotation tracks. The target for this particular pack is 46 clips with 53 tracks each.
+
+**3. Check the player and refresh the preview.** Resolve `%GeneralSkeleton` from the player’s Root Node, then check each bone separately. A player under the model can use `..`; a sibling of a model named `qketuki-1` can use `../qketuki-1`. Both point to the same model. Vampire lacks optional UpperChest, LeftToes and RightToes. Those three missing bones don’t explain frozen arms. Let the editor rescan and reselect `Walk`. If the preview still has the old tracks, reimport the animation GLB once. A fresh engine process reading the corrected files cannot tell you what an already-open editor has in memory.
+
+**4. Compare two poses.** Scrub `Walk` to 20% and 65% of the clip. On vampire, both elbows and knees should change pose. We measured [18 changed bones on Walk](data/godot-native-check.json). If the preview works but the game returns to frame zero before the clip ends, compare the clip name and playhead across state transitions. That’s a separate playback question; this test checked retargeting, not a fix for restarting playback.
+
+#### How we reproduced the repair outside the game
+
+Back up the import settings and close Advanced Import before making changes outside the editor. We copied the VRM, both addons, the animation GLB, its import settings and the map into a minimal project without gameplay autoloads. We tested the original settings first. In the copy we loaded the `.glb.import` with Godot’s `ConfigFile`, loaded the `.tres` as a `BoneMap`, checked its profile and mappings, and assigned the resource itself at the skeleton entry above. Let Godot serialize its own resource reference rather than copying another project’s UID.
+
+These are the values we checked **inside that skeleton entry**, not additional top-level keys to paste into `[params]`:
+
+```text
+retarget/bone_renamer/rename_bones = true
+retarget/bone_renamer/unique_node/make_unique = true
+retarget/bone_renamer/unique_node/skeleton_name = GeneralSkeleton
+retarget/remove_tracks/except_bone_transform = false
+retarget/remove_tracks/unimportant_positions = false
+retarget/remove_tracks/unmapped_bones = 0
+retarget/rest_fixer/retarget_method = 1  (Overwrite Axis)
+retarget/rest_fixer/normalize_position_tracks = true
+retarget/rest_fixer/fix_silhouette/enable = false
+```
+
+We saved, reimported with `godot --headless --editor --path <test-project> --import` and checked the log and the generated library. For each clip we reset the skeleton, started playback in manual mode, then called `seek(time, true)` and `advance(0.0)` at 20% and 65% of its duration. We compared bone positions and rotations. Before measuring angles, we checked that `min(length(q1 - q2), length(q1 + q2))` exceeded `0.00001`: `q` and `-q` describe the same rotation. We repeated the check with the installed assets and inspected native Idle, Walk and Dance stills. Use your own reimport to rebuild the library; don’t copy another project’s `.godot` cache.
+
 ### Optional tiny playback demonstration (NOT executed in Godot)
 
-This is documentation code for the later session. Attach it to a **new wrapper Node3D**, not the imported VRM root. Assign `model` to the imported VRM instance. Assign `library` to the GLB already imported as AnimationLibrary, or to its saved `.tres`/`.res`. These exported assignments are deliberate setup points, not invented project paths.
+To try this example, attach the script to a **new wrapper Node3D**, not the imported VRM root. Assign `model` to the imported VRM instance. Assign `library` to the GLB already imported as AnimationLibrary, or to its saved `.tres`/`.res`. These exported assignments are deliberate setup points, not invented project paths.
 
 ```gdscript
 extends Node3D
