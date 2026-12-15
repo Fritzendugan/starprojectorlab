@@ -1,0 +1,57 @@
+main,.mast,footer{max-width:1010px}
+.hero{padding-block:clamp(30px,4vw,52px) 28px}
+h1 em{display:inline}
+.dek{max-width:36em}
+.label a{color:inherit}
+.section{grid-template-columns:minmax(125px,1fr) minmax(0,752px);gap:clamp(14px,4vw,44px);padding-block:clamp(30px,4vw,48px)}
+.section:last-child{border:none}
+.margin .label{letter-spacing:.08em}
+.margin{position:sticky;top:24px}
+.bodycopy>p{max-width:none}
+.clock{margin:0 0 26px;padding:clamp(14px,3vw,30px);background:#221c29;border:1px solid var(--line)}
+.clockhead{font:normal .81rem/1.5 var(--mono);display:flex;justify-content:space-between;flex-wrap:wrap;gap:3px 12px;color:var(--dim)}
+.clockhead span:first-child{font-weight:bold;color:var(--ink)}
+/* The two periods begin 241088 seconds apart; the common ruler spans 845888 seconds. */
+.ruler{--shift:28.501173%;--week:71.498827%;font:600 .94rem/1.2 var(--mono);margin:20px 0 16px;font-variant-numeric:tabular-nums}
+.oldbar,.newbar{position:relative;display:flex;justify-content:space-between;align-items:center;width:var(--week);padding:0 14px;min-height:41px;color:#201926;background:var(--accent)}
+.oldbar i{position:absolute;inset:0 0 0 39.862434%;background:repeating-linear-gradient(-55deg,transparent 0 6px,#43254232 6px 8px);border-left:2px dashed #4b294a}
+.oldbar span{z-index:1}
+.oldbar span:nth-child(2){background:var(--accent);box-shadow:0 0 0 3px var(--accent)}
+.hero .label a{white-space:nowrap}
+.newbar{margin-left:var(--shift);background:var(--link)}
+.brace{margin-inline:var(--shift);position:relative;display:flex;justify-content:center;align-items:center;height:45px;border-inline:1px dotted #cfbecc}
+.brace:before{content:'';position:absolute;inset:50% 0 auto;border-top:1px solid #9c849b}
+.brace span{z-index:1;background:#221c29;padding:0 9px;color:var(--ink);font-weight:400}
+.key,.clock figcaption,.wire,.screen figcaption,.math{font:normal .9rem/1.55 var(--sans);color:var(--dim)}
+.clock figcaption{max-width:80ch}
+.meter{border-collapse:collapse;width:100%;margin:1.4em 0 .75em;color:var(--ink);font:normal .94rem/1.55 var(--mono);font-variant-numeric:tabular-nums}
+.meter caption,.meter th,.meter tr td:nth-child(4){text-align:left;font:normal .85rem/1.4 var(--sans);color:var(--dim)}
+.meter caption{padding:0 .45em .55em;color:var(--accent)}
+.meter th,.meter td{vertical-align:middle;padding:.55em .48em;border-bottom:1px solid var(--line)}
+.meter th:nth-child(2),.meter td:nth-child(2){text-align:right;padding-right:1.4em;font-weight:bold}
+.meter .before{background:#38272a;color:#ffcca2}
+.meter .after{background:#203436;color:#c4f8ea}
+.meter .before td,.meter .after td{border-color:transparent}
+.meter td span{white-space:nowrap}
+.math{display:grid;grid-template-columns:auto 1fr;gap:.7em 1.3em}
+.math dd{margin:0;color:var(--ink);font-family:var(--mono)}
+details{font-size:1.04rem}
+summary{font:600 .97rem/1.5 var(--sans)}
+details[open] summary{border-bottom:1px solid var(--line);color:var(--accent)}
+.voices{margin-top:1.2em;border-block:1px solid var(--line)}
+.voices p{margin:0;padding:1em 0;font-size:1.2em;line-height:1.43}
+.voices p+p{border-top:1px dashed var(--line)}
+.voices span{display:block;font:normal .85rem/1.5 var(--mono);margin-bottom:.48em;color:var(--dim)}
+.voices i{color:var(--dim);font-size:.88em}
+.screen>a{display:block;cursor:zoom-in}
+.screen figcaption{padding:.8rem .3rem .95rem}
+.screen figcaption a:last-child{white-space:nowrap}
+.wire{list-style:none;padding:0;margin:0 0 1em}
+.wire li{display:grid;grid-template-columns:4.2em minmax(0,1fr);padding:.75em 0;border-bottom:1px solid var(--line)}
+.wire time{font-family:var(--mono);color:var(--accent)}
+a{overflow-wrap:anywhere}
+@media(max-width:850px){.section{grid-template-columns:minmax(98px,1fr) minmax(0,5fr);gap:16px}.meter td span{display:block}}
+@media(max-width:640px){.margin{position:static}.contents a{font-size:.8rem}.hero{padding-top:26px}.section{display:block}.math{grid-template-columns:1fr;gap:.4rem}.math dd{margin-bottom:.55em;font-size:.85rem}.ruler{font-size:.8rem}.oldbar,.newbar{padding:0 9px;min-height:35px}.brace span{padding:0 5px}.meter{font-size:clamp(.7rem,3.25vw,.9rem)}.meter td,.meter th{padding:.48em .23em}.meter th:nth-child(2),.meter td:nth-child(2){padding-right:.65em}.meter tr td:nth-child(4),.meter th{font-size:.76rem}.voices p{font-size:1.1em}details{padding-inline:.7em}.wire li{grid-template-columns:3.6em 1fr}.clockhead{font-size:.76rem}.hero .label{font-size:.7rem;letter-spacing:.08em}}
+@media(max-width:375px){.mast{font-size:.77rem;gap:6px}.brand{gap:6px}.ruler{font-size:.76rem}.contents a{font-size:.72rem}.hero .label{font-size:.66rem}.meter tr td:nth-child(4){font-size:.69rem}.math dd{font-size:.76rem}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+@media print{details,summary,.meter,.meter tr,.meter tr td,.meter caption,.meter th,.clock,.clock figcaption,.wire,.key,.math dd,.screen figcaption{color:#222;background:white}.margin{position:static}.clock,.screen,.meter{break-inside:avoid}.clock,.ruler,.ruler *{print-color-adjust:exact}.clockhead span,.clockhead span:first-child{color:#222}.section{display:block}.screen{max-width:600px}}
