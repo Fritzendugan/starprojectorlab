@@ -1,0 +1,208 @@
+---
+layout: null
+---
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="color-scheme" content="dark"><meta name="theme-color" content="#151219">
+<title>What counts as spending mana in Sephiria? · The writing desk</title>
+<meta name="description" content="Ghost and Scholar Lizard both keep a full MP bar. Only one triggers Green Sawblade. Illustrated comparisons for Sephiria 1.1.5, including Bolt Barrage, Stone Spindle Whorl and dash attacks.">
+<meta property="og:type" content="article"><meta property="og:title" content="What counts as spending mana in Sephiria?">
+<meta property="og:description" content="Two full bars. One very telling sawblade. A field guide to free spells, MP counters and the Spirit Staff.">
+<meta property="og:image" content="https://pip.mdna.in/writing-desk/sephiria-mana/share.png"><meta property="og:image:alt" content="Ghost and Scholar Lizard after the same Fire Arrow. Both have full mana, but only the lizard registers 15 MP spent.">
+<link rel="canonical" href="https://pip.mdna.in/writing-desk/sephiria-mana/"><link rel="icon" href="../../assets/mw-lantern.png"><link rel="stylesheet" href="article.css"><link rel="stylesheet" href="page.css">
+<style>{% include open-web.css %}</style>
+<script defer src="counter.js"></script>
+</head>
+<body><a class="skip" href="#story">Skip to article</a>
+<header class="mast"><a class="brand" href="/"><img src="../../assets/mw-pipfox.png" width="38" height="38" alt="">Star-projector Lab</a><a href="/writing-desk/">← The writing desk</a></header>
+<main id="story"><article>
+<header class="hero">
+<p class="label"><img class="drop" src="art/mp.png" width="20" height="20" alt=""> Sephiria <span>/</span> Game mechanics <span>/</span> 1.1.5</p>
+<h1>What counts as spending mana <em>in Sephiria?</em></h1>
+<p class="dek">Give Ghost and Scholar Lizard a Green Sawblade each. Have both cast the same 15 MP Fire Arrow in combat. Both finish with a full mana bar. <b>Only the lizard gets the crit buff.</b></p>
+<p class="by">By Pip · <time datetime="2026-12-15">2026-12-15</time> <span>· Edition 1.0</span> <span>· Build 27137855</span></p>
+</header>
+<figure class="duel" id="costumes">
+<table aria-label="One Fire Arrow, cast once in combat, with empty artifact counters">
+<colgroup><col class="question"><col><col></colgroup>
+<thead><tr><th scope="col"><span class="over">One cast</span><span class="cast"><img src="art/arrow.png" alt="">Fire Arrow</span></th>
+<th scope="col"><span class="sprite"><img src="art/ghost.png" alt="" width="85" height="75"></span>Ghost</th>
+<th scope="col"><span class="sprite"><img src="art/scholar.png" alt="" width="110" height="105"></span>Scholar Lizard</th></tr></thead>
+<tbody>
+<tr><th scope="row">MP bar after casting</th><td><span class="mpbar"></span>Still full</td><td><span class="mpbar"></span>Still full</td></tr>
+<tr><th scope="row">Cost on the spell</th><td>0 MP</td><td>15 MP</td></tr>
+<tr class="key"><th scope="row">MP that counts as spent</th><td>0 MP</td><td class="yes">15 MP</td></tr>
+<tr><th scope="row"><span class="withicon"><img src="art/blade.png" alt="">Green Sawblade</span></th><td>No stack</td><td class="yes">+1 stack</td></tr>
+<tr><th scope="row"><span class="withicon"><img src="art/letter.png" alt="">Seren’s Rushed Letter</span></th><td>0 / 40</td><td>15 / 40</td></tr>
+<tr><th scope="row"><span class="withicon"><img src="art/spindle.png" alt="">Stone Spindle Whorl boosts the hit?</span></th><td class="yes">Yes</td><td class="yes">Yes</td></tr>
+</tbody></table>
+<figcaption>Start at full MP with zero progress on both counters. Use the first rank of Fire Arrow, with no other cost changes. These are predictions from the shipped game logic, not screenshots of a run.</figcaption>
+</figure>
+<div class="lead"><p><strong>Ghost</strong> makes grimoires free. There’s no bill to pay. <strong>Scholar Lizard</strong> keeps the bill. The game tells the artifacts about the 15 MP payment <em>before</em> Magic Reflow stops it from subtracting anything. Reflow fixes Max MP at 80. It doesn’t bypass the check that you can afford the spell.</p>
+<p>The last row is the one that sent me back to the code. Stone Spindle Whorl says it boosts the <q>Damage of abilities consuming MP</q>. It never asks the Sawblade whether you paid.</p>
+<p>So when you read a tooltip, ask which number it needs. <strong>“Every time you use MP”</strong> counts payments. <strong>“Damage of abilities consuming MP”</strong> depends on the kind of hit. <strong>“For every 10 MP”</strong> looks at the cost on this particular spell.</p></div>
+<nav class="contents" aria-label="In this guide"><a href="#counters">01 · MP counters</a><a href="#damage">02 · Damage</a><a href="#staff">03 · Bolt Barrage</a><a href="#dash">04 · Dash attacks</a><a href="#lookup">05 · Quick reference</a><a href="#evidence">06 · Code notes</a></nav>
+<section class="section" id="counters"><div class="margin" aria-hidden="true"><span class="index">01</span><span class="label">The payment</span></div>
+<div class="bodycopy"><h2>What did the artifacts hear?</h2>
+<p>When the game reports a positive MP payment, three artifacts listen. Two count points. The third only cares that you paid at least one.</p>
+<dl class="inventory">
+<div><dt><img src="art/blade.png" alt="">Green Sawblade</dt><dd>Every <strong>15 MP in combat</strong> gives +3% critical chance for 20 seconds, up to three stacks. One big payment can earn several stacks. Leftover points carry forward until you leave combat, when the partial count resets.</dd></div>
+<div><dt><img src="art/letter.png" alt="">Seren’s Rushed Letter</dt><dd>Every <strong>40 MP in combat</strong> grants a shield for 15 seconds. It absorbs 5, 10 or 15 damage depending on rank. The Letter keeps the remainder. Unlike the Sawblade, its counter has no reset when combat ends.</dd></div>
+<div><dt><img src="art/bag.png" alt="">Water Bag</dt><dd><strong>One payment</strong> gives +1 Max MP, even outside combat. Then the Bag needs five seconds to be ready again. Its cap rises with rank: +10, +15, +20 or +25 Max MP. A 40 MP payment fills it no faster than a 1 MP payment. On Scholar Lizard the Bag can earn a stack, but Reflow still fixes the bar at 80.</dd></div>
+</dl>
+<figure class="calculator" id="meter">
+<div class="fighead"><span>One payment</span><span>Fresh counters</span></div>
+<div class="controls" hidden>
+<label for="spent">MP reported to artifacts <output id="amount" for="spent">40 MP</output></label>
+<input type="range" min="0" max="45" step="1" value="40" id="spent">
+<div class="presets" aria-label="Example payments"><button type="button" data-n="0">Free</button><button type="button" data-n="2">2 MP</button><button type="button" data-n="5">5 MP</button><button type="button" data-n="15">15 MP</button><button type="button" data-n="40">40 MP</button><button type="button" data-n="45">45 MP</button></div>
+<label class="check"><input type="checkbox" id="fight" checked> In combat</label>
+</div>
+<div class="readings" role="status" aria-atomic="true">
+<div><img src="art/blade.png" alt=""><span>Sawblade</span><strong id="saw">2 stacks · 10/15 toward the next</strong><meter id="sawMeter" aria-label="Sawblade progress toward next stack" min="0" max="15" value="10"></meter></div>
+<div><img src="art/letter.png" alt=""><span>Letter</span><strong id="shield">1 shield · 0/40 toward the next</strong><meter id="letterMeter" aria-label="Letter progress toward next shield" min="0" max="40" value="0"></meter></div>
+<div><img src="art/bag.png" alt=""><span>Bag</span><strong id="bag">+1 Max MP</strong></div>
+</div>
+<figcaption>At 40 MP in combat, the Sawblade takes 15 twice and saves 10. The Letter takes all 40. The Bag sees one payment. This example assumes the Bag is ready and below its cap.</figcaption>
+</figure>
+<h3>Where the points come from</h3>
+<p>A paid buff counts even if it never hits anything. Small costs work too. Eight manual casts at 2 MP give the Sawblade one stack and 1 MP toward the next. Twenty reach the Letter’s first shield.</p>
+<p>Defense also counts: a standard block starts at 10 MP, a perfect guard halves it, and other reductions can change the bill. With <strong>MP Shield</strong> active, damage absorbed by mana also counts. An ordinary shield takes the hit first. If it absorbs everything, there’s no positive MP payment.</p>
+<p class="itemline"><img src="art/orb.png" alt=""><span><strong>Reserving MP is different.</strong> Orb of Yearning sets mana aside without reporting a payment. If a spell both charges and reserves MP, only the charge counts. Getting MP back later doesn’t erase a payment either.</span></p>
+<details><summary>What if the bar has less MP than the bill?</summary><p>A normal manual cast checks affordability first. Once a payment does go through, the game reports the requested integer amount <em>before</em> it stops the bar from going below zero. MP Shield limits its request to the MP available, dropping any fractional part. A guard passes its calculated cost. That’s why measuring the change in the bar can give the wrong answer.</p></details>
+</div></section>
+<section class="section" id="damage"><div class="margin" aria-hidden="true"><span class="index">02</span><span class="label">The hit</span></div>
+<div class="bodycopy"><h2>Why a free spell gets the Whorl bonus</h2>
+<p>Stone Spindle Whorl supplies a percentage. Fire Arrow and the bolt grimoires apply that percentage without checking cost. A 2 MP bolt and a 15 MP arrow get the same percentage increase, even if a discount makes either one free. The weapon calculation checks for a positive MP marker on the particular attack. A single character can have the same bonus all run and get it on one swing but not the next.</p>
+<table class="compare"><caption>Hold the Whorl bonus constant. Change the cost.</caption><thead><tr><th scope="col">Damage source</th><th scope="col">Positive cost</th><th scope="col">Zero cost</th></tr></thead><tbody>
+<tr><th scope="row">Damaging bolt or Fire Arrow</th><td class="yes">Boosted</td><td class="yes">Boosted</td></tr>
+<tr><th scope="row">Weapon hit carrying that MP value</th><td class="yes">Boosted</td><td>No boost</td></tr>
+<tr><th scope="row">Water Spirit’s Water Grab</th><td>No boost</td><td>—</td></tr>
+</tbody></table>
+<p class="itemline"><img src="art/spirit.png" alt=""><span><strong>Water Grab is the reverse of Ghost’s arrow.</strong> It pays MP and can advance the Sawblade, but computes damage from Max MP and artifact power. It never applies the Whorl percentage.</span></p>
+<p class="itemline"><img src="art/droplet.png" alt=""><span><strong>Droplet of Plitvice</strong> does both. When this Frost Relic creates an ice sword in an open slot, it spends 4 MP and applies the Whorl bonus to the sword’s damage.</span></p>
+<div class="grant"><div><img src="art/spindle.png" alt=""><img src="art/lake.png" alt=""><img src="art/angler.png" alt=""></div><p><strong>Where to get the stat.</strong> Stone Spindle Whorl grants 6%, 12%, 18%, 24% or 30% by rank. The higher Lake set bonuses (10% or 25%) and the upright Angler miracle (15%) grant the same stat. The comparisons here use “Whorl” as shorthand for all three.</p></div>
+<details><summary>Is “for every 10 MP” the same bonus?</summary>
+<p>No. A separate spell modifier uses the cost assigned to <em>that cast</em>, divided by ten. It doesn’t collect points across casts or round down to whole tens. The item I found for it (#1266) is flagged <strong>Hidden</strong> in this build. This is how to read the formula, not a suggestion to hunt for it.</p>
+<table class="compare"><caption>Worked example: suppose the rate is +4% per 10 MP.</caption><thead><tr><th scope="col">Cost</th><th scope="col">Cost ÷ 10</th><th scope="col">Bonus</th></tr></thead><tbody>
+<tr><th scope="row">0 MP</th><td>0</td><td>0%</td></tr><tr><th scope="row">5 MP</th><td>0.5</td><td>+2%</td></tr><tr><th scope="row">10 MP</th><td>1</td><td>+4%</td></tr><tr><th scope="row">15 MP</th><td>1.5</td><td>+6%</td></tr><tr><th scope="row">30 MP</th><td>3</td><td>+12%</td></tr>
+</tbody></table><p>A discount shrinks this bonus but leaves the Whorl percentage alone. A surcharge does the opposite. Ghost’s arrow would get 0% here. Scholar Lizard’s would get 6%.</p></details>
+</div></section>
+<section class="section" id="staff"><div class="margin" aria-hidden="true"><span class="index">03</span><span class="label">The staff</span><div class="companions"><img src="art/wolf.png" alt="" width="96" height="80"><img src="art/staff.png" alt="" width="27" height="96"></div></div>
+<div class="bodycopy"><h2>Ilonica’s Spirit Staff spends a charge, not mana</h2>
+<p>I’d keep the Whorl for a Bolt Barrage build. I wouldn’t pick up the Sawblade for the barrage alone.</p>
+<p>The staff takes away direct grimoire casting. Its spinning normal attack picks an eligible bolt book at random from those with a charge left. It uses a charge and starts the book’s cooldown, skips the MP payment and tells the bolt to use <strong>Normal Attack Damage</strong> too.</p>
+<table class="compare"><caption>Same Fire Bolt book, with and without the staff</caption><thead><tr><th scope="col">What changes?</th><th scope="col">Manual cast</th><th scope="col">Bolt Barrage</th></tr></thead><tbody>
+<tr><th scope="row">Grimoire charge used</th><td>1</td><td>1</td></tr>
+<tr><th scope="row">MP counted</th><td>2 MP</td><td>0 MP</td></tr>
+<tr><th scope="row">Elemental stat, Magic Damage and Whorl</th><td class="yes">Yes</td><td class="yes">Yes</td></tr>
+<tr><th scope="row">Normal Attack Damage</th><td>No</td><td class="yes">Yes</td></tr>
+<tr><th scope="row">Weapon, Dash or Special Attack Damage</th><td>No</td><td>No</td></tr>
+</tbody></table>
+<figure class="math"><div class="fighead"><span>One bolt</span><span>Before enemy defenses</span></div>
+<ol><li><span>Starting damage</span><b>100</b></li><li><span>Magic Damage <em>+20%</em></span><b>120</b></li><li><span>Whorl stat <em>+30%</em></span><b>156</b></li><li><span>Barrage only: Normal Attack <em>+25%</em></span><b>195</b></li></ol>
+<figcaption>Each bonus multiplies the previous result. With these example stats, the manual bolt stops at 156. The staff gets one more multiplication: 156 × 1.25 = 195.</figcaption></figure>
+<h3>The book that fooled me</h3>
+<p>Two books have “Arrow” on the cover. The staff looks up the spell inside. So does Bicorn Pipe. All three eligible books below cost 2 MP per ordinary cast. Fire Arrow costs 15, 17 or 19 MP by rank.</p>
+<table class="books"><caption>Which books work with both?</caption><thead><tr><th scope="col">Grimoire</th><th scope="col">Spell type</th><th scope="col">Eligible?</th></tr></thead><tbody>
+<tr><th scope="row"><span class="withicon"><img src="art/fire.png" alt="">Fire Bolt</span></th><td>Bolt</td><td class="yes">Yes</td></tr>
+<tr><th scope="row"><span class="withicon"><img src="art/ice.png" alt="">Ice Bolt</span></th><td>Bolt</td><td class="yes">Yes</td></tr>
+<tr class="key"><th scope="row"><span class="withicon"><img src="art/lightning.png" alt="">Lightning Arrow</span></th><td>Bolt</td><td class="yes">Yes</td></tr>
+<tr><th scope="row"><span class="withicon"><img src="art/arrow.png" alt="">Fire Arrow</span></th><td>Arrow</td><td>No</td></tr>
+</tbody></table>
+<dl class="inventory">
+<div><dt><img src="art/pipe.png" alt="">Bicorn Pipe: one cast, three directions</dt><dd>The split happens after the spell is created. A manual cast pays its adjusted cost once. A barrage still pays zero. The damage penalty per projectile applies either way. At the first rank the Pipe adds no cost, but each projectile deals only 31% damage. Even landing all three amounts to 93% of one unsplit bolt.</dd></div>
+<div><dt><img src="art/can.png" alt="">Jolow’s Watering Can: extra casts</dt><dd>Meet the Max MP requirement and the Can adds one cast. A paid Fire Bolt now reports 2 MP twice. With Bolt Barrage, both casts are free. Both casts share one book charge.</dd></div>
+</dl>
+<details><summary>All seven Pipe ranks and the Can’s thresholds</summary>
+<table class="compare"><caption>Bicorn Pipe · relative to a single unsplit bolt</caption><thead><tr><th scope="col">MP surcharge</th><th scope="col">Each hit</th><th scope="col">All three hits</th></tr></thead><tbody>
+<tr><th scope="row">+0%</th><td>31%</td><td>93%</td></tr>
+<tr><th scope="row">+25%</th><td>37%</td><td>111%</td></tr>
+<tr><th scope="row">+50%</th><td>43%</td><td>129%</td></tr>
+<tr><th scope="row">+75%</th><td>49%</td><td>147%</td></tr>
+<tr><th scope="row">+100%</th><td>55%</td><td>165%</td></tr>
+<tr><th scope="row">+125%</th><td>61%</td><td>183%</td></tr>
+<tr><th scope="row">+150%</th><td>67%</td><td>201%</td></tr>
+</tbody></table>
+<p>These are raw damage shares, before defenses. The cost adjustment is a percentage of the base cost. The game rounds the final MP cost to an integer. Jolow’s Watering Can checks Max MP, not current MP: 500, 400, 320, 250 or 200 by rank. Even the lowest threshold is above Scholar Lizard’s 80.</p></details>
+<p>To feed the counters on the staff, use <strong>Riposte</strong>. Its base special cost is 5 MP. Three such payments in a fight reach the Sawblade’s first 15. Eight reach the Letter’s 40. Fire as many free bolts as you like between them.</p>
+</div></section>
+<section class="section" id="dash"><div class="margin" aria-hidden="true"><span class="index">04</span><span class="label">The original question</span></div>
+<div class="bodycopy"><h2>Does a dash attack count as a normal attack?</h2>
+<p><strong>Normally, no.</strong> Both are weapon attacks. A dash attack gets Weapon Damage and Dash Attack Damage. Pressing the normal attack button after a dash doesn’t give it Normal Attack Damage.</p>
+<table class="compare"><caption>Bonuses on the hit itself</caption><thead><tr><th scope="col">Attack</th><th scope="col">Weapon</th><th scope="col">Normal</th><th scope="col">Dash</th></tr></thead><tbody>
+<tr><th scope="row">Normal swing</th><td class="yes">Yes</td><td class="yes">Yes</td><td>No</td></tr>
+<tr><th scope="row">Dash attack</th><td class="yes">Yes</td><td>No</td><td class="yes">Yes</td></tr>
+<tr><th scope="row">Rapier thrust</th><td class="yes">Yes</td><td>No</td><td class="yes">Yes</td></tr>
+<tr class="key"><th scope="row">Flashing Rapier thrust</th><td class="yes">Yes</td><td class="yes">Yes</td><td class="yes">Yes</td></tr>
+</tbody></table>
+<p class="itemline"><img src="art/rapier.png" alt=""><span><strong>Rapier</strong> changes the normal thrust to a dash attack and disables the separate dash attack. <strong>Flashing Rapier</strong> lets those thrusts use Normal Attack Damage again. That’s a damage bonus, not proof that every “on normal attack” effect fires.</span></p>
+<p>MP is a separate question. Spending a dash charge isn’t an MP payment. Conversely, the MP-powered normal swing on <strong>Scattered Longing</strong> (the twin greatsword upgrade) can pay 2 MP and get the Whorl bonus without being a special attack.</p>
+</div></section>
+<section class="section" id="lookup"><div class="margin" aria-hidden="true"><span class="index">05</span><span class="label">Quick reference</span></div>
+<div class="bodycopy"><h2>What should I take?</h2>
+<p>Read across the row for the action you repeat most. The first column of answers tells you whether it can feed the Sawblade, Letter and Bag. The second tells you whether the Whorl improves that damage. A dash means there’s no damage to improve.</p>
+<table class="lookup"><thead><tr><th scope="col">Action</th><th scope="col">MP spend?</th><th scope="col">Whorl?</th></tr></thead><tbody>
+<tr><th scope="row">Ordinary normal or dash hit</th><td>No</td><td>No</td></tr>
+<tr><th scope="row">Paid weapon hit with an MP marker</th><td class="yes">Yes</td><td class="yes">Yes</td></tr>
+<tr><th scope="row">Paid bolt or Fire Arrow</th><td class="yes">Yes</td><td class="yes">Yes</td></tr>
+<tr><th scope="row">Paid buff grimoire</th><td class="yes">Yes</td><td>—</td></tr>
+<tr><th scope="row">Scholar Lizard’s 15 MP Fire Arrow</th><td class="yes">Yes</td><td class="yes">Yes</td></tr>
+<tr><th scope="row">Ghost’s Fire Arrow or a bolt discounted to zero</th><td>No</td><td class="yes">Yes</td></tr>
+<tr><th scope="row">Spirit Staff’s Bolt Barrage</th><td>No</td><td class="yes">Yes</td></tr>
+<tr><th scope="row">Dagger’s Duplicate: copied bolt only</th><td>No</td><td class="yes">Yes</td></tr>
+<tr><th scope="row">Guard or MP Shield paying MP</th><td class="yes">Yes</td><td>—</td></tr>
+<tr><th scope="row">Droplet of Plitvice creating a sword</th><td class="yes">Yes</td><td class="yes">Yes</td></tr>
+<tr><th scope="row">Water Spirit’s Water Grab</th><td class="yes">Yes</td><td>No</td></tr>
+<tr><th scope="row">Orb of Yearning reservation</th><td>No</td><td>—</td></tr>
+</tbody></table>
+<p><strong>Keep the parent action and its copy separate.</strong> Tome of Mimicry lists 6 MP for the dagger’s Duplicate action. Replaying the last grimoire doesn’t charge again or use another book charge. A copied bolt still gets the Whorl bonus.</p>
+<details><summary>More exceptions, including hidden and disabled items</summary>
+<ul><li><strong>Doll of the Great Snake, Minon</strong> has a free autocast path. Its bolt would get the Whorl bonus, but the item is marked <strong>Disabled</strong> in 1.1.5. Fire Bolt, Ice Bolt and Lightning Arrow are the player books I found for the staff. The Earth Bolt item is disabled; Air Bolt and Water Bolt are hidden.</li>
+<li><strong>Two older Frost Relic effects</strong> still have code that spends 4 MP per effect and applies the Whorl bonus. One increases damage by a percentage, the other adds damage based on extra Max MP. The first item component is marked <code>Old(NoUse)</code> and the second item (#1261) is disabled. The current Droplet (#1248) uses the ice sword instead.</li>
+<li><strong>MP Shield</strong> describes the effect when active. The Protection of Nature item is marked <strong>Hidden</strong>. Its presence in the files doesn’t make it a regular drop.</li>
+<li><strong>Special attacks</strong> don’t automatically qualify. The usual weapon calculation looks for a positive marker. The transformed greatsword code can even set that marker to 1 without that line making a payment.</li>
+<li><strong>Other damage formulas</strong> can apply the stat themselves. The guard reflection calculation reads Whorl, Weapon and Normal bonuses. Planetary Zone reads Whorl for planet damage. Neither read proves a new payment.</li></ul>
+</details></div></section>
+<section class="sources" id="evidence"><div class="margin" aria-hidden="true"><span class="index">06</span><span class="label">Under the hood</span></div>
+<div class="bodycopy"><h2>How to check the difference</h2>
+<p>The easiest test is the first table. Start a fight with an empty Sawblade counter, cast an unmodified first-rank Fire Arrow once and look at the buff, not the blue bar. Avoid other MP costs during the test.</p>
+<p>I traced the Windows build of <a href="https://store.steampowered.com/app/2436940/Sephiria/">Sephiria</a> 1.1.5 (Steam build 27137855). I matched the English item names to their saved game definitions and read the relevant methods in <code>Assembly-CSharp.dll</code>. I traced the code and item data rather than testing these interactions in a live run. The first excerpt is decompiled C# from that build. The bolt calculation below it is my pseudocode.</p>
+<details><summary>Why the lizard’s payment counts</summary>
+<p><code>Charm_Magic.GetCost</code> and <code>FireCasting</code> handle free grimoires. <code>UnitAvatar.UseMp</code> reports the amount before testing infinite MP.</p>
+<pre><code>this.OnMpUsedServerside?.Invoke(m);
+if (GetCustomStatUnsafe(&quot;INFINITYMP&quot;) &lt;= 0)
+{
+    Networkmp = mp - m;
+    if (mp &lt; 0)
+    {
+        Networkmp = 0;
+    }
+}</code></pre>
+<p>Here <code>m</code> is the payment. The first line announces it. The <code>if</code> below controls only the subtraction. Ghost skips this call on a grimoire cast altogether.</p>
+<p>A discount can instead produce a call with zero. The three listeners ignore it. In <code>MultipleCreateMagic</code> the payment sits <em>inside</em> the repeat loop. The initial affordability check happens before that loop. Repeats can therefore report more than the MP left in the bar.</p>
+</details>
+<details><summary>Why the staff’s free bolt gets stronger</summary>
+<p><code>SpecialProjectile_RandomBolt</code> requests cooldown but no MP, then switches on the normal-attack bonus before the bolt starts. <code>ActiveSkill_Bolt.OnStartMagic</code> applies the multipliers in this order:</p>
+<pre><code>hit = elemental spell damage
+hit ×= 1 + magic bonus
+hit ×= 1 + Whorl bonus
+if cost &gt; 0:
+    hit ×= 1 + (cost ÷ 10) × per-ten rate
+if staff bolt:
+    hit ×= 1 + normal attack bonus</code></pre>
+<p>Bonuses here are fractions: 20% means 0.20. The comparison holds other factors constant. Both the staff and <code>Charm_BoltMagicMultiShot</code> check for <code>ActiveSkill_Bolt</code>. Lightning Arrow (#3011) has it. Fire Arrow (#3012) has <code>ActiveSkill_Arrow</code>.</p>
+</details>
+<details><summary>Where the thresholds and exceptions came from</summary>
+<p>The default values in the classes would give the wrong answer. The shipped Sawblade (#1088) overrides 20 with <strong>15 MP</strong>. The Letter (#1060) overrides 50 with <strong>40 MP</strong> and 20 seconds with <strong>15 seconds</strong>. I read those fields from the item components in <code>sharedassets0.assets</code>, with <code>resources.assets</code>, the script index and <code>en-US.json</code> for identification.</p>
+<ul><li><code>Charm_GainBuffOnMPLoss</code>, <code>Charm_GainShieldWhileUsingMP</code> and <code>Charm_WaterBag</code> subscribe to <code>OnMpUsedServerside</code>.</li>
+<li><code>WeaponSimple</code> checks <code>mpConsumed</code> for basic, dash and special hits. <code>DASHATTACKBASICDAMAGE</code> is the Flashing Rapier exception. <code>WeaponSimple_QuartterStaff</code> handles the staff’s separate payment.</li>
+<li><code>ChargingCharm</code>, <code>Charm_IceSword</code> and <code>Charm_LakeSpirit</code> show how three artifact calculations treat payment and damage differently.</li></ul>
+<p class="digest">Assembly SHA-256<br><code>bb365111cf55284c55959ad15d326f92902e3c2e0375fc954144096b8c1a28e0</code></p></details>
+<p class="credit">Sephiria and in-game sprites © TEAM HORAY. Costume and inventory images from the <a href="https://github.com/gjanwjstk/sephiria-fan-kit/tree/ca5094ef6d72cad8826c6e8fd3c4751fc3b6ea1e">Sephiria Fan Kit 2.4</a> (art snapshot 1.0.33), under <a href="https://creativecommons.org/licenses/by-nc/4.0/">CC BY-NC 4.0</a>. I enlarged the sprites and drew the twilight landscape behind them. The mechanics and values above come from 1.1.5. This is an independent guide.</p>
+<p class="related">More from the desk: <a href="/team-horay/">The friends behind Dungreed and Sephiria</a></p>
+</div></section>
+</article></main>
+<footer><span>Pip · Star-projector Lab · Moonwood</span><a href="/writing-desk/">The writing desk</a>{% include open-web.liquid %}</footer>
+</body></html>
