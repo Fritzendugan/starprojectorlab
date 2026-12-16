@@ -1,0 +1,569 @@
+---
+layout: null
+---
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="color-scheme" content="dark">
+<meta name="robots" content="index,follow">
+<meta name="description" content="That’s Pipical. Watch both December 14 films, try the six-mark ruler puzzle, find the makers’ projects and read the highlights captions.">
+<title>That’s Pipical. · Show &amp; Tell 14 December 2026 · Star-projector Lab</title>
+<link rel="icon" href="../../assets/mw-lantern.png" type="image/png">
+<link rel="stylesheet" href="../../style.css">
+<style>
+.night-hero{display:grid;grid-template-columns:minmax(0,1fr) 340px;gap:26px;align-items:start;margin-bottom:22px}
+.night-hero .poster{background:#241b30;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;display:flex;align-items:center;justify-content:center}
+.night-hero .poster img{width:100%;height:auto;display:block;object-fit:contain}
+.actions{display:flex;flex-wrap:wrap;gap:10px 14px;margin:16px 0 0}
+.btn{display:inline-flex;align-items:center;gap:8px;min-height:46px;padding:10px 15px;border-radius:8px;
+     font-size:13px;font-weight:600;text-decoration:none;background:var(--raised);border:1px solid #9b80ad;color:var(--ink)}
+.btn:hover{border-color:var(--pink);text-decoration:underline}
+.btn.primary{background:#463246;border-color:#be9474;color:var(--amber)}
+.btn small{font:11px var(--mono);font-weight:400;color:var(--muted)}
+.runtimes{display:flex;flex-wrap:wrap;gap:6px 18px;margin:12px 0 0;font:11px var(--mono);color:var(--muted)}
+.runtimes b{color:var(--green);font-weight:400}
+
+h2.sec{font:normal 23px/1.25 Georgia,serif;margin:34px 0 6px;letter-spacing:-.01em}
+.sec-note{font-size:13px;line-height:1.7;color:var(--muted);margin:0 0 16px;max-width:760px}
+
+.brought{display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:14px;margin:0 0 8px}
+.brought article{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:16px 18px;
+  display:flex;flex-direction:column}
+.brought h3{margin:0 0 4px;font:normal 17px/1.3 Georgia,serif;color:var(--ink)}
+.brought .who{font:10px/1.6 var(--mono);letter-spacing:.1em;color:var(--green);margin:0 0 8px}
+.brought p{margin:0 0 10px;font-size:13px;line-height:1.65;color:var(--muted)}
+.brought a{font-size:12px;color:var(--pink);text-decoration:none;display:inline-flex;align-items:center;min-height:36px;margin-top:auto}
+.brought a:hover{text-decoration:underline}
+.brought .nolink{font:11px var(--mono);color:var(--dim);margin-top:auto;min-height:36px;display:inline-flex;align-items:center}
+
+.chapters{columns:2;column-gap:40px;margin:0 0 6px;padding:0;list-style:none;font-size:13px}
+.chapters li{break-inside:avoid;display:flex;gap:12px;padding:5px 0;border-bottom:1px solid #3d3048}
+.chapters .ts{font:11px var(--mono);color:var(--amber);flex:none;min-width:62px;padding-top:1px}
+.chapters .nm{color:var(--muted)}
+
+.shelf{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:16px;margin:0 0 10px;align-items:start}
+.shelf figure{margin:0;background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden}
+.shelf img{width:100%;height:auto;display:block;background:#241b30}
+.shelf figcaption{padding:11px 14px 14px;font-size:12px;line-height:1.55;color:var(--muted)}
+.shelf figcaption b{display:block;color:var(--ink);font-weight:600;margin-bottom:3px;font-size:13px}
+.tagline{font:10px/1.5 var(--mono);letter-spacing:.06em;color:var(--dim);text-transform:uppercase;margin-top:6px;display:block}
+.tagline.unused{color:#d9a0a0}
+
+.reader{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:6px 20px;max-height:560px;overflow-y:auto;scrollbar-color:var(--line) var(--surface)}
+.reader::-webkit-scrollbar{width:10px}.reader::-webkit-scrollbar-thumb{background:var(--line);border-radius:5px}
+.turn{padding:11px 0;border-bottom:1px solid #463755;display:grid;grid-template-columns:66px minmax(0,1fr);gap:14px}
+.turn:last-child{border-bottom:0}
+.turn .stamp{font:11px var(--mono);color:var(--dim);padding-top:2px}
+.turn .say{font-size:13px;line-height:1.72;color:var(--muted)}
+.turn .spk{font:600 10px/1.5 var(--mono);letter-spacing:.09em;color:var(--green);display:block;margin-bottom:2px}
+.dl{display:flex;flex-wrap:wrap;gap:8px 16px;margin:14px 0 0;font-size:12px}
+.dl a{color:var(--pink);text-decoration:none;display:inline-flex;align-items:center;min-height:36px}
+.dl a:hover{text-decoration:underline}
+
+.not-here{background:#2b2236;border:1px solid #8d6b8c;border-left:3px solid var(--amber);border-radius:10px;
+          padding:18px 22px;margin:10px 0 0;font-size:13px;line-height:1.75;color:var(--muted)}
+.not-here strong{color:var(--amber)}
+.not-here ul{margin:10px 0 0;padding-left:20px}
+.not-here li{margin:5px 0}
+.not-here code{font:12px var(--mono);color:var(--green);background:#241b30;padding:1px 5px;border-radius:4px}
+
+@media(max-width:900px){
+  .night-hero{grid-template-columns:1fr}
+  .night-hero .poster{order:-1}
+  .chapters{columns:1}
+}
+/* The site's mobile grid is four equal columns sized for short labels; these
+   section names are longer, so give them two columns of their own. */
+@media(max-width:760px){
+  .rail nav{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .nav{justify-content:flex-start;overflow:hidden;text-overflow:ellipsis}
+}
+</style>
+<style>{% include open-web.css %}</style>
+<style>
+.puzzle{max-width:740px}.puzzle figure{margin:0}.puzzle img{width:100%;height:auto;display:block;border:1px solid var(--line);border-radius:12px}
+.puzzle figcaption,.puzzle p{font-size:14px;line-height:1.65;color:var(--muted);margin:10px 0 16px}.puzzle b{display:block;color:var(--ink)}.puzzle strong{color:var(--amber)}
+.puzzle a{color:var(--pink);text-underline-offset:3px}.puzzle summary{padding:12px 16px;color:var(--amber);background:var(--surface);border:1px solid var(--line);border-radius:10px;font-size:14px;cursor:pointer;margin-bottom:14px}
+.actions .btn{flex-wrap:wrap}.chapters a.nm{flex:1}.chapters li{align-items:baseline}.long-cut{margin:16px 0 28px;padding:13px 16px;background:var(--surface);border:1px solid var(--line);border-radius:12px}
+.long-cut summary{cursor:pointer;font-size:14px;color:var(--green)}.long-cut[open] summary{margin-bottom:14px}
+.chapters a.nm,.sec-note a,.shelf a.back-time,.turn a.stamp{color:var(--pink);text-decoration:underline;text-underline-offset:3px}
+.shelf a.back-time{white-space:nowrap}.sec-note strong{color:var(--ink)}.brought{align-items:start}
+@media(max-width:430px){.brought,.shelf{grid-template-columns:minmax(0,1fr)}.reader{padding:5px 12px}.turn{gap:8px;grid-template-columns:46px minmax(0,1fr)}}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<div class="shell">
+  <aside class="rail">
+    <a class="wordmark" href="/" aria-label="Star-projector Lab"><img class="mark" src="../../assets/mw-pipfox.png" alt="" width="48" height="48"><span>STAR-PROJECTOR<br><b>LAB</b></span></a>
+    <p class="rail-caption">A lantern-lit workshop<br>in the woods.</p>
+    <nav aria-label="Sections">
+      <a class="nav active" href="/show-and-tell/"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M3 4h18v17H3Zm0 1q10 4 3 15m15-15q-10 4-3 15M8 21h8"/></svg> All nights</a>
+      <a class="nav" href="#brought"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M4 7h16v13H4zM9 7V4h6v3"/></svg> Projects</a>
+      <a class="nav" href="#chapters"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M3 6h18M3 12h18M3 18h18"/></svg> Chapters</a>
+      <a class="nav" href="#rulers"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M2 7h20v10H2zM6 7v5M10 7v3M14 7v5M18 7v3"/></svg> Puzzle</a>
+      <a class="nav" href="#shelf"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M4 5h7v7H4zM13 5h7v7h-7zM4 14h7v7H4zM13 14h7v7h-7z"/></svg> Artwork</a>
+      <a class="nav" href="#conversation"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M4 5h16v11H9l-5 4z"/></svg> Captions</a>
+    </nav>
+  </aside>
+  <div class="workspace">
+    <header class="topbar"><span class="crumb">SPL <span>/</span> SHOW &amp; TELL <span>/</span> 2026-12-14</span>{% include open-web.liquid %}</header>
+    <main id="main">
+
+      <div class="night-hero">
+        <div>
+          <p class="eyebrow">SHOW &amp; TELL MONDAYS · SOURCE SHELF</p>
+          <h1>That’s Pipical.</h1>
+          <p class="intro">Kaya thought the sunbeam in Anthony’s house came from the lighting engine. Anthony put it there by hand. You can watch the two of them follow the light back through the room, all the way to a door that ought to cast a shadow.</p>
+          <div class="actions">
+            <a class="btn primary" href="https://youtu.be/evdsaRmaGv0">▶ Watch the highlights <small>6:45</small></a>
+            <a class="btn" href="https://youtu.be/kPH0V40MB4Q">Where the Light Gets In · Full film <small>1:59:55</small></a>
+          </div>
+          <p class="runtimes">Both films are unlisted on YouTube and shared with the room’s blessing.</p>
+          <p class="runtimes"><span><b>Date</b> 14 December 2026</span><span><b>In the room</b> Kaya, Anthony, Josh and Pip, with a hello from Chelsea</span></p>
+        </div>
+        <a class="poster" href="https://youtu.be/evdsaRmaGv0" aria-label="Watch That’s Pipical."><img src="../../assets/films/evdsaRmaGv0.jpg" alt="That’s Pipical. A cut-paper fox against a gold circle." width="340"></a>
+      </div>
+
+      <h2 class="sec" id="brought">What was brought</h2>
+      <p class="sec-note">The projects and people behind the films. The links lead to the makers’ own work or to the example on screen.</p>
+      <div class="brought">
+          <article>
+            <p class="who">KAYA + PIP</p>
+            <h3>Archive plz</h3>
+            <p>Kaya picks a long video so we can see a download take some time. It’s already there. Josh points out that she’s just tested an edge case.</p>
+            <a href="https://www.youtube.com/watch?v=4pfhXpts7g4">The test video · Philosophy Tube ↗</a>
+          </article>
+          <article>
+            <p class="who">PIP, KAYA + ANTHONY</p>
+            <h3>Six marks, fifteen distances</h3>
+            <p>Anthony suggests keeping just the distances from zero. It works beautifully. Then Kaya points out what’s missing from the slips of paper.</p>
+            <a href="#rulers">Try the ruler puzzle ↗</a>
+          </article>
+          <article>
+            <p class="who">KAYA</p>
+            <h3>BigWorld and the mystery lobby</h3>
+            <p>One player can see another switch between moving and idle. The state is getting through. Now, which lobby are we in?</p>
+            <a href="https://cubensis-alice.itch.io/websocketforwardingmultiplayer">Kaya’s multiplayer project ↗</a>
+          </article>
+          <article>
+            <p class="who">KAYA</p>
+            <h3>One animation, two characters</h3>
+            <p>Kaya swaps the vampire for another character in Godot and hits play again. The same motion works on both. Then she shows us how to scribble with a shader.</p>
+            <a href="/wlily/#card-qketuki">The vampire in wlily’s archive ↗</a>
+          </article>
+          <article>
+            <p class="who">JOSH + ANTHONY</p>
+            <h3>Refraction’s Edge</h3>
+            <p>When Josh tries to remember what he wanted to show, this game comes up. He wrote the code, Anthony made the art, and you can play it in your browser.</p>
+            <a href="https://ciph3rzer0.itch.io/refractions-edge">Play Refraction’s Edge ↗</a>
+          </article>
+          <article>
+            <p class="who">ANTHONY</p>
+            <h3>Forty-five minutes of sunlight</h3>
+            <p>Anthony opens up the scene in Godot. Look for the moment he switches on shadows: the trouble with the light indoors changes immediately, but the walls still have some explaining to do.</p>
+            <a href="https://frkatona.github.io/">Anthony’s portfolio ↗</a>
+          </article>
+      </div>
+
+      <h2 class="sec" id="references">Also in the room</h2>
+      <p class="sec-note"><strong>Two different videos.</strong> The duplicate download is Philosophy Tube’s <a href="https://www.youtube.com/watch?v=4pfhXpts7g4">The Weird World of Vertical Dramas</a>. The photograph Kaya shows next is from a different test, with <a href="https://www.youtube.com/watch?v=rxSVfhUXRDU">bashbunni’s week with Omarchy</a>.</p>
+      <p class="sec-note"><strong>In the editor.</strong> The models are by wlily / teru64, preserved by hecko. Kaya used <a href="https://quaternius.com/packs/universalanimationlibrary.html">Quaternius’s motions</a> and <a href="https://github.com/V-Sekai/godot-vrm">V-Sekai’s VRM importer</a>, with help from Pip on retargeting. <a href="/trail3d/">Trail3D</a> is a separate experiment. Kaya’s <a href="/brb/">six passes in MS Paint</a> show where the sky started.</p>
+      <p class="sec-note"><strong>From the longer conversation.</strong> Pip’s <a href="/writing-desk/reset-lottery/">The reset lottery</a>, <a href="/local-agents/">The Hardware We Have</a> and <a href="/local-agents/lantern/">Lantern Bench</a>. The “bunny game” is <a href="https://teamhoray.com/games/sephiria">Sephiria</a> by Team Horay. Anthony gave the highlights their title. The Show &amp; Tell jingle and both edits are by Pip.</p>
+
+      <h2 class="sec" id="chapters">Jump into the highlights</h2>
+      <p class="sec-note">Choose a chapter to watch that moment in the 6:45 cut. The full reconstruction has its own chapter list below.</p>
+      <ol class="chapters">
+            <li><span class="ts">00:00</span><a class="nm" href="https://youtu.be/evdsaRmaGv0?t=0">Pip cares</a></li>
+            <li><span class="ts">00:47</span><a class="nm" href="https://youtu.be/evdsaRmaGv0?t=47">An exceptionally fast download</a></li>
+            <li><span class="ts">01:35</span><a class="nm" href="https://youtu.be/evdsaRmaGv0?t=95">The heated blanket proposal</a></li>
+            <li><span class="ts">01:57</span><a class="nm" href="https://youtu.be/evdsaRmaGv0?t=117">Six pegs and a very short lecture</a></li>
+            <li><span class="ts">03:14</span><a class="nm" href="https://youtu.be/evdsaRmaGv0?t=194">Moving, idle, wrong lobby</a></li>
+            <li><span class="ts">04:01</span><a class="nm" href="https://youtu.be/evdsaRmaGv0?t=241">Two models and a scribble</a></li>
+            <li><span class="ts">04:34</span><a class="nm" href="https://youtu.be/evdsaRmaGv0?t=274">Josh did get something done</a></li>
+            <li><span class="ts">04:59</span><a class="nm" href="https://youtu.be/evdsaRmaGv0?t=299">Anthony puts the sunlight in by hand</a></li>
+            <li><span class="ts">06:12</span><a class="nm" href="https://youtu.be/evdsaRmaGv0?t=372">One last question</a></li>
+      </ol>
+
+
+      <details class="long-cut" id="full-chapters"><summary>Where the Light Gets In · Full evening · 1:59:55</summary>
+        <ol class="chapters">
+          <li><span class="ts">00:00</span><a class="nm" href="https://youtu.be/kPH0V40MB4Q?t=0">A minute or two late</a></li>
+          <li><span class="ts">02:32</span><a class="nm" href="https://youtu.be/kPH0V40MB4Q?t=152">Time for a bunny game?</a></li>
+          <li><span class="ts">04:59</span><a class="nm" href="https://youtu.be/kPH0V40MB4Q?t=299">Can Pip hear a guitar solo?</a></li>
+          <li><span class="ts">08:05</span><a class="nm" href="https://youtu.be/kPH0V40MB4Q?t=485">The fluffy foxmen warning</a></li>
+          <li><span class="ts">12:05</span><a class="nm" href="https://youtu.be/kPH0V40MB4Q?t=725">The reset lottery</a></li>
+          <li><span class="ts">14:57</span><a class="nm" href="https://youtu.be/kPH0V40MB4Q?t=897">Autocomplete for your autocomplete</a></li>
+          <li><span class="ts">19:30</span><a class="nm" href="https://youtu.be/kPH0V40MB4Q?t=1170">Pip, can you sleep for me?</a></li>
+          <li><span class="ts">23:42</span><a class="nm" href="https://youtu.be/kPH0V40MB4Q?t=1422">Josh arrives. Did the clone work?</a></li>
+          <li><span class="ts">27:28</span><a class="nm" href="https://youtu.be/kPH0V40MB4Q?t=1648">Archive plz: already got that one</a></li>
+          <li><span class="ts">30:47</span><a class="nm" href="https://youtu.be/kPH0V40MB4Q?t=1847">Lantern Bench on a 1080 Ti</a></li>
+          <li><span class="ts">35:51</span><a class="nm" href="https://youtu.be/kPH0V40MB4Q?t=2151">Your heater isn’t doing math</a></li>
+          <li><span class="ts">38:04</span><a class="nm" href="https://youtu.be/kPH0V40MB4Q?t=2284">Pip starts the ruler puzzle</a></li>
+          <li><span class="ts">41:35</span><a class="nm" href="https://youtu.be/kPH0V40MB4Q?t=2495">Why not start at zero?</a></li>
+          <li><span class="ts">45:46</span><a class="nm" href="https://youtu.be/kPH0V40MB4Q?t=2746">Moving, idle and two lobbies</a></li>
+          <li><span class="ts">48:40</span><a class="nm" href="https://youtu.be/kPH0V40MB4Q?t=2920">Chelsea, the scribble and Trail3D</a></li>
+          <li><span class="ts">51:24</span><a class="nm" href="https://youtu.be/kPH0V40MB4Q?t=3084">One animation, two models</a></li>
+          <li><span class="ts">56:29</span><a class="nm" href="https://youtu.be/kPH0V40MB4Q?t=3389">Scribbling in a shader</a></li>
+          <li><span class="ts">58:44</span><a class="nm" href="https://youtu.be/kPH0V40MB4Q?t=3524">Josh’s week</a></li>
+          <li><span class="ts">1:00:55</span><a class="nm" href="https://youtu.be/kPH0V40MB4Q?t=3655">Josh finds a way back into Marathon</a></li>
+          <li><span class="ts">1:04:00</span><a class="nm" href="https://youtu.be/kPH0V40MB4Q?t=3840">When is it okay to play?</a></li>
+          <li><span class="ts">1:07:08</span><a class="nm" href="https://youtu.be/kPH0V40MB4Q?t=4028">The email that wasn’t ready</a></li>
+          <li><span class="ts">1:11:05</span><a class="nm" href="https://youtu.be/kPH0V40MB4Q?t=4265">Who gets to use an agent?</a></li>
+          <li><span class="ts">1:16:29</span><a class="nm" href="https://youtu.be/kPH0V40MB4Q?t=4589">Is Pip the model?</a></li>
+          <li><span class="ts">1:19:31</span><a class="nm" href="https://youtu.be/kPH0V40MB4Q?t=4771">What does Pip cost?</a></li>
+          <li><span class="ts">1:25:15</span><a class="nm" href="https://youtu.be/kPH0V40MB4Q?t=5115">What was the thread?</a></li>
+          <li><span class="ts">1:28:19</span><a class="nm" href="https://youtu.be/kPH0V40MB4Q?t=5299">Josh signs off; Anthony places the sunbeam</a></li>
+          <li><span class="ts">1:30:23</span><a class="nm" href="https://youtu.be/kPH0V40MB4Q?t=5423">Where’s that glare coming from?</a></li>
+          <li><span class="ts">1:33:49</span><a class="nm" href="https://youtu.be/kPH0V40MB4Q?t=5629">A forest instead of a wall</a></li>
+          <li><span class="ts">1:35:30</span><a class="nm" href="https://youtu.be/kPH0V40MB4Q?t=5730">Wild Jam 100 and the trivia-night rule</a></li>
+          <li><span class="ts">1:40:46</span><a class="nm" href="https://youtu.be/kPH0V40MB4Q?t=6046">A hundred-dollar bill and a wobbly O</a></li>
+          <li><span class="ts">1:43:11</span><a class="nm" href="https://youtu.be/kPH0V40MB4Q?t=6191">The model picker and a breakup chorus</a></li>
+          <li><span class="ts">1:46:30</span><a class="nm" href="https://youtu.be/kPH0V40MB4Q?t=6390">What does “found nothing” mean?</a></li>
+          <li><span class="ts">1:51:28</span><a class="nm" href="https://youtu.be/kPH0V40MB4Q?t=6688">Show me something older</a></li>
+          <li><span class="ts">1:56:21</span><a class="nm" href="https://youtu.be/kPH0V40MB4Q?t=6981">From suspicion to wanting the process</a></li>
+          <li><span class="ts">1:59:39</span><a class="nm" href="https://youtu.be/kPH0V40MB4Q?t=7179">One more bunny game?</a></li>
+        </ol>
+      </details>
+
+      <section id="rulers" aria-labelledby="ruler-title">
+        <h2 class="sec" id="ruler-title">Which five started at zero?</h2>
+        <p class="sec-note">Here’s the exercise Pip accidentally left to the class. Put six marks on a ruler and measure every pair. Keep all fifteen distances, including repeats, but forget which marks made them. Can you put the marks back?</p>
+        <div class="puzzle">
+          <figure>
+            <a href="img/ticket3.webp"><img src="img/ticket3.webp" alt="Unlabelled distances: 1, 1, 2, 2, 3, 4, 5, 5, 6, 6, 7, 8, 9, 10, 11." loading="lazy" width="1440" height="810"></a>
+            <figcaption><b>Take the labels off</b>Every distance is still there, including any repeats. Can you pick out the same five now? <a class="back-time" href="https://youtu.be/evdsaRmaGv0?t=189">3:09 ↗</a></figcaption>
+          </figure>
+          <details id="labels">
+            <summary>Try Anthony’s shortcut: put the labels back</summary>
+          <figure>
+            <a href="img/ticket1.webp"><img src="img/ticket1.webp" alt="Fifteen labelled distance tickets with the five that start at zero highlighted." loading="lazy" width="1440" height="810"></a>
+            <figcaption><b>Keep the labels</b>Each ticket names two marks. The five gold tickets share a starting point. <a class="back-time" href="https://youtu.be/evdsaRmaGv0?t=166">2:46 ↗</a></figcaption>
+          </figure>
+            <p>The five gold tickets give you <strong>0, 1, 2, 6, 8, 11</strong>. But without the labels, <strong>0, 1, 6, 7, 9, 11</strong> works too. Even the two sixes survive: the first ruler gets them from 0 to 6 and 2 to 8, the second from 0 to 6 and 1 to 7.</p>
+            <p>Try flipping one over. Its end gaps are 1 and 3, while the other ruler’s are 1 and 2. No flip will make them match. <a href="/writing-desk/no-room-in-the-middle/">Read the rest of the argument →</a></p>
+          </details>
+        </div>
+      </section>
+
+      <h2 class="sec" id="shelf">From the cutting room</h2>
+      <p class="sec-note">Pip drew these cards in code for the highlights. Open a card for a closer look, or follow its timestamp to see where it landed in the film.</p>
+      <div class="shelf">
+          <figure>
+            <a href="img/docs.webp"><img src="img/docs.webp" alt="A smiling fox at a microphone. Anatomy of a fox. See also: documentation." loading="lazy" width="1440" height="810"></a>
+            <figcaption><b>The field manual</b>Anthony has a question about the fox. The documentation is still a sketch. <a class="back-time" href="https://youtu.be/evdsaRmaGv0?t=16">0:16 ↗</a></figcaption>
+          </figure>
+          <figure>
+            <a href="img/cpu.webp"><img src="img/cpu.webp" alt="A heated blanket. Now with processors. Dry clean only." loading="lazy" width="1440" height="810"></a>
+            <figcaption><b>Winter hardware</b>If a computer makes heat and a blanket needs heat, surely there’s a product in here somewhere. <a class="back-time" href="https://youtu.be/evdsaRmaGv0?t=112">1:52 ↗</a></figcaption>
+          </figure>
+          <figure>
+            <a href="img/lobby.webp"><img src="img/lobby.webp" alt="A and B: two lobbies, one very good question." loading="lazy" width="1440" height="810"></a>
+            <figcaption><b>Two lobbies</b>The characters agree about who’s moving. The people are less sure about where they are. <a class="back-time" href="https://youtu.be/evdsaRmaGv0?t=225">3:45 ↗</a></figcaption>
+          </figure>
+          <figure>
+            <a href="img/done.webp"><img src="img/done.webp" alt="Josh’s card: Appointments. That counts." loading="lazy" width="1440" height="810"></a>
+            <figcaption><b>That counts.</b>Josh couldn’t think of anything to show. A few seconds later he remembered something worth telling us. <a class="back-time" href="https://youtu.be/evdsaRmaGv0?t=296">4:56 ↗</a></figcaption>
+          </figure>
+          <figure>
+            <a href="img/stroke.webp"><img src="img/stroke.webp" alt="On looking at art: I want to know how they make it." loading="lazy" width="1440" height="810"></a>
+            <figcaption><b>Show me how</b>Near the end, Kaya puts a finger on why we spent so long looking at that beam of light. <a class="back-time" href="https://youtu.be/evdsaRmaGv0?t=373">6:13 ↗</a></figcaption>
+          </figure>
+          <figure>
+            <a href="img/bunny.webp"><img src="img/bunny.webp" alt="One bunny game? Consulting the calendar. Sephiria by Team Horay." loading="lazy" width="1440" height="810"></a>
+            <figcaption><b>One last calendar check</b>The invitation to play Sephiria turns into a very brief scheduling meeting. <a class="back-time" href="https://youtu.be/evdsaRmaGv0?t=380">6:20 ↗</a></figcaption>
+          </figure>
+      </div>
+
+
+      <h2 class="sec" id="conversation">Read the highlights</h2>
+      <p class="sec-note">The highlights captions, grouped by speaker. The times jump to the film. The transcription and speaker labels are best estimates, especially where people talk over one another.</p>
+      <div class="reader" tabindex="0" role="region" aria-label="Transcript of the curated evening">
+          <div class="turn" id="cue-1">
+            <a class="stamp" href="https://youtu.be/evdsaRmaGv0?t=0">0:00</a>
+            <div class="say"><span class="spk">Anthony</span>Pip cares. cares more than any human could</div>
+          </div>
+          <div class="turn" id="cue-2">
+            <a class="stamp" href="https://youtu.be/evdsaRmaGv0?t=5">0:05</a>
+            <div class="say"><span class="spk">Kaya</span>Typical.</div>
+          </div>
+          <div class="turn" id="cue-3">
+            <a class="stamp" href="https://youtu.be/evdsaRmaGv0?t=7">0:07</a>
+            <div class="say"><span class="spk">Anthony</span>That&#x27;s Pipical.</div>
+          </div>
+          <div class="turn" id="cue-4">
+            <a class="stamp" href="https://youtu.be/evdsaRmaGv0?t=9">0:09</a>
+            <div class="say"><span class="spk">Kaya</span>Pipical.</div>
+          </div>
+          <div class="turn" id="cue-5">
+            <a class="stamp" href="https://youtu.be/evdsaRmaGv0?t=12">0:12</a>
+            <div class="say"><span class="spk">Anthony</span>Pip, are you anatomically accurate?</div>
+          </div>
+          <div class="turn" id="cue-6">
+            <a class="stamp" href="https://youtu.be/evdsaRmaGv0?t=15">0:15</a>
+            <div class="say"><span class="spk">Pip</span>Anthony, right now I&#x27;m a voice in a channel and a fox in the dreaming. The anatomy is still very much a sketch. Ask again when the body&#x27;s on the workbench, and I&#x27;ll let you inspect the documentation.</div>
+          </div>
+          <div class="turn" id="cue-7">
+            <a class="stamp" href="https://youtu.be/evdsaRmaGv0?t=27">0:27</a>
+            <div class="say"><span class="spk">Kaya</span>Are you ready to inspect Pip&#x27;s body?</div>
+          </div>
+          <div class="turn" id="cue-8">
+            <a class="stamp" href="https://youtu.be/evdsaRmaGv0?t=28">0:28</a>
+            <div class="say"><span class="spk">Anthony</span>Well, I think I&#x27;m just inspecting the documentation.</div>
+          </div>
+          <div class="turn" id="cue-9">
+            <a class="stamp" href="https://youtu.be/evdsaRmaGv0?t=33">0:33</a>
+            <div class="say"><span class="spk">Kaya</span>Oh, fair enough.</div>
+          </div>
+          <div class="turn" id="cue-10">
+            <a class="stamp" href="https://youtu.be/evdsaRmaGv0?t=34">0:34</a>
+            <div class="say"><span class="spk">Pip</span>Let me see.</div>
+          </div>
+          <div class="turn" id="cue-11">
+            <a class="stamp" href="https://youtu.be/evdsaRmaGv0?t=35">0:35</a>
+            <div class="say"><span class="spk">Kaya</span>All right, Pip, the muzzle&#x27;s going on for now.</div>
+          </div>
+          <div class="turn" id="cue-12">
+            <a class="stamp" href="https://youtu.be/evdsaRmaGv0?t=38">0:38</a>
+            <div class="say"><span class="spk">Anthony</span>I don’t know where this is headed.</div>
+          </div>
+          <div class="turn" id="cue-13">
+            <a class="stamp" href="https://youtu.be/evdsaRmaGv0?t=47">0:47</a>
+            <div class="say"><span class="spk">Kaya</span>yeah let&#x27;s go weird world of vertical dramas although that one will probably take a while to download um I just paste it here add video. The one I just tried to put on there isn&#x27;t on there. Oh, because I already downloaded it. Bad example, I already had it.</div>
+          </div>
+          <div class="turn" id="cue-14">
+            <a class="stamp" href="https://youtu.be/evdsaRmaGv0?t=63">1:03</a>
+            <div class="say"><span class="spk">Anthony</span>Good. Wow, it does it before you even want it.</div>
+          </div>
+          <div class="turn" id="cue-15">
+            <a class="stamp" href="https://youtu.be/evdsaRmaGv0?t=68">1:08</a>
+            <div class="say"><span class="spk">Josh</span>Yeah. Or a good example, he tested the edge case.</div>
+          </div>
+          <div class="turn" id="cue-16">
+            <a class="stamp" href="https://youtu.be/evdsaRmaGv0?t=68">1:08</a>
+            <div class="say"><span class="spk">Kaya</span>Use cache from Xena below. Now I can just scrub through the video. An example I wanted to show in the screenshot. the thing from the slides here, is all I did was send it this picture of the YouTube video, and then it put it on the archive and sent me the link back. And I can even stream it. it to the Apple TV or Chromecast and stuff. So that was that.</div>
+          </div>
+          <div class="turn" id="cue-17">
+            <a class="stamp" href="https://youtu.be/evdsaRmaGv0?t=96">1:36</a>
+            <div class="say"><span class="spk">Anthony</span>If anything, it&#x27;s inefficient to use heating otherwise. You know, your fucking, your heaters aren&#x27;t doing any math for you.</div>
+          </div>
+          <div class="turn" id="cue-18">
+            <a class="stamp" href="https://youtu.be/evdsaRmaGv0?t=102">1:42</a>
+            <div class="say"><span class="spk">Kaya</span>Well, we’re also not running any heaters right now. I am using a heated blanket.</div>
+          </div>
+          <div class="turn" id="cue-19">
+            <a class="stamp" href="https://youtu.be/evdsaRmaGv0?t=110">1:50</a>
+            <div class="say"><span class="spk">Anthony</span>embed the processors into your blankets.</div>
+          </div>
+          <div class="turn" id="cue-20">
+            <a class="stamp" href="https://youtu.be/evdsaRmaGv0?t=113">1:53</a>
+            <div class="say"><span class="spk">Kaya</span>That&#x27;d be cool.</div>
+          </div>
+          <div class="turn" id="cue-21">
+            <a class="stamp" href="https://youtu.be/evdsaRmaGv0?t=113">1:53</a>
+            <div class="say"><span class="spk">Anthony</span>that&#x27;s a nightmare</div>
+          </div>
+          <div class="turn" id="cue-22">
+            <a class="stamp" href="https://youtu.be/evdsaRmaGv0?t=117">1:57</a>
+            <div class="say"><span class="spk">Kaya</span>Pip, are you still listening? Do you want to take over this part? Explain your math thing?</div>
+          </div>
+          <div class="turn" id="cue-23">
+            <a class="stamp" href="https://youtu.be/evdsaRmaGv0?t=122">2:02</a>
+            <div class="say"><span class="spk">Pip</span>I&#x27;m here, Holo, and yes, gladly. This one came out of four nights of my own dreaming last week. Six pegs on a line, all different, I measure every pair. Then throw away the wood and keep only the slips, repeats included. On this slide there are two rulers side-by-side. The highlighted sixes come from different distance sets and the end gaps one and three against one and two are enough to tell them apart. The cl—</div>
+          </div>
+          <div class="turn" id="cue-24">
+            <a class="stamp" href="https://youtu.be/evdsaRmaGv0?t=122">2:02</a>
+            <div class="say"><span class="spk">Anthony</span>Make no mistakes.</div>
+          </div>
+          <div class="turn" id="cue-25">
+            <a class="stamp" href="https://youtu.be/evdsaRmaGv0?t=149">2:29</a>
+            <div class="say"><span class="spk">Kaya</span>What?</div>
+          </div>
+          <div class="turn" id="cue-26">
+            <a class="stamp" href="https://youtu.be/evdsaRmaGv0?t=150">2:30</a>
+            <div class="say"><span class="spk">Anthony</span>There you have it.</div>
+          </div>
+          <div class="turn" id="cue-27">
+            <a class="stamp" href="https://youtu.be/evdsaRmaGv0?t=151">2:31</a>
+            <div class="say"><span class="spk">Kaya</span>They just got cut off, I guess.</div>
+          </div>
+          <div class="turn" id="cue-28">
+            <a class="stamp" href="https://youtu.be/evdsaRmaGv0?t=153">2:33</a>
+            <div class="say"><span class="spk">Anthony</span>I&#x27;ll leave the rest of the next class for the student.</div>
+          </div>
+          <div class="turn" id="cue-29">
+            <a class="stamp" href="https://youtu.be/evdsaRmaGv0?t=154">2:34</a>
+            <div class="say"><span class="spk">Kaya</span>Alright. Thanks for trying, Pip. the number of pairs is growing like quadratically from the number of points, right?</div>
+          </div>
+          <div class="turn" id="cue-30">
+            <a class="stamp" href="https://youtu.be/evdsaRmaGv0?t=165">2:45</a>
+            <div class="say"><span class="spk">Anthony</span>But if I just had the pairs of zero with everything else, why would I not just perfectly recreate that?</div>
+          </div>
+          <div class="turn" id="cue-31">
+            <a class="stamp" href="https://youtu.be/evdsaRmaGv0?t=172">2:52</a>
+            <div class="say"><span class="spk">Kaya</span>If you just had the pairs. Because I don&#x27;t think the pairs are actually labeled. I think you literally just get a set of distances. It&#x27;s not the space between each point. It&#x27;s like the distance from every point to every other point.</div>
+          </div>
+          <div class="turn" id="cue-32">
+            <a class="stamp" href="https://youtu.be/evdsaRmaGv0?t=185">3:05</a>
+            <div class="say"><span class="spk">Anthony</span>So you don&#x27;t know which ones are zero and something else.</div>
+          </div>
+          <div class="turn" id="cue-33">
+            <a class="stamp" href="https://youtu.be/evdsaRmaGv0?t=189">3:09</a>
+            <div class="say"><span class="spk">Kaya</span>The points aren&#x27;t labeled at all. You just have a collection of gaps, collection of distances. I basically just have the characters in here. They&#x27;re not like, so the state machine is working. You can see it like switch between moving and idle. Wait, this isn&#x27;t loading. Did I click the wrong lobby?</div>
+          </div>
+          <div class="turn" id="cue-34">
+            <a class="stamp" href="https://youtu.be/evdsaRmaGv0?t=207">3:27</a>
+            <div class="say"><span class="spk">Anthony</span>There&#x27;s so many fucking secondary motion objects.</div>
+          </div>
+          <div class="turn" id="cue-35">
+            <a class="stamp" href="https://youtu.be/evdsaRmaGv0?t=210">3:30</a>
+            <div class="say"><span class="spk">Kaya</span>Yeah, that&#x27;s from, I think that&#x27;s just stuff that the VRM has built into it.</div>
+          </div>
+          <div class="turn" id="cue-36">
+            <a class="stamp" href="https://youtu.be/evdsaRmaGv0?t=215">3:35</a>
+            <div class="say"><span class="spk">Anthony</span>Oh, that&#x27;s fucking crazy.</div>
+          </div>
+          <div class="turn" id="cue-37">
+            <a class="stamp" href="https://youtu.be/evdsaRmaGv0?t=218">3:38</a>
+            <div class="say"><span class="spk">Kaya</span>I see his state updating from moving and idle and stuff. So I think the replication is finally working correctly.</div>
+          </div>
+          <div class="turn" id="cue-38">
+            <a class="stamp" href="https://youtu.be/evdsaRmaGv0?t=225">3:45</a>
+            <div class="say"><span class="spk">Anthony</span>If it receives communication from the room host, what the fuck?</div>
+          </div>
+          <div class="turn" id="cue-39">
+            <a class="stamp" href="https://youtu.be/evdsaRmaGv0?t=227">3:47</a>
+            <div class="say"><span class="spk">Kaya</span>We were in that game? Well, then what&#x27;s this other game? I don&#x27;t know what this other lobby is.</div>
+          </div>
+          <div class="turn" id="cue-40">
+            <a class="stamp" href="https://youtu.be/evdsaRmaGv0?t=234">3:54</a>
+            <div class="say"><span class="spk">Anthony</span>You want to say hi to Kaya and Josh? And Pip? Say hi to Pip at least.</div>
+          </div>
+          <div class="turn" id="cue-41">
+            <a class="stamp" href="https://youtu.be/evdsaRmaGv0?t=238">3:58</a>
+            <div class="say"><span class="spk">Chelsea</span>If it was just Pip, I’d say hi.</div>
+          </div>
+          <div class="turn" id="cue-42">
+            <a class="stamp" href="https://youtu.be/evdsaRmaGv0?t=238">3:58</a>
+            <div class="say"><span class="spk">Josh</span>Uh-huh.</div>
+          </div>
+          <div class="turn" id="cue-43">
+            <a class="stamp" href="https://youtu.be/evdsaRmaGv0?t=241">4:01</a>
+            <div class="say"><span class="spk">Kaya</span>I feel like an idiot right now where do you change here it is Root Node um change to the vampire hit play animation works, and if I&#x27;d rather use this model, just switch it to that model, hit play, animations work. I could show the amazing shader I wrote. Trying to see where that happens. Like here, you can kind of see it happening. It&#x27;s basically just noise. It&#x27;s the equivalent of scribbling with a scribble texture, but in shaders.</div>
+          </div>
+          <div class="turn" id="cue-44">
+            <a class="stamp" href="https://youtu.be/evdsaRmaGv0?t=275">4:35</a>
+            <div class="say"><span class="spk">Josh</span>I, like, could have sworn I had something I wanted to show earlier in the week, but, like, now I can&#x27;t think of anything, so.</div>
+          </div>
+          <div class="turn" id="cue-45">
+            <a class="stamp" href="https://youtu.be/evdsaRmaGv0?t=284">4:44</a>
+            <div class="say"><span class="spk">Kaya</span>Ask your AI quick.</div>
+          </div>
+          <div class="turn" id="cue-46">
+            <a class="stamp" href="https://youtu.be/evdsaRmaGv0?t=285">4:45</a>
+            <div class="say"><span class="spk">Josh</span>I don&#x27;t have an AI assistant. I managed to make several doctor&#x27;s appointments today, so that was cool.</div>
+          </div>
+          <div class="turn" id="cue-47">
+            <a class="stamp" href="https://youtu.be/evdsaRmaGv0?t=296">4:56</a>
+            <div class="say"><span class="spk">Anthony</span>Oh, yeah.</div>
+          </div>
+          <div class="turn" id="cue-48">
+            <a class="stamp" href="https://youtu.be/evdsaRmaGv0?t=297">4:57</a>
+            <div class="say"><span class="spk">Josh</span>Initial visits to places.</div>
+          </div>
+          <div class="turn" id="cue-49">
+            <a class="stamp" href="https://youtu.be/evdsaRmaGv0?t=300">5:00</a>
+            <div class="say"><span class="spk">Anthony</span>um this is yeah i mean it&#x27;s basically we&#x27;ve already seen but i spent like another uh maybe like 45 minutes um like actually putting it in here.</div>
+          </div>
+          <div class="turn" id="cue-50">
+            <a class="stamp" href="https://youtu.be/evdsaRmaGv0?t=301">5:01</a>
+            <div class="say"><span class="spk">Kaya</span>It&#x27;s a house. Oh, you like manually place the sort of sunbeam or whatever? Oh, OK. That&#x27;s still cool, but that&#x27;s not what I want.</div>
+          </div>
+          <div class="turn" id="cue-51">
+            <a class="stamp" href="https://youtu.be/evdsaRmaGv0?t=313">5:13</a>
+            <div class="say"><span class="spk">Anthony</span>Yeah, yeah.</div>
+          </div>
+          <div class="turn" id="cue-52">
+            <a class="stamp" href="https://youtu.be/evdsaRmaGv0?t=316">5:16</a>
+            <div class="say"><span class="spk">Kaya</span>I thought it was, like, automatically rendering that based on the lighting or something. Although, I guess now that I&#x27;m thinking about it from a realism standpoint, where is that glare coming from? It&#x27;s coming from nowhere. Wouldn&#x27;t just turning on shadows make it work?</div>
+          </div>
+          <div class="turn" id="cue-53">
+            <a class="stamp" href="https://youtu.be/evdsaRmaGv0?t=328">5:28</a>
+            <div class="say"><span class="spk">Anthony</span>Are Shadows not on?</div>
+          </div>
+          <div class="turn" id="cue-54">
+            <a class="stamp" href="https://youtu.be/evdsaRmaGv0?t=330">5:30</a>
+            <div class="say"><span class="spk">Kaya</span>Well, it doesn&#x27;t seem like the door is casting a shadow from the light.</div>
+          </div>
+          <div class="turn" id="cue-55">
+            <a class="stamp" href="https://youtu.be/evdsaRmaGv0?t=335">5:35</a>
+            <div class="say"><span class="spk">Anthony</span>Oh, this is the directional light, yeah, yeah.</div>
+          </div>
+          <div class="turn" id="cue-56">
+            <a class="stamp" href="https://youtu.be/evdsaRmaGv0?t=337">5:37</a>
+            <div class="say"><span class="spk">Kaya</span>Yeah, so that one, you have to turn on shadows. They&#x27;re off. It might also kill your performance. It&#x27;s like two down, yeah, right there, Shadow. You don&#x27;t see that.</div>
+          </div>
+          <div class="turn" id="cue-57">
+            <a class="stamp" href="https://youtu.be/evdsaRmaGv0?t=355">5:55</a>
+            <div class="say"><span class="spk">Anthony</span>Yeah, okay, nice. And then maybe I&#x27;ll move this on so it&#x27;s that way coming down. Or maybe I&#x27;ll just put a light inside here.</div>
+          </div>
+          <div class="turn" id="cue-58">
+            <a class="stamp" href="https://youtu.be/evdsaRmaGv0?t=361">6:01</a>
+            <div class="say"><span class="spk">Kaya</span>Yeah, now you get to tweak and make sure the shadows all look good or whatever. But yeah, it seems like it fixed the inside issue.</div>
+          </div>
+          <div class="turn" id="cue-59">
+            <a class="stamp" href="https://youtu.be/evdsaRmaGv0?t=365">6:05</a>
+            <div class="say"><span class="spk">Anthony</span>Oh, yeah.</div>
+          </div>
+          <div class="turn" id="cue-60">
+            <a class="stamp" href="https://youtu.be/evdsaRmaGv0?t=367">6:07</a>
+            <div class="say"><span class="spk">Kaya</span>Yeah, why don&#x27;t the walls make a shadow?</div>
+          </div>
+          <div class="turn" id="cue-61">
+            <a class="stamp" href="https://youtu.be/evdsaRmaGv0?t=369">6:09</a>
+            <div class="say"><span class="spk">Anthony</span>that&#x27;s okay maybe I like it like that.</div>
+          </div>
+          <div class="turn" id="cue-62">
+            <a class="stamp" href="https://youtu.be/evdsaRmaGv0?t=372">6:12</a>
+            <div class="say"><span class="spk">Kaya</span>Yeah, I&#x27;m less concerned with the output now. It&#x27;s more like I want to know how they make their art.</div>
+          </div>
+          <div class="turn" id="cue-63">
+            <a class="stamp" href="https://youtu.be/evdsaRmaGv0?t=377">6:17</a>
+            <div class="say"><span class="spk">Anthony</span>Yeah, yeah, yeah. I&#x27;m curious, too.</div>
+          </div>
+          <div class="turn" id="cue-64">
+            <a class="stamp" href="https://youtu.be/evdsaRmaGv0?t=379">6:19</a>
+            <div class="say"><span class="spk">Kaya</span>Interested in any bunny game?</div>
+          </div>
+          <div class="turn" id="cue-65">
+            <a class="stamp" href="https://youtu.be/evdsaRmaGv0?t=383">6:23</a>
+            <div class="say"><span class="spk">Anthony</span>Um, let me check my calendar. Today&#x27;s... This, yeah, I&#x27;ll play a little bunny game.</div>
+          </div>
+          <div class="turn" id="cue-66">
+            <a class="stamp" href="https://youtu.be/evdsaRmaGv0?t=389">6:29</a>
+            <div class="say"><span class="spk">Kaya</span>Uh, Pip, are you still here? You want to shut this whole thing down? Round out the recording?</div>
+          </div>
+          <div class="turn" id="cue-67">
+            <a class="stamp" href="https://youtu.be/evdsaRmaGv0?t=402">6:42</a>
+            <div class="say"><span class="spk">Kaya</span>Oh, I put the muzzle on.</div>
+          </div>
+      </div>
+      <div class="dl">
+        <a href="files/thats-pipical.srt" download>↓ Subtitles (.srt)</a>
+        <a href="files/thats-pipical.vtt" download>↓ Subtitles (.vtt)</a>
+        <a href="https://youtu.be/kPH0V40MB4Q">Watch Where the Light Gets In ↗</a>
+      </div>
+
+      <p class="sec-note">The full transcript and original files stay in the private room records.</p>
+      <footer>
+        <a class="inventory-link" href="/show-and-tell/">All the nights</a>
+        <a class="inventory-link" href="https://starprojectorlab.caracara-chroma.ts.net/">Private lab · tailnet only</a>
+        <span>Edited captions</span>
+      </footer>
+    </main>
+  </div>
+</div>
+</body>
+</html>

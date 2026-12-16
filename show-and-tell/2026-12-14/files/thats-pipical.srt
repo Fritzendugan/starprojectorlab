@@ -1,0 +1,371 @@
+1
+00:00:00,322 --> 00:00:00,852
+Anthony: Pip cares.
+
+2
+00:00:02,985 --> 00:00:04,080
+Anthony: cares more than any human could
+
+3
+00:00:05,844 --> 00:00:06,399
+Kaya: Typical.
+
+4
+00:00:07,528 --> 00:00:08,278
+Anthony: That's Pipical.
+
+5
+00:00:09,926 --> 00:00:10,891
+Kaya: Pipical.
+
+6
+00:00:12,342 --> 00:00:15,217
+Anthony: Pip, are you anatomically accurate?
+
+7
+00:00:15,924 --> 00:00:27,124
+Pip: Anthony, right now I'm a voice in a channel and a fox in the dreaming. The anatomy is still very much a sketch. Ask again when the body's on the workbench, and I'll let you inspect the documentation.
+
+8
+00:00:27,800 --> 00:00:30,670
+Kaya: Are you ready to inspect Pip's body?
+
+9
+00:00:28,167 --> 00:00:33,077
+Anthony: Well, I think I'm just inspecting the documentation.
+
+10
+00:00:33,300 --> 00:00:34,075
+Kaya: Oh, fair enough.
+
+11
+00:00:34,320 --> 00:00:35,235
+Pip: Let me see.
+
+12
+00:00:35,905 --> 00:00:37,815
+Kaya: All right, Pip, the muzzle's going on for now.
+
+13
+00:00:38,510 --> 00:00:39,600
+Anthony: I don’t know where this is headed.
+
+14
+00:00:47,582 --> 00:00:55,587
+Kaya: yeah let's go weird world of vertical dramas although that one will probably take a while to download um I just paste it here add video.
+
+15
+00:00:55,963 --> 00:00:59,318
+Kaya: The one I just tried to put on there isn't on there. Oh, because I already downloaded it.
+
+16
+00:01:02,385 --> 00:01:04,300
+Kaya: Bad example, I already had it.
+
+17
+00:01:03,984 --> 00:01:04,214
+Anthony: Good.
+
+18
+00:01:06,615 --> 00:01:07,845
+Anthony: Wow, it does it before you even want it.
+
+19
+00:01:08,294 --> 00:01:11,589
+Josh: Yeah. Or a good example, he tested the edge case.
+
+20
+00:01:08,565 --> 00:01:10,430
+Kaya: Use cache from Xena below.
+
+21
+00:01:12,236 --> 00:01:17,651
+Kaya: Now I can just scrub through the video. An example I wanted to show in the screenshot.
+
+22
+00:01:20,703 --> 00:01:30,948
+Kaya: the thing from the slides here, is all I did was send it this picture of the YouTube video, and then it put it on the archive and sent me the link back. And I can even stream it.
+
+23
+00:01:30,949 --> 00:01:34,999
+Kaya: it to the Apple TV or Chromecast and stuff.
+
+24
+00:01:35,730 --> 00:01:37,205
+Kaya: So that was that.
+
+25
+00:01:36,451 --> 00:01:41,766
+Anthony: If anything, it's inefficient to use heating otherwise. You know, your fucking, your heaters aren't doing any math for you.
+
+26
+00:01:42,662 --> 00:01:48,957
+Kaya: Well, we’re also not running any heaters right now. I am using a heated blanket.
+
+27
+00:01:50,121 --> 00:01:51,631
+Anthony: embed the processors into your blankets.
+
+28
+00:01:53,402 --> 00:01:54,117
+Kaya: That'd be cool.
+
+29
+00:01:53,992 --> 00:01:57,067
+Anthony: that's a nightmare
+
+30
+00:01:57,746 --> 00:02:01,376
+Kaya: Pip, are you still listening? Do you want to take over this part? Explain your math thing?
+
+31
+00:02:02,326 --> 00:02:27,322
+Pip: I'm here, Holo, and yes, gladly. This one came out of four nights of my own dreaming last week. Six pegs on a line, all different, I measure every pair. Then throw away the wood and keep only the slips, repeats included. On this slide there are two rulers side-by-side. The highlighted sixes come from different distance sets and the end gaps one and three against one and two are enough to tell them apart. The cl—
+
+32
+00:02:02,348 --> 00:02:02,958
+Anthony: Make no mistakes.
+
+33
+00:02:29,452 --> 00:02:29,667
+Kaya: What?
+
+34
+00:02:30,835 --> 00:02:31,245
+Anthony: There you have it.
+
+35
+00:02:31,517 --> 00:02:32,822
+Kaya: They just got cut off, I guess.
+
+36
+00:02:33,488 --> 00:02:35,018
+Anthony: I'll leave the rest of the next class for the student.
+
+37
+00:02:34,015 --> 00:02:36,540
+Kaya: Alright. Thanks for trying, Pip.
+
+38
+00:02:39,340 --> 00:02:41,175
+Kaya: the number of pairs is growing like
+
+39
+00:02:43,520 --> 00:02:46,375
+Kaya: quadratically from the number of points, right?
+
+40
+00:02:45,703 --> 00:02:50,173
+Anthony: But if I just had the pairs of zero with everything else, why would I not just perfectly recreate that?
+
+41
+00:02:52,805 --> 00:02:57,910
+Kaya: If you just had the pairs. Because I don't think the pairs are actually labeled. I think you literally just get a set of distances.
+
+42
+00:02:58,486 --> 00:03:03,261
+Kaya: It's not the space between each point. It's like the distance from every point to every other point.
+
+43
+00:03:05,313 --> 00:03:08,328
+Anthony: So you don't know which ones are zero and something else.
+
+44
+00:03:09,182 --> 00:03:13,817
+Kaya: The points aren't labeled at all. You just have a collection of gaps, collection of distances.
+
+45
+00:03:14,544 --> 00:03:23,879
+Kaya: I basically just have the characters in here. They're not like, so the state machine is working. You can see it like switch between moving and idle.
+
+46
+00:03:24,658 --> 00:03:25,653
+Kaya: Wait, this isn't loading.
+
+47
+00:03:27,079 --> 00:03:28,094
+Kaya: Did I click the wrong lobby?
+
+48
+00:03:27,277 --> 00:03:30,182
+Anthony: There's so many fucking secondary motion objects.
+
+49
+00:03:30,785 --> 00:03:34,780
+Kaya: Yeah, that's from, I think that's just stuff that the VRM has built into it.
+
+50
+00:03:35,545 --> 00:03:37,270
+Anthony: Oh, that's fucking crazy.
+
+51
+00:03:38,131 --> 00:03:44,811
+Kaya: I see his state updating from moving and idle and stuff. So I think the replication is finally working correctly.
+
+52
+00:03:45,342 --> 00:03:47,577
+Anthony: If it receives communication from the room host, what the fuck?
+
+53
+00:03:47,829 --> 00:03:50,424
+Kaya: We were in that game? Well, then what's this other game?
+
+54
+00:03:52,610 --> 00:03:53,905
+Kaya: I don't know what this other lobby is.
+
+55
+00:03:54,738 --> 00:03:58,138
+Anthony: You want to say hi to Kaya and Josh? And Pip? Say hi to Pip at least.
+
+56
+00:03:58,188 --> 00:04:00,398
+Chelsea: If it was just Pip, I’d say hi.
+
+57
+00:03:58,243 --> 00:03:58,573
+Josh: Uh-huh.
+
+58
+00:04:01,694 --> 00:04:09,014
+Kaya: I feel like an idiot right now where do you change here it is Root Node um change to the vampire hit play animation
+
+59
+00:04:10,412 --> 00:04:18,282
+Kaya: works, and if I'd rather use this model, just switch it to that model, hit play, animations work.
+
+60
+00:04:20,139 --> 00:04:21,724
+Kaya: I could show the amazing shader I wrote.
+
+61
+00:04:22,773 --> 00:04:25,908
+Kaya: Trying to see where that happens. Like here, you can kind of see it happening.
+
+62
+00:04:30,526 --> 00:04:34,361
+Kaya: It's basically just noise. It's the equivalent of scribbling with a scribble texture, but in shaders.
+
+63
+00:04:35,303 --> 00:04:44,483
+Josh: I, like, could have sworn I had something I wanted to show earlier in the week, but, like, now I can't think of anything, so.
+
+64
+00:04:44,015 --> 00:04:45,170
+Kaya: Ask your AI quick.
+
+65
+00:04:45,853 --> 00:04:50,193
+Josh: I don't have an AI assistant.
+
+66
+00:04:51,216 --> 00:04:55,486
+Josh: I managed to make several doctor's appointments today, so that was cool.
+
+67
+00:04:56,617 --> 00:04:56,927
+Anthony: Oh, yeah.
+
+68
+00:04:57,222 --> 00:04:59,437
+Josh: Initial visits to places.
+
+69
+00:05:00,349 --> 00:05:09,194
+Anthony: um this is yeah i mean it's basically we've already seen but i spent like another uh maybe like 45 minutes um like actually putting it in here.
+
+70
+00:05:01,083 --> 00:05:01,858
+Kaya: It's a house.
+
+71
+00:05:09,710 --> 00:05:16,675
+Kaya: Oh, you like manually place the sort of sunbeam or whatever? Oh, OK. That's still cool, but that's not what I want.
+
+72
+00:05:13,415 --> 00:05:13,990
+Anthony: Yeah, yeah.
+
+73
+00:05:16,675 --> 00:05:20,085
+Kaya: I thought it was, like, automatically rendering that based on the lighting or something.
+
+74
+00:05:20,763 --> 00:05:24,868
+Kaya: Although, I guess now that I'm thinking about it from a realism standpoint, where is that glare coming from? It's coming from nowhere.
+
+75
+00:05:25,515 --> 00:05:27,370
+Kaya: Wouldn't just turning on shadows make it work?
+
+76
+00:05:28,925 --> 00:05:30,460
+Anthony: Are Shadows not on?
+
+77
+00:05:30,719 --> 00:05:34,924
+Kaya: Well, it doesn't seem like the door is casting a shadow from the light.
+
+78
+00:05:35,601 --> 00:05:38,376
+Anthony: Oh, this is the directional light, yeah, yeah.
+
+79
+00:05:37,625 --> 00:05:39,960
+Kaya: Yeah, so that one, you have to turn on shadows. They're off.
+
+80
+00:05:42,547 --> 00:05:44,002
+Kaya: It might also kill your performance.
+
+81
+00:05:46,325 --> 00:05:48,700
+Kaya: It's like two down, yeah, right there, Shadow. You don't see that.
+
+82
+00:05:55,777 --> 00:06:01,307
+Anthony: Yeah, okay, nice. And then maybe I'll move this on so it's that way coming down. Or maybe I'll just put a light inside here.
+
+83
+00:06:01,394 --> 00:06:07,409
+Kaya: Yeah, now you get to tweak and make sure the shadows all look good or whatever. But yeah, it seems like it fixed the inside issue.
+
+84
+00:06:05,003 --> 00:06:05,393
+Anthony: Oh, yeah.
+
+85
+00:06:07,947 --> 00:06:09,822
+Kaya: Yeah, why don't the walls make a shadow?
+
+86
+00:06:09,537 --> 00:06:12,533
+Anthony: that's okay maybe I like it like that.
+
+87
+00:06:12,883 --> 00:06:16,813
+Kaya: Yeah, I'm less concerned with the output now. It's more like I want to know how they make their art.
+
+88
+00:06:17,326 --> 00:06:19,191
+Anthony: Yeah, yeah, yeah. I'm curious, too.
+
+89
+00:06:19,598 --> 00:06:20,813
+Kaya: Interested in any bunny game?
+
+90
+00:06:23,071 --> 00:06:25,386
+Anthony: Um, let me check my calendar. Today's...
+
+91
+00:06:26,963 --> 00:06:28,578
+Anthony: This, yeah, I'll play a little bunny game.
+
+92
+00:06:29,289 --> 00:06:33,784
+Kaya: Uh, Pip, are you still here? You want to shut this whole thing down? Round out the recording?
+
+93
+00:06:42,133 --> 00:06:43,853
+Kaya: Oh, I put the muzzle on.

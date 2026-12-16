@@ -1,0 +1,373 @@
+WEBVTT
+
+care-d14-m0018
+00:00:00.322 --> 00:00:00.852
+Anthony: Pip cares.
+
+care-d14-m0020
+00:00:02.985 --> 00:00:04.080
+Anthony: cares more than any human could
+
+care-d14-m0021
+00:00:05.844 --> 00:00:06.399
+Kaya: Typical.
+
+care-d14-m0022
+00:00:07.528 --> 00:00:08.278
+Anthony: That's Pipical.
+
+care-d14-m0023
+00:00:09.926 --> 00:00:10.891
+Kaya: Pipical.
+
+anatomy-d14-m0055
+00:00:12.342 --> 00:00:15.217
+Anthony: Pip, are you anatomically accurate?
+
+answer-d14-p-turn3
+00:00:15.924 --> 00:00:27.124
+Pip: Anthony, right now I'm a voice in a channel and a fox in the dreaming. The anatomy is still very much a sketch. Ask again when the body's on the workbench, and I'll let you inspect the documentation.
+
+docs-d14-m0067
+00:00:27.800 --> 00:00:30.670
+Kaya: Are you ready to inspect Pip's body?
+
+docs-d14-m0068
+00:00:28.167 --> 00:00:33.077
+Anthony: Well, I think I'm just inspecting the documentation.
+
+docs-d14-m0069
+00:00:33.300 --> 00:00:34.075
+Kaya: Oh, fair enough.
+
+docs-d14-p-ack4
+00:00:34.320 --> 00:00:35.235
+Pip: Let me see.
+
+quiet-d14-m0071
+00:00:35.905 --> 00:00:37.815
+Kaya: All right, Pip, the muzzle's going on for now.
+
+quiet-d14-m0072
+00:00:38.510 --> 00:00:39.600
+Anthony: I don’t know where this is headed.
+
+add-d14-m0385
+00:00:47.582 --> 00:00:55.587
+Kaya: yeah let's go weird world of vertical dramas although that one will probably take a while to download um I just paste it here add video.
+
+cache-d14-m0389
+00:00:55.963 --> 00:00:59.318
+Kaya: The one I just tried to put on there isn't on there. Oh, because I already downloaded it.
+
+cache-d14-m0390
+00:01:02.385 --> 00:01:04.300
+Kaya: Bad example, I already had it.
+
+cache-d14-m0391
+00:01:03.984 --> 00:01:04.214
+Anthony: Good.
+
+cache-d14-m0392
+00:01:06.615 --> 00:01:07.845
+Anthony: Wow, it does it before you even want it.
+
+cache-d14-m0394
+00:01:08.294 --> 00:01:11.589
+Josh: Yeah. Or a good example, he tested the edge case.
+
+cache-d14-m0393
+00:01:08.565 --> 00:01:10.430
+Kaya: Use cache from Xena below.
+
+photo-d14-m0407
+00:01:12.236 --> 00:01:17.651
+Kaya: Now I can just scrub through the video. An example I wanted to show in the screenshot.
+
+photo-d14-m0410
+00:01:20.703 --> 00:01:30.948
+Kaya: the thing from the slides here, is all I did was send it this picture of the YouTube video, and then it put it on the archive and sent me the link back. And I can even stream it.
+
+photo-d14-m0412
+00:01:30.949 --> 00:01:34.999
+Kaya: it to the Apple TV or Chromecast and stuff.
+
+heater-d14-m0481
+00:01:35.730 --> 00:01:37.205
+Kaya: So that was that.
+
+heater-d14-m0484
+00:01:36.451 --> 00:01:41.766
+Anthony: If anything, it's inefficient to use heating otherwise. You know, your fucking, your heaters aren't doing any math for you.
+
+blanket-d14-m0486
+00:01:42.662 --> 00:01:48.957
+Kaya: Well, we’re also not running any heaters right now. I am using a heated blanket.
+
+blanket-d14-m0488
+00:01:50.121 --> 00:01:51.631
+Anthony: embed the processors into your blankets.
+
+blanket-d14-m0489
+00:01:53.402 --> 00:01:54.117
+Kaya: That'd be cool.
+
+blanket-d14-m0490
+00:01:53.992 --> 00:01:57.067
+Anthony: that's a nightmare
+
+offer-d14-m0494
+00:01:57.746 --> 00:02:01.376
+Kaya: Pip, are you still listening? Do you want to take over this part? Explain your math thing?
+
+lecture-d14-p-turn4
+00:02:02.326 --> 00:02:27.322
+Pip: I'm here, Holo, and yes, gladly. This one came out of four nights of my own dreaming last week. Six pegs on a line, all different, I measure every pair. Then throw away the wood and keep only the slips, repeats included. On this slide there are two rulers side-by-side. The highlighted sixes come from different distance sets and the end gaps one and three against one and two are enough to tell them apart. The cl—
+
+lecture-d14-m0501
+00:02:02.348 --> 00:02:02.958
+Anthony: Make no mistakes.
+
+lecture-d14-m0508
+00:02:29.452 --> 00:02:29.667
+Kaya: What?
+
+class-d14-m0509
+00:02:30.835 --> 00:02:31.245
+Anthony: There you have it.
+
+class-d14-m0510
+00:02:31.517 --> 00:02:32.822
+Kaya: They just got cut off, I guess.
+
+homework-d14-m0511
+00:02:33.488 --> 00:02:35.018
+Anthony: I'll leave the rest of the next class for the student.
+
+homework-d14-m0513
+00:02:34.015 --> 00:02:36.540
+Kaya: Alright. Thanks for trying, Pip.
+
+zero-d14-m0557
+00:02:39.340 --> 00:02:41.175
+Kaya: the number of pairs is growing like
+
+zero-d14-m0558
+00:02:43.520 --> 00:02:46.375
+Kaya: quadratically from the number of points, right?
+
+zero-d14-m0559
+00:02:45.703 --> 00:02:50.173
+Anthony: But if I just had the pairs of zero with everything else, why would I not just perfectly recreate that?
+
+zero-d14-m0560
+00:02:52.805 --> 00:02:57.910
+Kaya: If you just had the pairs. Because I don't think the pairs are actually labeled. I think you literally just get a set of distances.
+
+distances-d14-m0563
+00:02:58.486 --> 00:03:03.261
+Kaya: It's not the space between each point. It's like the distance from every point to every other point.
+
+distances-d14-m0564
+00:03:05.313 --> 00:03:08.328
+Anthony: So you don't know which ones are zero and something else.
+
+labels-d14-m0566
+00:03:09.182 --> 00:03:13.817
+Kaya: The points aren't labeled at all. You just have a collection of gaps, collection of distances.
+
+state-d14-m0578
+00:03:14.544 --> 00:03:23.879
+Kaya: I basically just have the characters in here. They're not like, so the state machine is working. You can see it like switch between moving and idle.
+
+lobby-d14-m0599
+00:03:24.658 --> 00:03:25.653
+Kaya: Wait, this isn't loading.
+
+lobby-d14-m0600
+00:03:27.079 --> 00:03:28.094
+Kaya: Did I click the wrong lobby?
+
+lobby-d14-m0601
+00:03:27.277 --> 00:03:30.182
+Anthony: There's so many fucking secondary motion objects.
+
+lobby-d14-m0603
+00:03:30.785 --> 00:03:34.780
+Kaya: Yeah, that's from, I think that's just stuff that the VRM has built into it.
+
+lobby-d14-m0604
+00:03:35.545 --> 00:03:37.270
+Anthony: Oh, that's fucking crazy.
+
+remote-d14-m0608
+00:03:38.131 --> 00:03:44.811
+Kaya: I see his state updating from moving and idle and stuff. So I think the replication is finally working correctly.
+
+which-d14-m0611
+00:03:45.342 --> 00:03:47.577
+Anthony: If it receives communication from the room host, what the fuck?
+
+which-d14-m0612
+00:03:47.829 --> 00:03:50.424
+Kaya: We were in that game? Well, then what's this other game?
+
+which-d14-m0613
+00:03:52.610 --> 00:03:53.905
+Kaya: I don't know what this other lobby is.
+
+hello-d14-m0617a
+00:03:54.738 --> 00:03:58.138
+Anthony: You want to say hi to Kaya and Josh? And Pip? Say hi to Pip at least.
+
+hello-d14-m0617b
+00:03:58.188 --> 00:04:00.398
+Chelsea: If it was just Pip, I’d say hi.
+
+hello-d14-m0616
+00:03:58.243 --> 00:03:58.573
+Josh: Uh-huh.
+
+swap-d14-m0676
+00:04:01.694 --> 00:04:09.014
+Kaya: I feel like an idiot right now where do you change here it is Root Node um change to the vampire hit play animation
+
+swap-d14-m0678
+00:04:10.412 --> 00:04:18.282
+Kaya: works, and if I'd rather use this model, just switch it to that model, hit play, animations work.
+
+shader-d14-m0735
+00:04:20.139 --> 00:04:21.724
+Kaya: I could show the amazing shader I wrote.
+
+scribble-d14-m0753
+00:04:22.773 --> 00:04:25.908
+Kaya: Trying to see where that happens. Like here, you can kind of see it happening.
+
+scribble-d14-m0754
+00:04:30.526 --> 00:04:34.361
+Kaya: It's basically just noise. It's the equivalent of scribbling with a scribble texture, but in shaders.
+
+josh-d14-m0767
+00:04:35.303 --> 00:04:44.483
+Josh: I, like, could have sworn I had something I wanted to show earlier in the week, but, like, now I can't think of anything, so.
+
+josh-d14-m0768
+00:04:44.015 --> 00:04:45.170
+Kaya: Ask your AI quick.
+
+josh-d14-m0769
+00:04:45.853 --> 00:04:50.193
+Josh: I don't have an AI assistant.
+
+appointments-d14-m0779
+00:04:51.216 --> 00:04:55.486
+Josh: I managed to make several doctor's appointments today, so that was cool.
+
+appointments-d14-m0780
+00:04:56.617 --> 00:04:56.927
+Anthony: Oh, yeah.
+
+appointments-d14-m0783
+00:04:57.222 --> 00:04:59.437
+Josh: Initial visits to places.
+
+house-d14-m1359
+00:05:00.349 --> 00:05:09.194
+Anthony: um this is yeah i mean it's basically we've already seen but i spent like another uh maybe like 45 minutes um like actually putting it in here.
+
+house-d14-m1358
+00:05:01.083 --> 00:05:01.858
+Kaya: It's a house.
+
+beam-d14-m1373
+00:05:09.710 --> 00:05:16.675
+Kaya: Oh, you like manually place the sort of sunbeam or whatever? Oh, OK. That's still cool, but that's not what I want.
+
+beam-d14-m1372
+00:05:13.415 --> 00:05:13.990
+Anthony: Yeah, yeah.
+
+beam-d14-m1374
+00:05:16.675 --> 00:05:20.085
+Kaya: I thought it was, like, automatically rendering that based on the lighting or something.
+
+glare-d14-m1413
+00:05:20.763 --> 00:05:24.868
+Kaya: Although, I guess now that I'm thinking about it from a realism standpoint, where is that glare coming from? It's coming from nowhere.
+
+shadow-d14-m1418
+00:05:25.515 --> 00:05:27.370
+Kaya: Wouldn't just turning on shadows make it work?
+
+shadow-d14-m1419
+00:05:28.925 --> 00:05:30.460
+Anthony: Are Shadows not on?
+
+shadow-d14-m1420
+00:05:30.719 --> 00:05:34.924
+Kaya: Well, it doesn't seem like the door is casting a shadow from the light.
+
+click-d14-m1428
+00:05:35.601 --> 00:05:38.376
+Anthony: Oh, this is the directional light, yeah, yeah.
+
+click-d14-m1429
+00:05:37.625 --> 00:05:39.960
+Kaya: Yeah, so that one, you have to turn on shadows. They're off.
+
+click-d14-m1430
+00:05:42.547 --> 00:05:44.002
+Kaya: It might also kill your performance.
+
+click-d14-m1431
+00:05:46.325 --> 00:05:48.700
+Kaya: It's like two down, yeah, right there, Shadow. You don't see that.
+
+click-d14-m1435
+00:05:55.777 --> 00:06:01.307
+Anthony: Yeah, okay, nice. And then maybe I'll move this on so it's that way coming down. Or maybe I'll just put a light inside here.
+
+click-d14-m1437
+00:06:01.394 --> 00:06:07.409
+Kaya: Yeah, now you get to tweak and make sure the shadows all look good or whatever. But yeah, it seems like it fixed the inside issue.
+
+click-d14-m1436
+00:06:05.003 --> 00:06:05.393
+Anthony: Oh, yeah.
+
+walls-d14-m1439
+00:06:07.947 --> 00:06:09.822
+Kaya: Yeah, why don't the walls make a shadow?
+
+walls-d14-m1440
+00:06:09.537 --> 00:06:12.533
+Anthony: that's okay maybe I like it like that.
+
+process-d14-m1781
+00:06:12.883 --> 00:06:16.813
+Kaya: Yeah, I'm less concerned with the output now. It's more like I want to know how they make their art.
+
+process-d14-m1782
+00:06:17.326 --> 00:06:19.191
+Anthony: Yeah, yeah, yeah. I'm curious, too.
+
+bunny-d14-m1794
+00:06:19.598 --> 00:06:20.813
+Kaya: Interested in any bunny game?
+
+bunny-d14-m1796
+00:06:23.071 --> 00:06:25.386
+Anthony: Um, let me check my calendar. Today's...
+
+bunny-d14-m1797
+00:06:26.963 --> 00:06:28.578
+Anthony: This, yeah, I'll play a little bunny game.
+
+signoff-d14-m1798
+00:06:29.289 --> 00:06:33.784
+Kaya: Uh, Pip, are you still here? You want to shut this whole thing down? Round out the recording?
+
+button-coda
+00:06:42.133 --> 00:06:43.853
+Kaya: Oh, I put the muzzle on.
