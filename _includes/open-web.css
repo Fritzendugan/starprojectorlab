@@ -25,13 +25,35 @@ footer > .spl-build:first-child {margin-inline-start:0}
 .spl-canvas a.spl-build:any-link {background:#171120e6; padding:0 10px; border-radius:8px 0 0}
 @media(max-width:680px) {
   .topbar:has(> .spl-build) {gap:0 10px; min-height:44px}
-  .topbar:has(> .spl-build) .crumb span {margin:0 4px}
-  :is(.directory-page,.home-page) .topbar:has(> .spl-build) .crumb {display:none}
+  .home-page .topbar:has(> .spl-build) .crumb {display:none}
   .home-page .topbar a:not(.spl-build) {font-size:11px}
 }
 @media(max-width:420px) {
   .home-page .topbar .browse-long {display:none}
   .topbar:has(> .spl-build) {padding-inline:14px}
-  .topbar:has(> .spl-build) .crumb {flex:1; min-width:0; padding-block:5px}
+  .topbar:has(> .spl-build) .crumb {column-gap:5px}
   .topbar > a.spl-build:any-link {font-size:10px; gap:4px}
+}
+
+/* Smaller mastheads and archive labels use the colours of their own editions. */
+.spl-trail a:any-link {
+  display:inline-flex; align-items:center; min-height:28px; border:0; color:inherit;
+  text-decoration:underline; text-decoration-thickness:1px; text-underline-offset:.28em;
+}
+.spl-trail a:is(:hover,:focus-visible) {text-decoration-thickness:2px}
+.spl-trail a:focus-visible {outline:2px solid currentColor; outline-offset:2px}
+.topbar .brand.spl-trail {flex-wrap:wrap; gap:0 8px}
+.topbar .brand.spl-trail a {gap:8px; min-height:40px}
+.mast.spl-trail {flex-wrap:wrap; row-gap:0}
+.mast.spl-trail nav {white-space:nowrap}
+@media(max-width:380px) {
+  .spl-trail.kicker {letter-spacing:.055em; font-size:.75rem}
+  .topbar .brand.spl-trail {column-gap:5px}
+  .topbar .brand.spl-trail, .topbar .brand.spl-trail a {font-size:12px}
+  .topbar .brand.spl-trail a {gap:5px}
+  .topbar .brand.spl-trail img {width:24px; height:24px}
+  .tag.spl-trail {text-wrap:balance}
+}
+@media(min-width:761px) and (max-width:850px) {
+  .home-page .topbar .browse-long {display:none}
 }

@@ -28,7 +28,24 @@ svg{fill:none;stroke:currentColor;stroke-width:1.7;stroke-linecap:round;stroke-l
 .workspace::before{content:'';position:absolute;z-index:-1;pointer-events:none;top:0;right:0;width:min(100%,735px);height:240px;opacity:.82;background-image:linear-gradient(90deg,var(--bg) 20%,transparent 62%),linear-gradient(0deg,var(--bg),transparent 35%),linear-gradient(rgb(0 0 0 / .5),rgb(0 0 0 / .5)),url('assets/mw-cabin-night.webp');background-size:100% 100%,100% 100%,100% 100%,100% 100%;background-position:center,center,center,right top;background-repeat:no-repeat}
 .table-wrap{background:var(--surface)}
 .topbar{height:52px;border-bottom:1px solid var(--line);display:flex;justify-content:space-between;align-items:center;padding:0 38px;font:10px var(--mono);letter-spacing:.09em}
-.crumb{color:var(--muted)}.crumb span{color:var(--dim);margin:0 12px}.private-mark{color:var(--green)}
+.crumb{display:flex;align-items:center;flex-wrap:wrap;gap:0 16px;color:var(--muted)}
+.crumb [aria-hidden]{color:var(--dim)}
+.crumb [aria-current]{white-space:nowrap}
+.topbar .crumb a:any-link{display:inline-flex;align-items:center;justify-content:center;min-height:36px;min-width:24px;color:inherit;font:inherit;letter-spacing:inherit;white-space:nowrap;text-decoration:underline;text-underline-offset:4px;text-decoration-color:var(--dim)}
+.topbar .crumb a:is(:hover,:focus-visible){color:var(--amber);text-decoration-color:currentColor;text-decoration-thickness:2px}
+.topbar .crumb a:focus-visible{outline:2px solid currentColor;outline-offset:2px}
+@media(max-width:760px){
+ .crumb{column-gap:8px}
+ /* Short rails need room for the labels, not empty grid tracks. */
+ .rail nav:has(>.nav:only-child){grid-template-columns:1fr}
+ .rail nav:has(>.nav:nth-child(3):last-child){grid-template-columns:auto auto auto}
+}
+@media(max-width:420px){
+ .rail nav:has(>.nav:nth-child(4):last-child){grid-template-columns:repeat(2,minmax(0,1fr))}
+ .rail nav:has(>.nav:nth-child(3):last-child) .nav{white-space:normal;text-align:center}
+ .topbar:has(.crumb){background-color:var(--bg)}
+}
+.private-mark{color:var(--green)}
 main{padding:30px 38px 18px;max-width:1530px;margin:0 auto}
 .heading-row{display:flex;justify-content:space-between;align-items:center;gap:20px;margin-bottom:24px}
 h1{font:normal clamp(32px,3.1vw,44px)/1.17 Georgia,'Times New Roman',serif;letter-spacing:-.025em;margin:5px 0 10px;text-wrap:balance}

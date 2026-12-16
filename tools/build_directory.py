@@ -194,7 +194,7 @@ layout: null
 <a class="wordmark" href="/"><img class="mark" src="/assets/mw-pipfox.png" alt="" width="48" height="48"><span>STAR-PROJECTOR<br><b>LAB</b></span></a>
 <p class="rail-caption">Every piece has a place.</p><nav aria-label="Directory categories">{nav}</nav>
 <a class="nav all-pages" href="/">← Public window</a></aside>
-<div class="workspace"><header class="topbar"><span class="crumb">SPL <span>/</span> DIRECTORY</span><a href="/">Back to the window</a>{{% include open-web.liquid %}}</header>
+<div class="workspace"><header class="topbar"><nav class="crumb" aria-label="Breadcrumb"><a href="/">SPL</a> <span aria-hidden="true">/</span> <span aria-current="page">DIRECTORY</span></nav>{{% include open-web.liquid %}}</header>
 <main id="main" class="directory-main"><header class="directory-intro"><p class="eyebrow">THE WHOLE SHELF</p>
 <h1>Browse everything.</h1><p>Highlights rotate. These entries stay. Search by title or description, or choose a room.</p></header>
 <form id="directory-search" role="search" hidden>

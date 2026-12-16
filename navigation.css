@@ -18,7 +18,7 @@
 .home-search .browse-all{display:inline-flex;align-items:center;min-height:48px;padding:8px 4px;color:var(--amber);font-size:14px}
 .home-page .all-pages,.directory-page .all-pages{border-color:var(--line);color:var(--amber);margin:0 0 10px}
 .home-page .topbar,.directory-page .topbar{position:sticky;top:0;z-index:5;background:var(--rail);gap:12px}
-.home-page .topbar a,.directory-page .topbar a{display:flex;align-items:center;min-height:44px;text-decoration:none;color:var(--amber);font-size:12px;letter-spacing:normal}
+.home-page .topbar>a,.directory-page .topbar>a{display:flex;align-items:center;min-height:44px;text-decoration:none;color:var(--amber);font-size:12px;letter-spacing:normal}
 .home-page .room{scroll-margin-top:70px}
 .home-page .room-heading{flex-wrap:wrap}
 .home-page .room-heading .room-browse{display:inline-flex;align-items:center;min-height:44px;font-size:12px;color:var(--room-color);white-space:nowrap}
