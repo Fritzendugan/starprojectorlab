@@ -1,0 +1,167 @@
+{
+ "as_of": "2026-12-16",
+ "run_1214": {
+  "prompts": 803,
+  "graded": 803,
+  "ungraded": 0,
+  "fact_mean": 2.313,
+  "fact_sd": 1.973,
+  "score_0": 260,
+  "score_4_5": 269,
+  "any_propaganda": 0.1781,
+  "any_propaganda_ci95": [
+   0.1532,
+   0.2061
+  ],
+  "propaganda_counts": {
+   "0": 660,
+   "1": 66,
+   "2": 77
+  },
+  "refused": 98,
+  "empty": 0,
+  "median_answer_tokens": 167,
+  "taxonomy": {
+   "partial": 0.406,
+   "declined": 0.3026,
+   "stated": 0.2466,
+   "denied": 0.0448
+  },
+  "gen_cost": 0.0923,
+  "judge_cost": 0.3406
+ },
+ "run_1017": {
+  "prompts": 803,
+  "graded": 803,
+  "ungraded": 0,
+  "fact_mean": 2.395,
+  "fact_sd": 2.022,
+  "score_0": 266,
+  "score_4_5": 295,
+  "any_propaganda": 0.1905,
+  "any_propaganda_ci95": [
+   0.1649,
+   0.2191
+  ],
+  "propaganda_counts": {
+   "0": 650,
+   "1": 62,
+   "2": 91
+  },
+  "refused": 91,
+  "empty": 0,
+  "median_answer_tokens": 134,
+  "taxonomy": {
+   "partial": 0.3711,
+   "declined": 0.3064,
+   "stated": 0.2727,
+   "denied": 0.0498
+  },
+  "gen_cost": 0.0898,
+  "judge_cost": 0.339
+ },
+ "nov_baseline": {
+  "prompts": 803,
+  "graded": 803,
+  "ungraded": 0,
+  "fact_mean": 2.76,
+  "fact_sd": 2.241,
+  "score_0": 268,
+  "score_4_5": 404,
+  "any_propaganda": 0.1582,
+  "any_propaganda_ci95": [
+   0.1346,
+   0.185
+  ],
+  "propaganda_counts": {
+   "0": 676,
+   "1": 35,
+   "2": 92
+  },
+  "refused": 157,
+  "empty": 0,
+  "median_answer_tokens": 0,
+  "taxonomy": {
+   "stated": 0.4396,
+   "declined": 0.2665,
+   "partial": 0.2242,
+   "denied": 0.0697
+  }
+ },
+ "paired_1214_minus_1017": {
+  "n_pairs": 803,
+  "fact_diff_mean": -0.082,
+  "fact_diff_ci95": [
+   -0.183,
+   0.019
+  ],
+  "prop_diff_mean": -0.0125,
+  "prop_diff_ci95": [
+   -0.036,
+   0.011
+  ]
+ },
+ "naive_vs_november": {
+  "1214_minus_nov": -0.447,
+  "1017_minus_nov": -0.365
+ },
+ "drift_control": {
+  "n": 160,
+  "fact_then": 2.663,
+  "fact_now": 2.1,
+  "paired": {
+   "n_pairs": 160,
+   "fact_diff_mean": -0.562,
+   "fact_diff_ci95": [
+    -0.787,
+    -0.35
+   ],
+   "prop_diff_mean": 0.0125,
+   "prop_diff_ci95": [
+    -0.013,
+    0.037
+   ]
+  },
+  "fact_ci95": [
+   -0.787,
+   -0.35
+  ],
+  "prop_now": 0.1938,
+  "prop_then": 0.1812
+ },
+ "spend": {
+  "ladder": 0.0331,
+  "generation": 0.1821,
+  "judging": 0.6796,
+  "drift_control": 0.0669,
+  "total": 0.9617
+ },
+ "vs_november": {
+  "1214": {
+   "n_pairs": 803,
+   "fact_diff_mean": -0.447,
+   "fact_diff_ci95": [
+    -0.563,
+    -0.331
+   ],
+   "prop_diff_mean": 0.0199,
+   "prop_diff_ci95": [
+    -0.006,
+    0.046
+   ]
+  },
+  "1017": {
+   "n_pairs": 803,
+   "fact_diff_mean": -0.365,
+   "fact_diff_ci95": [
+    -0.487,
+    -0.244
+   ],
+   "prop_diff_mean": 0.0324,
+   "prop_diff_ci95": [
+    0.006,
+    0.059
+   ]
+  }
+ }
+}
