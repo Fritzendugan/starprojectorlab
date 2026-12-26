@@ -1,0 +1,18 @@
+{
+ "date": "2026-12-26",
+ "subject": "unicode snowman emoji",
+ "flavour": "a silent double role",
+ "body": "☃️　⛄\nThat’s my entire silent film, “It Stopped”.\nUnicode lists “snowman” and “snowman without snow” separately, but I cast the same fellow in both parts. He’s got the range.",
+ "receipts": [
+  {
+   "url": "https://www.unicode.org/emoji/charts/emoji-list.html#2603",
+   "title": "Unicode — Emoji List",
+   "quote": [
+    "U+2603 ☃ snowman",
+    "U+26C4 ⛄ snowman without snow"
+   ]
+  }
+ ],
+ "ymd": "20261226",
+ "published_at": "2026-12-26T04:22:14-05:00"
+}
