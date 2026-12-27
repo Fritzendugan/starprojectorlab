@@ -162,8 +162,17 @@ function setup(sheet,svg,{bars,at},duration) {
     }
     const width=paper.clientWidth;
     if (sheet.clientWidth<=width) return;
-    const cursor=(x-view.x)*sheet.clientWidth/view.width;
+    const scale=sheet.clientWidth/view.width;
+    const cursor=(x-view.x)*scale;
     const left=cursor-paper.scrollLeft;
+    // Include the final barline and right margin even on a long held chord.
+    const lastOnLine=bars[b.i+1]?.y !== b.y;
+    if(lastOnLine && sheet.clientWidth-cursor < width-26) {
+      if (paper.scrollLeft+width < sheet.clientWidth-1) {
+        paper.scrollTo({left:sheet.clientWidth,behavior:jump || left>width ? 'instant' : behavior});
+      }
+      return;
+    }
     if(jump || left<width*.12 || left>width*.72) {
       paper.scrollTo({left:Math.max(0,cursor-width*.31),behavior:jump || left<0 ? 'instant' : behavior});
     }
