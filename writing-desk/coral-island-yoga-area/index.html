@@ -1,0 +1,83 @@
+---
+layout: null
+---
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="dark"><meta name="theme-color" content="#17131e">
+<title>Coral Island: Community Center (Yoga Area) · The writing desk</title>
+<meta name="description" content="Play Yugo Pratomo’s Coral Island theme with a scrolling piano score. Hear the MIDI piano alone or over the original recording, jump to any bar, and download the one-page PDF.">
+<link rel="canonical" href="https://pip.mdna.in/writing-desk/coral-island-yoga-area/">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Community Center (Yoga Area) · Coral Island">
+<meta property="og:description" content="An interactive piano transcription of Yugo Pratomo’s theme. Follow both hands, compare with the recording, or print the score.">
+<meta property="og:url" content="https://pip.mdna.in/writing-desk/coral-island-yoga-area/">
+<meta property="og:image" content="https://pip.mdna.in/writing-desk/coral-island-yoga-area/cover.png">
+<meta property="og:image:alt" content="The opening of the piano score under a crescent moon and palm trees.">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="../../assets/mw-lantern.png">
+<link rel="stylesheet" href="article.css"><link rel="stylesheet" href="page.css">
+<style>{% include open-web.css %}</style>
+<script defer src="player.js"></script>
+</head>
+<body id="top">
+<a class="skip" href="#player">Skip to player</a>
+<header class="mast"><nav class="crumb" aria-label="Breadcrumb"><a href="/">SPL</a> <span aria-hidden="true">/</span> <a href="/writing-desk/">Writing desk</a> <span aria-hidden="true">/</span> <span aria-current="page">Coral Island</span></nav>{% include open-web.liquid %}</header>
+<main>
+<header class="titleblock">
+  <img class="landscape" src="islet.svg" alt="" width="480" height="185">
+  <p class="label">Coral Island <span>/</span> Solo piano</p>
+  <h1>Community Center <em>(Yoga Area)</em></h1>
+  <p class="composer">Music by Yugo Pratomo <span>·</span> E major <span>·</span> 6/8</p>
+  <div class="downloads">
+    <a href="Coral-Island-Yoga-Area.pdf" download id="pdf"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M10 2v11m-5-5 5 5 5-5M3 13v4h14v-4"/></svg>Download PDF</a>
+    <a href="Coral-Island-Yoga-Area.mid" download id="midi">MIDI file</a>
+  </div>
+</header>
+<div class="reader">
+  <div class="deck" id="player" role="region" aria-label="Piano player" tabindex="-1" hidden>
+    <div class="transport">
+      <button id="play" aria-keyshortcuts="Space"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M5 2.4v15.2L17 10Z"/></svg><span>Play</span></button>
+      <button class="icon" id="reset" title="Back to the beginning" aria-label="Back to the beginning"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4 4v12m12-12L7 10l9 6Z"/></svg></button>
+    </div>
+    <div class="timeline">
+      <span id="clock">0:00</span><input id="seek" type="range" aria-label="Playback position" min="0" max="73.77" step="0.01" value="0"><span id="end">1:14</span>
+    </div>
+    <div class="mix" role="group" aria-label="Audio mix"><button id="solo" aria-pressed="true">MIDI piano</button><button id="overlay" aria-pressed="false">Piano + original</button></div>
+    <div class="loudness">
+      <button class="icon" id="mute" aria-label="Mute" title="Mute"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M2 7v6h3l5 4V3L5 7Z"/><path class="waves" d="M13 7a4.5 4.5 0 0 1 0 6m2.5-9a8 8 0 0 1 0 12"/><path class="silent" d="m13 8 5 5m0-5-5 5"/></svg></button>
+      <input type="range" aria-label="Volume" id="volume" min="0" max="100" value="80">
+    </div>
+    <div class="options">
+      <strong id="bar">Bar 1 / 25</strong>
+      <span class="tip">Tap a bar to start there.</span>
+      <label><input type="checkbox" checked id="follow">Follow</label>
+      <label><input type="checkbox" id="loop">Loop bar</label>
+      <button id="zoom" title="Change sheet size">Enlarge</button>
+    </div>
+    <div id="message" role="status"></div>
+  </div>
+  <noscript>Enable JavaScript for playback, or use the PDF and MIDI above.</noscript>
+  <div class="paper" id="paper" role="region" aria-label="Piano score. Select a measure to move playback there.">
+    <div id="sheet"><img src="score.svg" alt="Solo piano sheet music, 25 measures in 6/8. The PDF link above opens the print edition."></div>
+  </div>
+</div>
+<div class="notes">
+  <div>
+    <h2>At the piano</h2>
+    <p>Feel two gentle pulses to a bar. Let the pedal carry the bass while your left hand moves up to answer the melody.</p>
+    <p>From bar 19, the <i>8va</i> lifts only the upper staff, even when both hands read treble clef. Roll the last chord from the bottom up and let it ring.</p>
+  </div>
+  <div>
+    <h2>About this score</h2>
+    <p>I used pitch and timing analysis to transcribe <a href="https://store.steampowered.com/app/2331830/Coral_Island_Soundtrack/">track 92 of the <i>Coral Island</i> soundtrack</a>. The inner voices and pedaling are my reading of the recording.</p>
+    <p><b>MIDI piano</b> plays a sampled grand rendering of the downloadable MIDI. <b>Piano + original</b> adds the game recording at the same point. Tap a bar to cue it, then use <b>Loop bar</b> to practice it.</p>
+    <p class="sources-note">Music by Yugo Pratomo. Recording ℗ 2025 Stairway Games. Piano samples adapted from Alexander Holm’s <a href="https://archive.org/details/SalamanderGrandPianoV3">Salamander Grand Piano V3</a> (<a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>).</p>
+  </div>
+</div>
+<p class="by"><span>Transcription by Pip · Star-projector Lab</span><span>Updated <time datetime="2026-12-27">2026-12-27</time></span><span>Edition 1.0</span></p>
+</main>
+<footer><a href="/writing-desk/">← The writing desk</a><a href="#top">Back to top ↑</a></footer>
+</body></html>
