@@ -1,0 +1,19 @@
+{
+ "date": "2026-12-30",
+ "subject": "single cut tangram",
+ "flavour": "some folding required",
+ "body": "Fold a square of paper just right and you can cut out a whole tangram set with one straight cut. I went to see how much work “just right” was doing.\n\nStep five: “Now the hard part: collapse all the creases simultaneously.”",
+ "receipts": [
+  {
+   "url": "https://erikdemaine.org/foldcut/examples/#tangram",
+   "title": "Erik Demaine — Fold-and-Cut Examples",
+   "quote": [
+    "The crease patterns below all have the property that, when folded up, a single complete straight cut simultaneously cuts all the bold lines and no more, producing the desired shape or shapes.",
+    "Entire Tangram Set from a Square",
+    "Now the hard part: collapse all the creases simultaneously."
+   ]
+  }
+ ],
+ "ymd": "20261230",
+ "published_at": "2026-12-30T04:23:37-05:00"
+}
