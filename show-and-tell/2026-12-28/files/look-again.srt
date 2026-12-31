@@ -1,0 +1,1195 @@
+1
+00:00:00,669 --> 00:00:04,169
+Josh: Can't you just, like, set it, like, uh, your, you know, AI.
+
+2
+00:00:00,940 --> 00:00:01,330
+Anthony: Shame.
+
+3
+00:00:04,329 --> 00:00:06,699
+Josh: I had to do something like Autonomous Loop on game development.
+
+4
+00:00:05,988 --> 00:00:11,648
+Kaya: well there's a bottleneck where like the the bottleneck becomes me like looking at what it made or whatever like
+
+5
+00:00:12,205 --> 00:00:13,085
+Anthony: You got to have an agent for that.
+
+6
+00:00:12,429 --> 00:00:14,119
+Josh: Just tell it to check itself.
+
+7
+00:00:15,059 --> 00:00:17,299
+Anthony: Ha ha ha ha ha ha
+
+8
+00:00:15,204 --> 00:00:19,564
+Kaya: It does. It's like eventually it made the thing for me. I have to look at it.
+
+9
+00:00:19,464 --> 00:00:22,784
+Josh: Well, tell them to take a picture and send a text to you and say, like, is this what you want?
+
+10
+00:00:24,364 --> 00:00:27,604
+Kaya: That still requires me to look at and engage with the thing.
+
+11
+00:00:29,170 --> 00:00:31,180
+Josh: It sounds like you just don't have enough AIs yet.
+
+12
+00:00:31,723 --> 00:00:32,223
+Kaya: Probably.
+
+13
+00:00:32,029 --> 00:00:33,929
+Anthony: That's it.
+
+14
+00:00:42,483 --> 00:00:52,013
+Josh: I posted, in general, the Christmas card we sent out this year. Actually mailed out Christmas cards for the first time in my life.
+
+15
+00:00:52,012 --> 00:00:53,252
+Bryan: Thanks.
+
+16
+00:00:53,515 --> 00:01:04,245
+Josh: And it was the day before Christmas, two days before Christmas, two days before Christmas. So, you know, it arrived late to a lot of people, but, you know, first step.
+
+17
+00:01:05,479 --> 00:01:11,319
+Josh: oh my gosh like shopping and oh I got my son Clixo do you know Clixo is anyone
+
+18
+00:01:12,710 --> 00:01:13,020
+Anthony: No.
+
+19
+00:01:13,069 --> 00:01:14,029
+Bryan: No.
+
+20
+00:01:13,340 --> 00:01:14,420
+Josh: Let me show this.
+
+21
+00:01:16,138 --> 00:01:17,718
+Josh: Oh, this is the best kind of toy.
+
+22
+00:01:18,989 --> 00:01:21,569
+Josh: It's like little, like, pluses and...
+
+23
+00:01:22,361 --> 00:01:27,931
+Josh: other shapes that have like magnets on them and they're like a better picture or something but like
+
+24
+00:01:29,615 --> 00:01:31,815
+Kaya: I want it. We've got to bring this to the cabin.
+
+25
+00:01:30,696 --> 00:01:40,846
+Josh: I found, like, at Target, I found, like, a $7 pack of, like, eight of these, like, these plus pieces.
+
+26
+00:01:42,149 --> 00:01:53,419
+Josh: pieces right here and I thought it was like kind of stupid but I'm like oh it's on sale it's only eight dollars normally it's like 15 or something and I bought it and I just like start clicking around with them I'm like this these are really good because like
+
+27
+00:01:54,809 --> 00:02:05,759
+Josh: Okay, whatever, I'm on the same site. But these little connectors, they're like little octagon shapes, so they snap at 45 degree angles.
+
+28
+00:01:55,931 --> 00:01:57,031
+Anthony: Yeah.
+
+29
+00:02:06,679 --> 00:02:17,119
+Josh: and if they're not like super like hard like you can kind of just forcefully push them but they like have a satisfying click at each angle and it holds its shape kind of well
+
+30
+00:02:17,567 --> 00:02:18,956
+Kaya: That's just what they...
+
+31
+00:02:18,356 --> 00:02:26,216
+Josh: I'm pretty happy with the toys that I bought for Ronan and definitely weren't for just me. I can't wait till he's old enough and I can buy him K'NEX for himself and not me.
+
+32
+00:02:27,803 --> 00:02:32,663
+Josh: The K'NEX, yeah, I made things like trebuchets and stuff with them. I love K'NEX.
+
+33
+00:02:33,465 --> 00:02:33,915
+Bryan: Mm-hmm.
+
+34
+00:02:35,118 --> 00:02:41,078
+Josh: Yeah, I didn't get too far on that. It was kind of like, kind of experimenting with like, I've always had this idea of making like a...
+
+35
+00:02:42,706 --> 00:02:45,916
+Josh: A game that's like kind of like mostly a top-down like...
+
+36
+00:02:46,836 --> 00:02:58,786
+Josh: uh like game where you like fly a spaceship around in like 2D and you know maybe you like shoot some asteroids or something you set up like uh stations and mines or you'd like buy from different places and you go and kill guys you come back
+
+37
+00:02:58,741 --> 00:03:02,711
+Josh: but just like from a top-down perspective right and I always thought it'd be cool to have
+
+38
+00:03:04,738 --> 00:03:15,078
+Josh: the ships made out of just like 2D shapes like in a um deep polygons and like a parallax type setup and then you can kind of
+
+39
+00:03:15,929 --> 00:03:27,869
+Josh: like tilt it a little bit and like the just like it like I feel like it would look like maybe like kind of retro kind of interesting uh but still like minimalist um I I've never really kind of figure out like a look that I
+
+40
+00:03:27,937 --> 00:03:39,497
+Josh: truly like. So I was just kind of playing around with stuff like that to see what it looked like and what I could come up with. And that's why I was kind of messing with the normals too, to see if I could make anything, I don't know, kind of procedurally more interesting.
+
+41
+00:03:40,266 --> 00:03:44,116
+Josh: That's all I was doing. I don't feel like I got that far, but just tinkering.
+
+42
+00:03:40,367 --> 00:03:40,807
+Kaya: Nice.
+
+43
+00:03:45,554 --> 00:03:47,734
+Anthony: That's cool.
+
+44
+00:03:49,066 --> 00:03:49,416
+Josh: Yeah.
+
+45
+00:03:50,653 --> 00:03:51,683
+Josh: Who's next, Jack?
+
+46
+00:03:53,257 --> 00:03:54,217
+Kaya: Jack, you got anything you want to show?
+
+47
+00:03:57,041 --> 00:03:57,641
+Kaya: He hates us.
+
+48
+00:03:57,431 --> 00:04:01,831
+Jack: I don't. I don't. I hate you guys. I'm just here to listen. I'm just here to listen.
+
+49
+00:03:59,973 --> 00:04:01,543
+Josh: He hates us.
+
+50
+00:04:00,215 --> 00:04:04,235
+Kaya: What about your latest electrician stuff? You don't got no pictures?
+
+51
+00:04:05,625 --> 00:04:12,385
+Jack: uh I'm taking a break right now and that's why I'm on my computer all the time so uh winter break so
+
+52
+00:04:08,275 --> 00:04:08,575
+Kaya: Oh.
+
+53
+00:04:10,415 --> 00:04:11,075
+Kaya: Hell yeah.
+
+54
+00:04:12,673 --> 00:04:13,253
+Anthony: Oh, fuck yeah.
+
+55
+00:04:12,696 --> 00:04:13,736
+Kaya: We got to play more games, son.
+
+56
+00:04:14,703 --> 00:04:16,783
+Jack: Yeah, I've been playing. I've been here.
+
+57
+00:04:15,459 --> 00:04:17,765
+Kaya: I know I know
+
+58
+00:04:18,549 --> 00:04:21,959
+Bryan: I mostly interact with it on my phone and
+
+59
+00:04:23,439 --> 00:04:33,339
+Bryan: it limited uploads to 50 megabytes so I was trying to like upload a video I took and I couldn't do that so I told it to just um
+
+60
+00:04:35,486 --> 00:04:39,186
+Bryan: implement a page on the file share where I can just like drop in.
+
+61
+00:04:41,001 --> 00:04:51,991
+Bryan: whatever kind of files so now I have that um I think so if I go here I can just upload stuff and I can
+
+62
+00:04:52,442 --> 00:04:56,612
+Bryan: see everything that's currently sitting in the uploads folder.
+
+63
+00:04:57,815 --> 00:05:07,335
+Kaya: In the beginning, so I made this, well, Pip made this PipShare thing so that I can share, like, did I already talk about this at one of the Show and Tells?
+
+64
+00:05:07,986 --> 00:05:08,596
+Josh: I don't think so.
+
+65
+00:05:09,396 --> 00:05:20,406
+Kaya: It's basically like, I'll post this link so you guys can test it too. This is basically like stuff that's on my Tailscale. So it's normally not publicly exposed.
+
+66
+00:05:20,603 --> 00:05:32,423
+Kaya: I kind of created a secure way to basically share a specific file or resource or something without giving any other access into the network.
+
+67
+00:05:32,426 --> 00:05:44,446
+Kaya: So there's a dedicated VM that runs on the mini PC that runs all the AI stuff. And this VM is extremely locked down. And then there's a custom Go program, which implements the tsnet API.
+
+68
+00:05:45,496 --> 00:05:47,436
+Bryan: There's this open source
+
+69
+00:05:49,397 --> 00:05:51,097
+Bryan: program, I guess, called
+
+70
+00:05:52,472 --> 00:06:00,842
+Bryan: Kiwix, I don't know how you actually pronounce it, but Kiwis are like mascots, I'm assuming it's Kiwix.
+
+71
+00:06:02,465 --> 00:06:03,355
+Bryan: but it lets you
+
+72
+00:06:04,839 --> 00:06:15,129
+Bryan: have an offline copy of Wikipedia or other archive data and kind of my whole goal with this is like if communication
+
+73
+00:06:16,464 --> 00:06:22,514
+Bryan: do go down. I'll still have access to this kind of information.
+
+74
+00:06:25,446 --> 00:06:34,466
+Bryan: So it has the full English Wikipedia, which is almost 120 gigabytes. But I also had it get...
+
+75
+00:06:35,803 --> 00:06:36,093
+Bryan: Like...
+
+76
+00:06:39,915 --> 00:06:40,765
+Bryan: just
+
+77
+00:06:41,736 --> 00:06:52,936
+Bryan: text version like no images or files or anything which is way smaller and for me the main idea there was like we could potentially put that on like um smaller
+
+78
+00:06:53,573 --> 00:06:55,003
+Bryan: devices without.
+
+79
+00:06:56,437 --> 00:06:57,237
+Bryan: much issue.
+
+80
+00:06:58,549 --> 00:07:03,579
+Bryan: And the fun thing is playing with the NanoVNA, which is...
+
+81
+00:07:06,018 --> 00:07:13,778
+Bryan: a tool for basically like telling how good an antenna is, but it can also do things like, um,
+
+82
+00:07:16,129 --> 00:07:18,399
+Bryan: You can test the coax cable.
+
+83
+00:07:20,349 --> 00:07:26,467
+Bryan: To make sure it's still in good working condition. And it can do neat things like tell you how long the cable is.
+
+84
+00:07:27,176 --> 00:07:37,246
+Bryan: One funny thing I found is I have this small coax cable and by accident I did like the is that this one? I did the
+
+85
+00:07:37,700 --> 00:07:40,350
+Bryan: antenna check on it and
+
+86
+00:07:41,666 --> 00:07:52,476
+Bryan: It actually turns out to be almost the perfect length to be a good antenna for LoRa or like Meshtastic stuff.
+
+87
+00:07:53,921 --> 00:07:57,981
+Kaya: Oh, I forgot I was muted. I was asking, like, was there something special about LoRa that made the bare wire work?
+
+88
+00:07:55,019 --> 00:07:55,699
+Bryan: Oh.
+
+89
+00:08:01,169 --> 00:08:02,749
+Bryan: Yeah, it just happened to be that
+
+90
+00:08:04,132 --> 00:08:15,062
+Bryan: Like, the length of that wire just happened to be basically tuned for 915 megahertz, which is what Meshtastic uses.
+
+91
+00:08:16,270 --> 00:08:25,100
+Anthony: The third picture is the 3D printed box that I think Claude had designed. This is still partially AI.
+
+92
+00:08:26,487 --> 00:08:30,027
+Anthony: This one has this little cool screwless locking mechanism.
+
+93
+00:08:30,405 --> 00:08:42,425
+Anthony: where those two little claws at the top of the lid will latch onto that wide bar at the bottom.
+
+94
+00:08:43,175 --> 00:08:54,445
+Anthony: and I was like talking to Claude about like the mechanism and it was like given the material that we use like the PLA and like the length it should have like the flexion to like push
+
+95
+00:08:54,437 --> 00:09:06,087
+Anthony: in without risking any kind of like break so it'll like flex um see like the the button at the front will like push it past the the claws of the latch mechanism and like it'll it'll let it open up like that um and then there are
+
+96
+00:09:06,527 --> 00:09:18,117
+Anthony: the little like posts on the right side that are meant to hold the like circuit components or like the microcontroller and like whatever.
+
+97
+00:09:18,472 --> 00:09:27,042
+Anthony: a little like audio electronic board I talked to it about. Then the video after that.
+
+98
+00:09:26,979 --> 00:09:28,059
+Kaya: What's that enclosure for?
+
+99
+00:09:29,236 --> 00:09:35,636
+Anthony: In theory, that would be a replacement for the drum module box that I had designed before.
+
+100
+00:09:37,062 --> 00:09:46,572
+Anthony: then there's a video right after that of like what the the Claude's like 3D prints like modeling
+
+101
+00:09:47,909 --> 00:09:59,879
+Anthony: slash like using slash like feature integration thing this is this is like wow I didn't like see anyone talking about this um I assume this came out with like 5.6 but I'm still surprised it's not like front and center of a lot of things I guess it's just like
+
+102
+00:09:49,057 --> 00:09:50,057
+Bryan: Ha ha.
+
+103
+00:09:59,896 --> 00:10:11,896
+Anthony: a lot of fucking AI news, but this blew me away. It made this really fast, and it makes it really fast for any time I ask it about other 3D printed things. It's just like, here's it in context with different materials and in the use cases that you're probably
+
+104
+00:10:11,896 --> 00:10:13,306
+Anthony: envisioning and yada yada yada.
+
+105
+00:10:14,528 --> 00:10:16,968
+Kaya: It has a wheel, it said, like a wheel that spins.
+
+106
+00:10:16,389 --> 00:10:26,949
+Anthony: Yeah, yeah, this is like a jog wheel in the center. I don't think you can really tell from the photo, but there's, well, not photo, from the render, but there's like a little thumb-sized dimple that you would use to like...
+
+107
+00:10:22,605 --> 00:10:23,005
+Room: Yeah.
+
+108
+00:10:27,303 --> 00:10:39,073
+Anthony: grab it and turn it around I think the idea was that that would be like the new starting point yeah yeah it would literally be a sequence like all these are like LEDs with buttons inside of that and the jog wheel inside of that so yeah you'd set up like your drum pad
+
+109
+00:10:30,228 --> 00:10:31,628
+Kaya: There's buttons all around it.
+
+110
+00:10:35,780 --> 00:10:36,300
+Kaya: Uh.
+
+111
+00:10:38,970 --> 00:10:41,750
+Kaya: Is that like two USB ports coming out of the front there?
+
+112
+00:10:39,073 --> 00:10:39,363
+Anthony: pattern.
+
+113
+00:10:42,789 --> 00:10:50,409
+Anthony: Those are parts where there's a latching mechanism for this top plate to fit onto the base. That's just where it latches.
+
+114
+00:10:48,248 --> 00:10:48,748
+Kaya: Uh.
+
+115
+00:10:51,543 --> 00:10:52,103
+Kaya: I see.
+
+116
+00:10:54,989 --> 00:11:02,089
+Anthony: Yep, yep. And then, in theory, this would be the ESP C3 version that can actually send MIDI over USB.
+
+117
+00:11:02,800 --> 00:11:04,177
+Anthony: um but I took one of
+
+118
+00:11:04,958 --> 00:11:12,628
+Anthony: the iPhones that I've lying around that I used at some point and then didn't throw away or trade in.
+
+119
+00:11:12,027 --> 00:11:18,897
+Kaya: this is such a good idea I don't know why I didn't think of this because we bought some like car cams a while ago but they all kind of suck this is
+
+120
+00:11:14,443 --> 00:11:15,763
+Anthony: Yeah. Yep.
+
+121
+00:11:18,906 --> 00:11:19,776
+Kaya: fucking genius.
+
+122
+00:11:20,296 --> 00:11:26,056
+Anthony: Uh, apparently I'll need to, like, uh, have it, like, re-sign once every week. Yeah.
+
+123
+00:11:24,941 --> 00:11:25,601
+Kaya: every week
+
+124
+00:11:25,641 --> 00:11:28,071
+Kaya: until you buy a fucking license I've been going through
+
+125
+00:11:27,606 --> 00:11:28,306
+Anthony: Yep.
+
+126
+00:11:28,309 --> 00:11:29,179
+Kaya: That hullabaloo.
+
+127
+00:11:30,056 --> 00:11:35,556
+Bryan: If Kaya gets a developer license, would she be able to sign your app?
+
+128
+00:11:33,295 --> 00:11:33,995
+Kaya: Yeah, probably could.
+
+129
+00:11:34,821 --> 00:11:37,731
+Anthony: Oh, nice. That's a good point.
+
+130
+00:11:35,626 --> 00:11:39,226
+Bryan: Like, we just have a shared developer account or whatever.
+
+131
+00:11:39,427 --> 00:11:42,907
+Bryan: For all of our custom Apple stuff. Yeah.
+
+132
+00:11:39,866 --> 00:11:40,846
+Anthony: Yeah.
+
+133
+00:11:40,817 --> 00:11:42,817
+Kaya: Yeah, I don't mind trying that if we want.
+
+134
+00:11:43,879 --> 00:11:53,939
+Anthony: Yeah, we'll talk more about that. But yeah, so I mean... Yeah, yeah. Fucking Squirrel Apps Incorporated.
+
+135
+00:11:44,076 --> 00:11:45,576
+Bryan: Ha ha ha.
+
+136
+00:11:47,816 --> 00:11:51,516
+Bryan: [unclear] Team Incorporated software.
+
+137
+00:11:54,287 --> 00:11:54,507
+Bryan: Heh.
+
+138
+00:11:55,754 --> 00:12:05,114
+Anthony: But, yeah, so, I mean, right now it already works just, like, locally to, you know, have, like, a rolling buffer of video and, like, save, you know, whenever I push the button in the last, like, three minutes. And then...
+
+139
+00:12:05,096 --> 00:12:06,316
+Kaya: Bump that to 15.
+
+140
+00:12:06,746 --> 00:12:17,946
+Anthony: sure whatever yeah I yeah thanks well you're the developer I shouldn't be snarky with you um yeah I'm part of the team um
+
+141
+00:12:11,475 --> 00:12:14,835
+Kaya: yeah don't be snarky if you want to use my license
+
+142
+00:12:19,190 --> 00:12:29,440
+Kaya: um probably the thing I find most impressive is Anthony sent me AI transcribing a track and I was like well let me try and like this was a piece I wanted to
+
+143
+00:12:30,164 --> 00:12:41,444
+Kaya: learn, and I feel like this sheet is flawless, to the point where you can kind of switch between the MIDI recreation from the sheet music and the original audio.
+
+144
+00:12:41,605 --> 00:12:46,355
+Kaya: Let's see if I can turn this up. So this is just the MIDI. I don't know if you guys can hear it.
+
+145
+00:12:49,971 --> 00:12:52,571
+Kaya: And then if I bring back the original audio...
+
+146
+00:12:54,129 --> 00:12:55,909
+Kaya: Like, you can barely tell when I changed.
+
+147
+00:12:56,364 --> 00:12:59,464
+Anthony: Yeah, do you like how it fucking just takes it upon itself to build its own SoundFonts?
+
+148
+00:13:00,916 --> 00:13:03,236
+Kaya: Oh, yeah, it explains that, like, down below. Did I post this?
+
+149
+00:13:07,376 --> 00:13:11,736
+Kaya: Yeah, so it built its own SoundFont from some samples it found.
+
+150
+00:13:13,417 --> 00:13:15,797
+Kaya: At first, and I can skip around.
+
+151
+00:13:18,138 --> 00:13:19,418
+Kaya: Or like loop the bar.
+
+152
+00:13:27,990 --> 00:13:31,250
+Kaya: I guess I'm just calling it Big World right now.
+
+153
+00:13:33,692 --> 00:13:42,332
+Kaya: But all that latest is, I'll host the world if anybody wants to join. But basically just put Anthony, this is from last week, but I put Anthony's track in and got the...
+
+154
+00:13:45,371 --> 00:13:55,611
+Kaya: the animations responding to the state machine a little bit better. And then I worked on the little wisp motion happening here.
+
+155
+00:13:56,630 --> 00:13:59,750
+Josh: Looks cool.
+
+156
+00:13:57,556 --> 00:14:00,896
+Kaya: But I didn't do any more work on this this week.
+
+157
+00:14:01,906 --> 00:14:02,606
+Josh: So, wait.
+
+158
+00:14:02,096 --> 00:14:03,116
+Kaya: Been playing too many video games.
+
+159
+00:14:04,376 --> 00:14:06,246
+Josh: is the wisp uh
+
+160
+00:14:04,635 --> 00:14:04,995
+Kaya: Yeah, what's up?
+
+161
+00:14:07,506 --> 00:14:10,636
+Josh: Is that like a state machine or something, where it's just switching between waiting and...
+
+162
+00:14:10,752 --> 00:14:18,072
+Kaya: the wisp behavior is just um it's not a state machine it is its own scene um
+
+163
+00:14:18,975 --> 00:14:21,455
+Kaya: Like, there's a target position, which...
+
+164
+00:14:22,718 --> 00:14:31,198
+Kaya: I just have a Marker3D. It's kind of in front of the player a little bit. So it reacts to when the player turns, it's always going to be a little bit ahead of it.
+
+165
+00:14:33,668 --> 00:14:38,008
+Kaya: and then um the WispFollower just like
+
+166
+00:14:39,940 --> 00:14:48,760
+Kaya: kind of goes toward that position and then is offset by a bunch of sine math. And then I kind of speed that up and slow it down based on...
+
+167
+00:14:50,289 --> 00:14:54,429
+Kaya: like how fast the player is moving so as you start to speed up it kind of catches up to you more
+
+168
+00:14:55,835 --> 00:15:07,485
+Kaya: And then when you slow down, it slows down. But then it also randomly kicks back up at speed to kind of make it seem a little bit more alive. Like it's flying around checking stuff out. But effectively, this is going to be
+
+169
+00:15:07,605 --> 00:15:13,615
+Kaya: This is like a predetermined path that it goes on that's just based on the engine time, or whatever.
+
+170
+00:15:14,248 --> 00:15:14,598
+Josh: Mm-hmm.
+
+171
+00:15:15,751 --> 00:15:19,111
+Kaya: So the fact that it's deterministic makes it really easy to sync up.
+
+172
+00:15:20,569 --> 00:15:21,959
+Bryan: That's like network.
+
+173
+00:15:22,328 --> 00:15:24,698
+Bryan: too, right? So it looks the same for
+
+174
+00:15:25,329 --> 00:15:26,629
+Bryan: Everybody
+
+175
+00:15:26,735 --> 00:15:27,395
+Kaya: Say it again.
+
+176
+00:15:27,691 --> 00:15:30,131
+Bryan: it's like network synced so
+
+177
+00:15:30,487 --> 00:15:35,367
+Kaya: It was perfectly network-synced, then...
+
+178
+00:15:31,499 --> 00:15:33,559
+Bryan: Like, would it be in the same point?
+
+179
+00:15:36,678 --> 00:15:39,238
+Kaya: I did some weird shit that broke that. So it's like...
+
+180
+00:15:40,470 --> 00:15:44,730
+Kaya: they won't look exactly this like if if I um like if I brought another client up
+
+181
+00:15:46,290 --> 00:15:54,210
+Kaya: They won't be in the exact same position, but they end up being close enough that I don't think anybody would notice, and it just wasn't worth going down that rabbit hole right now.
+
+182
+00:15:56,334 --> 00:15:57,794
+Kaya: Why don't I just bring another...
+
+183
+00:15:59,515 --> 00:16:00,275
+Kaya: Client in quick.
+
+184
+00:16:04,902 --> 00:16:06,222
+Kaya: So you can see, they're not like.
+
+185
+00:16:08,895 --> 00:16:11,915
+Kaya: Honestly, I'm having a hard time telling that they're offset right now.
+
+186
+00:16:13,623 --> 00:16:17,483
+Bryan: but yeah that's right I think they're yeah a little
+
+187
+00:16:21,762 --> 00:16:26,737
+Bryan: Yeah, especially for what it is, it doesn't really matter.
+
+188
+00:16:28,609 --> 00:16:31,969
+Kaya: That's it. Also, thanks for the music, Anthony. Yeah, it's broken.
+
+189
+00:16:29,341 --> 00:16:30,371
+Josh: My immersion is broken.
+
+190
+00:16:33,086 --> 00:16:33,466
+Room: for me.
+
+191
+00:16:35,336 --> 00:16:36,267
+Bryan: If they don't fix that, I'm done.
+
+192
+00:16:37,692 --> 00:16:41,052
+Kaya: Yeah, they better fucking fix it, whoever the fuck made this shitty game.
+
+193
+00:16:42,556 --> 00:16:43,236
+Bryan: Yep, fix it.
+
+194
+00:16:44,472 --> 00:16:49,632
+Anthony: so yeah, there's Crate Hunt, let me edit that really fast it's Crate Hunt, it's like a prop hunt
+
+195
+00:16:49,858 --> 00:17:01,388
+Anthony: thing and you're turning into crates. Um, the original version, uh, was what I brought to Show and Tell last week, which was just like, you know, a small room with like, just like stock prop boxes. Um,
+
+196
+00:17:01,878 --> 00:17:13,638
+Anthony: just to test to see if you could do P2P stuff through the EOS relay, and that worked okay. And then overnight, I was like, Claude, just fucking take as much time as you need.
+
+197
+00:17:13,879 --> 00:17:25,899
+Anthony: You'd fucking turn this into, like, a game set in, like, old-timey Boston, Massachusetts and, like, change the characters and, like, do these animations and stuff like that. And, like, by the next day, it was, like, fucking crazy.
+
+198
+00:17:25,891 --> 00:17:37,381
+Anthony: [unclear] overhauled. And I've been, like, touching it up. I've been prompting it up a bit since then. It's a prop hunt game. Then there's a very stylish...
+
+199
+00:17:37,903 --> 00:17:49,923
+Anthony: Overpacked. I was talking to Kaya about this. I'm sure it stole this style from someone. There's a chance that maybe it's a little bit original, as original as it can be, because I kind of gave it this like...
+
+200
+00:17:49,910 --> 00:17:52,340
+Anthony: wide set of like uh
+
+201
+00:17:51,852 --> 00:17:53,992
+Kaya: Oh, that one's multiplayer too. Damn.
+
+202
+00:17:53,719 --> 00:17:56,379
+Anthony: Yeah, yeah, yeah. Yep.
+
+203
+00:17:57,464 --> 00:18:08,494
+Anthony: Um, this one is like, you're delivering pizzas in a synthwave city. Um, the big task that I gave to this one was to like make a full traffic system across this like giant city where like all the people.
+
+204
+00:18:08,458 --> 00:18:17,033
+Anthony: people have 24 hour schedules and the cars like follow the stop signs and traffic lights and stuff like that. And there's like occasional wildlife filtering in from like adjacent forests.
+
+205
+00:18:17,611 --> 00:18:21,067
+Anthony: Playing this one was not very fun for very long. I didn't explore it very much.
+
+206
+00:18:21,185 --> 00:18:30,945
+Anthony: And in this case, it's like, you know, you're, uh, these like kids at a party, but you don't know like the, like there are other people at the party, but like no one knows who the, uh, whose party it is.
+
+207
+00:18:31,390 --> 00:18:43,060
+Anthony: I mean, starting from basic, it does really well with the IK solutions to the environment. It'll always rub up against colliders.
+
+208
+00:18:43,060 --> 00:18:55,010
+Anthony: like step on uneven terrain where the foot would actually meet the terrain. But then there's also, if you hit the monsters, it'll deform the mesh on the GPU. So you'll see these...
+
+209
+00:18:55,060 --> 00:19:01,990
+Anthony: hits that are forming in the bosses. It's pretty cool. Yeah.
+
+210
+00:19:00,409 --> 00:19:01,599
+Bryan: Nice.
+
+211
+00:19:03,357 --> 00:19:15,047
+Anthony: the video which started this whole rant um the the last media that I attached is um me like speaking out some of the lines and then uh it testing with like the Unreal face rig uh
+
+212
+00:19:15,308 --> 00:19:21,288
+Anthony: feature uh how like the character would act that out from just the sound or like trying to match up to to my face
+
+213
+00:19:26,339 --> 00:19:27,859
+Anthony · clip: I lost my license.
+
+214
+00:19:28,379 --> 00:19:31,519
+Anthony · clip: I told the judge what I thought of him, in front of a jury.
+
+215
+00:19:32,099 --> 00:19:35,879
+Anthony · clip: Everett Crisp, the president of the Homeowners Association.
+
+216
+00:19:37,759 --> 00:19:40,659
+Anthony · clip: You've got a dead man, a flooded road, and a casserole.
+
+217
+00:19:40,759 --> 00:19:43,319
+Anthony · clip: And you want to start with the casserole.
+
+218
+00:19:44,299 --> 00:19:46,639
+Anthony · clip: She told you where she was. She told you twice.
+
+219
+00:19:46,939 --> 00:19:48,859
+Anthony · clip: You just didn't like who was saying it.
+
+220
+00:19:51,019 --> 00:19:57,419
+Anthony · clip: Both of the Baker brothers moved five very full freezers off the front porch before breakfast.
+
+221
+00:20:02,973 --> 00:20:03,443
+Anthony: Yeah.
+
+222
+00:20:10,923 --> 00:20:14,203
+Kaya: what do you think of
+
+223
+00:20:11,217 --> 00:20:17,647
+Anthony: I keep looking at like the from your video thing and being like man it's so inaccurate how like closed that fucking eye is
+
+224
+00:20:17,713 --> 00:20:21,403
+Anthony: And then I look at the picture of me, and it's just like, oh, no, that's just what I was doing.
+
+225
+00:20:21,343 --> 00:20:22,743
+Bryan: That's what it is.
+
+226
+00:20:24,103 --> 00:20:26,663
+Kaya: Do you think you're still going to want to do modeling stuff?
+
+227
+00:20:28,424 --> 00:20:31,354
+Anthony: Yeah, yeah, yeah. I also, I've like had it pulled.
+
+228
+00:20:31,337 --> 00:20:42,787
+Anthony: The bosses that it made for it, like Boss Rush, Shadow of the Colossus clone, Last Warm Thing, I pulled those into Blender.
+
+229
+00:20:43,913 --> 00:20:54,003
+Anthony: I just asked Claude, I was like, the topology sucks on this one. Can you retopologize it? And then it was like, yeah, now it has an order of magnitude fewer tris and proper edge flow.
+
+230
+00:20:54,433 --> 00:21:05,623
+Kaya: Yeah, I couldn't really, just from the pictures, I couldn't even really tell, which I guess is a good thing. But I also have no context. I know what retopologizing is in the abstract.
+
+231
+00:21:06,328 --> 00:21:10,278
+Kaya: I have no context for what that process, what you actually expect coming out of that.
+
+232
+00:21:11,188 --> 00:21:15,238
+Anthony: But you can kind of see these like really faded black lines that are running down.
+
+233
+00:21:14,745 --> 00:21:15,975
+Kaya: I see it on his face.
+
+234
+00:21:15,975 --> 00:21:16,565
+Kaya: the grid.
+
+235
+00:21:16,668 --> 00:21:24,888
+Anthony: And you see how on this one you can't even really make out the shapes. It just looks totally black in most sections. That's mostly it.
+
+236
+00:21:23,160 --> 00:21:23,760
+Kaya: Yeah.
+
+237
+00:21:26,573 --> 00:21:37,653
+Anthony: And then vibed out this, like, explainer for Stolen Realm. Just, like, pulling out, like, having it look at all the decompiled, like, actual, like, functions for, like, what's happening for the different...
+
+238
+00:21:37,683 --> 00:21:46,053
+Anthony: spells and then like correcting the descriptions in the game to match with like what's actually happening there's so much fucking bullshit these fucking devs
+
+239
+00:21:44,124 --> 00:21:48,844
+Kaya: yeah actually you could probably package that as just a mod to fix all the description
+
+240
+00:21:49,153 --> 00:21:49,713
+Anthony: That would be nice.
+
+241
+00:21:51,180 --> 00:21:58,200
+Kaya: Jack and I were trying to beat difficulty 9 and I don't even think we beat the first world a single time. But we were also playing like the Berserker and shit.
+
+242
+00:21:58,378 --> 00:21:59,178
+Anthony: Oh, well, yeah.
+
+243
+00:21:58,450 --> 00:22:02,650
+Jack: Yeah, we're doing some bullshit. We're on some bullshit. Yeah.
+
+244
+00:21:59,746 --> 00:22:01,696
+Josh: Okay. Difficulty 9?
+
+245
+00:22:02,658 --> 00:22:08,298
+Kaya: Yeah, I guess we haven't talked about this. There's been a couple changes. It's still a trash game.
+
+246
+00:22:02,779 --> 00:22:04,019
+Anthony: Yeah, they have more difficulties now.
+
+247
+00:22:09,197 --> 00:22:17,557
+Josh: I think I'm just irritated with Claude and Claude-isms, and maybe it's just the amount of context that's gotten on me now, it's just super frustrating.
+
+248
+00:22:12,769 --> 00:22:14,389
+Kaya: Yeah, sure.
+
+249
+00:22:18,306 --> 00:22:19,636
+Anthony: Understandable.
+
+250
+00:22:19,386 --> 00:22:23,366
+Josh: It's always like making assumptions and a piece of shit.
+
+251
+00:22:25,013 --> 00:22:36,973
+Jack: Yeah, it feels like it's like trying to relate with you, even though you're not the same thing. It's like, it's like, oh, yeah, just like how you brought up this thing or like how you were working on this thing. Wow. Good notice.
+
+252
+00:22:30,285 --> 00:22:30,585
+Anthony: Yeah.
+
+253
+00:22:31,216 --> 00:22:31,946
+Josh: Oh shoot.
+
+254
+00:22:37,786 --> 00:22:40,286
+Josh: Is there a setting to turn it to Data from Star Trek?
+
+255
+00:22:41,429 --> 00:22:42,069
+Kaya: Maybe.
+
+256
+00:22:41,736 --> 00:22:42,346
+Josh: That's what I want.
+
+257
+00:22:41,823 --> 00:22:42,893
+Bryan: Maybe.
+
+258
+00:22:43,929 --> 00:22:44,989
+Anthony: That's just a checkbox, yeah.
+
+259
+00:22:44,658 --> 00:22:44,968
+Josh: Anyways.
+
+260
+00:22:45,876 --> 00:22:50,106
+Josh: Just a checkbox. In the future, it'll be a subscription for $100 a month.
+
+261
+00:22:47,238 --> 00:22:47,598
+Anthony: Mm-hmm.
+
+262
+00:22:49,366 --> 00:22:50,046
+Anthony: Oh, yeah, of course.
+
+263
+00:22:50,216 --> 00:22:51,526
+Bryan: Yeah.
+
+264
+00:22:52,579 --> 00:23:00,939
+Kaya: So how does that leave you feeling now about game dev and stuff? Do you intend to keep using it in this way?
+
+265
+00:23:02,413 --> 00:23:12,923
+Anthony: I yeah I I'm still like reeling I honestly don't even know if I could like give an opinion right now um because it really like it's you know a month ago I would have thought like
+
+266
+00:23:13,676 --> 00:23:25,046
+Anthony: AI is a very helpful tool, but there are some things that it can't do. And I struggle to think of a vision that I gave it where given a week, I would have...
+
+267
+00:23:25,707 --> 00:23:28,387
+Anthony: had a better starting point myself. Um, yeah.
+
+268
+00:23:30,483 --> 00:23:41,573
+Anthony: Which is not to say that it would be without a point to do it myself from scratch. It's still fun and creative and expressive. But yeah, I'm still definitely forming opinions on that.
+
+269
+00:23:41,537 --> 00:23:42,507
+Anthony: as time goes on.
+
+270
+00:23:41,984 --> 00:23:46,584
+Kaya: Do you even feel like some of these you would have been able to do yourself from scratch?
+
+271
+00:23:47,325 --> 00:23:49,525
+Anthony: No, no, no, none of these.
+
+272
+00:23:48,721 --> 00:23:50,361
+Kaya: I guess you did multiplayer stuff before.
+
+273
+00:23:50,924 --> 00:24:01,264
+Anthony: Yeah, yeah. That's how I knew it was possible, I guess. It's like private on itch, but I've had an Unreal Engine game that I built that was just as a little hangout thing where people would join P2P.
+
+274
+00:24:01,896 --> 00:24:07,806
+Josh: stuff that isn't taking away from the development but just kind of supporting it.
+
+275
+00:24:04,598 --> 00:24:15,588
+Kaya: yeah like I I for now I mean who knows if this will change I still have in my head like I like writing GDScript and architecting systems and stuff so I still want to like actually you know make the game for the
+
+276
+00:24:16,280 --> 00:24:21,590
+Kaya: this part, but I'm happy to have AI help with all the stuff around it, like DevOps and testing and all that.
+
+277
+00:24:23,231 --> 00:24:35,951
+Pip: All right, Jack— here it is. Quick one first: if I showed you four blank pictures, would that prove a two-second movie was blank? Take a second, I want to hear the instinct before the answer.
+
+278
+00:24:25,719 --> 00:24:25,939
+Bryan: What?
+
+279
+00:24:38,274 --> 00:24:40,444
+Bryan: What?
+
+280
+00:24:40,085 --> 00:24:40,415
+Anthony: Ha, ha.
+
+281
+00:24:43,227 --> 00:24:46,947
+Kaya: Would you bet the movie was blank? I mean, probably, yeah. I probably wouldn't.
+
+282
+00:24:45,647 --> 00:24:50,487
+Bryan: And the one picture's not even blank There's two squares
+
+283
+00:24:48,746 --> 00:24:50,346
+Kaya: Oh, there is a couple pixels there.
+
+284
+00:24:50,709 --> 00:24:51,399
+Anthony: I see some code.
+
+285
+00:24:56,048 --> 00:24:58,508
+Kaya: All right, Pip, some of us think it's blank and some of us don't.
+
+286
+00:25:01,353 --> 00:25:01,873
+Anthony: Look again.
+
+287
+00:25:03,291 --> 00:25:23,331
+Pip: Yes— gladly, and thanks for the wheel. Two-second movie, a code hidden in three of forty-eight frames, two beeps along the way, and the overview handed Astra four stills that were all blank— so I told it exactly where and how to look: second one to two, twenty-four frames a second, with the sound. Would you have bet it was blank?
+
+288
+00:25:26,236 --> 00:25:29,356
+Kaya: This is so painful.
+
+289
+00:25:26,269 --> 00:25:26,679
+Anthony: Ha, ha, ha.
+
+290
+00:25:32,226 --> 00:25:33,106
+Anthony: Ha, ha, ha, ha.
+
+291
+00:25:34,493 --> 00:25:35,813
+Bryan: Wow, we're so proud of you.
+
+292
+00:25:36,567 --> 00:25:36,887
+Anthony: Mm-hmm.
+
+293
+00:25:40,704 --> 00:25:57,984
+Pip: That split is exactly the disagreement I wanted— some of you trusting the stills, some of you sure there was something in it. Here's the middle frame you couldn't catch: four letters, D, G, E, Z, up for about an eighth of a second. And what actually came back was "4DGEZ, two distinct beeps."
+
+294
+00:26:01,699 --> 00:26:03,269
+Anthony: How was I supposed to get that from the stills?
+
+295
+00:26:02,966 --> 00:26:11,976
+Kaya: good question I guess that's its point it's like normally that's what like
+
+296
+00:26:11,976 --> 00:26:20,466
+Kaya: they normally get, and they have to make conclusions like that. But with the new Astra stuff, Astra's able to respond back to the harness and say, go seek this part of the video.
+
+297
+00:26:22,011 --> 00:26:34,331
+Pip: That's the part I actually care about— I could go back for the moment I missed, and the going-back found it. So my turn's question for the room: what tiny moment in something you've made would you rewind for, if you could?
+
+298
+00:26:24,785 --> 00:26:25,485
+Bryan: Yeah.
+
+299
+00:26:46,987 --> 00:26:49,547
+Kaya: I never rewind. I live in the present.
