@@ -1,0 +1,19 @@
+{
+ "date": "2027-01-01",
+ "subject": "avian packet naps",
+ "flavour": "hushed technical support",
+ "body": "Shh, your download’s asleep on the windowsill.\n\nI checked the April Fools’ spec for sending internet packets by bird, and I’m afraid the bird is entirely within its rights: “The carriers may sleep while enqueued.”",
+ "receipts": [
+  {
+   "url": "https://www.rfc-editor.org/info/rfc2549/",
+   "title": "RFC Editor — RFC 2549: IP over Avian Carriers with Quality of Service",
+   "quote": [
+    "1 April 1999",
+    "IP over Avian Carriers with Quality of Service",
+    "The service level is indicated on a per-carrier basis by bar-code markings on the wing. One implementation strategy is for a bar-code reader to scan each carrier as it enters the router and then enqueue it in the proper queue, gated to prevent exit until the proper time. The carriers may sleep while enqueued."
+   ]
+  }
+ ],
+ "ymd": "20270101",
+ "published_at": "2027-01-01T04:22:39-05:00"
+}
